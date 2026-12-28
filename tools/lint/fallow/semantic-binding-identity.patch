@@ -1,0 +1,302 @@
+diff --git a/src/semantic-identity.mjs b/src/semantic-identity.mjs
+--- a/src/semantic-identity.mjs
++++ b/src/semantic-identity.mjs
+@@ -10,6 +10,7 @@
+   isClassDeclaration,
+   isClassExpression,
+   isEnumDeclaration,
++  isExportAssignment,
+   isExportSpecifier,
+   isFunctionDeclaration,
+   isGetAccessorDeclaration,
+@@ -28,7 +29,7 @@
+ } = ast;
+ 
+ const isVariableBindingElement = (node) => {
+-  if (!isBindingElement(node) || !isIdentifier(node.name)) return false;
++  if (!isBindingElement(node) || !node.name || !isIdentifier(node.name)) return false;
+   let declaration = node.parent?.parent;
+   while (declaration && isBindingElement(declaration)) {
+     declaration = declaration.parent?.parent;
+@@ -37,6 +38,7 @@
+ };
+ 
+ const DECLARATION_KIND_RULES = [
++  [[isExportAssignment], "export"],
+   [[isClassDeclaration, isClassExpression], "class"],
+   [[isInterfaceDeclaration], "interface"],
+   [[isTypeAliasDeclaration], "type_alias"],
+@@ -121,7 +123,7 @@
+ 
+ export const isDeclaration = (node) => declarationKind(node) !== undefined;
+ 
+-export const isExportAnchor = (node) => isExportSpecifier(node) || isNamespaceExport(node);
++export const isExportAnchor = (node) => isExportSpecifier(node) || isNamespaceExport(node) || isExportAssignment(node);
+ 
+ const visit = (node, callback) => {
+   callback(node);
+@@ -181,6 +183,15 @@
+     .forEach((position) =>
+       indexExportPosition(index, node, { localName: exportedName, exportedName }, position),
+     );
++};
++
++const indexExportAssignment = (index, node) => {
++  // `export =` assigns the module object; it is not an ESM default surface.
++  if (node.isExportEquals) return;
++  const names = new Set(["default", nodeText(node.expression)].filter(Boolean));
++  for (const position of [...positions(node), ...positions(node.expression)]) {
++    for (const localName of names) setExportAnchor(index, node, localName, "default", null, position);
++  }
+ };
+ 
+ const defaultModifierFor = (node) =>
+@@ -233,6 +244,10 @@
+       indexNamespaceExport(index, node);
+       return;
+     }
++    if (isExportAssignment(node)) {
++      indexExportAssignment(index, node);
++      return;
++    }
+     indexDeclarationNode(index, node);
+   });
+   declarationIndexes.set(sourceFile, index);
+@@ -246,7 +261,15 @@
+ };
+ 
+ export const symbolForDeclaration = (project, declaration) =>
+-  project.checker.getSymbolAtLocation(declaration.name ?? declaration);
++  isExportAssignment(declaration)
++    ? assignmentExportSymbol(project, declaration)
++    : project.checker.getSymbolAtLocation(declaration.name ?? declaration);
++
++export const assignmentExportSymbol = (project, assignment) => {
++  if (assignment.isExportEquals) return undefined;
++  const module = project.checker.getSymbolAtLocation(assignment.getSourceFile());
++  return module && project.checker.getExportsOfModule(module).find((symbol) => symbol.name === "default");
++};
+ 
+ export const resolveAlias = (checker, symbol) => {
+   if (!symbol) return undefined;
+diff --git a/src/semantic.mjs b/src/semantic.mjs
+--- a/src/semantic.mjs
++++ b/src/semantic.mjs
+@@ -8,6 +8,7 @@
+ import { packagePathTargets, projectPackage } from "./project-package.mjs";
+ import { projectResult, projectState } from "./project-state.mjs";
+ import {
++  assignmentExportSymbol,
+   declarationName,
+   declarationNamespaces,
+   declarationsForSymbol,
+@@ -63,11 +64,13 @@
+   isClassExpression,
+   isDecorator,
+   isExportDeclaration,
++  isExportAssignment,
+   isExportSpecifier,
+   isFunctionBody,
+   isGetAccessorDeclaration,
+   isIdentifier,
+   isImportDeclaration,
++  isImportClause,
+   isImportSpecifier,
+   isImportTypeNode,
+   isNamespaceImport,
+@@ -576,10 +579,69 @@
+     referencedModuleIdentity(project, node) ?? namespaceSourceIdentity(project, node);
+   if (!referencedModule) return false;
+   const queryModule = canonicalFileIdentity(entry.query.symbol.absolutePath);
++  if (entry.resolved.ownerContexts.some(({ anchor }) => anchor && isExportAssignment(anchor))) {
++    return isDefaultSurfaceReference(project, node, queryModule);
++  }
+   return (
+     referencedModule === queryModule ||
+     sourceFileIdentity(entry.resolved.declaration.getSourceFile()) === queryModule
+   );
++};
++
++const isDefaultSurfaceReference = (project, node, queryModule) => {
++  const declaration = localAliasModuleEdgeDeclaration(project, node);
++  const source = declaration && moduleIdentityForSpecifier(project, declaration.moduleSpecifier);
++  if (source) {
++    const symbol = referenceValueSymbol(project, node);
++    const bindings = declarationsForSymbol(project, symbol);
++    const imported = bindings.find((binding) => isImportClause(binding) || isImportSpecifier(binding));
++    const name = imported && (isImportClause(imported) ? "default" : nodeText(imported.propertyName ?? imported.name));
++    if (source === queryModule) return name === "default";
++    const module = project.checker.getSymbolAtLocation(declaration.moduleSpecifier);
++    return Boolean(module && name && defaultReExportReaches(project, module, name, queryModule, new Set()));
++  }
++  const namespace = namespaceImportDeclaration(project, node);
++  const namespaceSource = namespace && moduleIdentityForSpecifier(project, namespace.parent.parent.moduleSpecifier);
++  return namespaceSource === queryModule && node.text === "default";
++};
++
++const defaultReExportReaches = (project, module, name, queryModule, seen) => {
++  const exported = project.checker.getExportsOfModule(module).find((symbol) => symbol.name === name);
++  if (!exported || seen.has(exported)) return false;
++  seen.add(exported);
++  return declarationsForSymbol(project, exported).some((declaration) => {
++    if (isExportAssignment(declaration)) {
++      if (declaration.isExportEquals) return false;
++      if (sourceFileIdentity(declaration.getSourceFile()) === queryModule) return name === "default";
++      return defaultLocalImportReaches(project, declaration.expression, queryModule, seen);
++    }
++    if (!isExportSpecifier(declaration)) return false;
++    const owner = declaration.parent.parent;
++    const from = owner.moduleSpecifier;
++    if (!from) return defaultLocalImportReaches(project, declaration.propertyName ?? declaration.name, queryModule, seen);
++    const source = moduleIdentityForSpecifier(project, from);
++    const importedName = nodeText(declaration.propertyName ?? declaration.name);
++    if (source === queryModule) return importedName === "default";
++    const next = project.checker.getSymbolAtLocation(from);
++    return Boolean(next && defaultReExportReaches(project, next, importedName, queryModule, seen));
++  });
++};
++
++const defaultLocalImportReaches = (project, reference, queryModule, seen) => {
++  if (!isIdentifier(reference)) return false;
++  const localName = nodeText(reference);
++  return reference.getSourceFile().statements.filter(isImportDeclaration).some((declaration) => {
++    const clause = declaration.importClause;
++    if (!clause || clause.isTypeOnly) return false;
++    const bindings = clause.namedBindings?.elements ?? [];
++    const named = bindings.find((binding) => nodeText(binding.name) === localName && !binding.isTypeOnly);
++    const imported = nodeText(clause.name) === localName ? "default" : named && nodeText(named.propertyName ?? named.name);
++    if (!imported) return false;
++    const source = moduleIdentityForSpecifier(project, declaration.moduleSpecifier);
++    if (source === queryModule) return imported === "default";
++    const module = project.checker.getSymbolAtLocation(declaration.moduleSpecifier);
++    return Boolean(module && defaultReExportReaches(project, module, imported, queryModule, seen));
++  });
+ };
+ 
+ const recordSymbolUse = (root, state, project, entry, node, namespace) => {
+@@ -801,7 +863,9 @@
+       ? { declaration: anchor, namespace: requestedSymbol.namespace }
+       : undefined;
+   }
+-  const checkerSymbol = project.checker.getSymbolAtLocation(anchor.name);
++  const checkerSymbol = isExportAssignment(anchor)
++    ? assignmentExportSymbol(project, anchor)
++    : project.checker.getSymbolAtLocation(anchor.name);
+   const declarations = declarationsForSymbol(project, resolveAlias(project.checker, checkerSymbol));
+   const exact = declarations.find((node) =>
+     declarationNamespaces(node).has(requestedSymbol.namespace),
+diff --git a/test/binding-elements-control.test.mjs b/test/binding-elements-control.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/binding-elements-control.test.mjs
+@@ -0,0 +1,51 @@
++import assert from "node:assert/strict";
++import { spawnSync } from "node:child_process";
++import { mkdtempSync, writeFileSync, rmSync } from "node:fs";
++import { tmpdir } from "node:os";
++import path from "node:path";
++import test from "node:test";
++import { fileURLToPath } from "node:url";
++
++test("TS7 omitted binding elements preserve exact used and unused declaration identity", () => {
++  const root = mkdtempSync(path.join(tmpdir(), "fallow-binding-holes-"));
++  try {
++    const source = [
++      "export const [, kept, , idle] = [0, 1, 2, 3];",
++      "export const { group: [, nested] } = { group: [4, 5] };",
++      "export const ordinary = 6;",
++      "",
++    ].join("\n");
++    writeFileSync(path.join(root, "tsconfig.json"), JSON.stringify({ compilerOptions: { strict: true, module: "esnext", target: "esnext", moduleResolution: "bundler" }, include: ["*.ts"] }));
++    writeFileSync(path.join(root, "values.ts"), source);
++    writeFileSync(path.join(root, "consumer.ts"), "import { kept, nested, ordinary } from './values'; export const read = [kept, nested, ordinary];\n");
++    const request = {
++      protocol_version: 7,
++      operation: "semantic-queries",
++      root,
++      projects: ["tsconfig.json"],
++      evidence_limit: 40,
++      queries: ["ordinary", "kept", "nested", "idle"].map((name, id) => {
++        const before = source.slice(0, source.indexOf(name));
++        return { id, operation: "symbol-use", symbol: { path: "values.ts", namespace: "value", declaration_kind: "export", exported_name: name, local_name: name, line: before.split("\n").length, col: Buffer.byteLength(before.split("\n").at(-1), "utf8") } };
++      }),
++    };
++    const companion = process.env.FALLOW_TYPE_AWARE_BIN || fileURLToPath(new URL("../fallow-type-aware.mjs", import.meta.url));
++    function analyze(input) {
++      const result = spawnSync(process.execPath, [companion], { input: JSON.stringify(input), encoding: "utf8", timeout: 60_000 });
++      assert.equal(result.status, 0, result.stderr);
++      return JSON.parse(result.stdout);
++    }
++    const valid = analyze(request);
++    assert.deepEqual(valid.results.map(({ assertion }) => assertion), ["confirmed-used", "confirmed-used", "confirmed-used", "confirmed-no-static-references"]);
++    assert.ok(valid.results.every(({ status }) => status === "complete"));
++    assert.equal(valid.projects[0].status, "complete");
++    assert.equal(valid.results[3].total_evidence_count, 0);
++    const wrong = { ...request.queries[1], symbol: { ...request.queries[1].symbol, col: request.queries[1].symbol.col + 1 } };
++    const invalid = analyze({ ...request, queries: [wrong] });
++    assert.equal(invalid.results[0].status, "unavailable");
++    assert.equal(invalid.results[0].reason_code, "unknown-symbol");
++    assert.deepEqual(invalid.results[0].evidence, []);
++  } finally {
++    rmSync(root, { recursive: true, force: true });
++  }
++});
+diff --git a/test/default-assignment-control.test.mjs b/test/default-assignment-control.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/default-assignment-control.test.mjs
+@@ -0,0 +1,54 @@
++import assert from "node:assert/strict";
++import { spawnSync } from "node:child_process";
++import { mkdtempSync, writeFileSync, rmSync } from "node:fs";
++import { tmpdir } from "node:os";
++import path from "node:path";
++import test from "node:test";
++import { fileURLToPath } from "node:url";
++
++test("default assignment anchors preserve the exact exported surface", () => {
++  const root = mkdtempSync(path.join(tmpdir(), "fallow-default-assignment-"));
++  try {
++    const files = {
++      "used.ts": "export const f = () => 1;\nexport default f;\n",
++      "named-only.ts": "export const f = () => 2;\nexport default f;\n",
++      "idle.ts": "const f = () => 3;\nexport default f;\n",
++      "expression.ts": "const label = 'é'; export default { value: label };\n",
++      "forwarded.ts": "const f = () => 4;\nexport default f;\n",
++      "barrel.ts": "export { default as forwarded } from './forwarded';\n",
++      "local-forwarded.ts": "const f = () => 5;\nexport default f;\n",
++      "local-barrel.ts": "import source from './local-forwarded'; export { source as local };\n",
++      "namespace.ts": "const f = () => 6;\nexport default f;\n",
++      "shadowed.ts": "export const f = () => 7;\nexport default f;\n",
++      "shadow-barrel.ts": "export { f as forwarded } from './shadowed';\n",
++      "extra-consumer.ts": "import { local } from './local-barrel'; import * as ns from './namespace'; import { forwarded } from './shadow-barrel'; console.log(local(), ns.default(), forwarded());\n",
++      "consumer.ts": "import used from './used'; import { f } from './named-only'; import { forwarded } from './barrel'; export const values = [used(), f(), forwarded()];\n",
++    };
++    writeFileSync(path.join(root, "tsconfig.json"), JSON.stringify({ compilerOptions: { strict: true, module: "esnext", target: "esnext", moduleResolution: "bundler" }, include: ["*.ts"] }));
++    for (const [file, source] of Object.entries(files)) writeFileSync(path.join(root, file), source);
++    const query = (file, id) => {
++      const before = files[file].slice(0, files[file].indexOf("export default"));
++      return { id, operation: "symbol-use", symbol: { path: file, namespace: "value", declaration_kind: "export", exported_name: "default", local_name: "default", line: before.split("\n").length, col: Buffer.byteLength(before.split("\n").at(-1), "utf8") } };
++    };
++    const request = { protocol_version: 7, operation: "semantic-queries", root, projects: ["tsconfig.json"], evidence_limit: 40,
++      queries: ["used.ts", "named-only.ts", "idle.ts", "expression.ts", "forwarded.ts", "local-forwarded.ts", "namespace.ts", "shadowed.ts"].map(query) };
++    const companion = process.env.FALLOW_TYPE_AWARE_BIN || fileURLToPath(new URL("../fallow-type-aware.mjs", import.meta.url));
++    function analyze(input) {
++      const result = spawnSync(process.execPath, [companion], { input: JSON.stringify(input), encoding: "utf8", timeout: 60_000 });
++      assert.equal(result.status, 0, result.stderr);
++      return JSON.parse(result.stdout);
++    }
++    const actual = analyze(request);
++    assert.deepEqual(actual.results.map(({ assertion }) => assertion), ["confirmed-used", "confirmed-no-static-references", "confirmed-no-static-references", "confirmed-no-static-references", "confirmed-used", "confirmed-used", "confirmed-used", "confirmed-no-static-references"]);
++    assert.ok(actual.results.every(({ status }) => status === "complete"));
++    assert.equal(actual.projects[0].status, "complete");
++    assert.ok(actual.results[0].total_evidence_count > 0);
++    assert.equal(actual.results[1].total_evidence_count, 0, "named export usage cannot credit default");
++    const wrong = request.queries.map((query) => ({ ...query, symbol: { ...query.symbol, col: query.symbol.col + 1 } }));
++    const rejected = analyze({ ...request, queries: wrong });
++    assert.ok(rejected.results.every(({ status, reason_code }) => status === "unavailable" && reason_code === "unknown-symbol"));
++    assert.ok(rejected.results.every(({ evidence }) => evidence.length === 0));
++  } finally {
++    rmSync(root, { recursive: true, force: true });
++  }
++});

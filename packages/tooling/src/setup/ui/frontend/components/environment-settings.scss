@@ -1,0 +1,28 @@
+.environment-settings-drawer .ant-drawer-content-wrapper {
+  max-width: 100vw;
+}
+
+.environment-settings-workspace,
+.environment-settings-editor {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+}
+
+.environment-settings-name,
+.environment-settings-value {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.environment-settings-workspace .ant-list-item-meta {
+  min-width: 0;
+}
+
+.environment-settings-workspace .ant-list-item-action {
+  margin-inline-start: var(--setup-space-2);
+}
+
+.environment-settings-workspace .ant-list-item-meta-description {
+  color: var(--foreground);
+}

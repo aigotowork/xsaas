@@ -1,0 +1,289 @@
+{
+  "Client": {
+    "Admin": {
+      "Seo": {
+        "title": "SEO",
+        "navigation": "Espacio de SEO",
+        "overview": "Resumen",
+        "pages": "Directorio de páginas",
+        "sitemap": "Sitemap",
+        "checks": "Comprobaciones",
+        "knownCount": "{count, number}",
+        "unknownCount": "Al menos {count, number}; total desconocido",
+        "basisHelp": "Los recuentos describen los candidatos recopilados en esta lectura. Los errores de origen y los límites pueden dejar el total desconocido.",
+        "collectedAt": "Lectura realizada",
+        "configurationRevision": "Revisión de configuración",
+        "contentRelease": "Versión del contenido",
+        "diagnostics": "Diagnósticos del directorio",
+        "invalidQuery": "Consulta de directorio no válida",
+        "invalidQueryHelp": "Revise los filtros y el tamaño de página. Se rechazan parámetros repetidos, desplazamientos no seguros y referencias no válidas.",
+        "reset": "Restablecer filtros",
+        "previous": "Anterior",
+        "next": "Siguiente",
+        "first": "Primera página",
+        "currentPage": "Página {page, number}",
+        "observedEnd": "Fin de los resultados observados",
+        "overviewHelp": "Busque un candidato, comprenda sus decisiones SEO y vuelva al origen para editarlo. Los recuentos representan candidatos, no URL públicas únicas.",
+        "candidates": "Candidatos",
+        "indexable": "Indexación permitida",
+        "inSitemap": "Esperado en sitemap",
+        "investigate": "Investigar",
+        "excludedIndexing": "Excluidos de indexación",
+        "excludedSitemap": "Excluidos del sitemap",
+        "conflicts": "Conflictos de origen",
+        "unmapped": "Sin ruta pública",
+        "metadataIssues": "Títulos ausentes",
+        "officialUnavailable": "Los datos oficiales de indexación no están conectados.",
+        "observationHelp": "Este espacio solo lee datos del directorio. Las observaciones HTTP y XML requieren una comprobación explícita y se conservan en la sesión de esta página.",
+        "search": "Título, ruta o registro de origen",
+        "contentLocale": "Idioma del contenido",
+        "urlLocale": "Idioma de URL",
+        "source": "Origen",
+        "collection": "Colección",
+        "publication": "Publicación",
+        "allowed": "Permitida",
+        "included": "Incluido",
+        "excluded": "Excluido",
+        "reason": "Motivo de política",
+        "issue": "Código de diagnóstico",
+        "pageSize": "Por página",
+        "apply": "Aplicar filtros",
+        "moreFilters": "Más filtros ({count, number} activos)",
+        "directoryBasis": "Base del directorio",
+        "page": "Página / candidato",
+        "untitled": "Candidato sin título",
+        "liveBasisHelp": "Esta es una lectura en vivo. La configuración o el contenido pueden cambiar entre solicitudes; la selección se borra al cambiar la consulta o la base.",
+        "unavailableFilter": "El origen o la colección seleccionados no aparecen en esta lectura. Revise su disponibilidad o restablezca el filtro.",
+        "list": "Lista",
+        "tree": "Árbol de rutas",
+        "pathPrefix": "Ámbito de ruta",
+        "pathGroups": "Grupos de rutas secundarias",
+        "matchingCandidates": "Candidatos coincidentes",
+        "outOfRange": "Esta página queda fuera del rango conocido actual.",
+        "selectionHelp": "Seleccione hasta {max, number} páginas públicas cargadas. La selección solo abarca esta ventana y se borra al filtrar, paginar o releer. Los candidatos no publicados o no servidos no admiten comprobaciones HTTP.",
+        "emptyDirectory": "No se recopilaron candidatos de los orígenes configurados.",
+        "noResults": "Ningún candidato observado coincide con estos filtros.",
+        "sortHelp": "El orden lo proporciona el directorio principal: ruta e identidad estable del candidato.",
+        "selfCandidates": "Candidatos en esta ruta exacta",
+        "pagesUnderPath": "Ver candidatos bajo esta ruta",
+        "viewUnmapped": "Ver candidatos sin ruta",
+        "noPathGroups": "No hay grupos de rutas secundarias observados.",
+        "directCandidates": "Candidatos directos",
+        "descendantCandidates": "Candidatos descendientes",
+        "treeHelp": "Cada grupo se agrega antes de paginar desde esta lectura. Abra una ruta para explorar sus hijos directos; un directorio virtual no es una página.",
+        "back": "Volver al directorio",
+        "returnLost": "No se pudo conservar el contexto anterior. El enlace vuelve al directorio predeterminado.",
+        "detail": "Detalle del candidato",
+        "sourceKind": "Tipo de origen",
+        "recordId": "Registro de origen",
+        "sourceAvailability": "Disponibilidad del origen",
+        "notProvided": "No proporcionado",
+        "sourceUnavailable": "Este origen no está disponible actualmente.",
+        "candidateMissing": "El origen actual no encontró este candidato.",
+        "candidateMissingHelp": "La referencia solicitada se conserva arriba. No se ha seleccionado un sustituto. Revise la configuración o vuelva al directorio.",
+        "openConfiguration": "Abrir configuración de despliegue",
+        "expected": "Resultado esperado por reglas",
+        "actualXml": "XML real",
+        "notObserved": "Esta página no tiene una observación de XML real.",
+        "openSitemap": "Abrir comprobaciones del sitemap",
+        "responseCheck": "Comprobación de respuesta",
+        "notChecked": "La evidencia de respuesta aparece en el informe inferior tras una comprobación explícita.",
+        "officialIndexing": "Indexación oficial",
+        "issues": "Diagnósticos actuales de reglas",
+        "metadata": "Metadatos resueltos",
+        "documentTitle": "Título del documento",
+        "description": "Descripción",
+        "canonical": "URL canónica",
+        "languages": "Alternativas de idioma",
+        "robots": "Directiva robots",
+        "social": "Metadatos sociales",
+        "openGraphType": "Tipo de Open Graph",
+        "lastModified": "Última modificación fiable",
+        "markdownAlternate": "Alternativa Markdown",
+        "sourceLocation": "Origen y límites de edición",
+        "editCms": "Editar entrada CMS en otra pestaña",
+        "locatorMissing": "El origen no proporcionó ubicación de repositorio ni editor.",
+        "cmsEditHelp": "Edite y publique en el CMS correspondiente. Vuelva aquí y compruebe el resultado público explícitamente.",
+        "repositoryEditHelp": "Cambie el archivo de origen y reconstruya/despliegue para aplicarlo. Este espacio no edita el repositorio.",
+        "openPublic": "Abrir página pública",
+        "locateInTree": "Ubicar en árbol de rutas",
+        "publicationReceiptUnavailable": "La confirmación CMS y los efectos de publicación no están registrados en esta vista directa.",
+        "notCheckable": "Las comprobaciones HTTP requieren una página publicada y pública. Las decisiones de reglas siguen disponibles arriba.",
+        "readFailed": "No se pudo leer el directorio SEO.",
+        "readFailedHelp": "Un origen puede no estar disponible. Reintente la lectura; esto no publica contenido ni ejecuta comprobaciones HTTP.",
+        "retry": "Reintentar lectura",
+        "Reasons": {
+          "environment": {
+            "noindex": "La indexación está desactivada en este entorno"
+          },
+          "source": {
+            "disabled": "El origen está desactivado",
+            "conflict": "Conflicto de propiedad del origen"
+          },
+          "locale": {
+            "disabled": "El idioma de URL no se sirve"
+          },
+          "publication": {
+            "draft": "Contenido en borrador",
+            "scheduled": "Contenido programado",
+            "archived": "Contenido archivado"
+          },
+          "access": {
+            "restricted": "El acceso está restringido"
+          },
+          "route": {
+            "unmapped": "No hay ruta pública asignada",
+            "redirect": "La ruta redirige",
+            "not_found": "La ruta no se encuentra"
+          },
+          "translation": {
+            "fallback": "La traducción usa contenido alternativo"
+          },
+          "canonical": {
+            "invalid": "La URL canónica no es válida",
+            "other": "La canónica apunta a otra URL"
+          },
+          "collection": {
+            "noindex": "La colección excluye la indexación",
+            "sitemap_exclude": "La colección excluye el sitemap"
+          },
+          "policy": {
+            "noindex": "La política de página excluye la indexación",
+            "sitemap_exclude": "La política de página excluye el sitemap"
+          },
+          "content": {
+            "empty": "El contenido está vacío"
+          },
+          "query": {
+            "variant": "Variante de resultados de consulta"
+          },
+          "kind": {
+            "sitemap_exclude": "El tipo de página se excluye del sitemap"
+          },
+          "pagination": {
+            "not_first": "Solo es apta la primera página de paginación"
+          },
+          "eligible": "Apto para indexación",
+          "sitemap": {
+            "included": "Incluido por la política de sitemap"
+          }
+        },
+        "completeness": {
+          "complete": "Directorio completo",
+          "incomplete": "Directorio incompleto; puede haber totales desconocidos",
+          "conflicted": "El directorio contiene conflictos de origen"
+        },
+        "sourceState": {
+          "complete": "Disponible",
+          "disabled": "Desactivado en configuración de despliegue",
+          "failed": "Error de lectura",
+          "configuration-error": "Error de configuración"
+        },
+        "publicationState": {
+          "published": "Publicado",
+          "draft": "Borrador",
+          "scheduled": "Programado",
+          "archived": "Archivado"
+        },
+        "Checks": {
+          "title": "Comprobaciones de respuesta",
+          "xmlTitle": "XML real del sitemap",
+          "scope": "Páginas seleccionadas: {count, number}. La comprobación admite hasta {max, number} páginas. La observación XML tiene su propio alcance limitado.",
+          "callerOwned": "Los resultados permanecen en esta página. Descárgalos antes de salir; recargar no restaura un resultado anterior.",
+          "explicitOnly": "Las comprobaciones se ejecutan al solicitarlas. Observan el sitio público sin publicar contenido ni borrar cachés.",
+          "selectPages": "Selecciona entre 1 y {max, number} páginas públicas del directorio.",
+          "waiting": "Esperando la respuesta de comprobación",
+          "waitingDescription": "Preparando la base del directorio y comprobando las respuestas seleccionadas. Salir no confirma la cancelación remota.",
+          "checkPages": "Comprobar páginas seleccionadas",
+          "checkXml": "Observar el sitemap real",
+          "recheck": "Ejecutar una nueva comprobación",
+          "received": "Se recibieron las pruebas. Revisa la cobertura y los problemas.",
+          "resultMissing": "No se recibió el resultado de esta solicitud.",
+          "retryDescription": "Revisa la selección y ejecuta una comprobación nueva. La solicitud anterior no se puede consultar ni reanudar.",
+          "previousResult": "El informe anterior sigue visible mientras se espera la nueva comprobación.",
+          "reportTitle": "Informe actual",
+          "download": "Descargar pruebas JSON",
+          "reportId": "ID del informe",
+          "execution": "Ejecución",
+          "executions": {
+            "completed": "Alcance seleccionado completado",
+            "partial": "Resultado parcial",
+            "failed": "Error de ejecución",
+            "cancelled": "Ejecución cancelada"
+          },
+          "observedAt": "Observado a las (UTC)",
+          "basisAt": "Base del directorio (UTC)",
+          "coverage": "Cobertura",
+          "coverageValue": "{checked, number} comprobados / {selected, number} seleccionados; {unverified, number} sin verificar",
+          "requests": "Solicitudes usadas",
+          "knownTargets": "Candidatos del directorio",
+          "atLeast": "Al menos {count, number}; total completo desconocido",
+          "completionMeaning": "La finalización describe esta selección. Los errores, las lagunas y las páginas no seleccionadas siguen siendo independientes.",
+          "officialUnknown": "Los datos oficiales de indexación no están conectados.",
+          "levels": {
+            "fatal": "Fatal",
+            "error": "Error",
+            "warning": "Advertencia",
+            "unverified": "Sin verificar"
+          },
+          "partialCoverage": "La cobertura es limitada. Los elementos omitidos no han superado la validación.",
+          "levelFilter": "Nivel del problema",
+          "ruleFilter": "Identificador de regla",
+          "target": "Destino",
+          "expected": "Prueba esperada",
+          "actual": "Prueba real",
+          "notProvided": "No proporcionado",
+          "noIssues": "No se notificaron problemas en este alcance. Esto no verifica páginas no observadas ni la indexación oficial.",
+          "noMatchingIssues": "Ningún problema coincide con estos filtros del informe.",
+          "issuesTruncated": "Se muestra una muestra limitada. Los recuentos incluyen los detalles omitidos.",
+          "httpEvidence": "Pruebas de respuesta HTTP",
+          "noHttpEvidence": "No se observaron respuestas HTTP en este informe.",
+          "profile": "Perfil de agente de usuario",
+          "status": "Estado HTTP",
+          "failure": "Código de error",
+          "requestedUrl": "URL solicitada",
+          "finalUrl": "URL final",
+          "contentType": "Tipo de contenido",
+          "xmlValid": "XML válido",
+          "yes": "Sí",
+          "no": "No",
+          "unverified": "Sin verificar",
+          "parsedEntries": "Entradas XML analizadas",
+          "comparison": "Alcance de comparación",
+          "comparisons": {
+            "comparable": "La base completa es comparable",
+            "partial": "Solo parte del alcance es comparable",
+            "unverified": "Sin verificar"
+          },
+          "xmlFailure": "La observación XML está incompleta o ha fallado.",
+          "xmlTruncated": "La respuesta o los detalles conservados están incompletos. La omisión de una URL no demuestra su ausencia del XML.",
+          "comparisonLimited": "Estas pruebas no permiten comparar todo el conjunto XML del sitio.",
+          "differences": {
+            "missing": "Esperadas pero no observadas",
+            "unexpected": "Observadas sin coincidencia esperada",
+            "duplicates": "URL duplicadas",
+            "mismatched": "Campos de entrada diferentes"
+          },
+          "noReportedDifference": "No se notificaron diferencias de este tipo dentro del alcance comparable.",
+          "noXmlEvidence": "No se conservaron entradas XML en esta observación.",
+          "xmlUrl": "URL XML",
+          "lastmod": "Fecha de modificación del contenido",
+          "cacheEvidence": "Cabeceras de caché observadas",
+          "openTarget": "Abrir {target} en otra pestaña para conservar este informe",
+          "stale": "Esta observación es antigua. Ejecuta otra comprobación para obtener pruebas recientes.",
+          "versionUnverified": "Esta observación corresponde al momento indicado. No se ha vuelto a comprobar la versión actual del origen.",
+          "expectedXml": "Expectativas de las reglas actuales",
+          "expectedCount": "Candidatos esperados en el XML",
+          "expectedUnavailable": "El directorio está incompleto o en conflicto. No hay un artefacto XML esperado completo disponible.",
+          "expectedTruncated": "Se muestran {shown, number} de {count, number} candidatos esperados observados.",
+          "openXml": "Abrir XML público del sitemap",
+          "noExpectedEntries": "No se observaron candidatos incluidos en esta base del directorio.",
+          "expectedOnly": "Estas filas describen las reglas del núcleo. No demuestran el contenido actual del XML desplegado.",
+          "rulesTitle": "Problemas de reglas del directorio",
+          "rulesDescription": "Estas comprobaciones usan una sola base del directorio y no rastrean HTTP. Las respuestas se comprueban al seleccionar páginas explícitamente.",
+          "choosePages": "Seleccionar páginas para comprobar"
+        }
+      }
+    }
+  }
+}

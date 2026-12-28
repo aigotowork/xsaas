@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "enterprise-monthly",
+  "revision": 1,
+  "locale": "en",
+  "summary": "A monthly offering with its own capacity limits",
+  "description": "Uses fixed workspace packages. The product name does not imply unlisted support, security or service-level commitments.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

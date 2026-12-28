@@ -1,0 +1,14 @@
+{
+  "Client": {
+    "RestApi": {
+      "title": "调用 REST API",
+      "description": "此密钥也可作为 HTTP API 的 Bearer 令牌。智能体可调用的每个操作都是标准 REST 端点，受相同授权范围的限制。",
+      "baseUrlLabel": "API 基础 URL",
+      "snippetHint": "试一下。此请求返回凭证身份及其已授予的权限，示例已包含你的新密钥。",
+      "placeholderNote": "将 {placeholder} 替换为上方创建的密钥。",
+      "copySnippet": "复制",
+      "referenceLink": "浏览 API 参考",
+      "specLink": "OpenAPI 文档"
+    }
+  }
+}

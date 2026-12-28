@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" role="img" aria-labelledby="title description">
+  <title id="title">邮件路径：发信、客服收件与管理员恢复</title>
+  <desc id="description">Email Sending 向用户发信，用户回复通过 Email Routing 进入 Worker，先保存 R2 和 D1，再由 Queue 解析供后台阅读。管理员恢复邮箱独立于产品收件路径。</desc>
+  <defs>
+    <style>
+      text { font-family:system-ui,-apple-system,sans-serif; fill:#292524; font-size:17px; }
+      .small { fill:#57534e; font-size:14px; }
+      .heading { font-size:23px; font-weight:650; }
+      .box { fill:#fff; stroke:#d6d3d1; stroke-width:2; rx:12; }
+      .arrow { fill:none; stroke:#0f766e; stroke-width:3; marker-end:url(#arrow); }
+      .external { stroke:#1d4ed8; marker-end:url(#blue); }
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#0f766e"/></marker>
+    <marker id="blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#1d4ed8"/></marker>
+  </defs>
+  <rect width="960" height="430" fill="#fafaf9"/>
+  <text x="28" y="40" class="heading">两条产品邮件路径，一个独立恢复邮箱</text>
+  <text x="28" y="66" class="small">当前实现示意 · 不是服务商控制台截图 · 地址仅为示例</text>
+  <rect x="28" y="94" width="212" height="78" class="box"/>
+  <text x="46" y="125">产品 / 管理员回复</text><text x="46" y="151" class="small">EMAIL_FROM 发件身份</text>
+  <rect x="334" y="94" width="236" height="78" class="box"/>
+  <text x="352" y="125">Cloudflare Email Sending</text><text x="352" y="151" class="small">认证发信域与投递</text>
+  <rect x="684" y="94" width="246" height="78" class="box"/>
+  <text x="702" y="125">用户的外部邮箱</text><text x="702" y="151" class="small">接收通知 / 回复客服</text>
+  <path d="M240 133H326" class="arrow"/><path d="M570 133H676" class="arrow"/>
+  <rect x="684" y="226" width="246" height="84" class="box"/>
+  <text x="702" y="258">Email Routing → Worker</text><text x="702" y="285" class="small">support 与 support+token</text>
+  <path d="M805 172V218" class="arrow"/>
+  <rect x="334" y="226" width="236" height="84" class="box"/>
+  <text x="352" y="258">R2 原件 + D1 收件事实</text><text x="352" y="285" class="small">先持久化，再确认接收</text>
+  <path d="M684 268H578" class="arrow"/>
+  <rect x="28" y="226" width="212" height="84" class="box"/>
+  <text x="46" y="258">Queue 解析 → 后台</text><text x="46" y="285" class="small">正文、附件、往来、回复</text>
+  <path d="M334 268H248" class="arrow"/>
+  <rect x="28" y="352" width="902" height="52" class="box"/>
+  <text x="46" y="384">管理员 --admin-email：可独立登录 / 恢复的现有邮箱，不依赖产品 Routing 或应用可用性</text>
+</svg>

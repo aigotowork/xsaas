@@ -1,0 +1,10 @@
+{
+  "categories": { "correctness": "off" },
+  "jsPlugins": ["./index.js"],
+  "rules": {
+    "project/no-app-imports-in-core": "error",
+    "project/no-domain-imports-in-design-system": "error",
+    "project/no-runtime-imports-in-contracts": "error",
+    "project/no-server-capabilities-in-client": "error"
+  }
+}

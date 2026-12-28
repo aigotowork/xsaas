@@ -1,0 +1,14 @@
+{
+  "Client": {
+    "RestApi": {
+      "title": "Call the REST API",
+      "description": "The key is a bearer token for the HTTP API too. Every operation an agent can call is a plain REST endpoint, limited to the same scopes.",
+      "baseUrlLabel": "API base URL",
+      "snippetHint": "Try it. This identifies the credential and its granted scopes, and already contains your new key.",
+      "placeholderNote": "Replace {placeholder} with a key created above.",
+      "copySnippet": "Copy",
+      "referenceLink": "Browse the API reference",
+      "specLink": "OpenAPI document"
+    }
+  }
+}

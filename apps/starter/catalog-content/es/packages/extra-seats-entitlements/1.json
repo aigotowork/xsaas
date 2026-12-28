@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "extra-seats-entitlements",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Un efecto adicional de capacidad de puestos",
+  "description": "Añade capacidad al derecho de puestos compatible. No invita miembros ni modifica sus roles.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

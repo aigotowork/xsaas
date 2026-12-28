@@ -1,0 +1,7 @@
+The --json flag cannot be combined with --list.
+[
+  {
+    "status": "failed",
+    "error": "The --json flag cannot be combined with --list."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "Client": {
+    "Admin": {
+      "Feedback": {
+        "blockedPatternExists": "此规则已加入注册黑名单：{pattern}",
+        "blockedEntryCreateFailed": "无法创建注册黑名单记录。",
+        "blockedEntryNotFound": "找不到该 ID 对应的注册黑名单记录。",
+        "userNotFound": "未找到用户",
+        "cannotBanAdmin": "此账户是管理员。封禁前请先将其角色改为 `user`。",
+        "invalidInternalScopes": "不是内部权限范围：{scopes}",
+        "mediaStorageNotConfigured": "尚未配置 R2 存储桶",
+        "mediaInUse": "无法删除媒体：已有 {count, number} 篇内容引用此媒体"
+      }
+    }
+  }
+}

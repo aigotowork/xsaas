@@ -1,0 +1,613 @@
+{
+  "info": {
+    "title": "Lumen Library API",
+    "version": "1.0.0",
+    "description": "Public REST API for Lumen Library. Each operation declares whether it requires a bearer API key or an OAuth 2.1 access token. Password-reset requests require a Turnstile challenge when enabled; password changes and email verification require a valid email token. These authentication operations require no bearer credential. Scopes narrow what a credential may do; team permissions are still enforced per request. Errors are RFC 9457 problem documents whose `code` member is a stable, untranslated identifier. Rate-limited operations return `RateLimit-Limit`, `RateLimit-Remaining`, and `RateLimit-Reset` (seconds until the window resets) for the bucket the request was charged against."
+  },
+  "servers": [
+    {
+      "url": "http://localhost:4410",
+      "description": "Lumen Library"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Account"
+    },
+    {
+      "name": "Teams"
+    },
+    {
+      "name": "Members"
+    },
+    {
+      "name": "Invitations"
+    },
+    {
+      "name": "Billing"
+    },
+    {
+      "name": "API keys"
+    },
+    {
+      "name": "Content"
+    },
+    {
+      "name": "Feedback"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "apiKey": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "An API key created from account or team settings, sent as `Authorization: Bearer <key>`."
+      },
+      "oauth2": {
+        "type": "oauth2",
+        "description": "OAuth 2.1 authorization code flow with PKCE, for third-party apps and agent clients.",
+        "flows": {
+          "authorizationCode": {
+            "authorizationUrl": "http://localhost:4410/oauth/authorize",
+            "tokenUrl": "http://localhost:4410/oauth/token",
+            "scopes": {
+              "profile:read": "Read your account profile, sessions, and preferences.",
+              "profile:write": "Update your account profile and revoke your sessions.",
+              "teams:read": "List the teams you belong to and read their details.",
+              "teams:write": "Create teams and change team details.",
+              "members:read": "List the members of your teams.",
+              "members:write": "Change and remove members of your teams.",
+              "invites:write": "Send and revoke invitations to your teams.",
+              "billing:read": "Read workspace subscriptions, entitlements, balances, and usage history.",
+              "billing:write": "Start purchases for your workspaces.",
+              "promotion:read": "Read your personal referrals, promotion enrollments, and rewards.",
+              "promotion:write": "Claim your personal check-in rewards and redeem entitlement codes.",
+              "api-keys:read": "List the API keys on your account and when they were last used.",
+              "api-keys:write": "Create, update scopes, and revoke API keys on your account."
+            }
+          }
+        }
+      }
+    }
+  },
+  "openapi": "3.1.1",
+  "paths": {
+    "/api/v1/articles": {
+      "get": {
+        "operationId": "listExampleArticles",
+        "summary": "List published library articles",
+        "description": "Returns this application's published library articles and the observation time. Drafts and unserved routes are excluded by the shared content service.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "application": {
+                      "type": "string",
+                      "maxLength": 64
+                    },
+                    "observedAt": {
+                      "type": "string",
+                      "format": "date-time",
+                      "x-native-type": "date"
+                    },
+                    "articles": {
+                      "type": "array",
+                      "maxItems": 200,
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "maxLength": 255
+                          },
+                          "title": {
+                            "type": "string",
+                            "maxLength": 255
+                          },
+                          "description": {
+                            "type": "string",
+                            "maxLength": 1000
+                          },
+                          "pathname": {
+                            "type": "string",
+                            "maxLength": 1024
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "title",
+                          "description",
+                          "pathname"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "application",
+                    "observedAt",
+                    "articles"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The request body, query, or path failed validation.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$schema": "https://json-schema.org/draft/2020-12/schema",
+                  "type": "object",
+                  "properties": {
+                    "type": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "number"
+                    },
+                    "code": {
+                      "type": "string"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "requestId": {
+                      "type": "string"
+                    },
+                    "retryAfter": {
+                      "type": "number"
+                    },
+                    "errors": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "in": {
+                            "type": "string",
+                            "enum": [
+                              "body",
+                              "query",
+                              "path",
+                              "header",
+                              "cookie"
+                            ]
+                          },
+                          "pointer": {
+                            "type": "string"
+                          },
+                          "code": {
+                            "type": "string",
+                            "enum": [
+                              "required",
+                              "invalid_type",
+                              "invalid_value",
+                              "invalid_format",
+                              "min_length",
+                              "max_length",
+                              "min_value",
+                              "max_value"
+                            ]
+                          },
+                          "params": {
+                            "type": "object",
+                            "propertyNames": {
+                              "type": "string"
+                            },
+                            "additionalProperties": {
+                              "type": [
+                                "string",
+                                "number"
+                              ]
+                            }
+                          }
+                        },
+                        "required": [
+                          "in",
+                          "pointer",
+                          "code"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "type",
+                    "title",
+                    "status",
+                    "code",
+                    "detail"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The credential is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$schema": "https://json-schema.org/draft/2020-12/schema",
+                  "type": "object",
+                  "properties": {
+                    "type": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "number"
+                    },
+                    "code": {
+                      "type": "string"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "requestId": {
+                      "type": "string"
+                    },
+                    "retryAfter": {
+                      "type": "number"
+                    },
+                    "errors": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "in": {
+                            "type": "string",
+                            "enum": [
+                              "body",
+                              "query",
+                              "path",
+                              "header",
+                              "cookie"
+                            ]
+                          },
+                          "pointer": {
+                            "type": "string"
+                          },
+                          "code": {
+                            "type": "string",
+                            "enum": [
+                              "required",
+                              "invalid_type",
+                              "invalid_value",
+                              "invalid_format",
+                              "min_length",
+                              "max_length",
+                              "min_value",
+                              "max_value"
+                            ]
+                          },
+                          "params": {
+                            "type": "object",
+                            "propertyNames": {
+                              "type": "string"
+                            },
+                            "additionalProperties": {
+                              "type": [
+                                "string",
+                                "number"
+                              ]
+                            }
+                          }
+                        },
+                        "required": [
+                          "in",
+                          "pointer",
+                          "code"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "type",
+                    "title",
+                    "status",
+                    "code",
+                    "detail"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The credential lacks the required scope or the caller lacks the team permission.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$schema": "https://json-schema.org/draft/2020-12/schema",
+                  "type": "object",
+                  "properties": {
+                    "type": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "number"
+                    },
+                    "code": {
+                      "type": "string"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "requestId": {
+                      "type": "string"
+                    },
+                    "retryAfter": {
+                      "type": "number"
+                    },
+                    "errors": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "in": {
+                            "type": "string",
+                            "enum": [
+                              "body",
+                              "query",
+                              "path",
+                              "header",
+                              "cookie"
+                            ]
+                          },
+                          "pointer": {
+                            "type": "string"
+                          },
+                          "code": {
+                            "type": "string",
+                            "enum": [
+                              "required",
+                              "invalid_type",
+                              "invalid_value",
+                              "invalid_format",
+                              "min_length",
+                              "max_length",
+                              "min_value",
+                              "max_value"
+                            ]
+                          },
+                          "params": {
+                            "type": "object",
+                            "propertyNames": {
+                              "type": "string"
+                            },
+                            "additionalProperties": {
+                              "type": [
+                                "string",
+                                "number"
+                              ]
+                            }
+                          }
+                        },
+                        "required": [
+                          "in",
+                          "pointer",
+                          "code"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "type",
+                    "title",
+                    "status",
+                    "code",
+                    "detail"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The addressed resource does not exist or is not visible to this credential.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$schema": "https://json-schema.org/draft/2020-12/schema",
+                  "type": "object",
+                  "properties": {
+                    "type": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "number"
+                    },
+                    "code": {
+                      "type": "string"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "requestId": {
+                      "type": "string"
+                    },
+                    "retryAfter": {
+                      "type": "number"
+                    },
+                    "errors": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "in": {
+                            "type": "string",
+                            "enum": [
+                              "body",
+                              "query",
+                              "path",
+                              "header",
+                              "cookie"
+                            ]
+                          },
+                          "pointer": {
+                            "type": "string"
+                          },
+                          "code": {
+                            "type": "string",
+                            "enum": [
+                              "required",
+                              "invalid_type",
+                              "invalid_value",
+                              "invalid_format",
+                              "min_length",
+                              "max_length",
+                              "min_value",
+                              "max_value"
+                            ]
+                          },
+                          "params": {
+                            "type": "object",
+                            "propertyNames": {
+                              "type": "string"
+                            },
+                            "additionalProperties": {
+                              "type": [
+                                "string",
+                                "number"
+                              ]
+                            }
+                          }
+                        },
+                        "required": [
+                          "in",
+                          "pointer",
+                          "code"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "type",
+                    "title",
+                    "status",
+                    "code",
+                    "detail"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded; retry after the number of seconds in `retry-after`. The `RateLimit-*` headers describe the exhausted bucket.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$schema": "https://json-schema.org/draft/2020-12/schema",
+                  "type": "object",
+                  "properties": {
+                    "type": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "number"
+                    },
+                    "code": {
+                      "type": "string"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "requestId": {
+                      "type": "string"
+                    },
+                    "retryAfter": {
+                      "type": "number"
+                    },
+                    "errors": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "in": {
+                            "type": "string",
+                            "enum": [
+                              "body",
+                              "query",
+                              "path",
+                              "header",
+                              "cookie"
+                            ]
+                          },
+                          "pointer": {
+                            "type": "string"
+                          },
+                          "code": {
+                            "type": "string",
+                            "enum": [
+                              "required",
+                              "invalid_type",
+                              "invalid_value",
+                              "invalid_format",
+                              "min_length",
+                              "max_length",
+                              "min_value",
+                              "max_value"
+                            ]
+                          },
+                          "params": {
+                            "type": "object",
+                            "propertyNames": {
+                              "type": "string"
+                            },
+                            "additionalProperties": {
+                              "type": [
+                                "string",
+                                "number"
+                              ]
+                            }
+                          }
+                        },
+                        "required": [
+                          "in",
+                          "pointer",
+                          "code"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "type",
+                    "title",
+                    "status",
+                    "code",
+                    "detail"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    }
+  }
+}

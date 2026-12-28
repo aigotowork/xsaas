@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "credits-500",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "一次性积分补充商品定义",
+  "description": "定义一次付费的积分包。只有明确加入销售选择并配置已核验的支付绑定后才可购买。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

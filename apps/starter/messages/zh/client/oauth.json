@@ -1,0 +1,41 @@
+{
+  "Client": {
+    "OAuth": {
+      "metaTitle": "授权应用",
+      "metaDescription": "查看并批准应用申请的访问权限",
+      "title": "{app} 希望访问你的账户",
+      "unknownApp": "某个应用",
+      "verifiedBadge": "已验证应用",
+      "unverifiedBadge": "未验证应用",
+      "signedInAs": "当前登录账户为 {email}。",
+      "switchAccount": "切换账户",
+      "unverifiedWarningTitle": "{app} 尚未通过验证",
+      "unverifiedWarningBody": "任何人都可以使用此名称注册应用，而此应用申请的不仅是读取权限，还包括修改你的数据。请仅在你主动发起此操作且信任该应用时继续。",
+      "permissionsTitle": "此应用将能够：",
+      "permissionCount": "{granted, number} / {requested, number}",
+      "readGroup": "读取权限",
+      "writeGroup": "写入权限",
+      "noScopes": "未申请任何权限。",
+      "clampedScopes": "未验证应用无法获得以下申请的权限，因此不会授予这些权限：{scopes}",
+      "clientIdHostLabel": "客户端 ID 主机名",
+      "clientIdLabel": "客户端 ID",
+      "redirectHostLabel": "重定向 URI 主机名",
+      "localRedirectWarning": "本地重定向：此应用将在这台设备上接收授权码。请仅在你信任打开本页的应用时继续。",
+      "grantCapWarning": "{count, plural, one {已达到已连接应用的数量上限。批准授权将断开最早连接的应用 {apps}。} other {已达到已连接应用的数量上限。批准授权将断开最早连接的这些应用：{apps}。}}",
+      "approve": "批准",
+      "deny": "拒绝",
+      "toastDecisionError": "无法完成授权",
+      "errorMissingRedirect": "应用未提供重定向地址，无法完成请求",
+      "invalidRequestTitle": "此授权请求无效",
+      "invalidRequestDescription": "应用提交了未知的客户端或未注册的重定向地址。请返回应用并重新开始。",
+      "adminVerifyTitle": "{app} 正在申请管理权限",
+      "adminVerifyBody": "这些权限可访问此部署中的所有账户，因此只会授予经过确认可信的应用。验证后，{app} 将对这里的所有用户显示为已验证，而不只是对你显示。",
+      "adminVerifyButton": "验证此应用并允许管理权限",
+      "adminVerifyToastSuccess": "应用已验证。现在可以授予下方的管理权限。",
+      "adminVerifyToastError": "无法验证此应用",
+      "adminHintTitle": "此应用此前申请了管理权限",
+      "adminHintUnknownClient": "此部署无法识别该客户端，因此在评估任何权限前就拒绝了请求。以 URL 标识的智能体客户端，只有在此服务器成功获取其元数据文档后才会被识别；如果主机阻止该请求，获取就会失败。",
+      "adminHintVerifyNext": "管理权限还要求应用通过验证。客户端注册后，请在授权页面或 <code>{path}</code> 验证该应用，然后重新连接。"
+    }
+  }
+}

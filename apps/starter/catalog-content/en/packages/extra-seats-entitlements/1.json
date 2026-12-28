@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "extra-seats-entitlements",
+  "revision": 1,
+  "locale": "en",
+  "summary": "An additive seat-capacity effect",
+  "description": "Adds capacity to the compatible seat entitlement. It does not invite members or change their roles.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

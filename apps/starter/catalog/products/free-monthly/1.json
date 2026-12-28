@@ -1,0 +1,19 @@
+{
+  "id": "free-monthly",
+  "revision": 1,
+  "name": "Free",
+  "kind": "subscription",
+  "price": {
+    "amountMinor": 0,
+    "currency": "usd",
+    "interval": "month"
+  },
+  "packages": [
+    {
+      "id": "free-entitlements",
+      "revision": 1
+    }
+  ],
+  "meters": [],
+  "maximumQuantity": 1
+}

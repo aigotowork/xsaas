@@ -1,0 +1,23 @@
+/* Browser foundation. Admin and TipTap styles remain explicit, lazy entry points. */
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "./tokens/foundations.tokens.css";
+@import "./tokens/semantic.tokens.css";
+@import "./themes/default.theme.css";
+@import "./themes/ocean.theme.css";
+@import "./adapters/tailwind/theme.css";
+@import "./styles/base.css";
+@import "./styles/utilities.css";
+@import "./styles/vendor/scroll-fade.css";
+
+/* Coordination records and engineering documentation change independently of the product UI. */
+@source ".";
+@source "../../saas-client/src";
+@source "../../saas-admin/src";
+@source "../../saas-vinext/src";
+@source not "../../../.hcom";
+@source not "../../../.controller";
+@source not "../../../docs";
+
+@plugin "@tailwindcss/typography";
+@custom-variant dark (&:is(.dark *));

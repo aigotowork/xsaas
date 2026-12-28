@@ -1,0 +1,19 @@
+{
+  "Client": {
+    "ApiScopes": {
+      "profile:read": "Read your account profile, sessions, and preferences.",
+      "profile:write": "Update your account profile and revoke your sessions.",
+      "teams:read": "List the teams you belong to and read their details.",
+      "teams:write": "Create teams and change team details.",
+      "members:read": "List the members of your teams.",
+      "members:write": "Change and remove members of your teams.",
+      "invites:write": "Send and revoke invitations to your teams.",
+      "billing:read": "Read workspace subscriptions, entitlements, balances, and usage history.",
+      "billing:write": "Start purchases for your workspaces.",
+      "promotion:read": "Read your personal referrals, promotion enrollments, and rewards.",
+      "promotion:write": "Claim your personal check-in rewards and redeem entitlement codes.",
+      "api-keys:read": "List the API keys on your account and when they were last used.",
+      "api-keys:write": "Create and revoke API keys on your account."
+    }
+  }
+}

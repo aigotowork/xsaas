@@ -1,0 +1,4 @@
+/** @aiPurpose Expose notification business capabilities without constructing storage or request adapters. */
+export { createNotificationService } from "./service";
+export type { NotificationPublisher, NotificationAdministration, NotificationInbox, NotificationMaintenance, NotificationService, NotificationAccess, NotificationServiceDependencies } from "./contracts";
+export type { NotificationCommand, NotificationCategory, NotificationRecipients, NotificationContent, Publication, AdminNotification, AdminNotificationPage, NotificationRecipientPreview, NotificationPageInput, MyNotificationPageInput, NotificationIdInput, NotificationRequestInput, UserNotificationCommand, NotificationRecipientPreviewInput, MyNotification, MyNotificationPage, NotificationReadResult, NotificationCleanupResult, NotificationErrorCode } from "./model/index";

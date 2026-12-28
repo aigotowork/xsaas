@@ -1,0 +1,678 @@
+{
+  "version": 1,
+  "kind": "scenario-performance-report",
+  "run": {
+    "id": "run-1",
+    "scenarioId": "teams-workflow",
+    "durationMs": 1500,
+    "status": "completed",
+    "capturedAtMs": 1000,
+    "environment": "fixture",
+    "release": "synthetic-v1"
+  },
+  "policies": [
+    {
+      "id": "teams-navigation",
+      "populationLabel": "verified-system-role-existing-personal",
+      "minimumSamples": 1,
+      "identity": {
+        "min": 1,
+        "max": 1
+      },
+      "d1Budgets": [
+        {
+          "scope": {
+            "spanName": "app.auth.session.validate"
+          },
+          "maxCalls": 3
+        }
+      ],
+      "featureReads": [
+        {
+          "selector": {
+            "operationId": "listTeams"
+          },
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "requireStreamCompletion": true
+    },
+    {
+      "id": "browser-session",
+      "populationLabel": "verified-system-role-existing-personal",
+      "minimumSamples": 1,
+      "identity": {
+        "min": 1,
+        "max": 1
+      },
+      "d1Budgets": [
+        {
+          "scope": {
+            "spanName": "app.auth.session.validate"
+          },
+          "maxCalls": 3
+        }
+      ],
+      "featureReads": [
+        {
+          "selector": {
+            "operationId": "getBrowserSession"
+          },
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "requireStreamCompletion": false
+    }
+  ],
+  "coverage": {
+    "status": "insufficient",
+    "reasons": [
+      "native_evidence_missing_or_ambiguous",
+      "browser_run_or_request_incomplete",
+      "audit_evidence_insufficient",
+      "invocation_evidence_insufficient"
+    ],
+    "limitations": [
+      "page_only_worker_network_unobserved",
+      "decoded_size_unavailable_from_request_events"
+    ],
+    "headSamplingRate": 0.1,
+    "droppedRequests": 0
+  },
+  "interactions": [
+    {
+      "id": "step-1",
+      "label": "Open teams",
+      "kind": "click",
+      "startMs": 0,
+      "endMs": 700,
+      "status": "completed"
+    },
+    {
+      "id": "step-2",
+      "label": "Refresh session",
+      "kind": "operation",
+      "startMs": 1000,
+      "endMs": 1400,
+      "status": "completed"
+    }
+  ],
+  "requests": [
+    {
+      "id": "request-1",
+      "interactionId": "step-1",
+      "method": "GET",
+      "routeLabel": "teams",
+      "category": "document",
+      "startMs": 1,
+      "responseMs": 100,
+      "endMs": 150,
+      "status": "completed",
+      "statusCode": 200,
+      "encodedBytes": 1200,
+      "decodedBytes": null,
+      "transferBytes": 1500,
+      "cacheSource": "service-worker",
+      "edgeCache": "DYNAMIC",
+      "link": {
+        "status": "exact",
+        "reason": "exact_cf_ray_method_path",
+        "invocationIds": [
+          "invocation-1"
+        ]
+      }
+    },
+    {
+      "id": "request-2",
+      "interactionId": "step-1",
+      "method": "GET",
+      "routeLabel": "unmapped-route",
+      "category": "asset",
+      "startMs": 3,
+      "responseMs": null,
+      "endMs": null,
+      "status": "unfinished",
+      "statusCode": null,
+      "encodedBytes": null,
+      "decodedBytes": null,
+      "transferBytes": null,
+      "cacheSource": "unknown",
+      "edgeCache": "DYNAMIC",
+      "link": {
+        "status": "unavailable",
+        "reason": "no_cf_ray",
+        "invocationIds": []
+      }
+    },
+    {
+      "id": "request-3",
+      "interactionId": "step-2",
+      "method": "GET",
+      "routeLabel": "browser-session",
+      "category": "api",
+      "startMs": 1005,
+      "responseMs": 1100,
+      "endMs": 1150,
+      "status": "completed",
+      "statusCode": 200,
+      "encodedBytes": 1200,
+      "decodedBytes": null,
+      "transferBytes": 1500,
+      "cacheSource": "unknown",
+      "edgeCache": "DYNAMIC",
+      "link": {
+        "status": "exact",
+        "reason": "exact_cf_ray_method_path",
+        "invocationIds": [
+          "invocation-2"
+        ]
+      }
+    }
+  ],
+  "invocations": [
+    {
+      "id": "invocation-1",
+      "durationMs": 150,
+      "cpuMs": 8,
+      "wallMs": 220,
+      "handlerResponseMs": 100,
+      "streamCompleteMs": 150,
+      "executionColos": [
+        "NRT"
+      ],
+      "ingressColos": [
+        "HKG"
+      ],
+      "coverage": {
+        "status": "pass",
+        "complete": true,
+        "reasons": []
+      },
+      "spans": [
+        {
+          "id": "span-1",
+          "parentId": null,
+          "name": "GET",
+          "operationId": null,
+          "startMs": 0,
+          "durationMs": 150,
+          "resource": "other",
+          "metrics": {
+            "sqlMs": null,
+            "batchStatements": null,
+            "rowsRead": null,
+            "rowsWritten": null
+          }
+        },
+        {
+          "id": "span-2",
+          "parentId": "span-1",
+          "name": "app.request",
+          "operationId": null,
+          "startMs": 0,
+          "durationMs": 100,
+          "resource": "other",
+          "metrics": {
+            "sqlMs": null,
+            "batchStatements": null,
+            "rowsRead": null,
+            "rowsWritten": null
+          }
+        },
+        {
+          "id": "span-3",
+          "parentId": "span-2",
+          "name": "app.auth.session.validate",
+          "operationId": null,
+          "startMs": 5,
+          "durationMs": 80,
+          "resource": "other",
+          "metrics": {
+            "sqlMs": null,
+            "batchStatements": null,
+            "rowsRead": null,
+            "rowsWritten": null
+          }
+        },
+        {
+          "id": "span-4",
+          "parentId": "span-3",
+          "name": "d1_batch",
+          "operationId": null,
+          "startMs": 10,
+          "durationMs": 40,
+          "resource": "d1",
+          "metrics": {
+            "sqlMs": 1,
+            "batchStatements": 2,
+            "rowsRead": 1,
+            "rowsWritten": 0
+          }
+        },
+        {
+          "id": "span-5",
+          "parentId": "span-3",
+          "name": "d1_all",
+          "operationId": null,
+          "startMs": 30,
+          "durationMs": 40,
+          "resource": "d1",
+          "metrics": {
+            "sqlMs": 1,
+            "batchStatements": null,
+            "rowsRead": 1,
+            "rowsWritten": 0
+          }
+        },
+        {
+          "id": "span-6",
+          "parentId": "span-3",
+          "name": "d1_all",
+          "operationId": null,
+          "startMs": 70,
+          "durationMs": 10,
+          "resource": "d1",
+          "metrics": {
+            "sqlMs": 1,
+            "batchStatements": null,
+            "rowsRead": 1,
+            "rowsWritten": 0
+          }
+        },
+        {
+          "id": "span-7",
+          "parentId": "span-2",
+          "name": "app.operation",
+          "operationId": "listTeams",
+          "startMs": 85,
+          "durationMs": 5,
+          "resource": "operation",
+          "metrics": {
+            "sqlMs": null,
+            "batchStatements": null,
+            "rowsRead": null,
+            "rowsWritten": null
+          }
+        },
+        {
+          "id": "span-8",
+          "parentId": "span-7",
+          "name": "kv_get",
+          "operationId": null,
+          "startMs": 86,
+          "durationMs": 3,
+          "resource": "kv",
+          "metrics": {
+            "sqlMs": null,
+            "batchStatements": null,
+            "rowsRead": null,
+            "rowsWritten": null
+          }
+        },
+        {
+          "id": "span-9",
+          "parentId": "span-1",
+          "name": "kv_put",
+          "operationId": null,
+          "startMs": 160,
+          "durationMs": 40,
+          "resource": "kv",
+          "metrics": {
+            "sqlMs": null,
+            "batchStatements": null,
+            "rowsRead": null,
+            "rowsWritten": null
+          }
+        }
+      ],
+      "resources": {
+        "logicalOperations": 1,
+        "d1": {
+          "calls": 3,
+          "bindingSumMs": 90,
+          "activeUnionMs": 70,
+          "overlapMs": 20,
+          "afterHandlerUnionMs": 0,
+          "sqlSumMs": 3,
+          "statements": 4,
+          "serviceColos": [
+            "SJC"
+          ]
+        },
+        "kv": {
+          "calls": 2,
+          "bindingSumMs": 43,
+          "activeUnionMs": 43,
+          "overlapMs": 0,
+          "afterHandlerUnionMs": 40
+        },
+        "fetchCalls": 0,
+        "r2Calls": 0,
+        "d1RowsRead": 3,
+        "d1RowsWritten": 0
+      }
+    },
+    {
+      "id": "invocation-2",
+      "durationMs": 150,
+      "cpuMs": 8,
+      "wallMs": 220,
+      "handlerResponseMs": 100,
+      "streamCompleteMs": null,
+      "executionColos": [
+        "NRT"
+      ],
+      "ingressColos": [
+        "HKG"
+      ],
+      "coverage": {
+        "status": "insufficient",
+        "complete": false,
+        "reasons": [
+          "invocation_partial_or_span_count_mismatch",
+          "span_timing_missing",
+          "d1_sql_timing_missing"
+        ]
+      },
+      "spans": [
+        {
+          "id": "span-1",
+          "parentId": null,
+          "name": "GET",
+          "operationId": null,
+          "startMs": 0,
+          "durationMs": 150,
+          "resource": "other",
+          "metrics": {
+            "sqlMs": null,
+            "batchStatements": null,
+            "rowsRead": null,
+            "rowsWritten": null
+          }
+        },
+        {
+          "id": "span-2",
+          "parentId": "span-1",
+          "name": "app.request",
+          "operationId": null,
+          "startMs": 0,
+          "durationMs": 100,
+          "resource": "other",
+          "metrics": {
+            "sqlMs": null,
+            "batchStatements": null,
+            "rowsRead": null,
+            "rowsWritten": null
+          }
+        },
+        {
+          "id": "span-3",
+          "parentId": "span-2",
+          "name": "app.auth.session.validate",
+          "operationId": null,
+          "startMs": 5,
+          "durationMs": 80,
+          "resource": "other",
+          "metrics": {
+            "sqlMs": null,
+            "batchStatements": null,
+            "rowsRead": null,
+            "rowsWritten": null
+          }
+        },
+        {
+          "id": "span-4",
+          "parentId": "span-3",
+          "name": "d1_batch",
+          "operationId": null,
+          "startMs": 10,
+          "durationMs": 40,
+          "resource": "d1",
+          "metrics": {
+            "sqlMs": null,
+            "batchStatements": 2,
+            "rowsRead": 1,
+            "rowsWritten": 0
+          }
+        },
+        {
+          "id": "span-5",
+          "parentId": "span-3",
+          "name": "d1_all",
+          "operationId": null,
+          "startMs": 30,
+          "durationMs": null,
+          "resource": "d1",
+          "metrics": {
+            "sqlMs": 1,
+            "batchStatements": null,
+            "rowsRead": 1,
+            "rowsWritten": 0
+          }
+        },
+        {
+          "id": "span-6",
+          "parentId": "span-3",
+          "name": "d1_all",
+          "operationId": null,
+          "startMs": 70,
+          "durationMs": 10,
+          "resource": "d1",
+          "metrics": {
+            "sqlMs": 1,
+            "batchStatements": null,
+            "rowsRead": 1,
+            "rowsWritten": 0
+          }
+        },
+        {
+          "id": "span-7",
+          "parentId": "span-2",
+          "name": "app.operation",
+          "operationId": "getBrowserSession",
+          "startMs": 85,
+          "durationMs": 5,
+          "resource": "operation",
+          "metrics": {
+            "sqlMs": null,
+            "batchStatements": null,
+            "rowsRead": null,
+            "rowsWritten": null
+          }
+        },
+        {
+          "id": "span-8",
+          "parentId": "span-7",
+          "name": "kv_get",
+          "operationId": null,
+          "startMs": 86,
+          "durationMs": 3,
+          "resource": "kv",
+          "metrics": {
+            "sqlMs": null,
+            "batchStatements": null,
+            "rowsRead": null,
+            "rowsWritten": null
+          }
+        },
+        {
+          "id": "span-9",
+          "parentId": "span-1",
+          "name": "kv_put",
+          "operationId": null,
+          "startMs": 160,
+          "durationMs": 40,
+          "resource": "kv",
+          "metrics": {
+            "sqlMs": null,
+            "batchStatements": null,
+            "rowsRead": null,
+            "rowsWritten": null
+          }
+        }
+      ],
+      "resources": {
+        "logicalOperations": 1,
+        "d1": {
+          "calls": 3,
+          "bindingSumMs": null,
+          "activeUnionMs": null,
+          "overlapMs": null,
+          "afterHandlerUnionMs": null,
+          "sqlSumMs": null,
+          "statements": 4,
+          "serviceColos": [
+            "SJC"
+          ]
+        },
+        "kv": {
+          "calls": 2,
+          "bindingSumMs": 43,
+          "activeUnionMs": 43,
+          "overlapMs": 0,
+          "afterHandlerUnionMs": 40
+        },
+        "fetchCalls": 0,
+        "r2Calls": 0,
+        "d1RowsRead": 3,
+        "d1RowsWritten": 0
+      }
+    }
+  ],
+  "summary": {
+    "browserRequests": 3,
+    "exactLinks": 2,
+    "ambiguousLinks": 0,
+    "missingLinks": 1,
+    "invocations": 2,
+    "logicalOperations": null,
+    "d1Calls": null,
+    "d1Statements": null,
+    "kvCalls": null,
+    "fetchCalls": null,
+    "r2Calls": null
+  },
+  "audit": {
+    "version": 1,
+    "status": "insufficient",
+    "issues": [
+      "minimum_complete_samples_not_met",
+      "sample_evidence_incomplete"
+    ],
+    "headSamplingRate": 0.1,
+    "duplicateSpans": 0,
+    "duplicateSamples": 0,
+    "scenarios": [
+      {
+        "id": "teams-navigation",
+        "status": "pass",
+        "observed": 1,
+        "complete": 1,
+        "required": 1
+      },
+      {
+        "id": "browser-session",
+        "status": "insufficient",
+        "observed": 1,
+        "complete": 0,
+        "required": 1
+      }
+    ],
+    "samples": [
+      {
+        "sample": 1,
+        "scenarioId": "teams-navigation",
+        "status": "pass",
+        "issues": [],
+        "violations": [],
+        "identityValidations": 1,
+        "featureReads": [
+          1
+        ],
+        "d1BudgetCalls": [
+          3
+        ],
+        "d1": {
+          "calls": 3,
+          "bindingSumMs": 90,
+          "activeUnionMs": 70,
+          "overlapMs": 20,
+          "afterHandlerUnionMs": 0,
+          "sqlSumMs": 3,
+          "statements": 4,
+          "serviceColos": [
+            "SJC"
+          ]
+        },
+        "kv": {
+          "calls": 2,
+          "bindingSumMs": 43,
+          "activeUnionMs": 43,
+          "overlapMs": 0,
+          "afterHandlerUnionMs": 40
+        },
+        "cpuMs": 8,
+        "wallMs": 220,
+        "handlerResponseMs": 100,
+        "streamCompleteMs": 150,
+        "runtimeSpanMs": 150,
+        "executionColos": [
+          "NRT"
+        ],
+        "ingressColos": [
+          "HKG"
+        ]
+      },
+      {
+        "sample": 2,
+        "scenarioId": "browser-session",
+        "status": "insufficient",
+        "issues": [
+          "invocation_partial_or_span_count_mismatch",
+          "span_timing_missing",
+          "d1_sql_timing_missing"
+        ],
+        "violations": [],
+        "identityValidations": 1,
+        "featureReads": [
+          1
+        ],
+        "d1BudgetCalls": [
+          3
+        ],
+        "d1": {
+          "calls": 3,
+          "bindingSumMs": null,
+          "activeUnionMs": null,
+          "overlapMs": null,
+          "afterHandlerUnionMs": null,
+          "sqlSumMs": null,
+          "statements": 4,
+          "serviceColos": [
+            "SJC"
+          ]
+        },
+        "kv": {
+          "calls": 2,
+          "bindingSumMs": 43,
+          "activeUnionMs": 43,
+          "overlapMs": 0,
+          "afterHandlerUnionMs": 40
+        },
+        "cpuMs": 8,
+        "wallMs": 220,
+        "handlerResponseMs": 100,
+        "streamCompleteMs": null,
+        "runtimeSpanMs": 150,
+        "executionColos": [
+          "NRT"
+        ],
+        "ingressColos": [
+          "HKG"
+        ]
+      }
+    ]
+  }
+}

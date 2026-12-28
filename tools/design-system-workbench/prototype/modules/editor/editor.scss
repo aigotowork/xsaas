@@ -1,0 +1,92 @@
+@use "sass:meta";
+@use "../../../../../packages/ui/src/tokens/breakpoints.tokens" as breakpoints;
+@use "./editor.tokens";
+
+.ds-editor-module {
+  @include meta.load-css("../../../../../packages/ui/src/editor/nodes/blockquote-node/blockquote-node");
+  @include meta.load-css("../../../../../packages/ui/src/editor/nodes/code-block-node/code-block-node");
+  @include meta.load-css("../../../../../packages/ui/src/editor/nodes/heading-node/heading-node");
+  @include meta.load-css("../../../../../packages/ui/src/editor/nodes/horizontal-rule-node/horizontal-rule-node");
+  @include meta.load-css("../../../../../packages/ui/src/editor/nodes/list-node/list-node");
+  @include meta.load-css("../../../../../packages/ui/src/editor/nodes/paragraph-node/paragraph-node");
+  @include meta.load-css("../../../../../packages/ui/src/editor/nodes/table-node/table-node");
+
+  min-width: 0;
+  color: var(--foreground);
+  font-size: var(--ds-editor-small);
+  .ant-app { color: inherit; font: inherit; }
+  [hidden] { display: none; }
+  h3, h4, p { margin: 0; }
+  button, select, input { font: inherit; }
+  button:not(.ant-btn), select, input[type="search"] {
+    padding: var(--ds-editor-control-inset);
+    border: var(--ds-editor-border);
+    border-radius: var(--ds-editor-radius);
+    background: var(--background);
+    color: var(--foreground);
+  }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; color: var(--muted-foreground); }
+  button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible {
+    outline: var(--ds-editor-outline);
+    outline-offset: var(--ds-editor-outline-offset);
+  }
+  code { overflow-wrap: anywhere; font-size: var(--ds-editor-caption-size); }
+  .tiptap-button-icon { width: var(--ds-editor-glyph-size); height: var(--ds-editor-glyph-size); flex-shrink: 0; }
+  .tiptap-alert-selected { outline: var(--ds-editor-outline); outline-offset: var(--ds-editor-outline-offset); }
+  .ds-editor-heading, .ds-editor-actions, .ds-editor-tabs, .ds-editor-caption {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--ds-editor-gap);
+  }
+  .ds-editor-heading, .ds-editor-caption { justify-content: space-between; }
+  .ds-editor-heading span, .ds-editor-caption, .ds-editor-actions > span { color: var(--muted-foreground); font-size: var(--ds-editor-caption-size); }
+  .ds-editor-tabs, .ds-editor-scene-controls { margin-block: var(--ds-editor-gap); }
+  .ds-editor-tabs [aria-selected="true"] { background: var(--primary); color: var(--primary-foreground); }
+  .ds-editor-actions label { display: flex; align-items: center; gap: var(--ds-editor-gap); }
+  .ds-editor-surface {
+    display: flex;
+    flex-direction: column;
+    height: var(--ds-editor-height);
+    min-height: var(--ds-editor-min-height);
+    border: var(--ds-editor-border);
+    border-radius: var(--ds-editor-radius);
+    background: var(--background);
+    overflow: hidden;
+  }
+  .ds-editor-toolbar { display: flex; flex-wrap: wrap; gap: var(--ds-editor-gap); padding: var(--ds-editor-gap); border-bottom: var(--ds-editor-border); max-height: var(--ds-editor-toolbar-max); overflow: auto; flex-shrink: 0; }
+  .ds-editor-command-group { display: flex; align-items: center; flex-wrap: wrap; border-inline-end: var(--ds-editor-toolbar-group-border); padding-inline-end: var(--ds-editor-gap); }
+  .ds-editor-document-scroll { min-height: 0; flex: 1; overflow: auto; }
+  .ds-editor-document { padding: var(--ds-editor-inset); min-height: 100%; line-height: var(--ds-editor-line-height); outline: none; overflow-wrap: anywhere; }
+  .ds-editor-document img { max-width: 100%; height: auto; }
+  .ds-editor-document pre { overflow: auto; }
+  .ds-editor-document pre code { white-space: pre; }
+  .ds-editor-media { display: grid; gap: var(--ds-editor-gap); padding: var(--ds-editor-inset); border: var(--ds-editor-border); border-radius: var(--ds-editor-radius); background: var(--muted); }
+  .ds-editor-caption { margin-block: var(--ds-editor-gap); }
+  .ds-editor-json pre { max-height: var(--ds-editor-height); overflow: auto; font-size: var(--ds-editor-caption-size); }
+  .ds-editor-static-scroll { height: var(--ds-editor-height); overflow: auto; margin-block-start: var(--ds-editor-gap); border: var(--ds-editor-border); border-radius: var(--ds-editor-radius); background: var(--background); }
+  .ds-editor-reference { height: var(--ds-editor-height); overflow: auto; }
+  .ds-editor-icons { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--ds-editor-icon-column)), 1fr)); gap: var(--ds-editor-gap); margin-block: var(--ds-editor-gap); }
+  .ds-editor-icons figure { display: flex; align-items: start; gap: var(--ds-editor-gap); padding: var(--ds-editor-gap); border: var(--ds-editor-border); border-radius: var(--ds-editor-radius); margin: 0; min-width: 0; }
+  .ds-editor-icons figcaption { display: grid; gap: var(--ds-editor-gap); min-width: 0; }
+  .ds-editor-glyph { width: var(--ds-editor-glyph-size); height: var(--ds-editor-glyph-size); flex-shrink: 0; }
+  .ds-editor-contracts { display: grid; grid-template-columns: var(--ds-editor-contract-term) 1fr; gap: var(--ds-editor-gap); }
+  .ds-editor-contracts > div { display: contents; }
+  .ds-editor-contracts dt { font-weight: bold; }
+  .ds-editor-contracts dd { margin: 0; min-width: 0; }
+  .ds-editor-contracts p { margin-block-end: var(--ds-editor-gap); }
+  details { padding-block: var(--ds-editor-gap); border-bottom: var(--ds-editor-border); }
+  summary { cursor: pointer; }
+  .ds-editor-table-scroll { overflow: auto; }
+  .ds-editor-coverage { width: 100%; border-collapse: collapse; text-align: start; }
+  .ds-editor-coverage th, .ds-editor-coverage td { padding: var(--ds-editor-gap); min-width: var(--ds-editor-table-column); border-bottom: var(--ds-editor-border); vertical-align: top; }
+}
+
+@media (max-width: breakpoints.$compact-max) {
+  .ds-editor-module {
+    .ds-editor-contracts { grid-template-columns: 1fr; }
+    .ds-editor-contracts dt { margin-block-start: var(--ds-editor-gap); }
+    .ds-editor-reference .ds-editor-actions input { min-width: 0; width: 100%; }
+  }
+}

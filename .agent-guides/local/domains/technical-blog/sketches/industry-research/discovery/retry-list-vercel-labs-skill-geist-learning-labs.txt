@@ -1,0 +1,20 @@
+
+│
+●   codex  Agent detected — installing non-interactively
+│
+◇  Source: https://github.com/vercel-labs/skill-geist-learning-labs.git
+│
+◒  Fetching skills…◐  Fetching skills…◓  Fetching skills…◑  Fetching skills…◒  Fetching skills…◐  Fetching skills…◓  Fetching skills…◑  Fetching skills…◒  Fetching skills….◐  Fetching skills….◓  Fetching skills….◑  Fetching skills….◒  Fetching skills….◐  Fetching skills….◓  Fetching skills….◑  Fetching skills….◒  Fetching skills…..◐  Fetching skills…..◓  Fetching skills…..◑  Fetching skills…..◒  Fetching skills…..◐  Fetching skills…..◓  Fetching skills…..◑  Fetching skills…..◒  Fetching skills…...│
+■  Failed to clone repository
+│
+│  Failed to clone https://github.com/vercel-labs/skill-geist-learning-labs.git: Cloning into '/var/folders/yp/4wpv16ds18nb43fth2cbzl5h0000gn/T/skills-wNMbx4'...
+│
+│  fatal: unable to access 'https://github.com/vercel-labs/skill-geist-learning-labs.git/': Failed to connect to github.com port 443 after 75004 ms: Couldn't connect to server
+│
+│
+│
+│  Tip: use the --yes (-y) and --global (-g) flags to install without prompts.
+│
+└  Installation failed
+
+■  Canceled

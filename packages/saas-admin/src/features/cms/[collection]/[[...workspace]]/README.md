@@ -1,0 +1,3 @@
+# Former collection host entry
+
+The per-collection framework catch-all is retired. The application's single Admin catch-all performs live entry admission; [the collection route contribution](../_workspace/workspace.tsx) owns list/new/edit and missing paths inside the one Admin data router. [The Admin task](../../../../../../../.controller/application-composition/xsaasr-1/tasks/admin.md) records the host handoff and exact extraction evidence. This directory retains only this relocation note; use [the current workspace guide](../_workspace/README.md) for loaders and navigation, or return to [CMS](../../README.md).

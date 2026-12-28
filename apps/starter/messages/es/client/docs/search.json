@@ -1,0 +1,12 @@
+{
+  "Client": {
+    "Docs": {
+      "Search": {
+        "placeholder": "Buscar en la documentación...",
+        "searching": "Buscando en la documentación...",
+        "minChars": "Escribe al menos {count, number} caracteres para buscar.",
+        "noResults": "No se encontró documentación que coincida."
+      }
+    }
+  }
+}

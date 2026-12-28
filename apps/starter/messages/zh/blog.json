@@ -1,0 +1,62 @@
+{
+  "Blog": {
+    "Common": {
+      "postCount": "{count, plural, =1 {1 篇文章} other {# 篇文章}}"
+    },
+    "ListPage": {
+      "meta": {
+        "title": "博客",
+        "titleWithPage": "博客 - 第 {page, number} 页",
+        "description": "阅读我们的最新文章和动态"
+      },
+      "title": "博客",
+      "description": "阅读我们的最新文章和动态",
+      "browseByTags": "按标签浏览",
+      "browseByAuthors": "按作者浏览",
+      "empty": "尚未发布博客文章。"
+    },
+    "Post": {
+      "backToBlog": "← 返回博客",
+      "updated": "更新于：{date}",
+      "onThisPage": "本页目录"
+    },
+    "Authors": {
+      "meta": {
+        "title": "博客作者",
+        "description": "按作者浏览博客文章"
+      },
+      "title": "博客作者",
+      "description": "认识我们的内容创作者",
+      "backToBlog": "← 返回博客",
+      "empty": "未找到作者。"
+    },
+    "AuthorDetail": {
+      "meta": {
+        "title": "{name} - 博客作者",
+        "description": "浏览 {name} 的博客文章",
+        "notFound": "未找到作者"
+      },
+      "unknownAuthor": "未知作者",
+      "backToAuthors": "← 返回所有作者"
+    },
+    "Tags": {
+      "meta": {
+        "title": "博客标签",
+        "description": "按标签浏览博客文章"
+      },
+      "title": "博客标签",
+      "description": "按主题浏览文章",
+      "backToBlog": "← 返回博客",
+      "empty": "未找到标签。"
+    },
+    "TagDetail": {
+      "meta": {
+        "title": "{name} - 博客标签",
+        "description": "浏览带有 {name} 标签的博客文章",
+        "notFound": "未找到标签"
+      },
+      "backToTags": "← 返回所有标签",
+      "empty": "未找到带有此标签的博客文章。"
+    }
+  }
+}

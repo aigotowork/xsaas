@@ -1,0 +1,31 @@
+{
+  "Client": {
+    "Sidebar": {
+      "toggle": "Mostrar u ocultar la barra lateral",
+      "groups": {
+        "platform": "Plataforma"
+      },
+      "nav": {
+        "dashboard": "Panel",
+        "teams": "Equipos",
+        "billing": "Facturación",
+        "promotions": "Promociones",
+        "settings": "Ajustes",
+        "profile": "Perfil",
+        "security": "Seguridad",
+        "sessions": "Sesiones",
+        "apiMcp": "API y MCP",
+        "changePassword": "Cambiar contraseña",
+        "adminPanel": "Panel de administración"
+      },
+      "user": {
+        "account": "Cuenta",
+        "billing": "Facturación",
+        "notifications": "Notificaciones",
+        "changeTheme": "Cambiar tema",
+        "changeLanguage": "Cambiar idioma",
+        "logOut": "Cerrar sesión"
+      }
+    }
+  }
+}

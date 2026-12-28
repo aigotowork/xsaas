@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "enterprise-yearly",
+  "revision": 1,
+  "locale": "en",
+  "summary": "A yearly offering with its own capacity limits",
+  "description": "Uses fixed workspace packages with annual billing. Review the exact rules rather than inferring benefits from the product name.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

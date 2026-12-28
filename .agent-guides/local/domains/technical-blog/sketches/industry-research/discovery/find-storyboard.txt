@@ -1,0 +1,303 @@
+
+Install with npx skills add <owner/repo@skill>
+
+deanpeters/product-manager-skills@storyboard 2.6K installs
+└ https://skills.sh/deanpeters/product-manager-skills/storyboard
+
+zenstory-ai/drama-skills@short-drama-storyboard 2.3K installs
+└ https://skills.sh/zenstory-ai/drama-skills/short-drama-storyboard
+
+ailabs-393/ai-labs-claude-skills@storyboard-manager 1.4K installs
+└ https://skills.sh/ailabs-393/ai-labs-claude-skills/storyboard-manager
+
+social-media-skills/skills@scripting-and-storyboarding 966 installs
+└ https://skills.sh/social-media-skills/skills/scripting-and-storyboarding
+
+agentara/skills@video-storyboard 906 installs
+└ https://skills.sh/agentara/skills/video-storyboard
+
+elementsix/elementsix-skills@seedance-storyboard 897 installs
+└ https://skills.sh/elementsix/elementsix-skills/seedance-storyboard
+
+postplusai/postplus-skills@storyboard-grid-writer 709 installs
+└ https://skills.sh/postplusai/postplus-skills/storyboard-grid-writer
+
+samuraigpt/generative-media-skills@muapi-storyboard 688 installs
+└ https://skills.sh/samuraigpt/generative-media-skills/muapi-storyboard
+
+product-on-purpose/pm-skills@tool-design-sprint-decide-and-storyboard 651 installs
+└ https://skills.sh/product-on-purpose/pm-skills/tool-design-sprint-decide-and-storyboard
+
+samuraigpt/generative-media-skills@muapi-storyboard-to-cooking-video 624 installs
+└ https://skills.sh/samuraigpt/generative-media-skills/muapi-storyboard-to-cooking-video
+
+scenario-labs/skills@scenario-storyboards 602 installs
+└ https://skills.sh/scenario-labs/skills/scenario-storyboards
+
+scenario-labs/skills@scenario-blender-previs-storyboard 597 installs
+└ https://skills.sh/scenario-labs/skills/scenario-blender-previs-storyboard
+
+scenario-labs/skills@scenario-seedance-storyboard 564 installs
+└ https://skills.sh/scenario-labs/skills/scenario-seedance-storyboard
+
+rainlib/ai-storyboard@film-storyboard-skill 376 installs
+└ https://skills.sh/rainlib/ai-storyboard/film-storyboard-skill
+
+ncklrs/startup-os-skills@vsl-storyboard-writer 483 installs
+└ https://skills.sh/ncklrs/startup-os-skills/vsl-storyboard-writer
+
+citypaul/.dotfiles@storyboard 195 installs
+└ https://skills.sh/citypaul/.dotfiles/storyboard
+
+eternityspring/shuohao-skills@novel-storyboard 339 installs
+└ https://skills.sh/eternityspring/shuohao-skills/novel-storyboard
+
+aicontentskills/ai-video-storyboard-skill@ai-video-storyboard 197 installs
+└ https://skills.sh/aicontentskills/ai-video-storyboard-skill/ai-video-storyboard
+
+pproenca/dot-skills@ios-storyboard 270 installs
+└ https://skills.sh/pproenca/dot-skills/ios-storyboard
+
+liangdabiao/seedance2-storyboard-generator@seedance-storyboard-generator 151 installs
+└ https://skills.sh/liangdabiao/seedance2-storyboard-generator/seedance-storyboard-generator
+
+guia-matthieu/clawfu-skills@ai-storyboard-2x2 222 installs
+└ https://skills.sh/guia-matthieu/clawfu-skills/ai-storyboard-2x2
+
+calesthio/generative-media-skills@storyboard-previsualization 219 installs
+└ https://skills.sh/calesthio/generative-media-skills/storyboard-previsualization
+
+aliyun/alibabacloud-aiops-skills@alibabacloud-yike-storyboard 188 installs
+└ https://skills.sh/aliyun/alibabacloud-aiops-skills/alibabacloud-yike-storyboard
+
+rainlib/ai-storyboard@storyboard-review-skill 93 installs
+└ https://skills.sh/rainlib/ai-storyboard/storyboard-review-skill
+
+seaartpublic/skills@storyboard-prompt-assistant 135 installs
+└ https://skills.sh/seaartpublic/skills/storyboard-prompt-assistant
+
+chunpu/agent-skills@text-storyboard 128 installs
+└ https://skills.sh/chunpu/agent-skills/text-storyboard
+
+chunpu/agent-skills@storyboard-to-seedance-prompt 121 installs
+└ https://skills.sh/chunpu/agent-skills/storyboard-to-seedance-prompt
+
+modelscope.cn@storyboard-storytelling-pipeline 100 installs
+└ https://skills.sh/modelscope.cn/storyboard-storytelling-pipeline
+
+chunpu/agent-skills@storyboard-prompt-generator 95 installs
+└ https://skills.sh/chunpu/agent-skills/storyboard-prompt-generator
+
+learnprompt/awesome-seedance@seedance-storyboard-grid-to-video 74 installs
+└ https://skills.sh/learnprompt/awesome-seedance/seedance-storyboard-grid-to-video
+
+0xs4n4tg/papercut-explainer@papercut-storyboard 71 installs
+└ https://skills.sh/0xs4n4tg/papercut-explainer/papercut-storyboard
+
+thatjuan/agent-skills@video-storyboard 58 installs
+└ https://skills.sh/thatjuan/agent-skills/video-storyboard
+
+spacezephyr/myskill@storyboard-generator 57 installs
+└ https://skills.sh/spacezephyr/myskill/storyboard-generator
+
+lixiaoxiao9888-create/manju-laoli-skill@sd-storyboard-engine 55 installs
+└ https://skills.sh/lixiaoxiao9888-create/manju-laoli-skill/sd-storyboard-engine
+
+inference-sh/skills@storyboard-creation 11 installs
+└ https://skills.sh/inference-sh/skills/storyboard-creation
+
+heygen-com/hyperframes@figma 383.4K installs
+└ https://skills.sh/heygen-com/hyperframes/figma
+
+mbfinotti/advertising-skills@ad-hook-analyzer 25.6K installs
+└ https://skills.sh/mbfinotti/advertising-skills/ad-hook-analyzer
+
+samber/developer-relations-skills@technical-video-script 13.4K installs
+└ https://skills.sh/samber/developer-relations-skills/technical-video-script
+
+hexiaochun/seedance2-api@seedance2-api 12K installs
+└ https://skills.sh/hexiaochun/seedance2-api/seedance2-api
+
+arkdocs.tos-cn-beijing.volces.com@sd25-pe 9.8K installs
+└ https://skills.sh/arkdocs.tos-cn-beijing.volces.com/sd25-pe
+
+layerai/skills@layer-art-direction 4.3K installs
+└ https://skills.sh/layerai/skills/layer-art-direction
+
+arkdocs-en.tos-ap-southeast-1.volces.com@sd25-pe 3.8K installs
+└ https://skills.sh/arkdocs-en.tos-ap-southeast-1.volces.com/sd25-pe
+
+minimax-ai/minimax-h3@papercraft-stop-motion-explainer 3.5K installs
+└ https://skills.sh/minimax-ai/minimax-h3/papercraft-stop-motion-explainer
+
+samuraigpt/generative-media-skills@muapi-social-media-video 2.8K installs
+└ https://skills.sh/samuraigpt/generative-media-skills/muapi-social-media-video
+
+iart-ai/explainer-video-skills@explainer-video 2K installs
+└ https://skills.sh/iart-ai/explainer-video-skills/explainer-video
+
+leonxlnx/cinetic@cinetic 1.4K installs
+└ https://skills.sh/leonxlnx/cinetic/cinetic
+
+cap-go/capgo-skills@capacitor-splash-screen 1.1K installs
+└ https://skills.sh/cap-go/capgo-skills/capacitor-splash-screen
+
+smixs/visual-skills@video 1.1K installs
+└ https://skills.sh/smixs/visual-skills/video
+
+postplusai/postplus-skills@prompt-preflight-qa 821 installs
+└ https://skills.sh/postplusai/postplus-skills/prompt-preflight-qa
+
+postplusai/postplus-skills@video-request-architect 818 installs
+└ https://skills.sh/postplusai/postplus-skills/video-request-architect
+
+postplusai/postplus-skills@seedance-submitter 806 installs
+└ https://skills.sh/postplusai/postplus-skills/seedance-submitter
+
+rainlib/ai-storyboard@scriptwriter-skill 527 installs
+└ https://skills.sh/rainlib/ai-storyboard/scriptwriter-skill
+
+postplusai/postplus-skills@ugc-flow 682 installs
+└ https://skills.sh/postplusai/postplus-skills/ugc-flow
+
+samuraigpt/generative-media-skills@muapi-ai-fight-scene 662 installs
+└ https://skills.sh/samuraigpt/generative-media-skills/muapi-ai-fight-scene
+
+product-on-purpose/pm-skills@tool-design-sprint-prototype-plan 651 installs
+└ https://skills.sh/product-on-purpose/pm-skills/tool-design-sprint-prototype-plan
+
+product-on-purpose/pm-skills@tool-design-sprint-map-and-target 650 installs
+└ https://skills.sh/product-on-purpose/pm-skills/tool-design-sprint-map-and-target
+
+narcooo/inkos@inkos 638 installs
+└ https://skills.sh/narcooo/inkos/inkos
+
+scenario-labs/skills@scenario-video-ads 569 installs
+└ https://skills.sh/scenario-labs/skills/scenario-video-ads
+
+getopenscreen/openscreen@openscreen-demo 555 installs
+└ https://skills.sh/getopenscreen/openscreen/openscreen-demo
+
+dozentwelve/papermorph@papermorph 511 installs
+└ https://skills.sh/dozentwelve/papermorph/papermorph
+
+postplusai/postplus-skills@video-generation 509 installs
+└ https://skills.sh/postplusai/postplus-skills/video-generation
+
+skindhu/skind-skills@educational-video-creator 469 installs
+└ https://skills.sh/skindhu/skind-skills/educational-video-creator
+
+ttfake92-lab/skills@mx-shell-prompt 462 installs
+└ https://skills.sh/ttfake92-lab/skills/mx-shell-prompt
+
+maxazure/video-editing-skill@video-editing 391 installs
+└ https://skills.sh/maxazure/video-editing-skill/video-editing
+
+guia-matthieu/clawfu-skills@ai-video-prompting 364 installs
+└ https://skills.sh/guia-matthieu/clawfu-skills/ai-video-prompting
+
+agentara/skills@video-character-design 362 installs
+└ https://skills.sh/agentara/skills/video-character-design
+
+pireel/pireel-agent@pireel 345 installs
+└ https://skills.sh/pireel/pireel-agent/pireel
+
+krea-ai/skills@krea-marketing 334 installs
+└ https://skills.sh/krea-ai/skills/krea-marketing
+
+krea-ai/skills@krea-ai 332 installs
+└ https://skills.sh/krea-ai/skills/krea-ai
+
+liyue-aigc/seedance-2-5-video-director@seedance-2-5-video-director 328 installs
+└ https://skills.sh/liyue-aigc/seedance-2-5-video-director/seedance-2-5-video-director
+
+gtmagents/gtm-agents@scriptwriting 325 installs
+└ https://skills.sh/gtmagents/gtm-agents/scriptwriting
+
+agentara/skills@video-plan 308 installs
+└ https://skills.sh/agentara/skills/video-plan
+
+feichanggege/ecommerce-visual-copywriting-skill@ecommerce-visual-copywriting 294 installs
+└ https://skills.sh/feichanggege/ecommerce-visual-copywriting-skill/ecommerce-visual-copywriting
+
+postplusai/postplus-skills@pattern-router 289 installs
+└ https://skills.sh/postplusai/postplus-skills/pattern-router
+
+tejashmakwana/motionmaxxing@motionmaxxing 275 installs
+└ https://skills.sh/tejashmakwana/motionmaxxing/motionmaxxing
+
+macrochen/seedance-screenwriter-skills@screenwriter 263 installs
+└ https://skills.sh/macrochen/seedance-screenwriter-skills/screenwriter
+
+modelscope.cn@papercraft-stop-motion-explainer 260 installs
+└ https://skills.sh/modelscope.cn/papercraft-stop-motion-explainer
+
+agentara/skills@video-poster-design 257 installs
+└ https://skills.sh/agentara/skills/video-poster-design
+
+crowscc/seedance-director@seedance-director 238 installs
+└ https://skills.sh/crowscc/seedance-director/seedance-director
+
+guia-matthieu/clawfu-skills@ai-video-concept 238 installs
+└ https://skills.sh/guia-matthieu/clawfu-skills/ai-video-concept
+
+acedatacloud/skills@kling-video 234 installs
+└ https://skills.sh/acedatacloud/skills/kling-video
+
+cth9191/animate@animate 234 installs
+└ https://skills.sh/cth9191/animate/animate
+
+mustbesimo/web-design-studio@cinematic-scroll 227 installs
+└ https://skills.sh/mustbesimo/web-design-studio/cinematic-scroll
+
+kaomei/stickman-video-director@directing-stickman-videos 224 installs
+└ https://skills.sh/kaomei/stickman-video-director/directing-stickman-videos
+
+sanky369/vibe-building-skills@product-video 212 installs
+└ https://skills.sh/sanky369/vibe-building-skills/product-video
+
+krea-ai/skills@krea-animation 201 installs
+└ https://skills.sh/krea-ai/skills/krea-animation
+
+yonatangross/orchestkit@demo-producer 177 installs
+└ https://skills.sh/yonatangross/orchestkit/demo-producer
+
+agentchengfeng/chengfeng-videocut-skills@chengfeng-visual 177 installs
+└ https://skills.sh/agentchengfeng/chengfeng-videocut-skills/chengfeng-visual
+
+onewave-ai/claude-skills@hyperframes-ad-director 164 installs
+└ https://skills.sh/onewave-ai/claude-skills/hyperframes-ad-director
+
+calesthio/generative-media-skills@motion-graphics-direction 160 installs
+└ https://skills.sh/calesthio/generative-media-skills/motion-graphics-direction
+
+buildfastwithai/buildfast-skills@motion-studio 148 installs
+└ https://skills.sh/buildfastwithai/buildfast-skills/motion-studio
+
+calesthio/generative-media-skills@reference-media-analysis 147 installs
+└ https://skills.sh/calesthio/generative-media-skills/reference-media-analysis
+
+learnprompt/goodcase-lite@action-continuity-choreography 145 installs
+└ https://skills.sh/learnprompt/goodcase-lite/action-continuity-choreography
+
+postplusai/postplus-skills@narrative-design 142 installs
+└ https://skills.sh/postplusai/postplus-skills/narrative-design
+
+memex-lab/product-launch-video-skill@product-launch-video 133 installs
+└ https://skills.sh/memex-lab/product-launch-video-skill/product-launch-video
+
+calesthio/generative-media-skills@explainer-video-production 129 installs
+└ https://skills.sh/calesthio/generative-media-skills/explainer-video-production
+
+calesthio/generative-media-skills@manim-explainer-animation 126 installs
+└ https://skills.sh/calesthio/generative-media-skills/manim-explainer-animation
+
+calesthio/generative-media-skills@educational-animation-production 123 installs
+└ https://skills.sh/calesthio/generative-media-skills/educational-animation-production
+
+rainlib/ai-storyboard@animator-skill 80 installs
+└ https://skills.sh/rainlib/ai-storyboard/animator-skill
+
+moritzkremb/framejam@framejam 117 installs
+└ https://skills.sh/moritzkremb/framejam/framejam
+

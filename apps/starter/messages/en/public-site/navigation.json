@@ -1,0 +1,18 @@
+{
+  "PublicSite": {
+    "Navigation": {
+      "product": "Product",
+      "pricing": "Pricing",
+      "integrations": "Integrations",
+      "skills": "Agent skills",
+      "changelog": "Changelog",
+      "api": "API reference",
+      "swagger": "Swagger UI",
+      "about": "About",
+      "contact": "Contact",
+      "status": "Service status",
+      "security": "Security",
+      "description": "A connected foundation for accounts, teams, billing and agent workflows. Explore the product, understand the boundaries and build your next service."
+    }
+  }
+}

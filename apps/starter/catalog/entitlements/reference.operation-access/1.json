@@ -1,0 +1,10 @@
+{
+  "id": "reference.operation-access",
+  "revision": 1,
+  "name": "Reference operation access",
+  "kind": "feature",
+  "scope": {
+    "kind": "workspace"
+  },
+  "combination": "union"
+}

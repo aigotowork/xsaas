@@ -1,0 +1,28 @@
+{
+  "Client": {
+    "Auth": {
+      "Common": {
+        "emailLabel": "Email",
+        "emailDescription": "Enter the email address for your account.",
+        "emailPlaceholder": "Email address",
+        "passwordPlaceholder": "Password",
+        "passwordDescription": "Enter the password you use to sign in.",
+        "or": "Or",
+        "signIn": "Sign In",
+        "signInWithProvider": "Sign in with {provider}",
+        "signUpWithProvider": "Sign up with {provider}",
+        "linkProvider": "Link {provider}",
+        "connectingProvider": "Connecting to {provider}…",
+        "socialStartError": "Could not connect to {provider}. Check your connection and try again.",
+        "socialCallbackError": "Sign-in was cancelled or could not be completed. Try again or use another sign-in method.",
+        "socialLinkConflict": "This provider account cannot be linked to your account. Use a different provider account or sign in with your existing method.",
+        "socialAccountNotLinked": "An account with this email already exists. Sign in with your existing method, then link this provider in Security settings.",
+        "backToSignIn": "Back to sign in",
+        "backToLogin": "Back to login",
+        "genericError": "Something went wrong",
+        "errorCaptcha": "Please complete the captcha",
+        "errorEmailAlreadyVerified": "Email is already verified"
+      }
+    }
+  }
+}

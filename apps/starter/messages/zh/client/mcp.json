@@ -1,0 +1,22 @@
+{
+  "Client": {
+    "Mcp": {
+      "title": "连接 AI 智能体",
+      "description": "可通过模型上下文协议（MCP）访问此账户，让智能体调用你可使用的相同操作，但仅限于你授予的授权范围。",
+      "docsCrossLink": "初次使用？请阅读<link>连接 AI 智能体指南</link>。",
+      "endpointLabel": "MCP 端点",
+      "endpointHint": "使用 Streamable HTTP。大多数客户端只需要此 URL。",
+      "oauthTab": "登录（OAuth）",
+      "apiKeyTab": "API 密钥",
+      "oauthHint": "客户端会打开浏览器窗口，你只需批准一次所申请的授权范围。无需复制任何内容，之后可在设置 → API 与 MCP 的已连接应用列表中撤销授权。",
+      "apiKeyHint": "客户端将密钥作为 Bearer 令牌发送，最适合命令行和脚本客户端。",
+      "placeholderNote": "将 {placeholder} 替换为上方创建的密钥。",
+      "freshKeyNote": "这些代码片段已包含你的新密钥，仅在此对话框打开时显示。",
+      "copySnippet": "复制",
+      "clientDocs": "客户端文档",
+      "pasteUrl": "将此 URL 粘贴到客户端的连接器设置中。",
+      "runCommand": "运行此命令。",
+      "addToFile": "将此内容添加到 <code>{file}</code>。"
+    }
+  }
+}

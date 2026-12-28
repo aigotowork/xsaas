@@ -1,0 +1,28 @@
+{
+  "Client": {
+    "Auth": {
+      "VerifyEmail": {
+        "meta": {
+          "title": "Verify Email",
+          "description": "Verify your email address"
+        },
+        "verifyingTitle": "Verifying Email",
+        "verifyingDescription": "Please wait while we verify your email address...",
+        "failedTitle": "Verification failed",
+        "failedDescription": "Failed to verify email",
+        "notFoundTitle": "Invalid Verification Link",
+        "notFoundDescription": "The verification link you clicked is invalid or has expired. This can happen if:",
+        "notFoundReasonExpired": "The link has expired (verification links are valid for 24 hours)",
+        "notFoundReasonAlreadyVerified": "You've already verified your email",
+        "notFoundReasonModified": "The link was modified or is incomplete",
+        "goToHome": "Go to Home",
+        "toastVerifying": "Verifying your email...",
+        "toastVerifySuccess": "Email verified successfully",
+        "toastVerifyFailed": "Failed to verify email",
+        "toastInvalidToken": "Invalid verification token",
+        "errorTokenNotFound": "Verification token not found or expired",
+        "requestDescription": "Enter your email address to request a verification link."
+      }
+    }
+  }
+}

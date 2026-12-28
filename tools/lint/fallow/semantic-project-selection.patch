@@ -1,0 +1,48 @@
+--- a/src/semantic.mjs
++++ b/src/semantic.mjs
+@@ -1966,6 +1966,11 @@
+   const explicitProjects = openProjects
+     .map((project) => snapshot.getProject(project))
+     .filter(Boolean);
++  // An explicit project set is indivisible. Missing projects must not acquire
++  // an inferred root project or silently leave a smaller complete scope.
++  if (!allowDefaultFallback && explicitProjects.length !== openProjects.length) {
++    return { explicitProjects: [], selectedProjects: [] };
++  }
+   const symbolProjects = openFiles
+     .map((file) => selectProjectForSymbol(snapshot, explicitProjects, file, allowDefaultFallback))
+     .filter(Boolean);
+--- a/test/sidecar.test.mjs
++++ b/test/sidecar.test.mjs
+@@ -3979,3 +3979,31 @@
+     rmSync(root, { recursive: true, force: true });
+   }
+ });
++
++
++test("explicit missing programs never acquire inferred or subset completion", () => {
++  const root = makeProject();
++  try {
++    const source = "export const value = 1;\n";
++    write(root, "tsconfig.json", JSON.stringify({ compilerOptions: { strict: true }, include: ["src/**/*.ts"] }));
++    write(root, "src/value.ts", source);
++    const query = {
++      id: 0,
++      operation: "symbol-use",
++      symbol: symbolIdentity({ source, marker: "value", file: "src/value.ts", namespace: "value", declarationKind: "export", exportedName: "value" }),
++    };
++    for (const projects of [["missing.json"], ["tsconfig.json", "missing.json"]]) {
++      const response = runSidecar(semanticRequest(root, [query], { projects }));
++      assert.deepEqual(response.selected_tsconfigs, []);
++      assert.equal(response.results[0].status, "unavailable");
++      assert.equal(response.results[0].reason_code, "no-project");
++    }
++    for (const projects of [[], ["tsconfig.json"]]) {
++      const response = runSidecar(semanticRequest(root, [query], { projects }));
++      assert.deepEqual(response.selected_tsconfigs, ["tsconfig.json"]);
++      assert.equal(response.results[0].status, "complete");
++    }
++  } finally {
++    rmSync(root, { recursive: true, force: true });
++  }
++});

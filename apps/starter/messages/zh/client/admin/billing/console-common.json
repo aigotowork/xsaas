@@ -1,0 +1,17 @@
+{
+  "Client": {
+    "Admin": {
+      "Billing": {
+        "ConsoleCommon": {
+          "navigation": "商业管理导航",
+          "workbench": "工作台",
+          "catalog": "商品与权益",
+          "purchases": "购买与订阅",
+          "workspaces": "客户资产",
+          "operations": "消费记录",
+          "audit": "审计记录"
+        }
+      }
+    }
+  }
+}

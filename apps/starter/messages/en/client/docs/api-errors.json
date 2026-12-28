@@ -1,0 +1,77 @@
+{
+  "Client": {
+    "Docs": {
+      "ApiErrors": {
+        "title": "API error codes",
+        "description": "Every failure from the public API is an RFC 9457 problem document. Its code member is stable and untranslated, so branch on the code rather than on the human-readable detail.",
+        "apiReferenceLink": "Back to the API reference",
+        "shapeTitle": "The problem document",
+        "shapeBody": "Responses use the application/problem+json content type and carry type, title, status, code, and detail. The type member links back to this page, anchored at the code. The detail member names the specific reason a call was refused — a full seat plan, an unknown role id — so it is what to read when deciding what to do next, while code stays the thing to branch on. When the edge supplies a ray id it is echoed as requestId, which is the value to quote in a support request, and validation failures add an errors array with one entry per rejected value.",
+        "codesTitle": "Codes",
+        "codesBody": "The HTTP status is derived from the code, so a client can rely on either. Treat an unrecognized code as a server error.",
+        "columnCode": "Code",
+        "columnStatus": "HTTP status",
+        "columnMeaning": "Meaning",
+        "codes": {
+          "INPUT_PARSE_ERROR": "The body, query, or path parameters failed schema validation. The errors array locates each rejected value and names the constraint it violated.",
+          "BAD_REQUEST": "The request was understood but is not valid in this context.",
+          "NOT_AUTHORIZED": "No credential was presented, or it is malformed, expired, revoked, or an API Key used while the API Key feature is disabled. The WWW-Authenticate header points at the resource metadata an OAuth client needs to start the connect flow.",
+          "FORBIDDEN": "The credential is valid but lacks the required scope, is a team-scoped key used outside its own team or on an account-level operation, its owner lacks the team permission this operation needs, or a plan limit such as the team's seat count blocks it. The detail says which.",
+          "NOT_FOUND": "The addressed resource does not exist, or is not visible to this credential.",
+          "CONFLICT": "The request conflicts with the current state of the resource.",
+          "PRECONDITION_FAILED": "An operation rule was not met, such as a live API Key limit or authenticated creation or scope changes while the API Key feature is disabled. The detail identifies the reason. Existing keys are preserved; authorized OAuth callers can still list or revoke them. Disabled API Key authentication returns 401 instead.",
+          "RATE_LIMITED": "Too many requests for this credential or IP address. Authenticated credentials allow {limit, number} requests per {windowInSeconds, number} seconds; failed authentication attempts use a separate per-IP limit. Wait the number of seconds given in retry-after.",
+          "INTERNAL_SERVER_ERROR": "Something failed on the server. Details are deliberately omitted; retry, and quote requestId if it keeps happening.",
+          "SERVICE_UNAVAILABLE": "A required service or authoritative API Key state is temporarily unavailable. API Key feature-state read failures block authentication, creation and scope changes. Retry with the same request key and parameters when the service is available.",
+          "PAYLOAD_TOO_LARGE": "The request body exceeds the allowed size. Reduce it before retrying.",
+          "UNSUPPORTED_MEDIA_TYPE": "Send the content type accepted by this endpoint.",
+          "notification_invalid_input": "Check the notification content, recipient and timestamps.",
+          "notification_target_not_allowed": "Choose an allowed business destination or leave the link empty.",
+          "notification_recipient_unavailable": "This user cannot receive the notification. Choose an eligible user.",
+          "notification_team_unavailable": "This team is unavailable. Choose an existing team.",
+          "notification_not_found": "The notification was not found or is unavailable to you.",
+          "notification_idempotency_conflict": "This request key belongs to different content or recipients. Recover the original request.",
+          "notification_request_expired": "This request has expired. Look up its original key to recover an earlier publication.",
+          "notification_snapshot_capacity_exceeded": "This recipient set exceeds the publication limit. Choose a smaller set.",
+          "notification_temporarily_unavailable": "Notifications are temporarily unavailable. Retry with the same request key and content.",
+          "EMAIL_INVALID_INPUT": "Check the mailbox input and pagination parameters.",
+          "EMAIL_INPUT_INVALID": "Check the email recipient, content and timestamps.",
+          "EMAIL_CURSOR_INVALID": "Keep the original filters with the next cursor, or restart without a cursor.",
+          "EMAIL_REPLY_ADDRESS_INVALID": "The stored reply address is invalid. Choose another contact method.",
+          "EMAIL_NOT_FOUND": "No email record exists with this id.",
+          "EMAIL_RECIPIENT_NOT_FOUND": "The selected user has no eligible verified email address.",
+          "EMAIL_REQUEST_CONFLICT": "This key belongs to a different email. Recover the original request.",
+          "EMAIL_RETRY_UNSAFE": "Inspect the original attempt and receipt before sending a separate message.",
+          "EMAIL_REPLY_UNAVAILABLE": "This message cannot be replied to in its current state.",
+          "EMAIL_CONTENT_EXPIRED": "Private email content has expired; metadata can remain available.",
+          "EMAIL_REQUEST_EXPIRED": "The first-submission window expired. Look up the original request key.",
+          "EMAIL_CONTENT_TOO_LARGE": "The email exceeds the content size limit. Reduce it before retrying.",
+          "EMAIL_PARSE_LIMIT": "The email exceeds the supported MIME or attachment limits.",
+          "EMAIL_FORBIDDEN": "This caller cannot access the requested email content or event.",
+          "EMAIL_CONTENT_UNAVAILABLE": "Private content is temporarily unavailable. Preserve the original request key.",
+          "EMAIL_STORAGE_UNAVAILABLE": "Private storage is temporarily unavailable. Preserve the original request key.",
+          "EMAIL_FROM_MISSING": "The sender address is not configured. Check email diagnostics.",
+          "EMAIL_SUPPORT_NOT_READY": "The support mailbox is not ready. Check email diagnostics."
+        },
+        "fieldsTitle": "Field errors",
+        "fieldsBody": "An INPUT_PARSE_ERROR carries an errors array with one entry per rejected value. Each entry locates the value and names what was wrong with it: in says which part of the request it came from, using the same vocabulary as an OpenAPI parameter (body, query, path, header, cookie); pointer is an RFC 6901 JSON Pointer, so /scopes/1 addresses the second element and an empty string addresses the whole payload; code is a stable, untranslated identifier from the table below; and params carries the constraint that was violated, such as '{\"min\": 2}', when the code has one. Codes describe the shape of the failure rather than any user-facing copy, so they are safe to branch on.",
+        "fieldCodes": {
+          "required": "The value is absent. Send the member, or omit the request until you can.",
+          "invalid_type": "The value is of the wrong type. params.expected names the JSON Schema type the operation documents.",
+          "invalid_value": "The value is the right type but not one the operation accepts — a value outside an enumeration, or one rejected by a rule specific to this operation. The OpenAPI document lists the permitted values.",
+          "invalid_format": "The value does not match the format the member requires. params.format names it, such as email.",
+          "min_length": "The string or array is shorter than allowed. params.min is the minimum.",
+          "max_length": "The string or array is longer than allowed. params.max is the maximum.",
+          "min_value": "The number is below the allowed range. params.min is the minimum.",
+          "max_value": "The number is above the allowed range. params.max is the maximum."
+        },
+        "retryTitle": "Retrying safely",
+        "retryBody": "429 and 5xx responses are worth retrying with backoff, honoring retry-after when it is present. Better still, pace off RateLimit-Remaining and RateLimit-Reset, which every response carries, and slow down before the limit is reached. Other 4xx codes will fail again unchanged and need a different request, a different credential, or a scope the credential does not yet hold.",
+        "meta": {
+          "title": "API error codes",
+          "description": "The stable error codes returned by the public REST API and the MCP server, with their HTTP statuses and what each one means."
+        }
+      }
+    }
+  }
+}

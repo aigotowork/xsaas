@@ -1,0 +1,36 @@
+
+Install with npx skills add <owner/repo@skill>
+
+third774/dotfiles@explorable-explanations 1 install
+└ https://skills.sh/third774/dotfiles/explorable-explanations
+
+vercel-labs/skill-geist-learning-labs@geist-learning-lab 140 installs
+└ https://skills.sh/vercel-labs/skill-geist-learning-labs/geist-learning-lab
+
+gmchande/explorable-skills@explorable 7 installs
+└ https://skills.sh/gmchande/explorable-skills/explorable
+
+claesbackman/ai-research-feedback@explorable-deck 4 installs
+└ https://skills.sh/claesbackman/ai-research-feedback/explorable-deck
+
+claesbackman/ai-research-feedback@explorable-beamer 3 installs
+└ https://skills.sh/claesbackman/ai-research-feedback/explorable-beamer
+
+nityeshaga/claude-home-base@explorable-explanation 1 install
+└ https://skills.sh/nityeshaga/claude-home-base/explorable-explanation
+
+zxsure/skills@interactive-html 3 installs
+└ https://skills.sh/zxsure/skills/interactive-html
+
+minimumeffort-dev/learn-ui-design-engineering@learn-ui-design-engineering 2 installs
+└ https://skills.sh/minimumeffort-dev/learn-ui-design-engineering/learn-ui-design-engineering
+
+mabyko/agentskills@explain 2 installs
+└ https://skills.sh/mabyko/agentskills/explain
+
+the-code-rider/elenweave-skill@elenweave 2 installs
+└ https://skills.sh/the-code-rider/elenweave-skill/elenweave
+
+lilittlecat/skills@concept-play 1 install
+└ https://skills.sh/lilittlecat/skills/concept-play
+

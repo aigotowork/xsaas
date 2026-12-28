@@ -1,0 +1,322 @@
+{
+  "Client": {
+    "Admin": {
+      "DatabaseScenarios": {
+        "team-members": {
+          "title": "Team memberships and users",
+          "description": "Inspect team membership records, member users and optional inviters in one read.",
+          "whenToUse": "Use to understand team membership and distinguish member and inviter roles.",
+          "resultDescription": "Each row is a membership, including inactive records, ordered by membership ID. Member users are required; inviters may be null. At most {maxRows, number} rows are returned.",
+          "emptyDescription": "No memberships match this team."
+        },
+        "scheduled-jobs": {
+          "title": "Pending scheduled jobs",
+          "description": "Inspect D1 jobs awaiting delivery to the scheduler queue.",
+          "whenToUse": "Use when a scheduled action appears delayed or has not reached the queue.",
+          "resultDescription": "Each row is a pending D1 job, ordered by runAt. Delivery deletes the row; this is neither queue contents nor execution history. Payloads are omitted.",
+          "emptyDescription": "No pending D1 jobs match these filters; delivered jobs and execution outcomes are not included."
+        },
+        "billing-balances": {
+          "title": "Workspace effective balances",
+          "description": "Read authoritative effective balances for the workspace account.",
+          "whenToUse": "Use to inspect available credit, held funds and consumption without running recovery.",
+          "resultDescription": "Each row is one workspace balance dimension. The ledger applies validity, expiry, revocation, holds and quota caps. Resource accounts are separate. At most {maxRows, number} dimensions are returned.",
+          "emptyDescription": "No balance dimensions exist for this workspace account; separate resource accounts are not included."
+        },
+        "billing-fulfillments": {
+          "title": "Fulfillment diagnostics",
+          "description": "Read original fulfillment states and failure codes without retrying grants.",
+          "whenToUse": "Use when a paid purchase or manual grant has not delivered its expected effect.",
+          "resultDescription": "Each row is an original fulfillment across this workspace and its resources. Time filters use createdAt in UTC milliseconds. code is the recorded failure code; reason is the original grant reason.",
+          "emptyDescription": "No fulfillments match this workspace, status and creation-time range."
+        },
+        "feature-changes": {
+          "title": "Feature override changes",
+          "description": "Inspect recent operator changes to declared runtime feature overrides.",
+          "whenToUse": "Use to identify who changed an override and why, including returns to deployment defaults.",
+          "resultDescription": "Reads at most the {historyLimit, number} newest changes globally, then applies the optional key filter. A null value means inherit the deployment default; it does not mean disabled. At the window limit, older changes may exist.",
+          "emptyDescription": "No matching changes exist in the latest {historyLimit, number} global records; older matching changes may exist."
+        },
+        "parameters": {
+          "teamId": {
+            "label": "Team ID",
+            "description": "Required exact team identifier."
+          },
+          "workspaceId": {
+            "label": "Workspace ID",
+            "description": "Required exact workspace identifier. Balances cover only its workspace account; fulfillments include its resources."
+          },
+          "type": {
+            "label": "Job type",
+            "description": "Optional declared scheduler job type. Blank includes all types."
+          },
+          "from": {
+            "label": "From (inclusive)",
+            "description": "ISO timestamp with timezone. Filters runAt for jobs, createdAt for fulfillments."
+          },
+          "until": {
+            "label": "Until (exclusive)",
+            "description": "ISO timestamp with timezone, later than from. Uses an exclusive upper bound."
+          },
+          "limit": {
+            "label": "Row limit",
+            "description": "Integer from 1 to {maxRows, number}; default {defaultRows, number}. A further matching row marks truncation."
+          },
+          "status": {
+            "label": "Fulfillment status",
+            "description": "Optional original fulfillment status; blank includes every status."
+          },
+          "key": {
+            "label": "Feature key",
+            "description": "Optional declared feature key, filtered within the latest {historyLimit, number} global changes."
+          },
+          "userId": {
+            "label": "User ID",
+            "description": "Required exact owner of the personal receipts."
+          },
+          "unreadOnly": {
+            "label": "Unread only",
+            "description": "True restricts the query to receipts with no read time."
+          },
+          "beforeAt": {
+            "label": "Before publication time",
+            "description": "Optional ISO cursor timestamp. Supply together with the publication ID."
+          },
+          "beforeId": {
+            "label": "Before publication ID",
+            "description": "Optional publication ID paired with the cursor timestamp."
+          }
+        },
+        "columns": {
+          "inviterEmail": {
+            "label": "Inviter email",
+            "description": "Email of the optional inviter; null when absent."
+          },
+          "inviterUserId": {
+            "label": "Inviter user ID",
+            "description": "Primary key of the optional inviter user; null when absent."
+          },
+          "memberEmail": {
+            "label": "Member email",
+            "description": "Email of the user in the member role."
+          },
+          "memberUserId": {
+            "label": "Member user ID",
+            "description": "Primary key of the member user role."
+          },
+          "roleId": {
+            "label": "Role ID",
+            "description": "Nullable team role reference."
+          },
+          "isActive": {
+            "label": "Active membership",
+            "description": "Whether this membership is active; inactive records are included."
+          },
+          "membershipInvitedBy": {
+            "label": "Inviter reference",
+            "description": "Nullable inviter user reference stored on the membership."
+          },
+          "membershipUserId": {
+            "label": "Membership user ID",
+            "description": "Member user reference stored on the membership."
+          },
+          "membershipTeamId": {
+            "label": "Membership team ID",
+            "description": "Team reference stored on the membership."
+          },
+          "membershipId": {
+            "label": "Membership ID",
+            "description": "Primary key of the membership record."
+          },
+          "teamName": {
+            "label": "Team name",
+            "description": "Name of the joined team."
+          },
+          "teamId": {
+            "label": "Team ID",
+            "description": "Primary key of the joined team."
+          },
+          "id": {
+            "label": "Record ID",
+            "description": "Original record identifier."
+          },
+          "type": {
+            "label": "Job type",
+            "description": "Declared scheduler job type."
+          },
+          "dedupeKey": {
+            "label": "Deduplication key",
+            "description": "Deduplication identity within this job type."
+          },
+          "runAt": {
+            "label": "Run at",
+            "description": "UTC ISO; scheduled_job stores Unix seconds."
+          },
+          "createdAt": {
+            "label": "Created at",
+            "description": "UTC ISO; scheduled_job stores Unix seconds."
+          },
+          "updatedAt": {
+            "label": "Updated at",
+            "description": "UTC ISO; scheduled_job stores Unix seconds."
+          },
+          "kind": {
+            "label": "Balance kind",
+            "description": "Credit or period quota balance dimension."
+          },
+          "definitionId": {
+            "label": "Definition ID",
+            "description": "Original wallet or entitlement definition identifier."
+          },
+          "revision": {
+            "label": "Revision",
+            "description": "Balance definition revision, or feature override change revision."
+          },
+          "unit": {
+            "label": "Unit",
+            "description": "Integer accounting unit from the definition."
+          },
+          "available": {
+            "label": "Available",
+            "description": "Spendable amount after validity and quota caps."
+          },
+          "held": {
+            "label": "Held",
+            "description": "Durable reserved amount awaiting settlement."
+          },
+          "consumed": {
+            "label": "Consumed",
+            "description": "Committed consumption in this balance dimension."
+          },
+          "periodStart": {
+            "label": "Period start",
+            "description": "UTC ISO from milliseconds; null for a non-period balance."
+          },
+          "periodEnd": {
+            "label": "Period end",
+            "description": "Exclusive period end as UTC ISO; null without a period."
+          },
+          "nextExpiry": {
+            "label": "Next expiry",
+            "description": "Next spendable credit expiry as UTC ISO; null if absent."
+          },
+          "workspaceId": {
+            "label": "Workspace ID",
+            "description": "Workspace that owns the original fulfillment."
+          },
+          "resourceKind": {
+            "label": "Resource kind",
+            "description": "Resource account kind; null for the workspace account."
+          },
+          "resourceId": {
+            "label": "Resource ID",
+            "description": "Resource account identifier; null for the workspace account."
+          },
+          "sourceId": {
+            "label": "Source ID",
+            "description": "Original purchase or administrator grant source."
+          },
+          "status": {
+            "label": "Status",
+            "description": "Original fulfillment state; reading does not advance it."
+          },
+          "code": {
+            "label": "Failure code",
+            "description": "Recorded fulfillment failure code; null when no code is recorded."
+          },
+          "packageId": {
+            "label": "Package ID",
+            "description": "Original package definition identifier."
+          },
+          "packageRevision": {
+            "label": "Package revision",
+            "description": "Original retained package definition revision."
+          },
+          "effectId": {
+            "label": "Effect ID",
+            "description": "Original effect identifier within the package."
+          },
+          "startsAt": {
+            "label": "Starts at",
+            "description": "Effect validity start as UTC ISO, converted from milliseconds."
+          },
+          "expiresAt": {
+            "label": "Expires at",
+            "description": "Effect validity end as UTC ISO; null means no fixed end."
+          },
+          "grantId": {
+            "label": "Grant ID",
+            "description": "Issued grant identifier; null when no grant was issued."
+          },
+          "reason": {
+            "label": "Reason",
+            "description": "Original grant reason or staff-authored override change reason; not a failure code."
+          },
+          "key": {
+            "label": "Feature key",
+            "description": "Declared runtime feature identifier."
+          },
+          "previousValue": {
+            "label": "Previous override",
+            "description": "Previous boolean override; null means inherit deployment default."
+          },
+          "value": {
+            "label": "New override",
+            "description": "New boolean override; null means inherit deployment default."
+          },
+          "actorId": {
+            "label": "Actor ID",
+            "description": "Recorded administrator identity, retained after account deletion."
+          },
+          "changedAt": {
+            "label": "Changed at",
+            "description": "UTC ISO timestamp stored as text."
+          },
+          "notificationId": {
+            "label": "Notification ID",
+            "description": "Identity of the immutable published notification."
+          },
+          "category": {
+            "label": "Category",
+            "description": "Original notification category."
+          },
+          "recipientCount": {
+            "label": "Recipient count",
+            "description": "Number of recipients fixed by the original atomic publication."
+          },
+          "readAt": {
+            "label": "Read time",
+            "description": "First read instant; null means unread."
+          },
+          "receiptNotificationId": {
+            "label": "Receipt notification",
+            "description": "Publication key of the personal receipt."
+          },
+          "receiptUserId": {
+            "label": "Receipt owner",
+            "description": "User key of the personal receipt."
+          },
+          "publishedAt": {
+            "label": "Publication time",
+            "description": "UTC publication time of the completed notification."
+          }
+        },
+        "errors": {
+          "forbidden": "An administrator browser session is required.",
+          "origin": "Cross-origin database requests are forbidden.",
+          "contentType": "Expected application/json.",
+          "tooLarge": "Scenario request is too large.",
+          "invalid": "Invalid scenario or parameters. Check required values, ISO dates and limits.",
+          "failed": "The scenario could not be read. Try again."
+        },
+        "notification-inbox": {
+          "title": "Notification inbox",
+          "description": "Inspect one user’s visible notification receipts using the personal inbox query.",
+          "whenToUse": "Use to diagnose notification visibility, unread state and cursor boundaries.",
+          "resultDescription": "Each row is a published, unexpired notification and its user-owned receipt. Results use descending publication time and ID. Content is omitted. At most {maxRows, number} rows are returned.",
+          "emptyDescription": "No visible notifications match this user, unread filter and cursor boundary."
+        }
+      }
+    }
+  }
+}

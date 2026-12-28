@@ -1,0 +1,10 @@
+# Third-Party & Upstream Notices
+
+This project is licensed under the PolyForm Noncommercial License 1.0.0 (see `LICENSE`).
+
+Portions of the initial template foundation were derived from upstream work originally licensed under the MIT License:
+
+- Copyright (c) 2025 Lubomir Georgiev (Любомир Георгиев)
+
+Original MIT license terms apply to those unmodified upstream portions.
+Additional third-party skills and vendored assets retain their own licenses in their respective directories (for example `.agent-guides/skills/NOTICE.md` and `apps/starter/public/swagger-ui/vendor/`).

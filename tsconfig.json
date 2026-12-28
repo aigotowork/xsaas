@@ -1,0 +1,17 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/starter/tsconfig.json"
+    },
+    {
+      "path": "./apps/example/tsconfig.json"
+    },
+    {
+      "path": "./apps/fieldnotes/tsconfig.json"
+    },
+    {
+      "path": "./tsconfig.engineering.json"
+    }
+  ]
+}

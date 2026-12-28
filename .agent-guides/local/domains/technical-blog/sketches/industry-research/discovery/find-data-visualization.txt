@@ -1,0 +1,303 @@
+
+Install with npx skills add <owner/repo@skill>
+
+anthropics/knowledge-work-plugins@data-visualization 14.2K installs
+└ https://skills.sh/anthropics/knowledge-work-plugins/data-visualization
+
+mapbox/mapbox-agent-skills@mapbox-data-visualization-patterns 2.2K installs
+└ https://skills.sh/mapbox/mapbox-agent-skills/mapbox-data-visualization-patterns
+
+owl-listener/designer-skills@data-visualization 2.5K installs
+└ https://skills.sh/owl-listener/designer-skills/data-visualization
+
+langchain-ai/deepagents@data-visualization 272 installs
+└ https://skills.sh/langchain-ai/deepagents/data-visualization
+
+dylantarre/animation-principles@data-visualization 609 installs
+└ https://skills.sh/dylantarre/animation-principles/data-visualization
+
+aj-geddes/useful-ai-prompts@Data Visualization 571 installs
+└ https://skills.sh/aj-geddes/useful-ai-prompts/data-visualization
+
+smithery.ai@data-visualization 332 installs
+└ https://skills.sh/smithery.ai/data-visualization
+
+101-skills/superpowers@data-visualization 196 installs
+└ https://skills.sh/101-skills/superpowers/data-visualization
+
+vivy-yi/xiaohongshu-skills@data-visualization 187 installs
+└ https://skills.sh/vivy-yi/xiaohongshu-skills/data-visualization
+
+seb1n/awesome-ai-agent-skills@data-visualization 167 installs
+└ https://skills.sh/seb1n/awesome-ai-agent-skills/data-visualization
+
+community-access/accessibility-agents@data-visualization-accessibility 161 installs
+└ https://skills.sh/community-access/accessibility-agents/data-visualization-accessibility
+
+inference-sh/skills@data-visualization 6 installs
+└ https://skills.sh/inference-sh/skills/data-visualization
+
+wshobson/agents@data-storytelling 17.4K installs
+└ https://skills.sh/wshobson/agents/data-storytelling
+
+warpdotdev/common-skills@pr-walkthrough 28.2K installs
+└ https://skills.sh/warpdotdev/common-skills/pr-walkthrough
+
+claude-office-skills/skills@data-analysis 8.1K installs
+└ https://skills.sh/claude-office-skills/skills/data-analysis
+
+jimliu/baoyu-skills@baoyu-diagram 15.7K installs
+└ https://skills.sh/jimliu/baoyu-skills/baoyu-diagram
+
+wondelai/skills@refactoring-ui 9.8K installs
+└ https://skills.sh/wondelai/skills/refactoring-ui
+
+conardli/garden-skills@web-design-engineer 9.2K installs
+└ https://skills.sh/conardli/garden-skills/web-design-engineer
+
+claude-office-skills/skills@chart-designer 5.8K installs
+└ https://skills.sh/claude-office-skills/skills/chart-designer
+
+claude-office-skills/skills@report-generator 5.3K installs
+└ https://skills.sh/claude-office-skills/skills/report-generator
+
+forcedotcom/sf-skills@omnistudio-dependencies-analyze 4.9K installs
+└ https://skills.sh/forcedotcom/sf-skills/omnistudio-dependencies-analyze
+
+agents365-ai/365-skills@plantuml-skill 4.1K installs
+└ https://skills.sh/agents365-ai/365-skills/plantuml-skill
+
+dpearson2699/swift-ios-skills@swift-charts 4.1K installs
+└ https://skills.sh/dpearson2699/swift-ios-skills/swift-charts
+
+freshtechbro/claudedesignskills@react-three-fiber 4K installs
+└ https://skills.sh/freshtechbro/claudedesignskills/react-three-fiber
+
+markdown-viewer/skills@vega 3.1K installs
+└ https://skills.sh/markdown-viewer/skills/vega
+
+phuryn/pm-skills@metrics-dashboard 3.1K installs
+└ https://skills.sh/phuryn/pm-skills/metrics-dashboard
+
+mindrally/skills@data-analysis-jupyter 1.5K installs
+└ https://skills.sh/mindrally/skills/data-analysis-jupyter
+
+agricidaniel/claude-blog@blog-chart 2.6K installs
+└ https://skills.sh/agricidaniel/claude-blog/blog-chart
+
+owl-listener/designer-skills@color-system 2.6K installs
+└ https://skills.sh/owl-listener/designer-skills/color-system
+
+bytedance/deer-flow@chart-visualization 2.6K installs
+└ https://skills.sh/bytedance/deer-flow/chart-visualization
+
+tfriedel/claude-office-skills@xlsx 2.5K installs
+└ https://skills.sh/tfriedel/claude-office-skills/xlsx
+
+ailabs-393/ai-labs-claude-skills@finance-manager 2.5K installs
+└ https://skills.sh/ailabs-393/ai-labs-claude-skills/finance-manager
+
+k-dense-ai/scientific-agent-skills@scientific-visualization 2.5K installs
+└ https://skills.sh/k-dense-ai/scientific-agent-skills/scientific-visualization
+
+forcedotcom/sf-skills@analyzing-omnistudio-dependencies 2.4K installs
+└ https://skills.sh/forcedotcom/sf-skills/analyzing-omnistudio-dependencies
+
+databricks/databricks-agent-skills@databricks-apps 1.1K installs
+└ https://skills.sh/databricks/databricks-agent-skills/databricks-apps
+
+k-dense-ai/scientific-agent-skills@seaborn 2.2K installs
+└ https://skills.sh/k-dense-ai/scientific-agent-skills/seaborn
+
+k-dense-ai/scientific-agent-skills@scanpy 2K installs
+└ https://skills.sh/k-dense-ai/scientific-agent-skills/scanpy
+
+k-dense-ai/scientific-agent-skills@deeptools 2K installs
+└ https://skills.sh/k-dense-ai/scientific-agent-skills/deeptools
+
+k-dense-ai/scientific-agent-skills@vaex 2K installs
+└ https://skills.sh/k-dense-ai/scientific-agent-skills/vaex
+
+k-dense-ai/scientific-agent-skills@imaging-data-commons 2K installs
+└ https://skills.sh/k-dense-ai/scientific-agent-skills/imaging-data-commons
+
+iart-ai/data-animation-skills@chart-animation 1.7K installs
+└ https://skills.sh/iart-ai/data-animation-skills/chart-animation
+
+mengto/skills@globe-gl 1.6K installs
+└ https://skills.sh/mengto/skills/globe-gl
+
+mengto/skills@globe-particles 1.6K installs
+└ https://skills.sh/mengto/skills/globe-particles
+
+antvis/chart-visualization-skills@narrative-text-visualization 1.6K installs
+└ https://skills.sh/antvis/chart-visualization-skills/narrative-text-visualization
+
+ailabs-393/ai-labs-claude-skills@csv-data-visualizer 1.3K installs
+└ https://skills.sh/ailabs-393/ai-labs-claude-skills/csv-data-visualizer
+
+mrgoonie/claudekit-skills@threejs 1.3K installs
+└ https://skills.sh/mrgoonie/claudekit-skills/threejs
+
+aladicf/better-web-ui@data-viz 598 installs
+└ https://skills.sh/aladicf/better-web-ui/data-viz
+
+antvis/chart-visualization-skills@antv-g6-graph 1.2K installs
+└ https://skills.sh/antvis/chart-visualization-skills/antv-g6-graph
+
+mindrally/skills@analytics-data-analysis 1.2K installs
+└ https://skills.sh/mindrally/skills/analytics-data-analysis
+
+duneanalytics/skills@dune 1.1K installs
+└ https://skills.sh/duneanalytics/skills/dune
+
+andy-spike/skills@recharts 1.1K installs
+└ https://skills.sh/andy-spike/skills/recharts
+
+daffy0208/ai-dev-standards@data-visualizer 572 installs
+└ https://skills.sh/daffy0208/ai-dev-standards/data-visualizer
+
+pluginagentmarketplace/custom-plugin-python@Pandas Data Analysis 1.1K installs
+└ https://skills.sh/pluginagentmarketplace/custom-plugin-python/pandas-data-analysis
+
+anthropics/life-sciences@single-cell-rna-qc 212 installs
+└ https://skills.sh/anthropics/life-sciences/single-cell-rna-qc
+
+mindrally/skills@matplotlib-best-practices 1.1K installs
+└ https://skills.sh/mindrally/skills/matplotlib-best-practices
+
+davila7/claude-code-templates@plotly 1K installs
+└ https://skills.sh/davila7/claude-code-templates/plotly
+
+jimliu/baoyu-design@dataviz 484 installs
+└ https://skills.sh/jimliu/baoyu-design/dataviz
+
+cline/skills@windsor-ai-business-data 950 installs
+└ https://skills.sh/cline/skills/windsor-ai-business-data
+
+browser-use/video-use@manim-video 188 installs
+└ https://skills.sh/browser-use/video-use/manim-video
+
+anthropics/claude-agent-sdk-demos@xlsx 184 installs
+└ https://skills.sh/anthropics/claude-agent-sdk-demos/xlsx
+
+ailabs-393/ai-labs-claude-skills@xlsx 890 installs
+└ https://skills.sh/ailabs-393/ai-labs-claude-skills/xlsx
+
+product-on-purpose/pm-skills@measure-dashboard-requirements 786 installs
+└ https://skills.sh/product-on-purpose/pm-skills/measure-dashboard-requirements
+
+jimliu/baoyu-design@claude-dashboard 768 installs
+└ https://skills.sh/jimliu/baoyu-design/claude-dashboard
+
+syncfusion/react-ui-components-skills@syncfusion-react-charts 764 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-charts
+
+syncfusion/react-ui-components-skills@syncfusion-react-kanban 729 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-kanban
+
+syncfusion/react-ui-components-skills@syncfusion-react-accumulation-chart 725 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-accumulation-chart
+
+syncfusion/react-ui-components-skills@syncfusion-react-maps 722 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-maps
+
+syncfusion/react-ui-components-skills@syncfusion-react-heatmap 672 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-heatmap
+
+syncfusion/react-ui-components-skills@syncfusion-react-timeline 669 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-timeline
+
+syncfusion/react-ui-components-skills@syncfusion-react-bullet-chart 669 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-bullet-chart
+
+syncfusion/react-ui-components-skills@syncfusion-react-progress-bar 668 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-progress-bar
+
+syncfusion/react-ui-components-skills@syncfusion-react-smithchart 666 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-smithchart
+
+casper-studios/casper-marketplace@data-analysis 333 installs
+└ https://skills.sh/casper-studios/casper-marketplace/data-analysis
+
+syncfusion/react-ui-components-skills@syncfusion-react-3d-circular-chart 665 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-3d-circular-chart
+
+syncfusion/react-ui-components-skills@syncfusion-react-stock-chart 663 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-stock-chart
+
+syncfusion/react-ui-components-skills@syncfusion-react-range-navigator 662 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-range-navigator
+
+syncfusion/react-ui-components-skills@syncfusion-react-treemaps 660 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-treemaps
+
+secondsky/sap-skills@sap-sac-custom-widget 646 installs
+└ https://skills.sh/secondsky/sap-skills/sap-sac-custom-widget
+
+syncfusion/react-ui-components-skills@syncfusion-react-listview 638 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-listview
+
+syncfusion/react-ui-components-skills@syncfusion-react-sparkline 622 installs
+└ https://skills.sh/syncfusion/react-ui-components-skills/syncfusion-react-sparkline
+
+curiositech/some_claude_skills@data-viz-2025 308 installs
+└ https://skills.sh/curiositech/some_claude_skills/data-viz-2025
+
+sap/open-ux-tools@sap-fiori-analytical-chart 610 installs
+└ https://skills.sh/sap/open-ux-tools/sap-fiori-analytical-chart
+
+onewave-ai/claude-skills@presentation-design-enhancer 584 installs
+└ https://skills.sh/onewave-ai/claude-skills/presentation-design-enhancer
+
+wentorai/research-plugins@dataviz-skills 287 installs
+└ https://skills.sh/wentorai/research-plugins/dataviz-skills
+
+metabase/agent-skills@metabase-representation-format 551 installs
+└ https://skills.sh/metabase/agent-skills/metabase-representation-format
+
+galaxy-dawn/claude-scholar@results-analysis 549 installs
+└ https://skills.sh/galaxy-dawn/claude-scholar/results-analysis
+
+mukul975/anthropic-cybersecurity-skills@analyzing-apt-group-with-mitre-navigator 536 installs
+└ https://skills.sh/mukul975/anthropic-cybersecurity-skills/analyzing-apt-group-with-mitre-navigator
+
+kv0906/cc-skills@svg-art 524 installs
+└ https://skills.sh/kv0906/cc-skills/svg-art
+
+secondsky/claude-skills@kpi-dashboard-design 518 installs
+└ https://skills.sh/secondsky/claude-skills/kpi-dashboard-design
+
+aj-geddes/useful-ai-prompts@Exploratory Data Analysis 517 installs
+└ https://skills.sh/aj-geddes/useful-ai-prompts/exploratory-data-analysis
+
+nimrodfisher/data-analytics-skills@visualization-builder 251 installs
+└ https://skills.sh/nimrodfisher/data-analytics-skills/visualization-builder
+
+2ykwang/agent-skills@html-visual 495 installs
+└ https://skills.sh/2ykwang/agent-skills/html-visual
+
+guia-matthieu/clawfu-skills@data-visualizer 225 installs
+└ https://skills.sh/guia-matthieu/clawfu-skills/data-visualizer
+
+scientiacapital/skills@data-analysis 221 installs
+└ https://skills.sh/scientiacapital/skills/data-analysis
+
+thvroyal/kimi-skills@kimi-xlsx 431 installs
+└ https://skills.sh/thvroyal/kimi-skills/kimi-xlsx
+
+onewave-ai/claude-skills@executive-dashboard-generator 417 installs
+└ https://skills.sh/onewave-ai/claude-skills/executive-dashboard-generator
+
+syncfusion/blazor-ui-components-skills@syncfusion-blazor-charts 404 installs
+└ https://skills.sh/syncfusion/blazor-ui-components-skills/syncfusion-blazor-charts
+
+syncfusion/blazor-ui-components-skills@syncfusion-blazor-accumulation-chart 386 installs
+└ https://skills.sh/syncfusion/blazor-ui-components-skills/syncfusion-blazor-accumulation-chart
+
+ancoleman/ai-design-components@creating-dashboards 385 installs
+└ https://skills.sh/ancoleman/ai-design-components/creating-dashboards
+
+full-stack-skills/threejs-skills@threejs-audio 385 installs
+└ https://skills.sh/full-stack-skills/threejs-skills/threejs-audio
+

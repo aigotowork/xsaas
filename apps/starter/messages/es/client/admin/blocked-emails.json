@@ -1,0 +1,50 @@
+{
+  "Client": {
+    "Admin": {
+      "BlockedEmails": {
+        "metaTitle": "Correos bloqueados",
+        "metaDescription": "Patrones de correo que no pueden registrar una cuenta",
+        "title": "Correos bloqueados",
+        "description": "Patrones que impiden crear una cuenta, del más reciente al más antiguo. Las cuentas existentes se detienen mediante una suspensión.",
+        "loadError": "No se pudo cargar la lista de bloqueo",
+        "removeError": "No se pudo eliminar la entrada.",
+        "removed": "Entrada eliminada de la lista de bloqueo.",
+        "loading": "Cargando...",
+        "error": "Error: {message}",
+        "empty": "No hay correos bloqueados",
+        "itemSingular": "patrón",
+        "itemPlural": "patrones",
+        "pattern": "Patrón",
+        "matches": "Coincidencias",
+        "reason": "Motivo",
+        "addedBy": "Añadido por",
+        "added": "Añadido",
+        "oneAddress": "Una dirección",
+        "wholeDomain": "Todo el dominio",
+        "domainAndSubdomains": "Dominio y subdominios",
+        "remove": "Eliminar",
+        "removing": "Eliminando...",
+        "removeTitle": "¿Eliminar esta entrada de la lista de bloqueo?",
+        "removeDescription": "<pattern>{value}</pattern> podrá registrarse de nuevo. Las cuentas existentes no se ven afectadas: una entrada de bloqueo nunca las suspendió.",
+        "addError": "No se pudo añadir la entrada.",
+        "addedToast": "Patrón añadido a la lista de bloqueo.",
+        "blockAddress": "Bloquear una dirección",
+        "addTitle": "Bloquear una dirección de correo",
+        "addDescription": "Un patrón bloqueado impide crear cuentas nuevas. No suspende las cuentas existentes; suspéndelas individualmente desde la lista de usuarios.",
+        "patternHelp": "<email>spam@example.com</email> bloquea una dirección, <domain>*@example.com</domain> todo un dominio y <suffix>*@*.example.com</suffix> ese dominio y todos sus subdominios.",
+        "noMatches": "Ninguna cuenta existente coincide con este patrón.",
+        "matchPreview": "{count, plural, one {# cuenta existente coincide} other {# cuentas existentes coinciden}} con este patrón. Conservan su acceso. <review>Revisarlas</review>.",
+        "optionalReason": "Motivo (opcional)",
+        "reasonPlaceholder": "Proveedor de correo desechable",
+        "reasonHelp": "Solo para el personal. Nadie fuera del panel lo verá.",
+        "cancel": "Cancelar",
+        "adding": "Añadiendo...",
+        "add": "Añadir a la lista de bloqueo",
+        "actions": "Acciones",
+        "scopeNotice": "Las restricciones de registro impiden crear cuentas nuevas. Las cuentas existentes conservan el acceso hasta que se suspendan individualmente.",
+        "previewLoading": "Consultando las cuentas existentes…",
+        "previewError": "No se pudieron consultar las cuentas coincidentes. Sal de nuevo del campo del patrón para reintentar."
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+schema: package
+description: "Toggle block quotations when the active schema supports them."

@@ -1,0 +1,13 @@
+{
+  "Client": {
+    "Docs": {
+      "MarkdownButton": {
+        "copyMarkdown": "复制 Markdown",
+        "moreOptions": "更多选项",
+        "openAsMarkdown": "以 Markdown 格式打开",
+        "llmsTxt": "llms.txt",
+        "download": "下载"
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "Client": {
+    "ApiScopeSummary": {
+      "fullAccess": "完全访问权限",
+      "readOnlyAccess": "仅可读取{resources}",
+      "partialAccess": "可访问{resources}",
+      "noAccess": "无访问权限",
+      "scopeCount": "{count, plural, one {# 个权限范围} other {# 个权限范围}}",
+      "resources": {
+        "profile": "你的个人资料",
+        "teams": "团队",
+        "members": "成员",
+        "invites": "邀请",
+        "billing": "账单",
+        "promotion": "促销活动",
+        "api-keys": "API 密钥"
+      }
+    }
+  }
+}

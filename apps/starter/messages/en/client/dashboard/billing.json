@@ -1,0 +1,129 @@
+{
+  "Client": {
+    "Dashboard": {
+      "Billing": {
+        "breadcrumbDashboard": "Dashboard",
+        "breadcrumbBilling": "Billing",
+        "title": "Billing",
+        "subtitle": "Manage your team's subscription and plan.",
+        "currentPlanTitle": "Current plan",
+        "planLabel": "Plan",
+        "statusLabel": "Status",
+        "renewsOn": "Renews on {date}",
+        "endsOn": "Access ends on {date}",
+        "trialEndsOn": "Free trial ends on {date}",
+        "statusActive": "Active",
+        "statusTrialing": "Trial",
+        "statusPastDue": "Past due",
+        "statusCanceled": "Canceled",
+        "statusIncomplete": "Incomplete",
+        "statusUnpaid": "Unpaid",
+        "statusPaused": "Paused",
+        "statusUnknown": "Unknown",
+        "cancelScheduled": "Your subscription will end at the end of the current billing period.",
+        "plansTitle": "Plans",
+        "plansSubtitle": "Choose the plan that fits your team.",
+        "seatsFeature": "{seats, plural, one {# seat} other {# seats}}",
+        "projectsFeature": "{projects, plural, one {# project} other {# projects}}",
+        "planContent": {
+          "free": {
+            "description": "The basics to try things out",
+            "features": [
+              "Community support",
+              "Core dashboard features"
+            ]
+          },
+          "pro": {
+            "description": "For growing teams that need more",
+            "features": [
+              "Priority email support",
+              "Advanced analytics",
+              "Custom domains"
+            ]
+          },
+          "enterprise": {
+            "description": "For organizations running at scale",
+            "features": [
+              "Dedicated support",
+              "SSO & audit-ready access",
+              "Custom integrations"
+            ]
+          }
+        },
+        "recurringPrice": "{interval, select, year {{price}<period>/yr</period>} other {{price}<period>/mo</period>}}",
+        "addonUnitPrice": "{interval, select, year {{price}<period>/yr each</period>} other {{price}<period>/mo each</period>}}",
+        "billingIntervalMonthly": "Monthly",
+        "billingIntervalYearly": "Yearly",
+        "yearlySaveBadge": "Save {percent, number}%",
+        "yearlyEquivalentNote": "{price}/mo, billed yearly",
+        "switchToYearly": "Switch to yearly billing",
+        "switchToMonthly": "Switch to monthly billing",
+        "billedYearly": "Billed yearly",
+        "billedMonthly": "Billed monthly",
+        "freePrice": "Free",
+        "currentPlanBadge": "Current plan",
+        "trialBadge": "{days, number}-day free trial",
+        "subscribe": "Subscribe",
+        "startFreeTrial": "Start {days, number}-day free trial",
+        "changeToPlan": "Switch to {plan}",
+        "cancelSubscription": "Cancel subscription",
+        "resumeSubscription": "Resume subscription",
+        "readOnlyNotice": "Only team admins can manage billing.",
+        "billingDisabledNotice": "Billing is not configured for this deployment.",
+        "checkoutDisabledNotice": "New purchases are temporarily unavailable. Existing subscriptions and payments continue to be processed.",
+        "paymentDialogTitle": "Subscribe to {plan}",
+        "completePaymentDialogTitle": "Pay for {plan}",
+        "securePaymentInfo": "Your payment is secure and encrypted. We use Stripe, a trusted global payment provider, to process your payment.",
+        "paymentDetailsInfo": "For your security, your payment details are handled directly by Stripe and never touch our servers.",
+        "processing": "Processing...",
+        "payNow": "Pay Now",
+        "startTrialAction": "Start free trial",
+        "trialPaymentNote": "You won't be charged today — your card is only verified. Your {days, number}-day free trial starts once it's confirmed, and the first payment is taken when the trial ends. Cancel anytime before then.",
+        "paymentFailed": "Payment failed",
+        "activating": "Activating your subscription…",
+        "subscriptionActive": "Your subscription is active.",
+        "completePaymentTitle": "Complete your payment",
+        "completePaymentDescription": "Your last payment needs confirmation to keep your subscription active.",
+        "pastDuePaymentDescription": "Your last payment failed. Pay the open invoice to get access again, or cancel the subscription.",
+        "completePayment": "Complete payment",
+        "confirmCancelTitle": "Cancel subscription?",
+        "confirmCancelDescription": "Your workspace keeps access until the end of the current billing period, then reverts to the Free plan.",
+        "confirmCancelNowDescription": "Your workspace loses paid access now and moves to the Free plan. You can subscribe again at any time.",
+        "subscriptionCanceled": "Your subscription is canceled.",
+        "confirmCancelAction": "Yes, cancel",
+        "errorStartCheckout": "Failed to start checkout",
+        "errorTrialUnavailable": "A free trial is not available for this workspace.",
+        "errorTrialPaymentMethodUnsupported": "This payment method can't be used for this plan. Choose a different payment method.",
+        "trialSetupPending": "Your bank is still verifying your payment method. Reload this page later to finish starting your free trial.",
+        "bankVerificationPending": "Your bank account needs verification before the payment can complete. Select \"Verify bank account\" and follow the steps. Your subscription starts when the payment completes.",
+        "verifyBankAccount": "Verify bank account",
+        "errorNoOpenPayment": "There is no payment to complete.",
+        "errorPaymentProvider": "Something went wrong with our payment provider. Please try again later.",
+        "errorNoClientSecret": "Could not start the subscription. Please try again.",
+        "errorPlanChangeRequiresPaidAccess": "Complete the pending payment before changing plans.",
+        "manageBilling": "Manage billing",
+        "manageBillingDescription": "Update your payment method, view invoices, and edit billing details in the Stripe customer portal.",
+        "errorBillingPortal": "Could not open the billing portal. Please try again.",
+        "addonsTitle": "Add-ons",
+        "addonsSubtitle": "Extend your plan with optional extras.",
+        "addonsRequirePaidPlan": "Add-ons require an active paid subscription.",
+        "addonContent": {
+          "extra-seats": {
+            "description": "Extra seats for your team beyond your plan's included limit."
+          }
+        },
+        "addonActiveBadge": "{quantity, number} active",
+        "addonSeatsGrant": "{seats, plural, one {+# seat} other {+# seats}}",
+        "addonProjectsGrant": "{projects, plural, one {+# project} other {+# projects}}",
+        "addonDecrease": "Decrease quantity",
+        "addonIncrease": "Increase quantity",
+        "addonAdd": "Add to subscription",
+        "addonUpdate": "Update quantity",
+        "addonRemove": "Remove from subscription",
+        "addonUpdated": "Add-ons updated.",
+        "errorAddonUnavailable": "This add-on is not available.",
+        "errorAddonMaxQuantity": "You can have at most {max, number} of this add-on."
+      }
+    }
+  }
+}

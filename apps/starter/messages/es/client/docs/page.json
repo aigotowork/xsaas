@@ -1,0 +1,14 @@
+{
+  "Client": {
+    "Docs": {
+      "Page": {
+        "docs": "Documentación",
+        "sectionFallbackDescription": "Explora las páginas de esta sección.",
+        "section": "Sección",
+        "noChildPages": "Todavía no hay páginas secundarias públicas disponibles en esta sección.",
+        "groupListName": "Documentación de {group}",
+        "onThisPage": "En esta página"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "product": "Fieldnotes",
+  "version": "0.1.0",
+  "command": "fieldnotes-admin",
+  "envPrefix": "FIELDNOTES_ADMIN",
+  "configDirectory": "fieldnotes-admin",
+  "endpoint": "http://localhost:4420",
+  "oauth": {
+    "scopes": []
+  },
+  "allowOAuth": false
+}

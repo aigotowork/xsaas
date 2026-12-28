@@ -1,0 +1,15 @@
+{
+  "extends": "../../../tsconfig.json",
+  "files": [
+    "../index.ts",
+    "../../../env.d.ts",
+    "../../../../../../apps/starter/host/worker-configuration.d.ts",
+    "../../../../../../apps/starter/host/virtual-modules.d.ts",
+    "./main.tsx",
+    "./vite.config.mts"
+  ],
+  "include": [
+    "../../../../../../packages/**/*.d.ts"
+  ],
+  "exclude": []
+}

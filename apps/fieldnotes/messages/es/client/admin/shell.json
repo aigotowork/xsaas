@@ -1,0 +1,23 @@
+{
+  "Client": {
+    "Admin": {
+      "Shell": {
+        "admin": "Administración",
+        "panel": "Panel de administración",
+        "navigation": "Navegación de administración",
+        "openMenu": "Abrir menú",
+        "expandMenu": "Expandir navegación",
+        "collapseMenu": "Contraer navegación",
+        "customersAndAccess": "Clientes y acceso",
+        "commercialOperations": "Operaciones comerciales",
+        "contentAndDiscovery": "Contenido y descubrimiento",
+        "communicationsAndSupport": "Comunicación y soporte",
+        "platformAndDevelopment": "Plataforma y desarrollo",
+        "entryLoadError": "Esta vista de administración no está disponible.",
+        "entryNotFound": "No se encontró esta vista de administración.",
+        "retry": "Reintentar",
+        "cancel": "Volver"
+      }
+    }
+  }
+}

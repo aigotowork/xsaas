@@ -1,0 +1,17 @@
+{
+  "Client": {
+    "Admin": {
+      "CmsLabels": {
+        "blogSingular": "博客文章",
+        "blogPlural": "博客文章",
+        "docSingular": "文档",
+        "docPlural": "文档",
+        "docsNavigation": "文档导航",
+        "blogDescription": "团队文章与动态：发布在官网的产品新闻、工程笔记和使用指南。",
+        "docsDescription": "应用的产品文档：工作原理、运行部署方式及各项功能的使用方法。",
+        "docsNavigationDescription": "管理文档侧栏结构和规范的公开网址",
+        "excerpt": "摘要"
+      }
+    }
+  }
+}

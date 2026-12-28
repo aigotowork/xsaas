@@ -1,0 +1,11 @@
+{
+  "collection": "entitlements",
+  "id": "reference.monthly-operations",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "参考周期消费额度",
+  "description": "定义额度单位、周期与合并规则。预占使用的实际有效周期由可信服务选择。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

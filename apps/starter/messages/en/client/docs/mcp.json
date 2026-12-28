@@ -1,0 +1,23 @@
+{
+  "Client": {
+    "Docs": {
+      "Mcp": {
+        "title": "Connecting AI agents (MCP)",
+        "description": "The public API is also a remote MCP server, so any compatible agent client can use it as a set of tools. Every REST operation becomes one tool, derived from the same OpenAPI document this site publishes.",
+        "apiReferenceLink": "Browse the REST API reference",
+        "oauthTitle": "Option 1: sign in with OAuth",
+        "oauthBody": "Paste the endpoint URL into the client and it discovers the authorization server and opens a consent screen in your browser. Clients with a stable metadata-document identity use it directly; other compatible clients dynamically register as a fallback. You approve the requested scopes once, and the grant can be revoked under Settings → API & MCP. OAuth is the only option for hosted assistants with no bearer-token field.",
+        "apiKeyTitle": "Option 2: send an API key",
+        "apiKeyBody": "Create a key in your account settings, grant it only the scopes the agent needs, and have the client send it as an Authorization bearer header. The secret is shown once at creation. Command-line and editor clients support this; it needs no browser round trip, which makes it convenient for scripts and CI.",
+        "clientsTitle": "Per-client setup",
+        "toolsTitle": "Which tools an agent sees",
+        "toolsBody": "Tool listings are filtered by the credential: an operation whose scope the key or grant does not hold is never advertised, so an agent cannot even attempt it. Team permissions are checked again on every call, so revoking someone's membership removes their agent's access too. Failed calls come back with the API's stable error code rather than translated prose, which is what lets a model react to a missing scope or a rate limit.",
+        "authLink": "How authentication works",
+        "meta": {
+          "title": "Connecting AI agents (MCP)",
+          "description": "Connect Claude, ChatGPT, Cursor, and other agent clients to your account over MCP, with OAuth or an API key."
+        }
+      }
+    }
+  }
+}

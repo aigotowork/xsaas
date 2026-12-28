@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "free-entitlements",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Beneficios básicos del espacio de trabajo",
+  "description": "Define los efectos de capacidad básica usados por los productos que lo referencian. Una definición de paquete no es una concesión al cliente.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "free-entitlements",
+  "revision": 1,
+  "name": "Free",
+  "kind": "package",
+  "effects": [
+    {
+      "id": "seats",
+      "kind": "capacity",
+      "entitlement": {
+        "id": "workspace.seats",
+        "revision": 1
+      },
+      "mode": "base",
+      "amount": 1,
+      "validity": "subscription_access"
+    },
+    {
+      "id": "projects",
+      "kind": "capacity",
+      "entitlement": {
+        "id": "workspace.projects",
+        "revision": 1
+      },
+      "mode": "base",
+      "amount": 1,
+      "validity": "subscription_access"
+    }
+  ]
+}

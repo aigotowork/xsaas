@@ -1,0 +1,4 @@
+schema: package
+description: "Present messages, pending indicators, skeletons and application toasts."
+content: |
+  Toaster follows next-themes and requires the application theme provider. Alerts and pending indicators do not perform recovery or requests.

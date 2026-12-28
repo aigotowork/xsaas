@@ -1,0 +1,16 @@
+{
+  "Client": {
+    "Nav": {
+      "home": "首页",
+      "blog": "博客",
+      "docs": "文档",
+      "settings": "设置",
+      "dashboard": "控制台",
+      "adminPanel": "管理后台",
+      "signIn": "登录",
+      "openMenu": "打开菜单",
+      "loadingMenu": "正在加载菜单",
+      "pricing": "价格方案"
+    }
+  }
+}

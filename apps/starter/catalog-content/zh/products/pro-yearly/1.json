@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "pro-yearly",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "按年付费的工作区订阅",
+  "description": "按年度条款提供订阅访问。付款周期与权益发放周期是不同规则，请分别核对。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

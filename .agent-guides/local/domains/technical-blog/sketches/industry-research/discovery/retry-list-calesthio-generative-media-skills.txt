@@ -1,0 +1,20 @@
+
+│
+●   codex  Agent detected — installing non-interactively
+│
+◇  Source: https://github.com/calesthio/generative-media-skills.git
+│
+│
+■  Failed to clone repository
+│
+│  Failed to clone https://github.com/calesthio/generative-media-skills.git: Cloning into '/var/folders/yp/4wpv16ds18nb43fth2cbzl5h0000gn/T/skills-WvHrrC'...
+│
+│  fatal: unable to access 'https://github.com/calesthio/generative-media-skills.git/': Failed to connect to github.com port 443 after 75020 ms: Couldn't connect to server
+│
+│
+│
+│  Tip: use the --yes (-y) and --global (-g) flags to install without prompts.
+│
+└  Installation failed
+
+■  Canceled

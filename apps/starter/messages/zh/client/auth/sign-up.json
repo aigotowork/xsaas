@@ -1,0 +1,26 @@
+{
+  "Client": {
+    "Auth": {
+      "SignUp": {
+        "meta": {
+          "title": "注册",
+          "description": "创建新账号"
+        },
+        "heading": "创建你的账号",
+        "hasAccountPrompt": "已有账号？",
+        "signInLink": "登录",
+        "createAccountWithPassword": "使用密码创建账号",
+        "firstNamePlaceholder": "名",
+        "lastNamePlaceholder": "姓",
+        "agreementPrefix": "注册即表示你同意我们的",
+        "termsOfService": "服务条款",
+        "and": "和",
+        "privacyPolicy": "隐私政策",
+        "toastCreatingAccount": "正在创建你的账号…",
+        "toastAccountCreated": "账号创建成功",
+        "errorEmailTaken": "此邮箱已被使用",
+        "errorEmailNotAllowed": "此邮箱地址不能用于注册。"
+      }
+    }
+  }
+}

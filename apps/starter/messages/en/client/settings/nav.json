@@ -1,0 +1,17 @@
+{
+  "Client": {
+    "Settings": {
+      "Nav": {
+        "settings": "Settings",
+        "overview": "Overview",
+        "profile": "Profile",
+        "security": "Security",
+        "sessions": "Sessions",
+        "apiMcp": "API & MCP",
+        "changePassword": "Change Password",
+        "toastSigningOut": "Signing out...",
+        "toastSignOutError": "Failed to sign out"
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+schema: package
+description: "Undo and redo changes in the active editor history."

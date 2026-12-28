@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "free-entitlements",
+  "revision": 1,
+  "locale": "en",
+  "summary": "Baseline workspace benefits",
+  "description": "Defines the baseline capacity effects used by its referring products. A package definition is not a customer grant.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

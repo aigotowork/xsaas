@@ -1,0 +1,31 @@
+.tiptap.ProseMirror {
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  > img:not([data-type="emoji"] img) {
+    margin: var(--ds-space-8) 0;
+    outline: var(--tt-node-outline-width) solid transparent;
+    border-radius: var(--tt-radius-xs);
+  }
+
+  img:not([data-type="emoji"] img).ProseMirror-selectednode {
+    outline-color: var(--tt-brand-color-500);
+  }
+
+  // Thread image handling
+  .tiptap-thread:has(> img) {
+    margin: var(--ds-space-8) 0;
+
+    img {
+      outline: var(--tt-node-outline-width) solid transparent;
+      border-radius: var(--tt-radius-xs);
+    }
+  }
+
+  .tiptap-thread img {
+    margin: 0;
+  }
+}

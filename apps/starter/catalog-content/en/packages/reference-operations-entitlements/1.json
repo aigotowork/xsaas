@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "reference-operations-entitlements",
+  "revision": 1,
+  "locale": "en",
+  "summary": "An explicit-grant reference package",
+  "description": "Demonstrates a feature, quota and credit grant for trusted operation billing. It creates no business endpoint or automatic customer benefits.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

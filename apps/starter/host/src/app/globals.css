@@ -1,0 +1,2 @@
+/* Application composition only. The design system owns values and shared rules. */
+@import "@xsaas/ui/index.css";

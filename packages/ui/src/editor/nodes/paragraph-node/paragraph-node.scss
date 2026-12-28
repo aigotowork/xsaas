@@ -1,0 +1,273 @@
+.tiptap.ProseMirror {
+  --tt-collaboration-carets-label: var(--tt-gray-light-900);
+  --link-text-color: var(--tt-brand-color-500);
+  --thread-text: var(--tt-gray-light-900);
+  --placeholder-color: var(--tt-gray-light-a-400);
+  --thread-bg-color: var(--tt-color-yellow-inc-2);
+
+  // ai
+  --tiptap-ai-insertion-color: var(--tt-brand-color-600);
+
+  .dark & {
+    --tt-collaboration-carets-label: var(--tt-gray-dark-100);
+    --link-text-color: var(--tt-brand-color-300);
+    --thread-text: var(--tt-gray-dark-900);
+    --placeholder-color: var(--tt-gray-dark-a-400);
+    --thread-bg-color: var(--tt-color-yellow-dec-2);
+
+    --tiptap-ai-insertion-color: var(--tt-brand-color-400);
+  }
+}
+
+/* Ensure each top-level node has relative positioning 
+   so absolutely positioned placeholders work correctly */
+.tiptap.ProseMirror > * {
+  position: relative;
+}
+
+/* =====================
+     CORE EDITOR STYLES
+     ===================== */
+.tiptap.ProseMirror {
+  white-space: pre-wrap;
+  outline: none;
+  caret-color: var(--tt-cursor-color);
+
+  // Paragraph spacing
+  p:not(:first-child):not(td p):not(th p) {
+    font-size: var(--tt-body-font-size);
+    line-height: var(--tt-body-line-height);
+    font-weight: normal;
+    margin-top: var(--tt-paragraph-spacing);
+  }
+
+  // Selection styles
+  &:not(.readonly):not(.ProseMirror-hideselection) {
+    ::selection {
+      background-color: var(--tt-selection-color);
+    }
+
+    .selection::selection {
+      background: transparent;
+    }
+  }
+
+  .selection {
+    display: inline;
+    background-color: var(--tt-selection-color);
+  }
+
+  // Selected node styles
+  .ProseMirror-selectednode:not(img):not(pre):not(.react-renderer) {
+    border-radius: var(--tt-radius-md);
+    background-color: var(--tt-selection-color);
+  }
+
+  .ProseMirror-hideselection {
+    caret-color: transparent;
+  }
+
+  // Resize cursor
+  &.resize-cursor {
+    cursor: ew-resize;
+    cursor: col-resize;
+  }
+}
+
+/* =====================
+     TEXT DECORATION
+     ===================== */
+.tiptap.ProseMirror {
+  // Text decoration inheritance for spans
+  a span {
+    text-decoration: underline;
+  }
+
+  s span {
+    text-decoration: line-through;
+  }
+
+  u span {
+    text-decoration: underline;
+  }
+
+  .tiptap-ai-insertion {
+    color: var(--tiptap-ai-insertion-color);
+  }
+}
+
+/* =====================
+     COLLABORATION
+     ===================== */
+.tiptap.ProseMirror {
+  .collaboration-carets {
+    &__caret {
+      border-right: var(--border-width) solid transparent;
+      border-left: var(--border-width) solid transparent;
+      pointer-events: none;
+      margin-left: calc(0px - var(--border-width));
+      margin-right: calc(0px - var(--border-width));
+      position: relative;
+      word-break: normal;
+    }
+
+    &__label {
+      color: var(--tt-collaboration-carets-label);
+      border-radius: var(--tt-radius-xs);
+      border-bottom-left-radius: 0;
+      font-size: var(--tt-caret-label-size);
+      font-weight: var(--tt-font-weight-strong);
+      left: calc(0px - var(--border-width));
+      line-height: var(--tt-caret-label-leading);
+      padding: var(--tt-caret-label-padding);
+      position: absolute;
+      top: var(--tt-caret-label-offset);
+      user-select: none;
+      white-space: nowrap;
+    }
+  }
+}
+
+/* =====================
+     EMOJI
+     ===================== */
+.tiptap.ProseMirror [data-type="emoji"] img {
+  display: inline-block;
+  width: var(--tt-emoji-size);
+  height: var(--tt-emoji-size);
+  cursor: text;
+}
+
+/* =====================
+     LINKS
+     ===================== */
+.tiptap.ProseMirror {
+  a {
+    color: var(--link-text-color);
+    text-decoration: underline;
+  }
+}
+
+/* =====================
+     MENTION
+     ===================== */
+.tiptap.ProseMirror {
+  [data-type="mention"] {
+    display: inline-block;
+    color: var(--tt-brand-color-500);
+  }
+}
+
+/* =====================
+     THREADS
+     ===================== */
+.tiptap.ProseMirror {
+  // Base styles for inline threads
+  .tiptap-thread.tiptap-thread--unresolved.tiptap-thread--inline {
+    transition:
+      color var(--tt-transition-duration-default) ease-in-out,
+      background-color var(--tt-transition-duration-default) ease-in-out;
+    color: var(--thread-text);
+    border-bottom: var(--tt-thread-underline-width) dashed var(--tt-color-yellow-base);
+    font-weight: var(--tt-font-weight-strong);
+
+    &.tiptap-thread--selected,
+    &.tiptap-thread--hovered {
+      background-color: var(--thread-bg-color);
+      border-bottom-color: transparent;
+    }
+  }
+
+  // Block thread styles with images
+  .tiptap-thread.tiptap-thread--unresolved.tiptap-thread--block {
+    &:has(img) {
+      outline: var(--tt-node-outline-width) solid var(--tt-color-yellow-base);
+      border-radius: var(--tt-radius-xs);
+      overflow: hidden;
+      width: fit-content;
+
+      &.tiptap-thread--selected {
+        outline-width: var(--tt-node-outline-emphasis-width);
+        outline-color: var(--tt-color-yellow-base);
+      }
+
+      &.tiptap-thread--hovered {
+        outline-width: var(--tt-node-outline-emphasis-width);
+      }
+    }
+
+    // Block thread styles without images
+    &:not(:has(img)) {
+      border-radius: var(--tt-radius-xs);
+      border-bottom: var(--tt-node-outline-width) dashed var(--tt-color-yellow-base);
+      border-top: var(--tt-node-outline-width) dashed var(--tt-color-yellow-base);
+      // padding-bottom: 0.5rem;
+      outline: var(--tt-node-outline-emphasis-width) solid transparent;
+
+      &.tiptap-thread--hovered,
+      &.tiptap-thread--selected {
+        background-color: var(--tt-color-yellow-base);
+        outline-color: var(--tt-color-yellow-base);
+      }
+    }
+  }
+
+  // Resolved thread styles
+  .tiptap-thread.tiptap-thread--resolved.tiptap-thread--inline.tiptap-thread--selected {
+    background-color: var(--tt-color-yellow-base);
+    border-color: transparent;
+    opacity: var(--tt-thread-resolved-opacity);
+  }
+
+  // React renderer specific styles
+  .tiptap-thread.tiptap-thread--block:has(.react-renderer) {
+    margin-top: var(--tt-thread-block-spacing);
+    margin-bottom: var(--tt-thread-block-spacing);
+  }
+}
+
+/* =====================
+     PLACEHOLDER
+     ===================== */
+.is-empty:not(.with-slash)[data-placeholder]:has(
+    > .ProseMirror-trailingBreak:only-child
+  )::before {
+  content: attr(data-placeholder);
+}
+
+.is-empty.with-slash[data-placeholder]:has(
+    > .ProseMirror-trailingBreak:only-child
+  )::before {
+  content: "Write, type '/' for commands…";
+  font-style: italic;
+}
+
+.is-empty[data-placeholder]:has(
+    > .ProseMirror-trailingBreak:only-child
+  ):before {
+  pointer-events: none;
+  height: 0;
+  position: absolute;
+  width: 100%;
+  text-align: inherit;
+  left: 0;
+  right: 0;
+}
+
+.is-empty[data-placeholder]:has(> .ProseMirror-trailingBreak):before {
+  color: var(--placeholder-color);
+}
+
+/* =====================
+     DROPCURSOR
+     ===================== */
+.prosemirror-dropcursor-block,
+.prosemirror-dropcursor-inline {
+  background: var(--tt-brand-color-400) !important;
+  border-radius: var(--tt-radius-xs);
+  margin-left: calc(0px - var(--border-width));
+  margin-right: calc(0px - var(--border-width));
+  width: 100%;
+  height: var(--tt-dropcursor-thickness);
+  cursor: grabbing;
+}

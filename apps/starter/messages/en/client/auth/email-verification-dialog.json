@@ -1,0 +1,18 @@
+{
+  "Client": {
+    "Auth": {
+      "EmailVerificationDialog": {
+        "title": "Verify your email",
+        "description": "Please verify your email address to access all features. We sent a verification link to {email}. The verification link will expire in {hours, plural, =1 {1 hour} other {# hours}}.",
+        "devModeTitle": "Development mode",
+        "devModeDescription": "You can find the verification link in the console.",
+        "toastSending": "Sending verification email...",
+        "toastSent": "Verification email sent",
+        "toastCloseWarning": "Please verify your email before you continue",
+        "sending": "Sending...",
+        "cooldown": "Please wait 1 minute before sending again",
+        "resend": "Send verification email again"
+      }
+    }
+  }
+}

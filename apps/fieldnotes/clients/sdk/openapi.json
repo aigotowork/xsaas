@@ -1,0 +1,74 @@
+{
+  "info": {
+    "title": "Fieldnotes API",
+    "version": "1.0.0",
+    "description": "Public REST API for Fieldnotes. Each operation declares whether it requires a bearer API key or an OAuth 2.1 access token. Password-reset requests require a Turnstile challenge when enabled; password changes and email verification require a valid email token. These authentication operations require no bearer credential. Scopes narrow what a credential may do; team permissions are still enforced per request. Errors are RFC 9457 problem documents whose `code` member is a stable, untranslated identifier. Rate-limited operations return `RateLimit-Limit`, `RateLimit-Remaining`, and `RateLimit-Reset` (seconds until the window resets) for the bucket the request was charged against."
+  },
+  "servers": [
+    {
+      "url": "http://localhost:4420",
+      "description": "Fieldnotes"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Account"
+    },
+    {
+      "name": "Teams"
+    },
+    {
+      "name": "Members"
+    },
+    {
+      "name": "Invitations"
+    },
+    {
+      "name": "Billing"
+    },
+    {
+      "name": "API keys"
+    },
+    {
+      "name": "Content"
+    },
+    {
+      "name": "Feedback"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "apiKey": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "An API key created from account or team settings, sent as `Authorization: Bearer <key>`."
+      },
+      "oauth2": {
+        "type": "oauth2",
+        "description": "OAuth 2.1 authorization code flow with PKCE, for third-party apps and agent clients.",
+        "flows": {
+          "authorizationCode": {
+            "authorizationUrl": "http://localhost:4420/oauth/authorize",
+            "tokenUrl": "http://localhost:4420/oauth/token",
+            "scopes": {
+              "profile:read": "Read your account profile, sessions, and preferences.",
+              "profile:write": "Update your account profile and revoke your sessions.",
+              "teams:read": "List the teams you belong to and read their details.",
+              "teams:write": "Create teams and change team details.",
+              "members:read": "List the members of your teams.",
+              "members:write": "Change and remove members of your teams.",
+              "invites:write": "Send and revoke invitations to your teams.",
+              "billing:read": "Read workspace subscriptions, entitlements, balances, and usage history.",
+              "billing:write": "Start purchases for your workspaces.",
+              "promotion:read": "Read your personal referrals, promotion enrollments, and rewards.",
+              "promotion:write": "Claim your personal check-in rewards and redeem entitlement codes.",
+              "api-keys:read": "List the API keys on your account and when they were last used.",
+              "api-keys:write": "Create, update scopes, and revoke API keys on your account."
+            }
+          }
+        }
+      }
+    }
+  },
+  "openapi": "3.1.1"
+}

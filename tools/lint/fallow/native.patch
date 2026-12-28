@@ -1,0 +1,363 @@
+--- a/crates/config/src/config/resolve.rs
++++ b/crates/config/src/config/resolve.rs
+@@ -19,6 +19,12 @@
+ #[derive(Debug, Clone, Default, Deserialize, Serialize, JsonSchema)]
+ #[serde(rename_all = "camelCase")]
+ pub struct ResolveConfig {
++    /// Explicit TypeScript program used for this analysis, relative to the
++    /// analysis root. Reuses native extends/paths resolution for shared source
++    /// outside the program directory. Omit to retain per-file auto discovery.
++    #[serde(default, skip_serializing_if = "Option::is_none")]
++    pub tsconfig: Option<std::path::PathBuf>,
++
+     /// Additional export/import condition names to honor during module
+     /// resolution. Merged with fallow's built-in conditions (`development`,
+     /// `import`, `require`, `default`, `types`, `node`; plus `react-native`
+--- a/crates/graph/src/resolve/mod.rs
++++ b/crates/graph/src/resolve/mod.rs
+@@ -106,6 +106,8 @@
+     pub root: &'a Path,
+     /// Extra resolver conditions supplied by configuration.
+     pub extra_conditions: &'a [String],
++    /// Explicit TypeScript program, relative to `root`; no automatic sibling selection.
++    pub tsconfig: Option<&'a Path>,
+ }
+ 
+ /// Reusable per-project resolver state: the resolver instances, package
+@@ -154,17 +156,28 @@
+         let extensions = build_extensions(input.active_plugins);
+         let condition_names = build_condition_names(input.active_plugins, input.extra_conditions);
+         let resolver = create_resolver(input.root, input.active_plugins, input.extra_conditions);
++        let resolver = if let Some(tsconfig) = input.tsconfig {
++            let mut options = resolver.options().clone();
++            options.tsconfig = Some(oxc_resolver::TsconfigDiscovery::Manual(
++                oxc_resolver::TsconfigOptions {
++                    config_file: input.root.join(tsconfig),
++                    references: oxc_resolver::TsconfigReferences::Disabled,
++                },
++            ));
++            resolver.clone_with_options(options)
++        } else {
++            resolver
++        };
+         let script_resolver = specifier::create_script_resolver(&resolver);
+         let mut style_conditions = input.extra_conditions.to_vec();
+         style_conditions.push("sass".to_string());
+         style_conditions.push("style".to_string());
+         // Derived from the main resolver so both share one filesystem cache and,
+         // on Yarn PnP projects, one parsed manifest.
+-        let style_resolver = resolver.clone_with_options(build_resolve_options(
+-            input.root,
+-            input.active_plugins,
+-            &style_conditions,
+-        ));
++        let mut style_options =
++            build_resolve_options(input.root, input.active_plugins, &style_conditions);
++        style_options.tsconfig = resolver.options().tsconfig.clone();
++        let style_resolver = resolver.clone_with_options(style_options);
+ 
+         Self {
+             resolver,
+--- a/crates/graph/src/resolve/specifier.rs
++++ b/crates/graph/src/resolve/specifier.rs
+@@ -306,7 +306,11 @@
+ 
+ fn local_tsconfig_chain_uncached(ctx: &ResolveContext<'_>, from_file: &Path) -> Vec<PathBuf> {
+     let root = ctx.root;
+-    let Some(first) = nearest_tsconfig_path(root, from_file) else {
++    let first = match &ctx.resolver.options().tsconfig {
++        Some(oxc_resolver::TsconfigDiscovery::Manual(options)) => Some(options.config_file.clone()),
++        _ => nearest_tsconfig_path(root, from_file),
++    };
++    let Some(first) = first else {
+         return Vec::new();
+     };
+     let mut chain = Vec::new();
+--- a/crates/graph/src/resolve/tests.rs
++++ b/crates/graph/src/resolve/tests.rs
+@@ -2818,6 +2818,7 @@
+         framework_static_dir_mappings: &[],
+         root,
+         extra_conditions: &[],
++        tsconfig: None,
+     };
+     let canonical_ws_roots = vec![dunce::canonicalize(&member).unwrap()];
+     let package_manifests = super::build_package_manifests(&input, &canonical_ws_roots);
+@@ -2988,3 +2989,79 @@
+         "without a base file the original resolution stays"
+     );
+ }
++
++#[test]
++#[cfg_attr(miri, ignore)]
++fn explicit_tsconfig_selects_shared_source_program_without_sibling_credit() {
++    let dir = tempfile::tempdir().unwrap();
++    let root = dunce::canonicalize(dir.path()).unwrap();
++    std::fs::create_dir_all(root.join("shared")).unwrap();
++    let shared = root.join("shared/runtime.ts");
++    std::fs::write(&shared, "").unwrap();
++    std::fs::write(
++        root.join("tsconfig.json"),
++        r#"{"references":[{"path":"./a"},{"path":"./b"}]}"#,
++    )
++    .unwrap();
++    for id in ["a", "b"] {
++        let app = root.join(id);
++        std::fs::create_dir_all(&app).unwrap();
++        std::fs::write(app.join("tsconfig.json"), r#"{"extends":"./paths.json"}"#).unwrap();
++        std::fs::write(
++            app.join("paths.json"),
++            r#"{"compilerOptions":{"paths":{"@selected/*":["./*"]}}}"#,
++        )
++        .unwrap();
++        std::fs::write(app.join("value.ts"), "export const value = 1;").unwrap();
++    }
++    for id in ["a", "b"] {
++        let selected = PathBuf::from(format!("{id}/tsconfig.json"));
++        let input = ResolveAllImportsInput {
++            modules: &[],
++            files: &[],
++            workspaces: &[],
++            active_plugins: &[],
++            path_aliases: &[],
++            auto_imports: &[],
++            jsx_import_sources: &[],
++            scss_include_paths: &[],
++            static_dir_mappings: &[],
++            framework_static_dir_mappings: &[],
++            root: &root,
++            extra_conditions: &[],
++            tsconfig: Some(&selected),
++        };
++        let session = super::ResolverSession::new(&input);
++        let expected = root.join(id).join("value.ts");
++        assert_eq!(
++            session
++                .resolver
++                .resolve_file(&shared, "@selected/value")
++                .unwrap()
++                .path(),
++            expected
++        );
++        assert_eq!(
++            session
++                .script_resolver
++                .resolve_file(&shared, "@selected/value")
++                .unwrap()
++                .path(),
++            expected
++        );
++        assert_eq!(
++            session
++                .style_resolver
++                .resolve_file(&shared, "@selected/value")
++                .unwrap()
++                .path(),
++            expected
++        );
++        assert!(
++            session
++                .resolver
++                .resolve_file(&shared, "@selected/missing")
++                .is_err()
++        );
++    }
++}
+--- a/crates/core/src/lib.rs
++++ b/crates/core/src/lib.rs
+@@ -859,6 +859,15 @@
+     config: &ResolvedConfig,
+     discovery: AnalysisDiscovery,
+ ) -> Result<DeadCodeBackendPrelude<'_>, FallowError> {
++    if let Some(tsconfig) = &config.resolve.tsconfig {
++        let path = config.root.join(tsconfig);
++        if !path.is_file() {
++            return Err(FallowError::config(format!(
++                "resolve.tsconfig does not name an existing file: {}",
++                path.display()
++            )));
++        }
++    }
+     let progress = new_analysis_progress(config);
+     let pipeline_start = Instant::now();
+     let workspace_pkgs = load_workspace_packages(&discovery.workspaces);
+@@ -1653,6 +1662,7 @@
+         framework_static_dir_mappings: &plugin_result.framework_static_dir_mappings,
+         root: &config.root,
+         extra_conditions: &config.resolve.conditions,
++        tsconfig: config.resolve.tsconfig.as_deref(),
+     });
+     external_style_usage::augment_external_style_package_usage(
+         &mut project.modules,
+@@ -1867,6 +1877,7 @@
+     let mut hasher = rustc_hash::FxHasher::default();
+     config.cache_config_hash.hash(&mut hasher);
+     config.resolve.conditions.hash(&mut hasher);
++    config.resolve.tsconfig.hash(&mut hasher);
+     resolution_inputs::resolution_inputs_hash(&config.root, workspaces, files).hash(&mut hasher);
+     hasher.finish()
+ }
+--- a/crates/core/src/external_style_usage.rs
++++ b/crates/core/src/external_style_usage.rs
+@@ -196,6 +196,7 @@
+         framework_static_dir_mappings: &plugin_result.static_dir_mappings,
+         root: &config.root,
+         extra_conditions: &config.resolve.conditions,
++        tsconfig: config.resolve.tsconfig.as_deref(),
+     }
+ }
+ 
+--- a/crates/core/src/plugins/mod.rs
++++ b/crates/core/src/plugins/mod.rs
+@@ -2170,6 +2170,7 @@
+ mod varlock;
+ mod velite;
+ mod vercel;
++mod vinext;
+ mod vite;
+ pub(crate) mod vite_plus;
+ mod vitepress;
+--- a/crates/core/src/plugins/registry/builtin.rs
++++ b/crates/core/src/plugins/registry/builtin.rs
+@@ -46,9 +46,9 @@
+     turborepo::TurborepoPlugin, typedoc::TypedocPlugin, typeorm::TypeormPlugin,
+     typescript::TypeScriptPlugin, typescript_content_mapper::TypescriptContentMapperPlugin,
+     unocss::UnoCssPlugin, varlock::VarlockPlugin, velite::VelitePlugin, vercel::VercelPlugin,
+-    vite::VitePlugin, vite_plus::VitePlusPlugin, vitepress::VitePressPlugin, vitest::VitestPlugin,
+-    vscode::VscodePlugin, waku::WakuPlugin, webdriverio::WebdriverioPlugin, webpack::WebpackPlugin,
+-    wrangler::WranglerPlugin, wuchale::WuchalePlugin, wxt::WxtPlugin,
++    vinext::VinextPlugin, vite::VitePlugin, vite_plus::VitePlusPlugin, vitepress::VitePressPlugin,
++    vitest::VitestPlugin, vscode::VscodePlugin, waku::WakuPlugin, webdriverio::WebdriverioPlugin,
++    webpack::WebpackPlugin, wrangler::WranglerPlugin, wuchale::WuchalePlugin, wxt::WxtPlugin,
+ };
+ 
+ macro_rules! push_plugins {
+@@ -74,6 +74,7 @@
+     push_plugins!(
+         plugins,
+         NextJsPlugin,
++        VinextPlugin,
+         NuxtPlugin,
+         PiniaPlugin,
+         RemixPlugin,
+--- /dev/null
++++ b/crates/core/src/plugins/vinext.rs
+@@ -0,0 +1,108 @@
++//! Vinext/@vitejs/plugin-rsc manifest discovery.
++//!
++//! plugin-rsc asks vitefu to classify the host's installed dependencies by
++//! their React peer. This is a package.json consumer, not a source import.
++
++use std::path::{Path, PathBuf};
++
++use fallow_config::PackageJson;
++
++use super::Plugin;
++
++const ENABLERS: &[&str] = &["vinext", "@vitejs/plugin-rsc"];
++const EXCLUDED: &[&str] = &["@vitejs/plugin-rsc", "react-dom"];
++
++pub struct VinextPlugin;
++
++impl Plugin for VinextPlugin {
++    fn name(&self) -> &'static str {
++        "vinext"
++    }
++
++    fn enablers(&self) -> &'static [&'static str] {
++        ENABLERS
++    }
++
++    fn package_json_referenced_dependencies(&self, pkg: &PackageJson, root: &Path) -> Vec<String> {
++        let declared: Vec<_> = pkg
++            .production_dependency_names()
++            .into_iter()
++            .chain(pkg.dev_dependency_names())
++            .collect();
++        // Plugin activation can be inherited from an ancestor workspace. Only
++        // a host that itself declares the RSC runtime starts its manifest crawl.
++        if !declared
++            .iter()
++            .any(|name| ENABLERS.contains(&name.as_str()))
++        {
++            return Vec::new();
++        }
++        let mut consumed: Vec<_> = declared
++            .into_iter()
++            .filter(|name| {
++                !EXCLUDED.contains(&name.as_str())
++                    && installed_manifest(root, name)
++                        .and_then(|path| PackageJson::load(&path).ok())
++                        .is_some_and(|dep| {
++                            dep.peer_dependency_names()
++                                .iter()
++                                .any(|peer| peer == "react")
++                        })
++            })
++            .collect();
++        consumed.sort_unstable();
++        consumed.dedup();
++        consumed
++    }
++}
++
++fn installed_manifest(root: &Path, name: &str) -> Option<PathBuf> {
++    root.ancestors()
++        .map(|base| base.join("node_modules").join(name).join("package.json"))
++        .find(|path| path.is_file())
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++
++    #[test]
++    fn host_manifest_react_peer_credit_is_scoped_and_has_negative_controls() {
++        let dir = tempfile::tempdir().unwrap();
++        let root = dir.path();
++        for (name, peer) in [("framework", true), ("unused-sibling", false)] {
++            let path = root.join("node_modules").join(name);
++            std::fs::create_dir_all(&path).unwrap();
++            std::fs::write(path.join("package.json"), serde_json::json!({
++                "name": name, "peerDependencies": if peer { serde_json::json!({"react": "*"}) } else { serde_json::json!({}) }
++            }).to_string()).unwrap();
++        }
++        let host: PackageJson = serde_json::from_value(serde_json::json!({
++            "dependencies": {"vinext": "1", "framework": "1", "unused-sibling": "1", "missing": "1"}
++        }))
++        .unwrap();
++        assert_eq!(
++            VinextPlugin.package_json_referenced_dependencies(&host, root),
++            vec!["framework"]
++        );
++        let plain: PackageJson = serde_json::from_value(serde_json::json!({
++            "dependencies": {"framework": "1", "unused-sibling": "1"}
++        }))
++        .unwrap();
++        assert!(
++            VinextPlugin
++                .package_json_referenced_dependencies(&plain, root)
++                .is_empty()
++        );
++        std::fs::write(
++            root.join("node_modules/framework/package.json"),
++            r#"{"name":"framework"}"#,
++        )
++        .unwrap();
++        assert!(
++            VinextPlugin
++                .package_json_referenced_dependencies(&host, root)
++                .is_empty()
++        );
++    }
++}
+--- a/crates/engine/src/health/css_analytics/token_consumers.rs
++++ b/crates/engine/src/health/css_analytics/token_consumers.rs
+@@ -361,6 +361,7 @@
+         framework_static_dir_mappings: &static_dir_mappings,
+         root: &config.root,
+         extra_conditions: &config.resolve.conditions,
++        tsconfig: config.resolve.tsconfig.as_deref(),
+     };
+     let mut targets = ResolvedCssInJsImportTargets::default();
+     for resolved in fallow_graph::resolve::resolve_all_imports(&input).modules {

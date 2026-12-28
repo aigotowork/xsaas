@@ -1,0 +1,88 @@
+@use "../../../_layouts/database-explorer.tokens" as tokens;
+
+.explorer-runner, .explorer-scope, .explorer-detail, .explorer-diagnostics, .explorer-records { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--explorer-gap); min-width: 0; }
+.explorer-runner { position: relative; display: flex; align-items: center; flex-wrap: wrap; gap: var(--explorer-gap); }
+.explorer-run-actions, .explorer-scenario-control, .explorer-entity-option { display: flex; align-items: center; gap: var(--explorer-gap); min-width: 0; }
+.explorer-scenario-control { flex: 1; }
+.explorer-scenario-control label { flex: none; }
+.explorer-scenario-select { flex: 1; min-width: 0; }
+.explorer-parameter-fields { max-height: var(--explorer-parameter-height); overflow: auto; display: grid; gap: var(--explorer-gap); }
+.explorer-parameter-fields[data-inline=true] { flex: 0 1 var(--explorer-query-context-width); min-width: 0; }
+.explorer-parameter-fields[data-inline=true] .explorer-parameters { grid-template-columns: repeat(var(--explorer-inline-parameter-columns), minmax(0, 1fr)); }
+.explorer-parameter-popover { max-width: calc(100vw - var(--explorer-padding)); }
+.explorer-parameter-popover .ant-popover-inner { width: min(var(--explorer-query-context-width), calc(100vw - var(--explorer-padding))); }
+.explorer-parameters { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--explorer-parameter-min-width)), 1fr)); gap: var(--explorer-gap); }
+.explorer-parameters .ant-form-item { margin: 0; min-width: 0; }
+.explorer-parameters .ant-input-number, .explorer-parameters .ant-select { width: 100%; }
+.explorer-query-context { max-width: min(var(--explorer-query-context-width), var(--explorer-popover-max-width)); overflow-wrap: anywhere; }
+.explorer-summary { min-width: 0; }
+.explorer-summary-line { display: flex; align-items: center; gap: var(--explorer-gap); min-width: 0; white-space: nowrap; font-size: var(--explorer-small-font); }
+.explorer-summary-line > span { flex: none; }
+.explorer-run-identity { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.explorer-summary-line .ant-tag { margin: 0; overflow: hidden; text-overflow: ellipsis; }
+.explorer-summary-line > .ant-btn { margin-inline-start: auto; flex: none; }
+.explorer-scope-heading { display: flex; align-items: center; justify-content: space-between; }
+.explorer-scope-heading .ant-typography { margin: 0; }
+.explorer-entity-list { overflow: auto; }
+.explorer-entity-option .ant-btn { height: auto; white-space: normal; text-align: start; flex: 1; min-width: 0; }
+.explorer-entity-option code, .explorer-node-title code { display: block; color: var(--explorer-muted); }
+.explorer-relationship-canvas { display: grid; flex: 1; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto minmax(var(--explorer-flow-min-height), 1fr); min-width: 0; min-height: 0; border: var(--explorer-line) solid var(--explorer-border); border-radius: var(--explorer-radius); overflow: hidden; background: var(--explorer-surface); }
+.explorer-canvas-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--explorer-gap); padding: var(--explorer-gap); }
+.explorer-canvas-legend { padding-inline: var(--explorer-gap); padding-block-end: var(--explorer-gap); font-size: var(--explorer-small-font); min-width: 0; }
+.explorer-canvas-legend summary { cursor: pointer; color: var(--explorer-muted); }
+.explorer-canvas-legend-content { padding-block: var(--explorer-gap); }
+.explorer-canvas-mode { min-width: 0; overflow-x: auto; }
+.explorer-canvas-mode .ant-segmented { white-space: nowrap; }
+
+.explorer-flow { min-height: var(--explorer-flow-min-height); position: relative; }
+.explorer-canvas-empty { display: grid; place-content: center; justify-items: center; height: 100%; }
+.explorer-icon { display: inline-block; width: var(--explorer-icon-size); height: var(--explorer-icon-size); vertical-align: middle; flex: none; }
+.explorer-graph-node { width: var(--explorer-node-width); border: var(--explorer-line) solid var(--explorer-border); border-radius: var(--explorer-radius); background: var(--explorer-surface); color: var(--explorer-text); box-shadow: var(--explorer-node-shadow); overflow: hidden; }
+.explorer-graph-node-selected { outline: var(--explorer-selection-width) solid var(--explorer-accent); }
+.explorer-graph-node-selected .explorer-graph-node-heading { background: var(--accent); }
+.explorer-graph-node-heading { display: flex; justify-content: space-between; gap: var(--explorer-gap); padding: var(--explorer-gap); }
+.explorer-node-title { min-width: 0; text-align: start; }
+.explorer-node-title strong, .explorer-node-title code { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.explorer-node-title, .explorer-node-action, .explorer-node-field { border: 0; background: transparent; color: inherit; cursor: pointer; font: inherit; }
+.explorer-node-action { display: grid; place-items: center; padding: var(--explorer-action-padding); }
+.explorer-node-action[aria-pressed=true] { background: var(--accent); border-radius: var(--explorer-radius); }
+.explorer-node-kind { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--explorer-gap); padding-inline: var(--explorer-gap); padding-block-end: var(--explorer-gap); color: var(--explorer-muted); font-size: var(--explorer-small-font); }
+.explorer-node-field { display: flex; align-items: center; justify-content: space-between; gap: var(--explorer-gap); width: 100%; height: var(--explorer-field-height); padding-inline: var(--explorer-gap); border-block-start: var(--explorer-line) solid var(--explorer-border); font-size: var(--explorer-small-font); text-align: start; }
+.explorer-node-field > span { display: flex; align-items: center; gap: var(--explorer-field-gap); min-width: 0; }
+.explorer-node-field span, .explorer-node-field code { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.explorer-node-field code { max-width: var(--explorer-value-max); }
+.explorer-node-field:hover, .explorer-node-field:focus-visible { background: var(--accent); }
+.explorer-detail-field.ant-btn { text-align: start; justify-content: space-between; height: auto; white-space: normal; gap: var(--explorer-gap); }
+.explorer-code { max-width: 100%; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--muted); border-radius: var(--explorer-radius); padding: var(--explorer-gap); }
+.explorer-selected-row { background: var(--accent); }
+.explorer-records .ant-input-search { width: auto; }
+.database-explorer .react-flow { --xy-node-background-color-default: var(--explorer-surface); --xy-node-color-default: var(--explorer-text); --xy-controls-button-background-color-default: var(--explorer-surface); --xy-controls-button-color-default: var(--explorer-text); --xy-edge-stroke-default: var(--explorer-muted); --xy-edge-label-color-default: var(--explorer-text); --xy-edge-label-background-color-default: var(--explorer-surface); }
+.database-explorer .react-flow__attribution { background: var(--explorer-surface); }
+.database-explorer .react-flow__attribution a { color: var(--explorer-muted); }
+@media (max-width: tokens.$mobile-max) {
+  .explorer-runner { align-items: stretch; }
+  .explorer-scenario-control { flex-basis: 100%; }
+  .explorer-run-actions { width: 100%; }
+  .explorer-run-primary { flex: 1; }
+  .explorer-action-label { display: none; }
+  .explorer-status-label { display: none; }
+  .explorer-canvas-toolbar { flex-wrap: nowrap; }
+  .explorer-canvas-mode { flex: 1; }
+}
+
+.explorer-graph-node-query { border-color: var(--explorer-accent); }
+
+.explorer-entity-option[data-query-related=true] { border-inline-start: var(--explorer-selection-width) solid var(--explorer-accent); }
+.explorer-detail { overflow-wrap: anywhere; }
+.explorer-detail-field code { min-width: 0; overflow-wrap: anywhere; white-space: normal; }
+.explorer-detail-field > span:first-child { flex: none; }
+.explorer-records { overflow-wrap: anywhere; }
+.explorer-node-title:focus-visible, .explorer-node-action:focus-visible { outline: var(--explorer-selection-width) solid var(--explorer-accent); outline-offset: var(--explorer-line); }
+
+.explorer-relationship-canvas { position: relative; }
+.explorer-relationship-canvas[data-pending=true]::before { content: ""; position: absolute; inset-inline: 0; top: 0; height: var(--explorer-selection-width); background: var(--explorer-accent); z-index: var(--explorer-disclosure-layer); pointer-events: none; }
+
+.explorer-summary-status { min-width: 0; flex: 0 1 auto; }
+@media (max-width: tokens.$desktop-max) {
+  .explorer-summary-secondary, .explorer-run-identity { display: none; }
+}

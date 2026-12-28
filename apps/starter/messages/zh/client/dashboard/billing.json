@@ -1,0 +1,129 @@
+{
+  "Client": {
+    "Dashboard": {
+      "Billing": {
+        "breadcrumbDashboard": "控制台",
+        "breadcrumbBilling": "账单",
+        "title": "账单",
+        "subtitle": "管理团队的订阅和套餐。",
+        "currentPlanTitle": "当前套餐",
+        "planLabel": "套餐",
+        "statusLabel": "状态",
+        "renewsOn": "将于 {date} 续订",
+        "endsOn": "使用权限将于 {date} 到期",
+        "trialEndsOn": "免费试用将于 {date} 结束",
+        "statusActive": "生效中",
+        "statusTrialing": "试用中",
+        "statusPastDue": "已逾期",
+        "statusCanceled": "已取消",
+        "statusIncomplete": "未完成",
+        "statusUnpaid": "未付款",
+        "statusPaused": "已暂停",
+        "statusUnknown": "未知",
+        "cancelScheduled": "你的订阅将在当前计费周期结束时终止。",
+        "plansTitle": "套餐",
+        "plansSubtitle": "选择适合团队的套餐。",
+        "seatsFeature": "{seats, plural, one {# 个席位} other {# 个席位}}",
+        "projectsFeature": "{projects, plural, one {# 个项目} other {# 个项目}}",
+        "planContent": {
+          "free": {
+            "description": "体验基础功能",
+            "features": [
+              "社区支持",
+              "控制台核心功能"
+            ]
+          },
+          "pro": {
+            "description": "适合需要更多功能的成长型团队",
+            "features": [
+              "优先邮件支持",
+              "高级分析",
+              "自定义域名"
+            ]
+          },
+          "enterprise": {
+            "description": "适合大规模运营的组织",
+            "features": [
+              "专属支持",
+              "单点登录（SSO）与满足审计要求的访问管理",
+              "自定义集成"
+            ]
+          }
+        },
+        "recurringPrice": "{interval, select, year {<period>每年 </period>{price}} other {<period>每月 </period>{price}}}",
+        "addonUnitPrice": "{interval, select, year {<period>每个每年 </period>{price}} other {<period>每个每月 </period>{price}}}",
+        "billingIntervalMonthly": "按月",
+        "billingIntervalYearly": "按年",
+        "yearlySaveBadge": "节省 {percent, number}%",
+        "yearlyEquivalentNote": "折合 {price}/月，按年计费",
+        "switchToYearly": "切换为按年计费",
+        "switchToMonthly": "切换为按月计费",
+        "billedYearly": "按年计费",
+        "billedMonthly": "按月计费",
+        "freePrice": "免费",
+        "currentPlanBadge": "当前套餐",
+        "trialBadge": "{days, number} 天免费试用",
+        "subscribe": "订阅",
+        "startFreeTrial": "开始 {days, number} 天免费试用",
+        "changeToPlan": "切换至 {plan}",
+        "cancelSubscription": "取消订阅",
+        "resumeSubscription": "恢复订阅",
+        "readOnlyNotice": "只有团队管理员可以管理账单。",
+        "billingDisabledNotice": "当前部署尚未配置账单功能。",
+        "checkoutDisabledNotice": "暂时无法发起新购买。现有订阅和付款仍会继续处理。",
+        "paymentDialogTitle": "订阅 {plan}",
+        "completePaymentDialogTitle": "支付 {plan} 费用",
+        "securePaymentInfo": "你的付款会经过加密，安全有保障。我们使用备受信赖的全球支付服务商 Stripe 处理付款。",
+        "paymentDetailsInfo": "为保障安全，你的支付信息由 Stripe 直接处理，不会经过我们的服务器。",
+        "processing": "正在处理…",
+        "payNow": "立即付款",
+        "startTrialAction": "开始免费试用",
+        "trialPaymentNote": "今天不会扣款，只会验证你的银行卡。验证通过后，即开始 {days, number} 天免费试用，首次扣款将在试用结束时进行。你可以在试用结束前随时取消。",
+        "paymentFailed": "付款失败",
+        "activating": "正在激活你的订阅…",
+        "subscriptionActive": "你的订阅已生效。",
+        "completePaymentTitle": "完成付款",
+        "completePaymentDescription": "你上次的付款需要确认，才能保持订阅有效。",
+        "pastDuePaymentDescription": "你上次的付款失败了。请支付未结账单以恢复使用权限，或取消订阅。",
+        "completePayment": "完成付款",
+        "confirmCancelTitle": "取消订阅？",
+        "confirmCancelDescription": "你的工作区可继续使用当前套餐，直到本计费周期结束，之后将转为免费套餐。",
+        "confirmCancelNowDescription": "你的工作区将立即失去付费功能的使用权限，并转为免费套餐。你可以随时重新订阅。",
+        "subscriptionCanceled": "你的订阅已取消。",
+        "confirmCancelAction": "确认取消",
+        "errorStartCheckout": "发起结账失败",
+        "errorTrialUnavailable": "此工作区无法享受免费试用。",
+        "errorTrialPaymentMethodUnsupported": "此支付方式无法用于该套餐。请选择其他支付方式。",
+        "trialSetupPending": "你的银行仍在验证此支付方式。请稍后重新加载本页，完成免费试用的开通。",
+        "bankVerificationPending": "你的银行账户需要先通过验证，才能完成付款。请选择“验证银行账户”并按照步骤操作。付款完成后，订阅即会生效。",
+        "verifyBankAccount": "验证银行账户",
+        "errorNoOpenPayment": "没有待完成的付款。",
+        "errorPaymentProvider": "支付服务出现问题，请稍后重试。",
+        "errorNoClientSecret": "无法开通订阅，请重试。",
+        "errorPlanChangeRequiresPaidAccess": "请先完成待处理的付款，再更换套餐。",
+        "manageBilling": "管理账单",
+        "manageBillingDescription": "在 Stripe 客户门户中更新支付方式、查看账单并编辑账单信息。",
+        "errorBillingPortal": "无法打开账单管理门户，请重试。",
+        "addonsTitle": "附加服务",
+        "addonsSubtitle": "按需选购附加服务，扩展套餐功能。",
+        "addonsRequirePaidPlan": "需要有效的付费订阅才能使用附加服务。",
+        "addonContent": {
+          "extra-seats": {
+            "description": "在套餐包含的席位数之外，为团队增加席位。"
+          }
+        },
+        "addonActiveBadge": "已启用 {quantity, number} 个",
+        "addonSeatsGrant": "{seats, plural, one {+# 个席位} other {+# 个席位}}",
+        "addonProjectsGrant": "{projects, plural, one {+# 个项目} other {+# 个项目}}",
+        "addonDecrease": "减少数量",
+        "addonIncrease": "增加数量",
+        "addonAdd": "添加到订阅",
+        "addonUpdate": "更新数量",
+        "addonRemove": "从订阅中移除",
+        "addonUpdated": "附加服务已更新。",
+        "errorAddonUnavailable": "此附加服务不可用。",
+        "errorAddonMaxQuantity": "此附加服务最多可购买 {max, number} 个。"
+      }
+    }
+  }
+}

@@ -1,0 +1,427 @@
+{
+  // Explicit bounded config/factory input evaluation; no tests, hooks or builds.
+  "resolve": {
+    "inputProvider": "tools/lint/fallow/consumer-inputs.mjs",
+    "programContexts": {
+      "apps/starter/tsconfig.json": { "kind": "application", "namespace": "apps/starter" },
+      "apps/example/tsconfig.json": { "kind": "application", "namespace": "apps/example" },
+      "apps/fieldnotes/tsconfig.json": { "kind": "application", "namespace": "apps/fieldnotes" },
+      "tsconfig.engineering.json": { "kind": "repository" }
+    }
+  },
+  // scripts/package.json sets its ESM scope; include that package in Fallow's workspace graph.
+  "workspaces": { "patterns": ["scripts", "packages/*", "packages/tooling/src/codegen/api-clients", "apps/*", "apps/*/host", "apps/*/client", "apps/*/admin", "apps/*/server", "apps/*/clients/*"] },
+  "framework": [
+    {
+      "name": "repository-tooling",
+      "entryConsumers": ["scripts/checks/run.mjs"],
+      "detection": { "type": "fileExists", "pattern": "scripts/checks/run.mjs" },
+      "entryPointRole": "support",
+      "entryPoints": [
+        // The check supervisor forwards these package commands as child-process arguments.
+        "packages/tooling/src/codegen/pack-api-clients.mjs",
+        "tools/design-system-workbench/tools/build.mjs",
+        "tools/design-system-workbench/tools/verify-browser.mjs",
+        // Standalone scenario tooling and the HTML-selected React entry; see its owning README.
+        "tools/trace-performance/viewer/build.mjs",
+        "tools/trace-performance/viewer/verification/browser.mjs",
+        "tools/trace-performance/viewer/main.tsx",
+        "tools/trace-performance/viewer/vite.config.mts",
+        // Programmatic recording around existing journeys, documented in the scenario design.
+        "tools/trace-performance/scenario/scenario-recorder.ts",
+        // Vite reads the workbench HTML; the offline builder spawns this static renderer by path.
+        "tools/design-system-workbench/prototype/main.tsx",
+        "tools/design-system-workbench/prototype/modules/editor/verification/generate-static.mjs",
+        // The renderer imports this extension in esbuild's stdin source, outside the static graph.
+        "packages/ui/src/editor/extensions/node-background-extension.ts",
+        // The Storybook wrapper, Vitest globalSetup and focused browser command load these by path.
+        "vitest.storybook.config.ts",
+        "tools/storybook/vite.config.ts",
+        "vitest.application.config.ts",
+        "vitest.application-integration.config.ts",
+        "vitest.standalone.config.ts",
+        "tests/e2e/standalone/global-setup.ts",
+        // The selected launcher forwards this native generator path from package scripts.
+        "tools/design-system/components/generate.mjs",
+        // Native generator configs load the complete selected app contract namespace through Vite SSR.
+        "apps/*/server/contracts.ts",
+        "apps/*/tests/e2e/global-setup.ts",
+        "packages/saas-client/src/features/api-access/api-keys/tests/vitest.browser.config.mts",
+        // TypeScript compiles these positive/negative type cases without a runtime importer.
+        "packages/i18n/src/tests/messages.types.ts",
+        "packages/saas-server/src/tests/action-error.types.ts",
+        // The i18n supply scanner enumerates this generated public descriptor/type namespace by path.
+        "apps/*/generated/i18n/messages.ts",
+        // Exact Storybook effect-module replacements are declared in tools/storybook/aliases.ts.
+        "tools/storybook/mocks/actions.ts",
+        "tools/storybook/mocks/auth-client.ts",
+        "tools/storybook/mocks/i18n-server.ts",
+        "tools/storybook/mocks/stats.ts",
+        "tools/storybook/mocks/studio-bff.ts",
+        "tools/storybook/mocks/turnstile.tsx",
+        "tools/storybook/mocks/google-tag.ts",
+        "tools/storybook/mocks/preferences.ts",
+        "tools/storybook/mocks/commerce-analytics.ts",
+        "packages/saas-admin/src/features/_components/teams/team-billing-card.preview.ts",
+        "packages/saas-admin/src/features/billing/_components/commerce/scenarios/fulfillment-investigation.preview.ts",
+        "packages/saas-admin/src/features/_components/scenarios/admin-runtime.preview.ts",
+        // Native Storybook MDX discovery comes from tools/storybook/story-selection.mjs.
+        "apps/*/host/src/app/[[]locale[]]/(marketing)/_components/landing/scenarios/landing.feature.mdx",
+        // Standalone verification commands and their HTML entries; each owning README documents its host.
+        "tools/design-system-workbench/prototype/modules/components/verification/browser.mjs",
+        "tools/design-system-workbench/prototype/modules/components/verification/vite.config.mts",
+        "tools/design-system-workbench/prototype/modules/components/verification/main.tsx",
+        "tools/design-system-workbench/prototype/modules/editor/verification/build-offline.mjs",
+        "tools/design-system-workbench/prototype/modules/editor/verification/preview.tsx",
+        "tools/design-system-workbench/prototype/modules/editor/verification/verify-browser.mjs",
+        "tools/design-system-workbench/prototype/modules/editor/verification/verify-static-accessibility.mjs",
+        "tools/design-system-workbench/prototype/modules/foundations/verification/harness.tsx",
+        "tools/design-system-workbench/prototype/modules/foundations/verification/server.mjs",
+        "tools/design-system-workbench/prototype/modules/foundations/verification/verify.mjs",
+        "tools/design-system-workbench/prototype/modules/foundations/verification/visual.mjs",
+        // Explicit native input regression documented in tools/lint/README.md.
+        "tools/lint/fallow-inputs.fixture.mjs",
+        "tools/lint/fallow-policy.fixture.mjs",
+        "tools/lint/fallow-health-files.mjs",
+        "tools/lint/fallow/selected.mjs",
+        "tools/lint/fallow/baseline.fixture.mjs",
+        "tools/lint/fallow/program-matrix.fixture.mjs",
+        "tools/lint/fallow/applicability.fixture.mjs",
+        "tools/lint/fallow/build.mjs",
+        "tools/lint/fallow/audit.mjs"
+      ]
+    },
+    {
+      "name": "native-unit-tests",
+      "entryConsumers": ["scripts/checks/unit.mjs"],
+      "detection": { "type": "fileExists", "pattern": "scripts/checks/unit.mjs" },
+      "entryPointRole": "test",
+      // The native unit runner discovers these files outside Vitest registration.
+      "entryPoints": ["tools/storybook/*.test.mjs"]
+    },
+    {
+      "name": "api-key-browser-tests",
+      "detection": { "type": "fileExists", "pattern": "scripts/checks/run.mjs" },
+      "entryPointRole": "test",
+      "entryPoints": [
+        "packages/saas-client/src/features/api-access/api-keys/tests/admin-revocation.browser.tsx",
+        "packages/saas-client/src/features/api-access/api-keys/tests/workflows.browser.tsx",
+        "packages/saas-client/src/runtime/runtime.browser.tsx",
+        "packages/saas-client/src/runtime/product-screens.browser.tsx"
+      ]
+    },
+    {
+      "name": "standalone-development-tests",
+      "entryConsumers": ["vitest.standalone.config.ts"],
+      "detection": { "type": "fileExists", "pattern": "vitest.standalone.config.ts" },
+      "entryPointRole": "test",
+      "entryPoints": ["apps/*/tests/e2e/standalone-dev.case.ts"]
+    },
+    {
+      "name": "application-fixture-lifecycle",
+      "detection": { "type": "fileExists", "pattern": "tests/e2e/environment.mjs" },
+      "entryPointRole": "support",
+      "entryConsumers": ["tests/e2e/environment.mjs", "tests/e2e/standalone/environment.mjs", "packages/tooling/src/operations/release-runtime.mjs"],
+      "entryPoints": ["apps/*/tests/fixtures/prepare.mjs"]
+    },
+    {
+      "name": "generated-server-actions",
+      "detection": { "type": "fileExists", "pattern": "packages/tooling/src/codegen/generate-server-actions.mjs" },
+      "entryPointRole": "runtime",
+      // Generated use-server modules are independently addressed framework Action namespaces.
+      "entryPoints": ["apps/*/generated/actions/*.ts"]
+    },
+    {
+      "name": "fieldnotes-selected-runtime",
+      "detection": { "type": "fileExists", "pattern": "apps/fieldnotes/host/worker-entrypoint.ts" },
+      "entryPointRole": "runtime",
+      // Official Fallow has one module graph; the Host, client and Admin resolve these exact boundaries through the selected appAliases.
+      "entryPoints": [
+        "apps/fieldnotes/server/auth.ts",
+        "apps/fieldnotes/config/auth-origins.ts",
+        "apps/fieldnotes/config/server.ts",
+        "apps/fieldnotes/config/flags.ts",
+        "apps/fieldnotes/config/constants/logo-url.ts",
+        "apps/fieldnotes/config/constants/public-site/docs-routes.ts",
+        "apps/fieldnotes/config/constants/seo.ts",
+        "apps/fieldnotes/config/constants/workspaces.ts",
+        "apps/fieldnotes/config/i18n/client-scopes.ts",
+        "apps/fieldnotes/server/request-locale.ts",
+        "apps/fieldnotes/generated/browser/http-contract.ts",
+        "apps/fieldnotes/generated/browser/identity.ts",
+        "apps/fieldnotes/generated/browser/preferences.ts",
+        "apps/fieldnotes/generated/i18n/fallbacks.ts",
+        "apps/fieldnotes/generated/i18n/resource-loaders.ts"
+      ],
+      "usedExports": [
+        {"pattern": "apps/fieldnotes/config/constants.ts", "exports": ["SITE_DOMAIN", "SITE_NAME", "SESSION_COOKIE_NAME", "AUTH_SESSION_PRESENT_COOKIE_NAME"]},
+        {"pattern": "apps/fieldnotes/config/i18n/config.ts", "exports": ["LOCALES", "ENABLED_LOCALES", "LOCALE_DESCRIPTORS", "LOCALE_DETECTION", "LOCALE_LABELS", "isKnownLocale", "DEFAULT_TIME_ZONE", "LOCALE_COOKIE_MAX_AGE"]},
+        {"pattern": "apps/fieldnotes/config/definitions.ts", "exports": ["CONFIG_VARIABLE_DEFINITIONS"]},
+        {"pattern": "apps/fieldnotes/db/schema.ts", "exports": ["relations"]},
+        {"pattern": "apps/fieldnotes/db/runtime-relations.ts", "exports": ["relations"]}
+      ]
+    },
+    {
+      "name": "fieldnotes-native-tool-inputs",
+      "detection": { "type": "fileExists", "pattern": "apps/fieldnotes/db/drizzle.config.ts" },
+      "entryPointRole": "support",
+      // Drizzle Kit reads ./schema.ts from the App database cwd. The SEO and logo commands resolve their inputs by the selected alias.
+      "entryPoints": ["apps/fieldnotes/db/schema.ts"],
+      "usedExports": [
+        {"pattern": "apps/fieldnotes/db/schema.ts", "exports": ["authSessionTable", "authVerificationTable", "passKeyCredentialTable", "bannedEmailTable", "teamInvitationTable", "teamRoleTable"]},
+        {"pattern": "apps/fieldnotes/db/historical-identity.ts", "exports": ["authSessionTable", "authVerificationTable", "passKeyCredentialTable", "bannedEmailTable", "teamInvitationTable", "teamRoleTable"]},
+        {"pattern": "apps/fieldnotes/config/i18n/config.ts", "exports": ["getOpenGraphLocales"]},
+        {"pattern": "apps/fieldnotes/config/constants/logo.ts", "exports": ["SITE_LOGO", "renderLogoSvg"]}
+      ]
+    },
+    {
+      "name": "semantic-asset-namespaces",
+      "detection": { "type": "fileExists", "pattern": "packages/ui/src/assets/inventory.ts" },
+      "entryPointRole": "runtime",
+      // Public semantic bindings wrap canonical glyphs; docs/development/design-assets.md owns this API.
+      "entryPoints": [
+        "packages/ui/src/assets/families/editor/alignment.ts",
+        "packages/ui/src/assets/families/editor/commands.ts",
+        "packages/ui/src/assets/families/editor/content.ts",
+        "packages/ui/src/assets/families/editor/formatting.ts",
+        "packages/ui/src/assets/families/editor/headings.ts",
+        "packages/ui/src/assets/families/editor/navigation.ts",
+        "packages/ui/src/assets/families/editor/structure.ts",
+        "packages/ui/src/assets/families/icons/actions.ts"
+      ]
+    },
+    {
+      "name": "i18n-runtime-namespaces",
+      "detection": { "type": "fileExists", "pattern": "packages/i18n/src/translator.ts" },
+      "entryPointRole": "runtime",
+      // These distinct request/client/explicit-locale/navigation APIs are documented in docs/i18n/routing.md.
+      "entryPoints": ["packages/i18n/src/client.ts", "packages/saas-vinext/src/i18n/server.ts", "packages/i18n/src/translator.ts", "packages/saas-vinext/src/i18n/navigation.ts"]
+    },
+    {
+      "name": "documented-domain-contracts",
+      "detection": { "type": "fileExists", "pattern": "scripts/checks/run.mjs" },
+      "entryPointRole": "runtime",
+      // Exact public module declarations, not an all-index glob. Owning guides are mapped in tools/lint/README.md.
+      "entryPoints": [
+        // The Example library README promises these constructor dependency ports.
+        "apps/example/server/library/index.ts",
+        // CMS native capabilities/model and the documented Tiptap extension; cache implementation excluded.
+        "packages/saas-admin/src/features/cms/_components/editor/image-upload-node/image-upload-node-extension.ts",
+        "packages/saas-server/src/modules/cms/configuration/index.ts",
+        "packages/saas-server/src/modules/cms/index.ts",
+        "packages/saas-server/src/modules/cms/search/index.ts",
+        "packages/saas-server/src/modules/cms/authors/index.ts",
+        "packages/saas-server/src/modules/cms/cache/server.ts",
+        "packages/saas-server/src/modules/cms/content/index.ts",
+        "packages/saas-server/src/modules/cms/icons/index.ts",
+        "packages/saas-server/src/modules/cms/model/index.ts",
+        "packages/saas-server/src/modules/cms/rendering/index.ts",
+        "packages/saas-server/src/modules/cms/translation/index.ts",
+        "packages/saas-server/src/modules/cms/repository/index.ts",
+        // Owning admin/platform/scheduler README and native index declarations define these capability ports.
+        "packages/saas-server/src/modules/administration/admin-oauth-grants/index.ts",
+        "packages/saas-server/src/modules/administration/admin-principal/index.ts",
+        // Public database DTO/dependency contracts: docs/data/inspection.md and docs/data/studio.md.
+        "packages/saas-server/src/modules/administration/database-inspector/index.ts",
+        "packages/saas-server/src/modules/administration/database-studio/index.ts",
+        "packages/saas-server/src/modules/administration/promotion/index.ts",
+        "packages/saas-server/src/modules/administration/system-actions/index.ts",
+        "packages/saas-server/src/modules/administration/team-billing-admin/index.ts",
+        "packages/saas-server/src/modules/administration/teams/index.ts",
+        "packages/saas-server/src/modules/administration/teams/model/index.ts",
+        "packages/saas-server/src/modules/ai/index.ts",
+        "packages/saas-cloudflare/src/providers/index.ts",
+        "packages/saas-server/src/modules/external-resources/index.ts",
+        "packages/saas-server/src/modules/maintenance/index.ts",
+        "packages/saas-server/src/modules/scheduler/index.ts",
+        // Reusable template hook namespaces promised by src/hooks/viewport/README.md.
+        "packages/saas-client/src/hooks/viewport/use-element-rect.ts",
+        "packages/saas-client/src/hooks/viewport/use-scrolling.ts",
+        // Analytics browser, consent, server and producer public boundaries; see docs/analytics/service-composition.md.
+        "packages/saas-server/src/modules/analytics/consent/index.ts",
+        "packages/saas-server/src/modules/analytics/browser/index.ts",
+        "packages/saas-server/src/modules/analytics/index.ts",
+        "packages/saas-server/src/modules/analytics/producers/account-workspace/index.ts",
+        "packages/saas-server/src/modules/analytics/producers/commerce/index.ts",
+        "packages/saas-server/src/modules/analytics/server/index.ts",
+        // Identity service/Repo facade and separately documented native contracts.
+        "packages/saas-cloudflare/src/edge/index.ts",
+        "packages/saas-server/src/modules/account/administration/contracts.ts",
+        "packages/saas-server/src/modules/account/administration/index.ts",
+        "packages/saas-server/src/modules/account/index.ts",
+        "packages/saas-server/src/modules/api-keys/index.ts",
+        "packages/saas-server/src/modules/identity/auth/index.ts",
+        "packages/saas-server/src/modules/oauth/contracts.ts",
+        "packages/saas-server/src/modules/oauth/index.ts",
+        "packages/saas-server/src/modules/account/repository/index.ts",
+        "packages/saas-server/src/modules/identity/repository/index.ts",
+        // Communications Service/model and Repo native contracts.
+        "packages/saas-server/src/modules/email/index.ts",
+        "packages/saas-server/src/modules/feedback/index.ts",
+        "packages/saas-server/src/modules/notifications/index.ts",
+        "packages/saas-server/src/modules/notifications/model/index.ts",
+        "packages/saas-server/src/modules/email/repository/index.ts",
+        "packages/saas-server/src/modules/notifications/repository/index.ts",
+        // Content/Blog/Docs/topology/runtime and PublicPricing dependency entries.
+        "packages/saas-server/src/modules/content/mdx/runtime/index.ts",
+        "packages/saas-server/src/modules/content/blog/index.ts",
+        "packages/saas-server/src/modules/content/docs/index.ts",
+        "packages/saas-server/src/modules/content/index.ts",
+        "packages/saas-server/src/modules/content/topology/index.ts",
+        "packages/saas-server/src/modules/public-site/index.ts",
+        // Promotion service and Repo READMEs name each index as a native capability/contract entry.
+        "packages/saas-server/src/modules/promotion/campaigns/index.ts",
+        "packages/saas-server/src/modules/promotion/check-ins/index.ts",
+        "packages/saas-server/src/modules/promotion/claims/index.ts",
+        "packages/saas-server/src/modules/promotion/codes/index.ts",
+        "packages/saas-server/src/modules/promotion/customer/index.ts",
+        "packages/saas-server/src/modules/promotion/onboarding/index.ts",
+        "packages/saas-server/src/modules/promotion/referral-payments/index.ts",
+        "packages/saas-server/src/modules/promotion/referrals/index.ts",
+        "packages/saas-server/src/modules/promotion/rewards/index.ts",
+        "packages/saas-server/src/modules/promotion/discounts/checkout/index.ts",
+        "packages/saas-server/src/modules/promotion/discounts/resources/index.ts",
+        "packages/saas-server/src/modules/promotion/repository/index.ts",
+        // Per-control AGENTS signatures and @aiusage define these composable hook namespaces.
+        "packages/ui/src/editor/controls/structure/code-block-button/use-code-block.ts",
+        "packages/ui/src/editor/controls/structure/heading-button/use-heading.ts",
+        "packages/ui/src/editor/controls/formatting/color-highlight-button/use-color-highlight.ts",
+        "packages/ui/src/editor/controls/formatting/mark-button/use-mark.ts",
+        "packages/ui/src/editor/controls/formatting/text-align-button/use-text-align.ts",
+        "packages/ui/src/editor/controls/history/undo-redo-button/use-undo-redo.ts",
+        "packages/ui/src/editor/controls/media/image-upload-button/use-image-upload.ts",
+        "packages/ui/src/editor/controls/structure/blockquote-button/use-blockquote.ts",
+        "packages/ui/src/editor/controls/structure/horizontal-rule-button/use-horizontal-rule.ts",
+        "packages/ui/src/editor/controls/table/table-button/use-table.ts",
+        // Independently registered browser/public transport contracts; see contract-driven-migration.md.
+        "packages/saas-server/src/contracts/browser/content.ts",
+        "packages/saas-server/src/contracts/public/content.ts",
+        // Real eager-glob providers and their aggregate; docs/data/inspection.md owns discovery semantics.
+        "packages/saas-server/src/modules/notifications/repository/inspection.ts",
+        "packages/saas-server/src/modules/scheduler/repository/inspection.ts",
+        "packages/saas-server/src/modules/teams/repository/inspection.ts",
+        "packages/saas-server/src/modules/diagnostics/schemas/query-inputs/billing.ts",
+        "packages/saas-server/src/modules/diagnostics/schemas/query-inputs/features.ts",
+        "packages/saas-server/src/modules/diagnostics/schemas/query-inputs/notifications.ts",
+        "packages/saas-server/src/modules/diagnostics/schemas/query-inputs/scheduler.ts",
+        "packages/saas-server/src/modules/diagnostics/schemas/query-inputs/teams.ts",
+        "packages/saas-server/src/modules/diagnostics/schemas/database-scenario.schema.ts",
+        // Billing/Teams owning READMEs and service-composition designs promise these exact native surfaces.
+        "packages/saas-server/src/modules/billing/commerce/index.ts",
+        "packages/saas-server/src/modules/billing/catalog/index.ts",
+        "packages/saas-server/src/modules/billing/catalog-content/index.ts",
+        "packages/saas-server/src/modules/billing/fulfillment/index.ts",
+        "packages/saas-server/src/modules/billing/index.ts",
+        "packages/saas-server/src/modules/billing/ledger/index.ts",
+        "packages/saas-server/src/modules/billing/model/index.ts",
+        "packages/saas-server/src/modules/billing/queries/index.ts",
+        "packages/saas-server/src/modules/teams/index.ts",
+        "packages/saas-server/src/modules/teams/model/index.ts",
+        "packages/saas-server/src/modules/teams/subscriptions/index.ts",
+        "packages/saas-server/src/modules/teams/trials/index.ts",
+        "packages/saas-server/src/modules/workspaces/index.ts",
+        "packages/saas-server/src/modules/billing/repository/index.ts",
+        "packages/saas-server/src/modules/teams/repository/index.ts"
+      ]
+    }
+  ],
+  "ignorePatterns": [
+    // This is maintained first-party source despite the native build-output default.
+    "!packages/tooling/src/build/**",
+    // Hey API owns these generated clients; strict package builds check their exported types.
+    "apps/*/clients/sdk/src/generated/**",
+    "apps/*/clients/admin-sdk/src/generated/**"
+  ],
+  // promise-context.test.mjs supplies this exact module to Miniflare; it has V8-native syntax.
+  "ignoreUnresolvedImports": ["./v8-natives.js"],
+  // Real dependencies that no import statement points at, so static analysis cannot see them.
+  "ignoreDependencies": [
+    // stages.mjs invokes its tsrslint-path executable through the type-aware lint command.
+    "@maschwenk/tsrslint",
+    // Rasterizer for the favicon entries. Imported, but only by `packages/tooling/src/commands/generate-logo-assets.mjs`,
+    // which fallow reads as production code and so rejects the devDependency it is.
+    "sharp",
+    // File-content compilers execute only in the Vite content plugin; Workers load its output.
+    "@mdx-js/mdx",
+    "remark-frontmatter",
+    "yaml",
+    // The private CLI runtime imports Commander; standalone release artifacts bundle it.
+    "commander",
+    // The generator resolves its pinned compiler through createRequire at runtime.
+    "@hey-api/openapi-ts",
+    // Optional peers vinext resolves by name for the App Router (`vinext/dist/utils/project.js`).
+    "@vitejs/plugin-rsc",
+    "react-server-dom-webpack",
+    // Required peer of vinext, which imports it for SSR and hydration; only tests import it directly.
+    "react-dom",
+    // Loaded by `@plugin` in `apps/<app>/host/src/app/globals.css` at build time; the Worker never imports it.
+    "@tailwindcss/typography"
+  ],
+  // Loaded by path, not by import: the vite plugin in tools/ spawns the generator, which aliases
+  // these stubs into the module graph it builds.
+  "dynamicallyLoaded": [
+    // The local setup host builds this React entry through Vite's index.html.
+    "packages/tooling/src/setup/ui/frontend/main.tsx",
+    // These CLI entry points execute directly or through the Sandbox runner's Node child process.
+    "packages/tooling/src/promotion/stripe-sandbox/run.mjs",
+    "packages/tooling/src/promotion/stripe-sandbox/catalog-fixture.mjs",
+    "packages/tooling/src/promotion/stripe-sandbox/inspect-events.mjs",
+    // Focused Vitest commands pass these configuration paths directly.
+    "packages/tooling/src/promotion/stripe-sandbox/subscription-renewal/integration/unit.config.mts",
+    "packages/tooling/src/promotion/stripe-sandbox/subscription-renewal/integration/helper-import.config.mts",
+    // The isolated Checkout runner and focused Vitest configs/cases are loaded by path.
+    "packages/tooling/src/promotion/stripe-sandbox/checkout-recovery/integration/run.ts",
+    "packages/tooling/src/promotion/stripe-sandbox/checkout-recovery/integration/bootstrap.config.ts",
+    "packages/tooling/src/promotion/stripe-sandbox/checkout-recovery/integration/journey.config.ts",
+    "apps/*/tests/e2e/billing-checkout-recovery-bootstrap.case.ts",
+    "apps/*/tests/e2e/billing-checkout-recovery-sandbox.case.ts",
+    "packages/tooling/src/utils/**",
+    // Optional MDX sources are discovered from configured roots through filesystem reads.
+    "apps/*/content/**/*.md",
+    "apps/*/content/**/*.mdx",
+    // Static HTML links these directly; they intentionally stay outside the Worker/React graph.
+    "apps/*/public/swagger-ui/initialize.js",
+    "apps/*/public/swagger-ui/embed.css",
+    // The OpenAPI producer loads this pure-contract generator by its Vite SSR path.
+    "packages/saas-server/src/contracts/openapi.ts",
+    // The Action/HTTP generator loads private contract domains by their Vite SSR path.
+    "packages/saas-server/src/contracts/browser/index.ts",
+    // Metadata routes call these exports through dynamic imports.
+    "packages/saas-server/src/modules/seo/og/content-og-image.tsx",
+    // Passed by path to Vitest from `packages/tooling/src/operations/run-integration-tests.mjs`, which runs it in shards.
+    "vitest.integration.config.ts"
+  ],
+  // Vendored shadcn kit: each file exports its full slot set so forks can use the parts the
+  // template does not. The oxlint `project/no-unused-module-exports` line disables record the same choice.
+  "ignoreExports": [
+    { "file": "packages/ui/src/components/**", "exports": ["*"] },
+    // Each Fieldnotes RPC loader imports its own private module. These same-named exports do not share a namespace.
+    {"file": "apps/fieldnotes/generated/composition/contexts/browser-rpc/domain-0.ts", "exports": ["createContext"]},
+    {"file": "apps/fieldnotes/generated/composition/contexts/browser-rpc/domain-1.ts", "exports": ["createContext"]},
+    {"file": "apps/fieldnotes/generated/composition/contexts/browser-rpc/domain-2.ts", "exports": ["createContext"]},
+    {"file": "apps/fieldnotes/generated/composition/contexts/browser-rpc/domain-3.ts", "exports": ["createContext"]},
+    {"file": "apps/fieldnotes/generated/composition/contexts/browser-rpc/domain-4.ts", "exports": ["createContext"]},
+    {"file": "apps/fieldnotes/generated/composition/contexts/browser-rpc/domain-5.ts", "exports": ["createContext"]}
+  ],
+  "health": {
+    "ignore": [
+      // Vendored upstream rules (see tools/lint/anti-slop/UPSTREAM.md). Upstream owns their structure.
+      "tools/lint/anti-slop/**",
+      "**/*.test.ts",
+      "**/*.test.tsx",
+      "**/*.spec.ts",
+      "**/*.spec.tsx",
+      "tests/**"
+    ]
+  },
+  "duplicates": {
+    "ignore": [
+      // Vendored upstream rules (see tools/lint/anti-slop/UPSTREAM.md). Upstream owns their structure.
+      "tools/lint/anti-slop/**",
+      // Both generated runtime copies come from packages/generation/sdk-runtime.ts.template.
+      "apps/*/clients/sdk/src/runtime.ts",
+      "apps/*/clients/admin-sdk/src/runtime.ts",
+      "apps/*/host/worker-configuration.d.ts"
+    ]
+  }
+}

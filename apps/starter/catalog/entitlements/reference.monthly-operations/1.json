@@ -1,0 +1,18 @@
+{
+  "id": "reference.monthly-operations",
+  "revision": 1,
+  "name": "Reference monthly operations",
+  "kind": "period_quota",
+  "scope": {
+    "kind": "workspace"
+  },
+  "unit": {
+    "id": "operation",
+    "maximum": 1000000
+  },
+  "period": {
+    "interval": "month",
+    "anchor": "calendar_utc"
+  },
+  "combination": "max_base_plus_sum"
+}

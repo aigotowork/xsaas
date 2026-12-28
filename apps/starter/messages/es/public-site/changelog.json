@@ -1,0 +1,54 @@
+{
+  "PublicSite": {
+    "Changelog": {
+      "meta": {
+        "title": "Novedades",
+        "description": "Explora las funciones que ya incluye la plantilla y sigue las publicaciones del blog mediante RSS."
+      },
+      "eyebrow": "Novedades del producto",
+      "title": "Un punto de partida claro. Espacio para crear.",
+      "description": "Conoce lo que ya ofrece la plantilla y sigue el blog público para leer los artículos y las novedades que publiquen los responsables de este sitio.",
+      "docsLink": "Explorar la documentación",
+      "timelineTitle": "La base de la plantilla",
+      "timelineDescription": "Este registro describe las funciones incluidas en el código, no un historial de versiones con fechas de lanzamiento. La disponibilidad depende de la configuración de cada implementación.",
+      "baseline": {
+        "badge": "Incluido en la plantilla",
+        "title": "Los cimientos de un SaaS funcional",
+        "description": "La autenticación, los espacios de trabajo, la facturación, el contenido y el acceso para desarrolladores comparten una aplicación. Parte de estas funciones y publica tus propias notas de versión a medida que evolucione tu producto.",
+        "identity": {
+          "title": "Cuentas y autenticación",
+          "description": "Better Auth ofrece flujos de correo y contraseña, claves de acceso y sesiones; OAuth de Google y GitHub y OpenID Connect opcional están disponibles cuando se configuran. Las claves de API y OAuth permiten el acceso delegado.",
+          "link": "Leer la guía de autenticación"
+        },
+        "workspaces": {
+          "title": "Espacios de trabajo y facturación",
+          "description": "Los espacios personales y compartidos conectan los permisos con la facturación. Un catálogo común describe los productos y los derechos de uso, y la configuración del sitio controla las compras.",
+          "link": "Explorar precios y funciones"
+        },
+        "developers": {
+          "title": "Una API pública y MCP",
+          "description": "Las operaciones REST, su documentación de referencia y las herramientas MCP comparten declaraciones de operaciones y ámbitos de autorización. Las guías explican cómo conectar un cliente con los permisos que necesita.",
+          "link": "Leer la guía de MCP"
+        },
+        "content": {
+          "title": "Contenido y administración",
+          "description": "El blog y la documentación usan un proveedor de contenido público común con fuentes del CMS y archivos MDX del repositorio. Las páginas traducidas y las herramientas de administración facilitan el mantenimiento continuo.",
+          "link": "Consultar la documentación"
+        }
+      },
+      "subscribe": {
+        "title": "Sigue el blog público",
+        "description": "El canal RSS contiene hasta {limit, number} de las publicaciones más recientes del blog en el idioma de esta página. Es independiente de la base de la plantilla descrita arriba.",
+        "feedLink": "Abrir el canal RSS",
+        "instructions": "Copia la URL del canal en tu lector RSS. No necesitas una dirección de correo ni una cuenta.",
+        "blogLink": "Leer el blog",
+        "disabledTitle": "Suscripción al blog no disponible",
+        "disabledDescription": "La colección del blog está desactivada en esta implementación, por lo que su canal RSS no está disponible. Puedes seguir explorando las funciones de la plantilla en la documentación."
+      },
+      "feed": {
+        "title": "Blog público",
+        "description": "Los artículos publicados más recientes del blog público."
+      }
+    }
+  }
+}

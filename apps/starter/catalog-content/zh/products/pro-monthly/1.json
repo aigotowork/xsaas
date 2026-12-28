@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "pro-monthly",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "按月提供工作区容量的订阅",
+  "description": "通过订阅提供工作区容量。付款周期、试用与具体权益均由当前固定版本的规则呈现。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

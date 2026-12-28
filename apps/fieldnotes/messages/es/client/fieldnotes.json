@@ -1,0 +1,38 @@
+{
+  "Client": {
+    "Fieldnotes": {
+      "name": "Fieldnotes",
+      "description": "Notas para tu espacio personal.",
+      "notes": "Mis notas",
+      "newNote": "Nueva nota",
+      "title": "Título",
+      "body": "Contenido",
+      "save": "Guardar",
+      "empty": "Todavía no hay notas.",
+      "saved": "Nota guardada",
+      "conflict": "Esta nota ha cambiado. Vuelve a cargarla antes de guardar.",
+      "signIn": "Iniciar sesión",
+      "signOut": "Cerrar sesión",
+      "unsavedChanges": "Tienes cambios sin guardar. ¿Quieres descartarlos?",
+      "discard": "Descartar cambios",
+      "reload": "Volver a cargar",
+      "notFound": "No se encontró esta nota.",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "admin": "Acceso del personal",
+      "loading": "Cargando…",
+      "signingIn": "Iniciando sesión…",
+      "failed": "No se pudo completar la solicitud. Inténtalo de nuevo.",
+      "cancel": "Cancelar",
+      "signUp": "Crear una cuenta",
+      "verifyEmail": "Verificar correo electrónico",
+      "checkEmail": "Busca el enlace de verificación en tu correo electrónico.",
+      "confirmPassword": "Confirmar contraseña",
+      "previousPage": "Página anterior",
+      "nextPage": "Página siguiente",
+      "firstName": "Nombre",
+      "lastName": "Apellido",
+      "invalidVerification": "El enlace de verificación no es válido o ha caducado."
+    }
+  }
+}

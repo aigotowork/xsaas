@@ -1,0 +1,12 @@
+{
+  "Server": {
+    "mailOutbound": {
+      "invalid": "邮件请求无效",
+      "conflict": "此请求键已用于其他内容",
+      "retired": "原请求内容已过期",
+      "unavailable": "邮件服务暂不可用",
+      "notFound": "未找到邮件",
+      "expired": "此请求已过期"
+    }
+  }
+}

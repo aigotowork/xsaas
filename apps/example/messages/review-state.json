@@ -1,0 +1,600 @@
+{
+  "version": 1,
+  "sourceLocale": "en",
+  "baseline": {
+    "kind": "imported",
+    "reason": "Initial Lumen English-only authored catalog import after agent source review of all 13 modules against the published-library HTTP and Admin preview behavior; not separate human translation approval."
+  },
+  "entries": {
+    "Blog.AuthorDetailmeta.description": {
+      "source": "Articles by {name}.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Blog.AuthorDetailmeta.title": {
+      "source": "{name}",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Blog.Authorsmeta.description": {
+      "source": "Article authors.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Blog.Authorsmeta.title": {
+      "source": "Authors",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Blog.ListPagemeta.description": {
+      "source": "Published articles.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Blog.ListPagemeta.title": {
+      "source": "Articles",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Blog.ListPagemeta.titleWithPage": {
+      "source": "Articles — page {page}",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Blog.TagDetailmeta.description": {
+      "source": "Articles about {name}.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Blog.TagDetailmeta.title": {
+      "source": "{name}",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Blog.Tagsmeta.description": {
+      "source": "Article topics.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Blog.Tagsmeta.title": {
+      "source": "Topics",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Billing.title": {
+      "source": "Billing",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Docs.meta.description": {
+      "source": "Published practical field guides.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Docs.meta.title": {
+      "source": "Library guides",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Errors.emailVerificationRequired": {
+      "source": "Verify your email to continue.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Errors.invalidInput": {
+      "source": "Check the submitted values.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Errors.notAuthenticated": {
+      "source": "Sign in to continue.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Errors.notAuthorized": {
+      "source": "This operation is unavailable.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Errors.unexpected": {
+      "source": "The service is unavailable. Try again.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.empty": {
+      "source": "No published articles.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.home": {
+      "source": "Home",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.library": {
+      "source": "Library",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.loading": {
+      "source": "Loading articles…",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.meta.description": {
+      "source": "Published field guides from Lumen.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.meta.title": {
+      "source": "Lumen Library",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.preview": {
+      "source": "Publication preview",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.refresh": {
+      "source": "Refresh",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.unavailable": {
+      "source": "Articles are unavailable. Try Refresh.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.updated": {
+      "source": "Updated",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Validation.invalidNumber": {
+      "source": "Enter a number.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Validation.invalidString": {
+      "source": "Enter text.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Validation.required": {
+      "source": "Enter a value.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Errors.rateLimitExceeded": {
+      "source": "Too many requests. Try again in {minutes, number} minutes.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.admin": {
+      "source": "Admin",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.cancel": {
+      "source": "Return",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.collapseMenu": {
+      "source": "Collapse navigation",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.commercialOperations": {
+      "source": "Commerce",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.communicationsAndSupport": {
+      "source": "Support",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.contentAndDiscovery": {
+      "source": "Workspace content",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.customersAndAccess": {
+      "source": "People and access",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.entryLoadError": {
+      "source": "This administration view is unavailable.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.entryNotFound": {
+      "source": "This administration view was not found.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.expandMenu": {
+      "source": "Expand navigation",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.navigation": {
+      "source": "Administration navigation",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.openMenu": {
+      "source": "Open menu",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.panel": {
+      "source": "Library administration",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.platformAndDevelopment": {
+      "source": "Platform",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Admin.Shell.retry": {
+      "source": "Retry",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.addEntry": {
+      "source": "Save an article",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.article": {
+      "source": "Article",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.back": {
+      "source": "Back to library",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.cancel": {
+      "source": "Cancel",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.checkCurrent": {
+      "source": "Check current entry",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.chooseArticle": {
+      "source": "Choose an article",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.chooseWorkspace": {
+      "source": "Choose a workspace",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.confirmDelete": {
+      "source": "Delete this saved article and its notes?",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.contentUnavailable": {
+      "source": "Article information is temporarily unavailable. Your saved notes have not been removed.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.currentNotes": {
+      "source": "Current saved notes",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.delete": {
+      "source": "Delete",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.deleted": {
+      "source": "Deleted",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.discardChanges": {
+      "source": "Discard unsaved notes?",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.duplicateEntry": {
+      "source": "This article is already saved in this workspace.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.edit": {
+      "source": "Edit notes",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.email": {
+      "source": "Email",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.entriesEmpty": {
+      "source": "No saved articles in this workspace.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.entryNotFound": {
+      "source": "This saved article is unavailable in this workspace.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.failed": {
+      "source": "The request failed. Try again.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.firstPage": {
+      "source": "First page",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.identityUnavailable": {
+      "source": "Sign-in is temporarily unavailable.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.leavePending": {
+      "source": "Leave these notes? Unsaved changes will be discarded, and an unconfirmed request may still be committed.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.loadingEntries": {
+      "source": "Loading saved articles…",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.mutationUnknown": {
+      "source": "The result could not be confirmed. Check the current entry before submitting another change.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.nextPage": {
+      "source": "Next page",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.notObserved": {
+      "source": "No entry was found at this read. This does not confirm that the earlier request was never committed.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.note": {
+      "source": "Notes",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.openWorkspace": {
+      "source": "Open workspace",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.password": {
+      "source": "Password",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.referenceUnavailable": {
+      "source": "This article is currently unavailable. Your saved notes remain.",
+      "revision": 2,
+      "accepted": {}
+    },
+    "Client.Example.reloadEntry": {
+      "source": "Use current entry",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.revisionConflict": {
+      "source": "This entry changed. Check the current entry before saving or deleting again.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.save": {
+      "source": "Save",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.saved": {
+      "source": "Saved",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.signIn": {
+      "source": "Sign in",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.signOut": {
+      "source": "Sign out",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.signingIn": {
+      "source": "Signing in…",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.staffLibrary": {
+      "source": "Workspace libraries",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.working": {
+      "source": "Saving…",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.workspace": {
+      "source": "Workspace",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.workspaceId": {
+      "source": "Workspace ID",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.workspaceLibrary": {
+      "source": "Workspace library",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Settings.Nav.toastSignOutError": {
+      "source": "Sign out could not be confirmed.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Settings.Nav.toastSigningOut": {
+      "source": "Signing out…",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Sidebar.user.account": {
+      "source": "Account",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Sidebar.user.changeLanguage": {
+      "source": "Change language",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Sidebar.user.changeTheme": {
+      "source": "Change theme",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Sidebar.user.logOut": {
+      "source": "Log out",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.ThemeSwitch.dark": {
+      "source": "Dark",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.ThemeSwitch.light": {
+      "source": "Light",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.ThemeSwitch.system": {
+      "source": "System default",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Validation.emailMaxLength": {
+      "source": "Use at most {max, number} characters for your email.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Validation.invalidEmail": {
+      "source": "Enter a valid email address.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Validation.maxLength": {
+      "source": "Use at most {max, number} characters.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Validation.minLength": {
+      "source": "Use at least {min, number} characters.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Validation.passwordMaxLength": {
+      "source": "Use at most {max, number} characters for your password.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Validation.passwordMinLength": {
+      "source": "Use at least {min, number} characters for your password.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Auth.SignIn.errorAccountSuspended": {
+      "source": "This account is suspended. Contact support.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Auth.SignIn.errorEmailNotVerified": {
+      "source": "Verify your email before signing in.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Auth.SignIn.errorInvalidCredentials": {
+      "source": "The email or password is incorrect.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Dashboard.Teams.errorNoAccountEmail": {
+      "source": "This account needs an email address to continue.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Dashboard.Teams.errorTeamNotFoundOrNotMember": {
+      "source": "This workspace is unavailable to your account.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Dashboard.Teams.errorUpdateSelectedTeam": {
+      "source": "The workspace selection could not be saved.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Errors.pageErrorTitle": {
+      "source": "This page is unavailable.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Errors.requiresBrowserSession": {
+      "source": "Sign in through this browser to continue.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Errors.retry": {
+      "source": "Retry",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Errors.retrying": {
+      "source": "Retrying…",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Errors.tooManyRequests": {
+      "source": "Too many requests. Try again later.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.referenceUnresolved": {
+      "source": "Article information is temporarily unavailable. Your saved notes remain.",
+      "revision": 1,
+      "accepted": {}
+    },
+    "Client.Example.revision": {
+      "source": "Revision {revision, number}",
+      "revision": 1,
+      "accepted": {}
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "skills",
+  "version": "1.7.6",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel-labs/skills.git"
+  },
+  "license": "MIT",
+  "bin": {
+    "skills": "./bin/cli.mjs",
+    "add-skill": "./bin/cli.mjs"
+  }
+}

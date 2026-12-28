@@ -1,0 +1,139 @@
+{
+  "Landing": {
+    "meta": {
+      "title": "xsaas",
+      "description": "xsaas 基于 Cloudflare Workers，将团队、账户和订阅整合在一起。"
+    },
+    "Hero": {
+      "titleLine1": "将你的 SaaS",
+      "titleLine2": "部署到",
+      "titleEdge": "边缘网络",
+      "description": "一套完整、可用于生产环境的 Cloudflare Workers SaaS 应用开发模板。身份验证、数据库、账单、邮件和管理工具均已集成，克隆后几分钟即可部署到全球。",
+      "starOnGithub": "在 GitHub 上点星",
+      "tryLiveDemo": "体验在线演示"
+    },
+    "Stack": {
+      "heading": "// 完整技术栈，开箱即用",
+      "cloudflarePlatform": "Cloudflare 平台",
+      "appFramework": "应用框架"
+    },
+    "Features": {
+      "eyebrow": "// 内置功能",
+      "heading": "省去基础搭建，专注产品开发。",
+      "description": "SaaS 的通用基础功能已全部就绪并经过测试。打开代码仓库，即可开始编写你的产品独有的功能。",
+      "auth": {
+        "name": "完善的身份验证",
+        "description": "使用 Better Auth 实现邮箱密码登录、注册、密码重置和会话管理，并支持通行密钥、Google 和 GitHub OAuth，以及可选的 OpenID Connect。"
+      },
+      "data": {
+        "name": "数据库与邮件",
+        "description": "通过 Drizzle ORM 访问 Cloudflare D1，使用 KV 存储会话，并直接从 Worker 发送事务性邮件。"
+      },
+      "edge": {
+        "name": "部署到边缘网络",
+        "description": "部署到 Cloudflare Workers，从全球 330 多个城市提供服务，无冷启动。只需一条命令即可发布到生产环境。"
+      },
+      "runtime": {
+        "name": "现代运行时",
+        "description": "Next.js App Router 和 React Server Components 运行于 Vinext 与 Vite 之上，带来即时反馈的开发体验。"
+      },
+      "billing": {
+        "name": "内置账单功能",
+        "description": "已集成按团队计费的 Stripe 订阅和嵌入式 Payment Element，无需从零搭建即可向客户收款。"
+      },
+      "ui": {
+        "name": "完整的设计系统",
+        "description": "基于 Tailwind CSS、Shadcn 和 Base UI 组件，内置深色模式与响应式布局，可直接扩展。"
+      },
+      "teams": {
+        "name": "团队与管理",
+        "description": "开箱即用的多租户团队、基于角色的访问控制，以及用于管理用户和内容的管理面板。"
+      },
+      "dx": {
+        "name": "开发者体验",
+        "description": "全栈 TypeScript、Oxlint、用于博客和文档的 CMS，以及已配置好的 GitHub Actions 部署流程。"
+      }
+    },
+    "Faq": {
+      "eyebrow": "// 常见问题",
+      "heading": "常见问题解答",
+      "description": "想了解更多？其余详情请参阅 README，也欢迎随时提交 Issue。",
+      "isFree": {
+        "question": "这个模板真的免费吗？",
+        "answer": "是的，这个模板完全免费且<link>开源</link>！你可以将其用于个人或商业项目，无需支付任何许可费用。你可以自由派生、复制、修改和分发，不受任何限制，也无需署名。"
+      },
+      "featuresIncluded": {
+        "question": "包含哪些功能？",
+        "intro": "模板内置一套全面的功能：",
+        "item1": "邮箱密码身份验证和忘记密码流程",
+        "item2": "集成 Drizzle ORM 和 Cloudflare D1 数据库",
+        "item3": "由 Cloudflare Email Service 提供的邮件服务",
+        "item4": "基于 Shadcn UI 和 Tailwind CSS 的现代 UI 组件",
+        "item5": "表单验证和错误处理",
+        "item6": "深色模式支持",
+        "item7": "响应式设计",
+        "item8": "整个代码库均使用 TypeScript",
+        "item9": "通过 GitHub Actions 自动部署",
+        "item10": "集成 Turnstile 人机验证",
+        "item11": "基于 Next.js 的 SEO 优化",
+        "item12": "以及更多功能……"
+      },
+      "techStack": {
+        "question": "使用了哪些技术？",
+        "intro": "模板采用现代、可靠的技术：",
+        "item1": "通过 Vinext 和 Vite 运行的 Next.js App Router 与 React Server Components",
+        "item2": "使用 TypeScript 保障类型安全",
+        "item3": "使用 Tailwind CSS 和 Shadcn UI 构建界面样式",
+        "item4": "使用 DrizzleORM 和 Cloudflare D1 访问数据库",
+        "item5": "使用 Better Auth 支持邮箱密码、通行密钥、Google 和 GitHub OAuth，以及可选的 OpenID Connect",
+        "item6": "使用 Cloudflare Workers 进行无服务器部署",
+        "item7": "使用 Cloudflare KV 存储会话",
+        "item8": "使用 Cloudflare Email Service 发送事务性邮件"
+      },
+      "deploy": {
+        "question": "如何部署应用？",
+        "intro": "部署通过 GitHub Actions 自动完成。你需要：",
+        "item1": "创建 Cloudflare D1 和 KV 命名空间",
+        "item2": "在 Cloudflare Email Service 中接入发信域名",
+        "item3": "启用 Cloudflare Images 进行图片优化",
+        "item4": "配置 Turnstile 人机验证",
+        "item5": "将 Cloudflare API 令牌添加到 GitHub 机密中",
+        "item6": "将代码推送到 main 分支",
+        "outro": "完整的部署流程请参阅 <link>GitHub 仓库</link>中的文档。"
+      },
+      "gettingStarted": {
+        "question": "开始前需要准备什么？",
+        "paragraph1": "你需要一个 Cloudflare 账户（免费套餐即可）、在本地安装 Node.js，并具备 React 和 TypeScript 的基础知识。模板附有详细文档，帮助你完成配置。",
+        "paragraph2": "你也可以查看<link>文档</link>了解更多信息。"
+      },
+      "roadmap": {
+        "question": "接下来会推出哪些功能？",
+        "intro": "我们规划了丰富的后续功能，包括：",
+        "item1": "多语言支持（i18n）",
+        "item2": "账单与支付处理",
+        "item3": "管理控制台",
+        "item4": "注册时验证邮箱",
+        "item5": "通知系统",
+        "item6": "Webhook 支持",
+        "item7": "团队协作功能",
+        "item8": "实时更新",
+        "item9": "数据分析控制台"
+      },
+      "emailTemplates": {
+        "question": "邮件模板如何处理？",
+        "answer": "事务性邮件模板由应用渲染，再由 Worker 通过 Cloudflare Email Service 发送。"
+      },
+      "customize": {
+        "question": "如何自定义模板？",
+        "intro": "部署到生产环境前，你应该：",
+        "item1": "更新 <code>src/constants.ts</code> 中的项目信息",
+        "item2": "修改 <code>src/app/[locale]/_components/site-navigation/footer.tsx</code> 中的页脚",
+        "item3": "按需更新 <code>src/design-system/themes/default.theme.css</code> 中的配色方案"
+      },
+      "contribute": {
+        "question": "如何参与贡献？",
+        "answer": "欢迎参与贡献！你可以在 <link>GitHub</link> 上提交 Issue、发起 Pull Request，或帮助完善文档。本项目遵循标准的开源贡献指南。"
+      }
+    }
+  }
+}

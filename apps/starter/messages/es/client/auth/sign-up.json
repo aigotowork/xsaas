@@ -1,0 +1,26 @@
+{
+  "Client": {
+    "Auth": {
+      "SignUp": {
+        "meta": {
+          "title": "Crear cuenta",
+          "description": "Crea una cuenta nueva"
+        },
+        "heading": "Crea tu cuenta",
+        "hasAccountPrompt": "¿Ya tienes una cuenta?",
+        "signInLink": "Inicia sesión",
+        "createAccountWithPassword": "Crear cuenta con contraseña",
+        "firstNamePlaceholder": "Nombre",
+        "lastNamePlaceholder": "Apellidos",
+        "agreementPrefix": "Al registrarte, aceptas nuestros",
+        "termsOfService": "Términos del servicio",
+        "and": "y",
+        "privacyPolicy": "Política de privacidad",
+        "toastCreatingAccount": "Creando tu cuenta...",
+        "toastAccountCreated": "Cuenta creada correctamente",
+        "errorEmailTaken": "El correo electrónico ya está en uso",
+        "errorEmailNotAllowed": "Esta dirección de correo electrónico no se puede usar para registrarse."
+      }
+    }
+  }
+}

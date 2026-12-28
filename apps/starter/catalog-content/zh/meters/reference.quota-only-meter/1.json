@@ -1,0 +1,11 @@
+{
+  "collection": "meters",
+  "id": "reference.quota-only-meter",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "仅扣周期额度的参考计费规则",
+  "description": "检查所需功能后，仅执行已声明的周期额度扣减。新增定义本身不会接入真实业务操作。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

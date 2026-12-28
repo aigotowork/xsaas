@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "pro-monthly",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Una suscripción mensual para el espacio de trabajo",
+  "description": "Agrupa capacidad del espacio con acceso recurrente. El ciclo de pago, la prueba y los beneficios proceden de esta versión exacta.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

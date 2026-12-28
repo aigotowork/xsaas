@@ -1,0 +1,53 @@
+@use "./database-explorer.tokens" as tokens;
+
+.database-tools { display: flex; min-width: 0; flex-direction: column; gap: var(--explorer-padding); }
+.database-page[data-workspace=true] .ant-pro-page-container-warp-page-header,
+.database-page[data-workspace=true] .ant-pro-page-container-children-container { padding-block: var(--explorer-gap); }
+.database-page[data-workspace=true] .ant-page-header-heading { margin: 0; }
+.database-page[data-workspace=true] .ant-page-header-heading-title { font-size: var(--explorer-page-title-size); }
+.database-page[data-workspace=true] .ant-tabs-nav { margin-block-end: var(--explorer-gap); }
+.database-page .database-tool-tabs, .database-page .ant-tabs-content-holder, .database-page .ant-tabs-tabpane { min-width: 0; }
+.database-explorer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--explorer-gap);
+  height: calc(var(--explorer-available-height, 100dvh) - var(--explorer-padding));
+  min-width: 0;
+  color: var(--explorer-text);
+}
+.database-explorer-header { flex: none; min-width: 0; }
+.database-explorer-status { flex: none; min-width: 0; overflow: hidden; }
+.database-explorer-panel-actions { flex: none; }
+.database-explorer-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--explorer-gap); }
+.database-explorer-body[data-scope=true] { grid-template-columns: var(--explorer-navigation-width) minmax(0, 1fr); }
+.database-explorer-body[data-detail=true] { grid-template-columns: minmax(0, 1fr) var(--explorer-inspector-width); }
+.database-explorer-body[data-scope=true][data-detail=true] { grid-template-columns: var(--explorer-navigation-width) minmax(0, 1fr) var(--explorer-inspector-width); }
+.database-explorer-navigation, .database-explorer-inspector, .database-explorer-results { min-width: 0; border: var(--explorer-line) solid var(--explorer-border); border-radius: var(--explorer-radius); background: var(--explorer-surface); }
+.database-explorer-navigation, .database-explorer-inspector { position: relative; min-height: 0; }
+.database-explorer-panel-content { position: absolute; inset: 0; overflow: auto; padding: var(--explorer-padding); }
+.database-explorer-canvas { display: flex; min-width: 0; min-height: 0; }
+.database-explorer-results { flex: none; height: var(--explorer-results-height); overflow: auto; padding: var(--explorer-padding); }
+.database-explorer-drawer .ant-drawer-body { padding: var(--explorer-padding); overflow-x: hidden; }
+.database-explorer-drawer .ant-drawer-title { min-width: 0; }
+.database-explorer-drawer .ant-drawer-content-wrapper, .database-context-drawer .ant-drawer-content-wrapper { max-width: 100%; }
+.database-explorer-dock { flex: none; min-width: 0; border-block-start: var(--explorer-line) solid var(--explorer-border); padding-block-start: var(--explorer-gap); }
+.database-explorer-panel-actions { max-width: 100%; }
+.database-explorer-panel-actions .ant-space-item { min-width: 0; }
+.database-explorer-selected-label { display: inline-block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: var(--explorer-navigation-width); color: var(--explorer-muted); }
+.database-explorer-results[hidden], .database-explorer-navigation[hidden], .database-explorer-inspector[hidden] { display: none; }
+.database-page[data-workspace=true] .ant-pro-page-container-children-container { margin-block: 0; }
+@media (max-width: tokens.$mobile-max) {
+  .database-explorer-dock { min-height: var(--explorer-dock-height); }
+  .database-explorer-panel-actions { display: flex; width: 100%; }
+  .database-explorer-panel-actions .ant-space-item { flex: 1; }
+  .database-explorer-panel-actions .ant-btn { width: 100%; min-width: 0; }
+  .database-explorer-selected-label { max-width: 100%; }
+  .database-explorer-panel-actions .ant-btn { display: flex; flex-direction: column; gap: 0; height: auto; }
+}
+@media (pointer: coarse) {
+  .database-explorer-dock .ant-btn, .explorer-run-actions > .ant-btn { min-height: var(--explorer-touch-height); }
+}
+@media (max-height: tokens.$short-height) {
+  .database-explorer { height: auto; }
+  .database-explorer-body { min-height: var(--explorer-flow-min-height); }
+}

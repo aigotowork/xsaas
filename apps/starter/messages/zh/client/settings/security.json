@@ -1,0 +1,33 @@
+{
+  "Client": {
+    "Settings": {
+      "Security": {
+        "passkeysHeading": "通行密钥",
+        "passkeysSubheading": "管理用于无密码身份验证的通行密钥。",
+        "registerButton": "注册通行密钥",
+        "registering": "正在注册…",
+        "unknownAuthenticator": "通行密钥",
+        "deletePasskey": "删除通行密钥",
+        "deletingPasskey": "正在删除…",
+        "deletePasskeyConfirmTitle": "删除通行密钥？",
+        "deletePasskeyConfirmDescription": "此通行密钥将从你的账号中移除，此操作无法撤销。",
+        "emptyState": "尚无通行密钥。添加通行密钥即可启用无密码身份验证。",
+        "toastRegisterSuccess": "通行密钥注册成功",
+        "toastRegisterError": "注册通行密钥失败",
+        "toastDeleteSuccess": "通行密钥已删除",
+        "toastDeleteError": "删除通行密钥失败",
+        "errorPasskeyLimit": "你的账号已达到通行密钥数量上限。",
+        "errorDeleteLastPasskey": "删除最后一个通行密钥前，请先设置密码或关联其他登录方式。",
+        "loadingPasskeys": "正在加载通行密钥…",
+        "errorLoadPasskeys": "无法加载通行密钥，请重试。",
+        "retry": "重试",
+        "errorFreshSessionRequired": "请重新登录后再添加通行密钥。",
+        "errorEmailNotVerified": "请先验证邮箱，再添加通行密钥。",
+        "errorAlreadyRegistered": "此通行密钥已注册，请选择其他身份验证器。",
+        "errorRegistrationCancelled": "已取消注册通行密钥，你可以稍后重试。",
+        "connectedAccountsHeading": "已关联账号",
+        "connectedAccountsDescription": "关联其他账号，即可使用该账号登录。"
+      }
+    }
+  }
+}

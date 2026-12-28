@@ -1,0 +1,23 @@
+{
+  "Client": {
+    "Admin": {
+      "Shell": {
+        "admin": "Admin",
+        "panel": "Library administration",
+        "navigation": "Administration navigation",
+        "openMenu": "Open menu",
+        "expandMenu": "Expand navigation",
+        "collapseMenu": "Collapse navigation",
+        "customersAndAccess": "People and access",
+        "commercialOperations": "Commerce",
+        "contentAndDiscovery": "Workspace content",
+        "communicationsAndSupport": "Support",
+        "platformAndDevelopment": "Platform",
+        "entryLoadError": "This administration view is unavailable.",
+        "entryNotFound": "This administration view was not found.",
+        "retry": "Retry",
+        "cancel": "Return"
+      }
+    }
+  }
+}

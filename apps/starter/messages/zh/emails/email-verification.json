@@ -1,0 +1,12 @@
+{
+  "Emails": {
+    "EmailVerification": {
+      "subject": "验证你的 {siteDomain} 邮箱",
+      "title": "验证你的 {siteDomain} 邮箱",
+      "intro": "感谢你注册 {siteDomain}！我们需要验证你的电子邮箱地址才能完成注册。请点击下方按钮验证邮箱。",
+      "buttonLabel": "验证邮箱地址",
+      "secondaryText": "此验证链接将在 {expirationHours, plural, =1 {1 小时} other {# 小时}}后失效。之后，你需要重新请求发送验证邮件。",
+      "fallbackText": "如果你没有在 {siteDomain} 创建账户，可以直接忽略此邮件。"
+    }
+  }
+}

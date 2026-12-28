@@ -1,0 +1,11 @@
+{
+  "collection": "entitlements",
+  "id": "workspace.projects",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "工作区项目容量定义",
+  "description": "定义容量单位与合并规则。实际项目资源库及准入集成需要由应用提供。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

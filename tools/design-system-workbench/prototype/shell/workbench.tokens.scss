@@ -1,0 +1,46 @@
+$compact-max: 720px;
+
+.workbench {
+  --wb-inspector-width: 20rem;
+  --wb-header-height: 3.5rem;
+  --wb-nav-height: 2.75rem;
+  --wb-control-height: 2rem;
+  --wb-icon-size: 1rem;
+  --wb-mark-size: 1.75rem;
+  --wb-radius: 0.375rem;
+  --wb-border: 1px solid var(--border);
+  --wb-outline: 2px solid var(--ring);
+  --wb-outline-offset: 2px;
+  --wb-inset: 1rem;
+  --wb-inset-small: 0.5rem;
+  --wb-gap: 0.75rem;
+  --wb-gap-small: 0.375rem;
+  --wb-font-body: 0.8125rem;
+  --wb-font-label: 0.75rem;
+  --wb-font-small: 0.6875rem;
+  --wb-weight: 600;
+  --wb-leading: 1.5;
+  --wb-count-size: 1.125rem;
+  --wb-dot-size: 0.375rem;
+  --wb-token-mark: 1rem;
+  --wb-token-row: 2rem;
+  --wb-preview-height: 6.5rem;
+  --wb-preview-inset: 0.5rem;
+  --wb-value-height: 3rem;
+  --wb-inspector-mobile-height: 65dvh;
+  --wb-editor-share: 55%;
+  --wb-dialog-width: 32rem;
+  --wb-dialog-height: 85dvh;
+  --wb-dialog-inset: 1.25rem;
+  --wb-dialog-shadow: 0 1rem 3rem #0003;
+  --wb-backdrop: #0005;
+  --wb-diff-height: 12rem;
+  --wb-round: 50%;
+  --wb-disabled-opacity: 0.5;
+  --wb-count-background: color-mix(in srgb, currentColor 15%, transparent);
+  --wb-tab-indicator: inset 0 -1px var(--primary);
+  --wb-preview-max-height: 13rem;
+  --wb-mobile-list-height: 13rem;
+  --wb-dialog-safe-width: calc(100vw - 2rem);
+  --wb-selected-tint: color-mix(in oklch, var(--primary) 8%, var(--background));
+}

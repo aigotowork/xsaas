@@ -1,0 +1,24 @@
+{
+  "id": "credits-500-entitlements",
+  "revision": 1,
+  "name": "500 credits",
+  "kind": "package",
+  "effects": [
+    {
+      "id": "purchased-credits",
+      "kind": "credit_grant",
+      "wallet": {
+        "id": "credits",
+        "revision": 1
+      },
+      "amount": 500,
+      "schedule": {
+        "kind": "payment_once"
+      },
+      "eligibility": "paid_coverage",
+      "expiry": {
+        "kind": "never"
+      }
+    }
+  ]
+}

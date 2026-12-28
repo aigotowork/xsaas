@@ -1,0 +1,11 @@
+{
+  "collection": "entitlements",
+  "id": "reference.operation-access",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "参考业务操作的功能门槛",
+  "description": "表示权益提供的功能可用性，与用户角色分开。真实业务操作仍需校验调用者权限。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

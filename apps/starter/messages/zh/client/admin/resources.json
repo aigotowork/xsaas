@@ -1,0 +1,147 @@
+{
+  "Client": {
+    "Admin": {
+      "Resources": {
+        "title": "外部资源",
+        "admin": "平台管理",
+        "description": "查找当前部署使用的服务，并进入对应平台继续运维。",
+        "sourceTitle": "当前部署",
+        "sourceDescription": "资源定位来自部署配置和构建元数据；Stripe 还会使用当前凭据进行有时限的只读账户查询，失败时保留配置或平台入口。账户查询不代表计费已就绪或具备控制台访问权限。外部链接在新标签页打开。",
+        "directory": "部署资源目录",
+        "unidentified": "尚未定位实例",
+        "account": "账户",
+        "missingKeys": "缺少的定位信息",
+        "technicalDetails": "标识与配置",
+        "resourceId": "资源标识",
+        "bindings": "绑定",
+        "configurationKeys": "配置项",
+        "none": "无",
+        "openConfiguration": "查看部署配置",
+        "empty": "没有符合筛选条件的资源。",
+        "resultCount": "找到 {count, number} 个资源",
+        "openAction": "{resource}：{action}（在新标签页打开）",
+        "filters": {
+          "label": "筛选资源",
+          "search": "搜索资源",
+          "placeholder": "名称、用途、绑定或配置项",
+          "provider": "平台",
+          "category": "用途",
+          "allProviders": "全部平台",
+          "allCategories": "全部用途",
+          "reset": "清除筛选"
+        },
+        "providers": {
+          "cloudflare": "Cloudflare",
+          "stripe": "Stripe",
+          "google": "Google",
+          "github": "GitHub"
+        },
+        "categories": {
+          "infrastructure": "基础设施",
+          "billing": "计费",
+          "analytics": "分析",
+          "identity": "身份认证",
+          "deployment": "部署"
+        },
+        "scopes": {
+          "resource": "资源级入口",
+          "service": "平台级入口"
+        },
+        "modes": {
+          "test": "测试模式",
+          "live": "正式模式"
+        },
+        "actions": {
+          "overview": "概览",
+          "logs": "日志",
+          "settings": "设置",
+          "prices": "价格",
+          "webhooks": "Webhook",
+          "reports": "报表",
+          "performance": "搜索表现",
+          "credentials": "凭据",
+          "actions": "工作流"
+        },
+        "kinds": {
+          "worker": {
+            "name": "Worker",
+            "purpose": "在边缘运行应用并处理请求。"
+          },
+          "dns": {
+            "name": "DNS",
+            "purpose": "管理部署域名及其 DNS 记录。"
+          },
+          "d1": {
+            "name": "D1 数据库",
+            "purpose": "在配置的关系数据库中保存应用数据。"
+          },
+          "kv": {
+            "name": "KV 命名空间",
+            "purpose": "保存缓存和应用的其他键空间；多个绑定可能共用同一命名空间。"
+          },
+          "r2": {
+            "name": "R2 存储桶",
+            "purpose": "保存应用引用的文件与媒体。"
+          },
+          "queue": {
+            "name": "队列",
+            "purpose": "传递后台任务并异步处理。"
+          },
+          "images": {
+            "name": "图片服务",
+            "purpose": "转换并提供应用图片。"
+          },
+          "emailSending": {
+            "name": "邮件发送",
+            "purpose": "通过 Cloudflare Email Sending 发送应用邮件。"
+          },
+          "emailRouting": {
+            "name": "邮件路由",
+            "purpose": "将域名收到的邮件路由到配置的目标。"
+          },
+          "turnstile": {
+            "name": "Turnstile",
+            "purpose": "通过人机验证保护公开表单。"
+          },
+          "stripe": {
+            "name": "Stripe 账户",
+            "purpose": "在标明的账户和模式下管理支付、价格、订阅及计费事件。"
+          },
+          "analytics": {
+            "name": "Google Analytics",
+            "purpose": "打开明确配置的 GA 属性报表；配置报表入口不代表已启用数据采集。"
+          },
+          "searchConsole": {
+            "name": "Search Console",
+            "purpose": "查看明确配置的域名或网址前缀资源的搜索表现和索引情况。"
+          },
+          "googleOAuth": {
+            "name": "Google OAuth 项目",
+            "purpose": "在配置的 Google Cloud 项目中管理 Google 登录凭据。"
+          },
+          "github": {
+            "name": "GitHub 仓库",
+            "purpose": "打开为当前部署配置的源码仓库及自动化工作流。"
+          }
+        },
+        "objects": {
+          "product": "打开 Stripe 商品",
+          "price": "打开 Stripe 价格",
+          "customer": "打开 Stripe 客户",
+          "subscription": "打开 Stripe 订阅",
+          "checkoutSession": "查找 Stripe 结账会话",
+          "invoice": "打开 Stripe 发票",
+          "paymentIntent": "打开 Stripe 付款"
+        },
+        "identity": {
+          "credentials": "账户由当前 Stripe 凭据识别；模式来自服务端密钥。",
+          "configuration": "尚未核实凭据所属账户；已配置账户时使用配置，否则打开平台入口。",
+          "conflict": "配置不匹配",
+          "conflictDescription": "入口优先使用凭据识别的账户，模式由服务端密钥推导；预期配置与之不同，计费操作仍遵循既有准入校验。",
+          "configuredAccount": "预期账户（STRIPE_ACCOUNT_ID）",
+          "expectedMode": "预期模式（STRIPE_MODE）"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "Client": {
+    "Admin": {
+      "CustomerApiKeys": {
+        "revocationNotice": "La revocación bloquea la autenticación posterior. Las solicitudes ya autorizadas pueden finalizar.",
+        "title": "Claves API de clientes",
+        "description": "Localiza credenciales de clientes, consulta cambios y revoca el acceso.",
+        "query": "Nombre, pista, ID o propietario",
+        "userId": "ID del propietario",
+        "teamId": "ID del espacio",
+        "status": "Estado",
+        "filter": "Filtrar",
+        "reset": "Restablecer",
+        "refresh": "Actualizar",
+        "configuration": "Configuración de la función",
+        "internalKeys": "Mis credenciales internas",
+        "currentKeys": "Claves actuales",
+        "history": "Historial de revocadas y caducadas",
+        "name": "Nombre",
+        "hint": "Pista de la clave",
+        "owner": "Propietario",
+        "team": "Ámbito",
+        "account": "Ámbito de cuenta",
+        "scopes": "Permisos",
+        "createdAt": "Creada",
+        "lastUsedAt": "Último uso",
+        "expiresAt": "Caduca",
+        "revokedAt": "Revocada",
+        "actions": "Acciones",
+        "revoke": "Revocar",
+        "cancel": "Cancelar",
+        "neverUsed": "Sin uso",
+        "noExpiry": "Sin caducidad",
+        "notRevoked": "No revocada",
+        "unknown": "No registrado",
+        "total": "{count, plural, one {# registro} other {# registros}}",
+        "disabled": "El uso de claves API está pausado. La consulta y revocación por navegador siguen disponibles. Al reactivar, las claves vigentes pueden volver a funcionar.",
+        "featureUnavailable": "No se pudo consultar el estado de la función. La consulta y revocación por navegador siguen disponibles.",
+        "unavailable": "No se pudieron cargar los datos de las claves. Actualiza para reintentar.",
+        "invalidQuery": "Los filtros o la paginación no son válidos. Restablece la consulta.",
+        "empty": "No hay claves de clientes.",
+        "filteredEmpty": "Ninguna clave coincide con estos filtros.",
+        "historyEmpty": "No hay eventos de claves revocadas o caducadas.",
+        "auditTitle": "Cambios de la credencial",
+        "noAudit": "No hay cambios registrados para esta clave.",
+        "eventTime": "Fecha del evento",
+        "actor": "Actor",
+        "reason": "Motivo de revocación",
+        "beforeScopes": "Permisos anteriores",
+        "afterScopes": "Permisos posteriores",
+        "noScopes": "Ninguno",
+        "noReason": "Sin motivo registrado",
+        "revokeTitle": "Revocar clave del cliente",
+        "revokeDescription": "¿Revocar {name}? Los clientes que usen esta clave perderán el acceso. No se puede deshacer.",
+        "revokedSuccess": "Clave revocada. Los datos actuales se han actualizado.",
+        "revokeError": "No se pudo confirmar la revocación. Conserva el motivo y actualiza la clave y el historial antes de reintentar.",
+        "notFound": "Esta clave ya no existe o no pertenece al propietario seleccionado.",
+        "statuses": {
+          "all": "Todos",
+          "active": "Activa",
+          "expired": "Caducada",
+          "revoked": "Revocada"
+        },
+        "feature": {
+          "enabled": "Claves API activadas",
+          "disabled": "Claves API pausadas",
+          "unavailable": "Estado de claves API no disponible"
+        },
+        "events": {
+          "created": "Creada",
+          "scopes-updated": "Permisos cambiados",
+          "revoked": "Revocada",
+          "expired": "Caducada"
+        },
+        "actors": {
+          "user": "Usuario",
+          "api-key": "Clave API",
+          "admin": "Administrador de plataforma",
+          "system": "Sistema"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "Client": {
+    "Admin": {
+      "OAuthApps": {
+        "metaTitle": "OAuth 应用 | 管理后台",
+        "breadcrumbAdmin": "管理后台",
+        "breadcrumbOAuthApps": "OAuth 应用",
+        "metaDescription": "审核、验证和删除已注册的 OAuth 客户端",
+        "title": "OAuth 应用",
+        "description": "请逐一审核每个客户端 ID；名称或重定向地址相同的客户端绝不会被自动合并或信任。为确保集成稳定，优先采用元数据文档身份和由运营方签发的身份。已通过验证的动态注册只要仍处于批准状态，就会自动续期。",
+        "columnName": "名称",
+        "columnClientId": "客户端 ID",
+        "columnSource": "来源",
+        "columnVerified": "状态",
+        "columnCreated": "创建时间",
+        "columnLastRenewed": "上次续期时间",
+        "sourceCimd": "元数据文档（首选）",
+        "sourceDcr": "动态注册（备用）",
+        "sourcePortal": "运营方签发（首选）",
+        "sourceUnknown": "旧版 / 未知",
+        "verified": "已验证",
+        "unverified": "未验证",
+        "unnamed": "未命名应用",
+        "never": "从未",
+        "notApplicable": "不适用",
+        "actions": "操作",
+        "openMenu": "打开菜单",
+        "copyClientId": "复制客户端 ID",
+        "verifyAction": "标记为已验证",
+        "unverifyAction": "移除验证标记",
+        "deleteAction": "删除应用并撤销授权",
+        "loading": "正在加载…",
+        "loadError": "加载 OAuth 应用失败",
+        "empty": "暂无 OAuth 应用",
+        "itemSingular": "应用",
+        "itemPlural": "应用",
+        "toastVerifySuccess": "验证状态已更新",
+        "toastVerifyError": "更新验证状态失败",
+        "toastDeleteSuccess": "应用已删除，授权已撤销",
+        "toastDeleteError": "删除应用失败",
+        "cancel": "取消",
+        "retry": "重试",
+        "verificationMeaning": "验证状态决定授权确认时可提供的权限级别。已验证的动态注册可以续期；相同名称或重定向地址并不代表可信。",
+        "verifyConsequence": "此客户端在今后的授权确认中可申请已验证客户端的权限级别。已验证的动态注册可在持续获批期间续期；现有令牌的权限不会扩大。",
+        "unverifyConsequence": "今后的授权确认将使用未验证客户端的权限级别，动态注册不再获批续期。此变更不会撤销现有令牌。",
+        "deleteConsequence": "删除此客户端，并撤销所有用户授予它的全部授权和令牌。此操作无法撤销。"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+/** @aiPurpose Replace CMS server Actions only in Storybook; every function retains its native call and result type. */
+import { fn } from "storybook/test";
+import type * as Actions from "@xsaas/app/generated/browser/cms.ts";
+
+export const listCmsEntriesAction = fn<typeof Actions.listCmsEntriesAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const createCmsEntryAction = fn<typeof Actions.createCmsEntryAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const updateCmsEntryAction = fn<typeof Actions.updateCmsEntryAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const deleteCmsEntryAction = fn<typeof Actions.deleteCmsEntryAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const createTranslationAction = fn<typeof Actions.createTranslationAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const retranslateTranslationAction = fn<typeof Actions.retranslateTranslationAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const markTranslationReviewedAction = fn<typeof Actions.markTranslationReviewedAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const generateSeoDescriptionAction = fn<typeof Actions.generateSeoDescriptionAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const listCmsTagsAction = fn<typeof Actions.listCmsTagsAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const createCmsTagAction = fn<typeof Actions.createCmsTagAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const updateCmsTagAction = fn<typeof Actions.updateCmsTagAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const deleteCmsTagAction = fn<typeof Actions.deleteCmsTagAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const createTagTranslationAction = fn<typeof Actions.createTagTranslationAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const saveCmsNavigationTreeAction = fn<typeof Actions.saveCmsNavigationTreeAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const translateNavTitleAction = fn<typeof Actions.translateNavTitleAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const searchCmsIconsAction = fn<typeof Actions.searchCmsIconsAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const parseCmsCustomIconAction = fn<typeof Actions.parseCmsCustomIconAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const listCmsMediaAction = fn<typeof Actions.listCmsMediaAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const getCmsMediaDetailsAction = fn<typeof Actions.getCmsMediaDetailsAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const updateCmsMediaAction = fn<typeof Actions.updateCmsMediaAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const getCmsMediaByBucketKeyAction = fn<typeof Actions.getCmsMediaByBucketKeyAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const deleteCmsMediaAction = fn<typeof Actions.deleteCmsMediaAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const getCmsEntryVersionsAction = fn<typeof Actions.getCmsEntryVersionsAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const getCmsEntryVersionCountAction = fn<typeof Actions.getCmsEntryVersionCountAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const revertCmsEntryVersionAction = fn<typeof Actions.revertCmsEntryVersionAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const deleteCmsEntryVersionAction = fn<typeof Actions.deleteCmsEntryVersionAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const getCmsCollectionContextAction = fn<typeof Actions.getCmsCollectionContextAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const getCmsEntryEditorAction = fn<typeof Actions.getCmsEntryEditorAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const listCmsMediaForPickerAction = fn<typeof Actions.listCmsMediaForPickerAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });
+export const uploadImageAction = fn<typeof Actions.uploadImageAction>().mockResolvedValue({ serverError: { code: "SCENARIO_REFUSAL", message: "Scenario service unavailable" } });

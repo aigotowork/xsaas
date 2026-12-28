@@ -1,0 +1,303 @@
+
+Install with npx skills add <owner/repo@skill>
+
+calesthio/generative-media-skills@saas-product-demo-production 137 installs
+└ https://skills.sh/calesthio/generative-media-skills/saas-product-demo-production
+
+zixun-github/aisdlc@spec-product-demo 114 installs
+└ https://skills.sh/zixun-github/aisdlc/spec-product-demo
+
+shadcn-labs/snapcn@remotion-product-demo 103 installs
+└ https://skills.sh/shadcn-labs/snapcn/remotion-product-demo
+
+heygen-com/hyperframes@product-launch-video 539.1K installs
+└ https://skills.sh/heygen-com/hyperframes/product-launch-video
+
+101-skills/superpowers@ai-video-generation 949.5K installs
+└ https://skills.sh/101-skills/superpowers/ai-video-generation
+
+magentosh/superpowers@ai-video-generation 838.5K installs
+└ https://skills.sh/magentosh/superpowers/ai-video-generation
+
+skills-shell/superpowers@ai-video-generation 634.5K installs
+└ https://skills.sh/skills-shell/superpowers/ai-video-generation
+
+qu-skills/superpowers@ai-video-generation 631.2K installs
+└ https://skills.sh/qu-skills/superpowers/ai-video-generation
+
+its-a-skill-issue/superpowers@ai-video-generation 479.4K installs
+└ https://skills.sh/its-a-skill-issue/superpowers/ai-video-generation
+
+bankai-skills/superpowers@ai-video-generation 464.8K installs
+└ https://skills.sh/bankai-skills/superpowers/ai-video-generation
+
+firecrawl/firecrawl-workflows@firecrawl-demo-walkthrough 31.3K installs
+└ https://skills.sh/firecrawl/firecrawl-workflows/firecrawl-demo-walkthrough
+
+coreyhaines31/marketingskills@video 91.4K installs
+└ https://skills.sh/coreyhaines31/marketingskills/video
+
+mbfinotti/sales-skills@sales-motion 32.6K installs
+└ https://skills.sh/mbfinotti/sales-skills/sales-motion
+
+101-skills/superpowers@seedance 13.3K installs
+└ https://skills.sh/101-skills/superpowers/seedance
+
+samber/developer-relations-skills@developer-tutorial 13K installs
+└ https://skills.sh/samber/developer-relations-skills/developer-tutorial
+
+magentosh/superpowers@seedance 11K installs
+└ https://skills.sh/magentosh/superpowers/seedance
+
+benjitaylor/skills@stageshow 10.4K installs
+└ https://skills.sh/benjitaylor/skills/stageshow
+
+qu-skills/superpowers@seedance 8.6K installs
+└ https://skills.sh/qu-skills/superpowers/seedance
+
+skills-shell/superpowers@seedance 8.2K installs
+└ https://skills.sh/skills-shell/superpowers/seedance
+
+samber/dev-event-organizer-skills@business-event-formats 6.4K installs
+└ https://skills.sh/samber/dev-event-organizer-skills/business-event-formats
+
+its-a-skill-issue/superpowers@seedance 6.2K installs
+└ https://skills.sh/its-a-skill-issue/superpowers/seedance
+
+bankai-skills/superpowers@seedance 5.7K installs
+└ https://skills.sh/bankai-skills/superpowers/seedance
+
+wondelai/skills@steve-jobs-design-review 3.5K installs
+└ https://skills.sh/wondelai/skills/steve-jobs-design-review
+
+suzheng/k2f@k2f-sales-deck 3.1K installs
+└ https://skills.sh/suzheng/k2f/k2f-sales-deck
+
+mengto/skills@product-proof-saas 1.5K installs
+└ https://skills.sh/mengto/skills/product-proof-saas
+
+phuryn/pm-skills@market-segments 2.9K installs
+└ https://skills.sh/phuryn/pm-skills/market-segments
+
+deanpeters/product-manager-skills@storyboard 2.6K installs
+└ https://skills.sh/deanpeters/product-manager-skills/storyboard
+
+jezweb/claude-skills@product-showcase 1.1K installs
+└ https://skills.sh/jezweb/claude-skills/product-showcase
+
+styleof/superpowers@ai-video-generation 2K installs
+└ https://skills.sh/styleof/superpowers/ai-video-generation
+
+barty-bart/motion-graphics@explainer-default 1.6K installs
+└ https://skills.sh/barty-bart/motion-graphics/explainer-default
+
+mengto/skills@browser-video-recording 1.5K installs
+└ https://skills.sh/mengto/skills/browser-video-recording
+
+mengto/skills@operational-enterprise-ai 1.5K installs
+└ https://skills.sh/mengto/skills/operational-enterprise-ai
+
+alirezarezvani/claude-skills@demo-video 723 installs
+└ https://skills.sh/alirezarezvani/claude-skills/demo-video
+
+remotion-dev/remotion@product-recording 139 installs
+└ https://skills.sh/remotion-dev/remotion/product-recording
+
+leonxlnx/cinetic@cinetic 1.4K installs
+└ https://skills.sh/leonxlnx/cinetic/cinetic
+
+nexscope-ai/amazon-skills@amazon-brand-analytics 1.2K installs
+└ https://skills.sh/nexscope-ai/amazon-skills/amazon-brand-analytics
+
+dembrandt/dembrandt-skills@authentic-product-representation 727 installs
+└ https://skills.sh/dembrandt/dembrandt-skills/authentic-product-representation
+
+asmartbear/asb-skills@asb-carol-define 665 installs
+└ https://skills.sh/asmartbear/asb-skills/asb-carol-define
+
+product-on-purpose/pm-skills@tool-design-sprint-sketch 647 installs
+└ https://skills.sh/product-on-purpose/pm-skills/tool-design-sprint-sketch
+
+ncklrs/startup-os-skills@website-copy-specialist 562 installs
+└ https://skills.sh/ncklrs/startup-os-skills/website-copy-specialist
+
+getopenscreen/openscreen@openscreen-demo 555 installs
+└ https://skills.sh/getopenscreen/openscreen/openscreen-demo
+
+scenario-labs/skills@scenario-ugc 538 installs
+└ https://skills.sh/scenario-labs/skills/scenario-ugc
+
+feitangyuan/onetake@onetake 538 installs
+└ https://skills.sh/feitangyuan/onetake/onetake
+
+ncklrs/startup-os-skills@vsl-storyboard-writer 483 installs
+└ https://skills.sh/ncklrs/startup-os-skills/vsl-storyboard-writer
+
+postplusai/postplus-skills@ugc-ad 482 installs
+└ https://skills.sh/postplusai/postplus-skills/ugc-ad
+
+jezweb/claude-skills@walkthrough-video 473 installs
+└ https://skills.sh/jezweb/claude-skills/walkthrough-video
+
+ncklrs/startup-os-skills@demo-specialist 228 installs
+└ https://skills.sh/ncklrs/startup-os-skills/demo-specialist
+
+mengto/skills@3d-orbit-inspect-demo 452 installs
+└ https://skills.sh/mengto/skills/3d-orbit-inspect-demo
+
+nilbuild/video-demo@video-demo 413 installs
+└ https://skills.sh/nilbuild/video-demo/video-demo
+
+onewave-ai/claude-skills@animate 405 installs
+└ https://skills.sh/onewave-ai/claude-skills/animate
+
+vibe-motion/skills@brand-launch-video-star 365 installs
+└ https://skills.sh/vibe-motion/skills/brand-launch-video-star
+
+imaimai17468/modern-short-video-skills@modern-short-video 355 installs
+└ https://skills.sh/imaimai17468/modern-short-video-skills/modern-short-video
+
+manojbajaj95/claude-gtm-plugin@conversion-rate-optimization 344 installs
+└ https://skills.sh/manojbajaj95/claude-gtm-plugin/conversion-rate-optimization
+
+mengto/skills@html-demo 325 installs
+└ https://skills.sh/mengto/skills/html-demo
+
+calesthio/generative-media-skills@product-ad-production 139 installs
+└ https://skills.sh/calesthio/generative-media-skills/product-ad-production
+
+memex-lab/product-launch-video-skill@product-launch-video 133 installs
+└ https://skills.sh/memex-lab/product-launch-video-skill/product-launch-video
+
+rieranthony/product-film-skill@product-film 132 installs
+└ https://skills.sh/rieranthony/product-film-skill/product-film
+
+new-xp/ultrademo@ultrademo 229 installs
+└ https://skills.sh/new-xp/ultrademo/ultrademo
+
+agentsorg/design-engineering@design-engineering 222 installs
+└ https://skills.sh/agentsorg/design-engineering/design-engineering
+
+sanky369/vibe-building-skills@remotion-script-writer 221 installs
+└ https://skills.sh/sanky369/vibe-building-skills/remotion-script-writer
+
+thecraighewitt/skills@demo-script 110 installs
+└ https://skills.sh/thecraighewitt/skills/demo-script
+
+guia-matthieu/clawfu-skills@persona-generator 217 installs
+└ https://skills.sh/guia-matthieu/clawfu-skills/persona-generator
+
+goldlegendw80/llm-video-maker@make-video 214 installs
+└ https://skills.sh/goldlegendw80/llm-video-maker/make-video
+
+guia-matthieu/clawfu-skills@jobs-to-be-done 204 installs
+└ https://skills.sh/guia-matthieu/clawfu-skills/jobs-to-be-done
+
+aidevgtm/gtm-cofounder@beyond-the-wrapper 176 installs
+└ https://skills.sh/aidevgtm/gtm-cofounder/beyond-the-wrapper
+
+csthink/dashmotion@dashmotion 174 installs
+└ https://skills.sh/csthink/dashmotion/dashmotion
+
+bradfrost/skills@vibe-killer 168 installs
+└ https://skills.sh/bradfrost/skills/vibe-killer
+
+digitalsamba/claude-code-video-toolkit@synthetic-ui-demo 166 installs
+└ https://skills.sh/digitalsamba/claude-code-video-toolkit/synthetic-ui-demo
+
+mathews-tom/armory@remotion-video 166 installs
+└ https://skills.sh/mathews-tom/armory/remotion-video
+
+buildfastwithai/buildfast-skills@motion-studio 148 installs
+└ https://skills.sh/buildfastwithai/buildfast-skills/motion-studio
+
+onewave-ai/claude-skills@hyperframes-sales-demo-builder 144 installs
+└ https://skills.sh/onewave-ai/claude-skills/hyperframes-sales-demo-builder
+
+ncklrs/startup-os-skills@qbr-facilitator 144 installs
+└ https://skills.sh/ncklrs/startup-os-skills/qbr-facilitator
+
+chadboyda/agent-gtm-skills@sales-motion-design 136 installs
+└ https://skills.sh/chadboyda/agent-gtm-skills/sales-motion-design
+
+clipcat-ai/clipcat-skill@clipcat 134 installs
+└ https://skills.sh/clipcat-ai/clipcat-skill/clipcat
+
+calesthio/generative-media-skills@ugc-ad-production 123 installs
+└ https://skills.sh/calesthio/generative-media-skills/ugc-ad-production
+
+rediumvex/ai-video-generator-claude@seedance-saas-launch 121 installs
+└ https://skills.sh/rediumvex/ai-video-generator-claude/seedance-saas-launch
+
+uxcel-lab/product-skills@ux-landing-page 120 installs
+└ https://skills.sh/uxcel-lab/product-skills/ux-landing-page
+
+404kidwiz/claude-supercode-skills@sales-engineer 108 installs
+└ https://skills.sh/404kidwiz/claude-supercode-skills/sales-engineer
+
+inference-sh/skills@ai-video-generation 14 installs
+└ https://skills.sh/inference-sh/skills/ai-video-generation
+
+skills-101/superpowers@ai-video-generation 13 installs
+└ https://skills.sh/skills-101/superpowers/ai-video-generation
+
+vyralcontent/content-skills@viral-short-form 11 installs
+└ https://skills.sh/vyralcontent/content-skills/viral-short-form
+
+halt-catch-fire/superpowers@ai-video-generation 11 installs
+└ https://skills.sh/halt-catch-fire/superpowers/ai-video-generation
+
+halt-catch-fire/mutiny@ai-video-generation 11 installs
+└ https://skills.sh/halt-catch-fire/mutiny/ai-video-generation
+
+inference-sh/skills@seedance 10 installs
+└ https://skills.sh/inference-sh/skills/seedance
+
+inference-sh/skills@p-video-avatar 9 installs
+└ https://skills.sh/inference-sh/skills/p-video-avatar
+
+inference-sh/skills@happyhorse 9 installs
+└ https://skills.sh/inference-sh/skills/happyhorse
+
+skills-101/superpowers@seedance 8 installs
+└ https://skills.sh/skills-101/superpowers/seedance
+
+halt-catch-fire/superpowers@seedance 7 installs
+└ https://skills.sh/halt-catch-fire/superpowers/seedance
+
+inference-sh/skills@customer-persona 6 installs
+└ https://skills.sh/inference-sh/skills/customer-persona
+
+inference-sh/skills@ai-marketing-videos 6 installs
+└ https://skills.sh/inference-sh/skills/ai-marketing-videos
+
+inference-sh/skills@explainer-video-guide 6 installs
+└ https://skills.sh/inference-sh/skills/explainer-video-guide
+
+halt-catch-fire/mutiny@seedance 6 installs
+└ https://skills.sh/halt-catch-fire/mutiny/seedance
+
+firecrawl/skills@firecrawl-demo-walkthrough 4K installs
+└ https://skills.sh/firecrawl/skills/firecrawl-demo-walkthrough
+
+101-skills/superpowers@happyhorse 13.5K installs
+└ https://skills.sh/101-skills/superpowers/happyhorse
+
+101-skills/superpowers@p-video-avatar 13.3K installs
+└ https://skills.sh/101-skills/superpowers/p-video-avatar
+
+magentosh/superpowers@p-video-avatar 11.1K installs
+└ https://skills.sh/magentosh/superpowers/p-video-avatar
+
+magentosh/superpowers@happyhorse 11K installs
+└ https://skills.sh/magentosh/superpowers/happyhorse
+
+qu-skills/superpowers@p-video-avatar 8.6K installs
+└ https://skills.sh/qu-skills/superpowers/p-video-avatar
+
+qu-skills/superpowers@happyhorse 8.6K installs
+└ https://skills.sh/qu-skills/superpowers/happyhorse
+
+skills-shell/superpowers@p-video-avatar 8.3K installs
+└ https://skills.sh/skills-shell/superpowers/p-video-avatar
+

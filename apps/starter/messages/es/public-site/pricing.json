@@ -1,0 +1,83 @@
+{
+  "PublicSite": {
+    "Pricing": {
+      "meta": {
+        "title": "Precios",
+        "description": "Compara los planes actuales, los periodos de facturación y los beneficios de cada espacio. Consulta las compras disponibles o pregunta por una oferta."
+      },
+      "eyebrow": "Planes y precios",
+      "title": "Elige la capacidad que necesitas.",
+      "description": "Compara las ofertas actuales, consulta qué incluye cada una y accede a tu espacio para revisar la facturación.",
+      "signIn": "Acceder a facturación",
+      "contactAction": "Contáctanos",
+      "plans": "Planes de suscripción",
+      "categories": {
+        "free": "Plan gratuito",
+        "subscription": "Suscripción",
+        "addon": "Complemento",
+        "one_time": "Compra única"
+      },
+      "included": "Incluido",
+      "capacity": "{amount, number} incluidos",
+      "additional": "+{amount, number} por unidad",
+      "quota": "{amount, number} por {interval, select, day {día} month {mes} year {año} other {periodo}}",
+      "credits": "{amount, number} créditos {interval, select, once {una vez} month {al mes} year {al año} other {por asignación}}",
+      "creditExpiry": "{expiry, select, never {Estos créditos no caducan.} grant_period_end {Los créditos sin usar caducan al terminar su periodo de asignación.} after_days {Los créditos sin usar caducan después de {days, plural, one {# día} other {# días}}.} other {Consulta las condiciones antes de comprar.}}",
+      "addonsEyebrow": "Espacio para crecer",
+      "addonsTitle": "Añade capacidad cuando la necesites.",
+      "addonsDescription": "Los complementos aumentan beneficios concretos. Se muestran separados de los planes base; consulta los requisitos y la cantidad en la facturación del espacio.",
+      "offerDescription": "Consulta los beneficios incluidos y las condiciones de facturación.",
+      "freePeriod": "sin cuota de suscripción",
+      "once": "pago único",
+      "pricePeriod": "/ {interval, select, month {mes} year {año} other {periodo}}",
+      "perUnit": "Precio por una unidad del complemento.",
+      "billedYearly": "El importe mostrado se cobra anualmente en un solo pago.",
+      "quantityLimit": "Hasta {maximum, number} unidades por compra.",
+      "reviewBilling": "Ver opciones de facturación",
+      "startFree": "Crear una cuenta gratuita",
+      "freeNote": "Empieza con los beneficios básicos incluidos.",
+      "checkoutNote": "Inicia sesión y revisa el espacio y las condiciones antes de pagar.",
+      "unavailableNote": "La compra en línea de esta oferta no está disponible. Consúltanos su disponibilidad.",
+      "comparisonTitle": "Compara los beneficios incluidos.",
+      "comparisonDescription": "Aquí se comparan los mismos beneficios de cada plan. Los complementos y las compras únicas se muestran por separado.",
+      "benefit": "Beneficio",
+      "notIncluded": "No incluido",
+      "scopeNote": "Estos beneficios corresponden a una unidad del producto. Tu espacio también puede tener complementos activos o beneficios concedidos por separado. Los límites describen derechos; las funciones disponibles dependen de este sitio.",
+      "oneTimeTitle": "Compras únicas",
+      "oneTimeDescription": "Estas compras no crean una suscripción recurrente. Consulta la caducidad de los créditos y los beneficios de cada oferta.",
+      "billingDisabledTitle": "La facturación en línea no está disponible aquí.",
+      "billingDisabledDescription": "Puedes comparar las ofertas publicadas, pero este sitio no acepta compras en línea.",
+      "checkoutPausedTitle": "Las nuevas compras están en pausa.",
+      "checkoutPausedDescription": "Puedes seguir comparando ofertas. Los clientes existentes pueden iniciar sesión para revisar la facturación y gestionar su suscripción.",
+      "emptyTitle": "No hay ofertas públicas disponibles.",
+      "emptyDescription": "Contáctanos para consultar los planes y las opciones de compra.",
+      "faqEyebrow": "Antes de elegir",
+      "faqTitle": "Cómo funciona la facturación.",
+      "faqDescription": "Algunos detalles para elegir la oferta adecuada y saber cuál es el siguiente paso.",
+      "faq": {
+        "billing": {
+          "question": "¿Cómo compro un plan?",
+          "answer": "Cuando la compra en línea esté disponible, accede a facturación e inicia sesión. Revisa el espacio, la oferta y las condiciones de pago antes de confirmar. Si una compra no está disponible, usa el enlace de contacto para consultar su disponibilidad."
+        },
+        "workspace": {
+          "question": "¿Un plan cubre todos los espacios?",
+          "answer": "La facturación pertenece a un espacio. Tu espacio personal y los espacios compartidos tienen suscripciones y beneficios separados. La página de facturación abre el espacio seleccionado; compruébalo antes de comprar."
+        },
+        "addons": {
+          "question": "¿En qué se diferencian los complementos y las compras únicas?",
+          "answer": "Los complementos añaden beneficios a un plan base. Sus cargos recurrentes y su cantidad se muestran por separado. Las compras únicas no tienen cuota recurrente, pero sus beneficios pueden caducar. Esta página solo muestra los productos que se ofrecen actualmente."
+        },
+        "trial": {
+          "question": "¿Está garantizada una prueba gratuita?",
+          "answer": "No. La duración de prueba que se muestra pertenece a esa oferta. Su disponibilidad se confirma al iniciar sesión en facturación y depende de los requisitos de la cuenta. Revisa allí las condiciones antes de comenzar."
+        },
+        "access": {
+          "question": "¿Cuándo se activan los beneficios de pago?",
+          "answer": "El acceso de pago depende del estado del pago y de la suscripción registrado por el servicio de facturación. Volver de la página de pago no activa por sí solo los beneficios. Consulta el estado en la facturación del espacio y contáctanos si necesitas ayuda."
+        }
+      },
+      "trial": "{days, plural, one {# día de prueba para cuentas que cumplan los requisitos} other {# días de prueba para cuentas que cumplan los requisitos}}",
+      "additionalQuota": "+{amount, number} por {interval, select, day {día} month {mes} year {año} other {periodo}} por unidad"
+    }
+  }
+}

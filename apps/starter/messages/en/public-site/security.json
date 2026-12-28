@@ -1,0 +1,82 @@
+{
+  "PublicSite": {
+    "Security": {
+      "meta": {
+        "title": "Security",
+        "description": "Review implemented account, session and API safeguards and learn how to report a suspected vulnerability."
+      },
+      "eyebrow": "Security",
+      "title": "Understand the safeguards. Know how to report.",
+      "description": "Security starts with controls you can inspect in the source. This page explains the template’s implemented protections and how to send a suspected vulnerability to the operator.",
+      "reportAction": "Report a security issue",
+      "authAction": "Read the authentication guide",
+      "controlsTitle": "Protections in the application.",
+      "controlsDescription": "These describe implemented mechanisms, not a certification or a guarantee about every deployment. Optional providers and protections depend on configuration.",
+      "controls": {
+        "passwords": {
+          "title": "Password hashing",
+          "description": "Passwords are stored as salted PBKDF2-SHA-256 hashes with 100,000 iterations."
+        },
+        "passkeys": {
+          "title": "Passkey authentication",
+          "description": "WebAuthn provides passkey registration and sign-in, offering an alternative to a password for supported devices."
+        },
+        "sessions": {
+          "title": "Managed sessions",
+          "description": "The authentication cookie is HttpOnly and SameSite=Lax, with Secure on HTTPS. Account settings provide session visibility and revocation."
+        },
+        "authorization": {
+          "title": "Server-side permissions",
+          "description": "Team membership and permissions gate workspace operations. Administrative functions have separate authorization checks."
+        },
+        "credentials": {
+          "title": "Scoped developer credentials",
+          "description": "API keys are hashed and their secrets are shown once. Scopes, revocation and OAuth consent constrain developer and agent access."
+        },
+        "validation": {
+          "title": "Validation and abuse controls",
+          "description": "Bounded request schemas and rate limits protect application entry points. Turnstile adds bot checks when configured and enabled."
+        }
+      },
+      "reportTitle": "Report a suspected vulnerability privately.",
+      "reportDescription": "Use accounts and data you control to demonstrate an issue. Stop if testing would expose another person’s information or disrupt the service.",
+      "steps": {
+        "prepare": {
+          "title": "Prepare a minimal report",
+          "description": "Include the affected page or endpoint, reproduction steps, expected and actual behavior, and likely impact. Remove secrets and unrelated personal data."
+        },
+        "send": {
+          "title": "Use the reporting channel",
+          "description": "Use the report button above. If it opens the feedback form, identify the message as a security report and include a contact email for follow-up."
+        },
+        "coordinate": {
+          "title": "Coordinate before publishing",
+          "description": "Keep exploit details private while the operator reviews the report. There is no published response-time or bounty commitment on this page."
+        }
+      },
+      "channelTitle": "Security reporting email",
+      "fallbackTitle": "Use the feedback form for an initial report.",
+      "fallbackDescription": "No dedicated security email is configured. The feedback form sends your message to the operator rather than publishing it. It is not an encrypted disclosure channel; begin with a minimal summary and contact details.",
+      "scopeTitle": "What these statements cover.",
+      "scopeDescription": "The source describes the template’s mechanisms. A derived product’s configuration, hosting practices, data retention and security obligations remain the operator’s responsibility. This page makes no audit, certification, uptime or compliance claim.",
+      "resources": {
+        "source": {
+          "title": "Inspect the source",
+          "description": "Review the implementation and the configuration that controls optional integrations."
+        },
+        "auth": {
+          "title": "API authentication",
+          "description": "Understand credentials, scopes, expiry and revocation."
+        },
+        "mcp": {
+          "title": "Agent access",
+          "description": "Connect an MCP client with the permissions your workflow needs."
+        },
+        "privacy": {
+          "title": "Privacy policy",
+          "description": "Review the operator’s published information about handling personal data."
+        }
+      }
+    }
+  }
+}

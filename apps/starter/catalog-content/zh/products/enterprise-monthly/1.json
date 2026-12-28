@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "enterprise-monthly",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "具有独立容量规则的按月商品",
+  "description": "引用固定版本的工作区权益包。商品名称不代表规则之外的支持、安全或服务等级承诺。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

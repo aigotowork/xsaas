@@ -1,0 +1,18 @@
+{
+  "Client": {
+    "Landing": {
+      "Cta": {
+        "titleLine1": "Un comando para clonarlo.",
+        "titleLine2": "Tuyo para lanzarlo.",
+        "description": "Gratis y de código abierto. Sin cuotas de licencia ni atribución obligatoria. Bifúrcalo, renómbralo y hazlo tuyo.",
+        "copy": "Copiar",
+        "copyAriaLabel": "Copiar comando de clonación",
+        "starOnGithub": "Danos una estrella en GitHub",
+        "exploreDemo": "Explora la demo"
+      },
+      "DeployTerminal": {
+        "windowTitle": "Flujo de compilación y publicación (ilustración)"
+      }
+    }
+  }
+}

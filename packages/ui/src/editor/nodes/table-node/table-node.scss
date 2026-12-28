@@ -1,0 +1,75 @@
+.tiptap.ProseMirror {
+  table {
+    border-collapse: collapse;
+    table-layout: fixed;
+    width: 100%;
+    margin: var(--ds-space-6) 0;
+    overflow: hidden;
+    border: var(--border-width) solid var(--tt-border-color);
+    border-radius: var(--tt-radius-md);
+
+    td,
+    th {
+      min-width: var(--tt-table-cell-min-width);
+      border: var(--border-width) solid var(--tt-border-color);
+      padding: var(--ds-space-2) var(--ds-space-3);
+      vertical-align: top;
+      box-sizing: border-box;
+      position: relative;
+
+      > * {
+        margin-bottom: 0;
+      }
+
+      p {
+        margin: 0;
+      }
+    }
+
+    th {
+      font-weight: var(--tt-font-weight-strong);
+      text-align: left;
+      background-color: var(--tt-gray-light-a-50);
+
+      .dark & {
+        background-color: var(--tt-gray-dark-a-100);
+      }
+    }
+
+    .selectedCell {
+      background-color: var(--tt-brand-color-100);
+
+      .dark & {
+        background-color: var(--tt-brand-color-900);
+      }
+    }
+
+    .column-resize-handle {
+      position: absolute;
+      right: calc(0px - var(--tt-table-resize-handle-outset));
+      top: 0;
+      bottom: calc(0px - var(--tt-table-resize-handle-outset));
+      width: calc(
+        var(--tt-table-resize-handle-outset) + var(--tt-table-resize-handle-outset)
+      );
+      background-color: var(--tt-brand-color-500);
+      pointer-events: none;
+    }
+  }
+
+  .tableWrapper {
+    padding: var(--ds-space-4) 0;
+    overflow-x: auto;
+  }
+
+  table:not(.ProseMirror-selectednode) {
+    td:hover,
+    th:hover {
+      background-color: var(--tt-gray-light-a-100);
+
+      .dark & {
+        background-color: var(--tt-gray-dark-a-200);
+      }
+    }
+  }
+}

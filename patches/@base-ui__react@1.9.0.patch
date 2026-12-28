@@ -1,0 +1,407 @@
+diff --git a/floating-ui-react/components/FloatingPortal.js b/floating-ui-react/components/FloatingPortal.js
+index 0b4b5ff31a3ec65fae71702226fd1fcd77cf1946..ed3268b515ead749f310164f44eb58526b208603 100644
+--- a/floating-ui-react/components/FloatingPortal.js
++++ b/floating-ui-react/components/FloatingPortal.js
+@@ -146,7 +146,7 @@ const FloatingPortal = exports.FloatingPortal = /*#__PURE__*/React.forwardRef(fu
+     // element outside or using the mouse.
+     function onFocus(event) {
+       if (portalNode && event.relatedTarget && (0, _tabbable.isOutsideEvent)(event)) {
+-        if (event.type === 'focusin') {
++        if (event.type === 'focus') {
+           if (focusInsideDisabledRef.current) {
+             (0, _tabbable.enableFocusInside)(portalNode);
+             focusInsideDisabledRef.current = false;
+@@ -158,9 +158,8 @@ const FloatingPortal = exports.FloatingPortal = /*#__PURE__*/React.forwardRef(fu
+       }
+     }
+ 
+-    // Listen to the event on the capture phase so they run before the focus
+-    // trap elements onFocus prop is called.
+-    return (0, _mergeCleanups.mergeCleanups)((0, _addEventListener.addEventListener)(portalNode, 'focusin', onFocus, true), (0, _addEventListener.addEventListener)(portalNode, 'focusout', onFocus, true));
++    // Restore tab stops during native capture before a guard's native focus redirect.
++    return (0, _mergeCleanups.mergeCleanups)((0, _addEventListener.addEventListener)(portalNode, 'focus', onFocus, true), (0, _addEventListener.addEventListener)(portalNode, 'blur', onFocus, true));
+   }, [portalNode, modal]);
+   (0, _useIsoLayoutEffect.useIsoLayoutEffect)(() => {
+     if (!portalNode || open !== true || !focusInsideDisabledRef.current) {
+@@ -209,7 +208,7 @@ const FloatingPortal = exports.FloatingPortal = /*#__PURE__*/React.forwardRef(fu
+             const nextTabbable = (0, _tabbable.getNextTabbable)(domReference);
+             nextTabbable?.focus();
+             if (focusManagerState?.closeOnFocusOut) {
+-              focusManagerState?.onOpenChange(false, (0, _createBaseUIEventDetails.createChangeEventDetails)(_reasons.REASONS.focusOut, event.nativeEvent));
++              focusManagerState?.onOpenChange(false, (0, _createBaseUIEventDetails.createChangeEventDetails)(_reasons.REASONS.focusOut, event));
+             }
+           }
+         }
+diff --git a/floating-ui-react/components/FloatingPortal.mjs b/floating-ui-react/components/FloatingPortal.mjs
+index 7a9f72636e217a7f906844fe3f8ebde171890518..03bbe6bf9b9c6279ddbfde0a4af307c43219bce6 100644
+--- a/floating-ui-react/components/FloatingPortal.mjs
++++ b/floating-ui-react/components/FloatingPortal.mjs
+@@ -137,7 +137,7 @@ export const FloatingPortal = /*#__PURE__*/React.forwardRef(function FloatingPor
+     // element outside or using the mouse.
+     function onFocus(event) {
+       if (portalNode && event.relatedTarget && isOutsideEvent(event)) {
+-        if (event.type === 'focusin') {
++        if (event.type === 'focus') {
+           if (focusInsideDisabledRef.current) {
+             enableFocusInside(portalNode);
+             focusInsideDisabledRef.current = false;
+@@ -149,9 +149,8 @@ export const FloatingPortal = /*#__PURE__*/React.forwardRef(function FloatingPor
+       }
+     }
+ 
+-    // Listen to the event on the capture phase so they run before the focus
+-    // trap elements onFocus prop is called.
+-    return mergeCleanups(addEventListener(portalNode, 'focusin', onFocus, true), addEventListener(portalNode, 'focusout', onFocus, true));
++    // Restore tab stops during native capture before a guard's native focus redirect.
++    return mergeCleanups(addEventListener(portalNode, 'focus', onFocus, true), addEventListener(portalNode, 'blur', onFocus, true));
+   }, [portalNode, modal]);
+   useIsoLayoutEffect(() => {
+     if (!portalNode || open !== true || !focusInsideDisabledRef.current) {
+@@ -200,7 +199,7 @@ export const FloatingPortal = /*#__PURE__*/React.forwardRef(function FloatingPor
+             const nextTabbable = getNextTabbable(domReference);
+             nextTabbable?.focus();
+             if (focusManagerState?.closeOnFocusOut) {
+-              focusManagerState?.onOpenChange(false, createChangeEventDetails(REASONS.focusOut, event.nativeEvent));
++              focusManagerState?.onOpenChange(false, createChangeEventDetails(REASONS.focusOut, event));
+             }
+           }
+         }
+diff --git a/navigation-menu/positioner/NavigationMenuPositioner.js b/navigation-menu/positioner/NavigationMenuPositioner.js
+index 445b0028240cb4510d23c052faef3f9cba2d29b6..41773f6d859c55ccb0db05c99447e1da5af805e6 100644
+--- a/navigation-menu/positioner/NavigationMenuPositioner.js
++++ b/navigation-menu/positioner/NavigationMenuPositioner.js
+@@ -79,15 +79,14 @@ const NavigationMenuPositioner = exports.NavigationMenuPositioner = /*#__PURE__*
+     // element outside or using the mouse.
+     function onFocus(event) {
+       if (positionerElement && (0, _utils.isOutsideEvent)(event)) {
+-        const focusing = event.type === 'focusin';
++        const focusing = event.type === 'focus';
+         const manageFocus = focusing ? _utils.enableFocusInside : _utils.disableFocusInside;
+         manageFocus(positionerElement);
+       }
+     }
+ 
+-    // Listen to the event on the capture phase so they run before the focus
+-    // trap elements onFocus prop is called.
+-    return (0, _mergeCleanups.mergeCleanups)((0, _addEventListener.addEventListener)(positionerElement, 'focusin', onFocus, true), (0, _addEventListener.addEventListener)(positionerElement, 'focusout', onFocus, true));
++    // Restore tab stops during native capture before a guard's native focus redirect.
++    return (0, _mergeCleanups.mergeCleanups)((0, _addEventListener.addEventListener)(positionerElement, 'focus', onFocus, true), (0, _addEventListener.addEventListener)(positionerElement, 'blur', onFocus, true));
+   }, [positionerElement]);
+   const domReference = (floatingRootContext || EMPTY_ROOT_CONTEXT).useState('domReferenceElement');
+   const positioning = (0, _useNavigationMenuAnchorPositioning.useNavigationMenuAnchorPositioning)({
+diff --git a/navigation-menu/positioner/NavigationMenuPositioner.mjs b/navigation-menu/positioner/NavigationMenuPositioner.mjs
+index 892b41bbd0eab395f8e8620846917087952a25f2..149d781be79f4ac0076a01b25f1a17b38cfa0980 100644
+--- a/navigation-menu/positioner/NavigationMenuPositioner.mjs
++++ b/navigation-menu/positioner/NavigationMenuPositioner.mjs
+@@ -73,15 +73,14 @@ export const NavigationMenuPositioner = /*#__PURE__*/React.forwardRef(function N
+     // element outside or using the mouse.
+     function onFocus(event) {
+       if (positionerElement && isOutsideEvent(event)) {
+-        const focusing = event.type === 'focusin';
++        const focusing = event.type === 'focus';
+         const manageFocus = focusing ? enableFocusInside : disableFocusInside;
+         manageFocus(positionerElement);
+       }
+     }
+ 
+-    // Listen to the event on the capture phase so they run before the focus
+-    // trap elements onFocus prop is called.
+-    return mergeCleanups(addEventListener(positionerElement, 'focusin', onFocus, true), addEventListener(positionerElement, 'focusout', onFocus, true));
++    // Restore tab stops during native capture before a guard's native focus redirect.
++    return mergeCleanups(addEventListener(positionerElement, 'focus', onFocus, true), addEventListener(positionerElement, 'blur', onFocus, true));
+   }, [positionerElement]);
+   const domReference = (floatingRootContext || EMPTY_ROOT_CONTEXT).useState('domReferenceElement');
+   const positioning = useNavigationMenuAnchorPositioning({
+diff --git a/navigation-menu/trigger/NavigationMenuTrigger.js b/navigation-menu/trigger/NavigationMenuTrigger.js
+index ca52f85b6a15e7b448b2962809c01e1753b7fef2..bbeda2206817e64148a14c7c89b5d7170c6cb7ab 100644
+--- a/navigation-menu/trigger/NavigationMenuTrigger.js
++++ b/navigation-menu/trigger/NavigationMenuTrigger.js
+@@ -610,7 +610,7 @@ const NavigationMenuTrigger = exports.NavigationMenuTrigger = /*#__PURE__*/React
+             }
+             nextTabbable?.focus();
+             if ((!nested || positionerElement) && !(0, _utils.contains)(rootRef.current, nextTabbable)) {
+-              setValue(null, (0, _createBaseUIEventDetails.createChangeEventDetails)(_reasons.REASONS.focusOut, event.nativeEvent));
++              setValue(null, (0, _createBaseUIEventDetails.createChangeEventDetails)(_reasons.REASONS.focusOut, event));
+             }
+           }
+         }
+diff --git a/navigation-menu/trigger/NavigationMenuTrigger.mjs b/navigation-menu/trigger/NavigationMenuTrigger.mjs
+index 942190ed909e5a850e160985f2d05c1621788ada..f9ceb73259c1f1b37e2526ef06ab717fc3b862e2 100644
+--- a/navigation-menu/trigger/NavigationMenuTrigger.mjs
++++ b/navigation-menu/trigger/NavigationMenuTrigger.mjs
+@@ -604,7 +604,7 @@ export const NavigationMenuTrigger = /*#__PURE__*/React.forwardRef(function Navi
+             }
+             nextTabbable?.focus();
+             if ((!nested || positionerElement) && !contains(rootRef.current, nextTabbable)) {
+-              setValue(null, createChangeEventDetails(REASONS.focusOut, event.nativeEvent));
++              setValue(null, createChangeEventDetails(REASONS.focusOut, event));
+             }
+           }
+         }
+diff --git a/toast/viewport/ToastViewport.js b/toast/viewport/ToastViewport.js
+index e0fe74e3a804aa4766bb8a31d14205c865b800e2..0832f6b828c205c2bf0d940bddfa1e9c111be6a4 100644
+--- a/toast/viewport/ToastViewport.js
++++ b/toast/viewport/ToastViewport.js
+@@ -34,7 +34,6 @@ var _jsxRuntime = require("react/jsx-runtime");
+   } = componentProps;
+   const store = (0, _ToastProviderContext.useToastProviderContext)();
+   const windowFocusTimeout = (0, _useTimeout.useTimeout)();
+-  const handlingFocusGuardRef = React.useRef(false);
+   const markedReadyForMouseLeaveRef = React.useRef(false);
+   const touchActiveRef = React.useRef(false);
+   const isEmpty = store.useState('isEmpty');
+@@ -91,8 +90,6 @@ var _jsxRuntime = require("react/jsx-runtime");
+     return (0, _mergeCleanups.mergeCleanups)((0, _addEventListener.addEventListener)(win, 'keydown', handleGlobalKeyDown), (0, _addEventListener.addEventListener)(win, 'blur', handleWindowBlur, true), (0, _addEventListener.addEventListener)(win, 'focus', handleWindowFocus, true), (0, _addEventListener.addEventListener)(doc, 'pointerdown', store.handleDocumentPointerDown, true));
+   }, [store, windowFocusTimeout, isEmpty]);
+   function handleFocusGuard(event) {
+-    handlingFocusGuardRef.current = true;
+-
+     // If we're coming off the container, move to the first toast that can hold
+     // focus, skipping toasts that are animating out or inert because they're limited.
+     const firstFocusableToast = event.relatedTarget === store.state.viewport ? toasts.find(toast => toast.transitionStatus !== 'ending' && !toast.limited) : undefined;
+@@ -149,9 +146,10 @@ var _jsxRuntime = require("react/jsx-runtime");
+     touchActiveRef.current = false;
+     flushMouseLeave();
+   }
+-  function handleFocus() {
+-    if (handlingFocusGuardRef.current) {
+-      handlingFocusGuardRef.current = false;
++  function handleFocus(event) {
++    // Native redirects may prevent guard focusin entirely. Ignore the guard's own
++    // event without suppressing a subsequent real focus inside the viewport.
++    if ((0, _utils.getTarget)(event.nativeEvent)?.hasAttribute?.('data-base-ui-focus-guard')) {
+       return;
+     }
+     if (focused) {
+diff --git a/toast/viewport/ToastViewport.mjs b/toast/viewport/ToastViewport.mjs
+index 35f9ba012e86711f187001e36895d1c1f66a1c43..5ad1ab433c08ba4c3b1558b72d6e4e94f437773f 100644
+--- a/toast/viewport/ToastViewport.mjs
++++ b/toast/viewport/ToastViewport.mjs
+@@ -30,7 +30,6 @@ export const ToastViewport = /*#__PURE__*/React.forwardRef(function ToastViewpor
+   } = componentProps;
+   const store = useToastProviderContext();
+   const windowFocusTimeout = useTimeout();
+-  const handlingFocusGuardRef = React.useRef(false);
+   const markedReadyForMouseLeaveRef = React.useRef(false);
+   const touchActiveRef = React.useRef(false);
+   const isEmpty = store.useState('isEmpty');
+@@ -87,8 +86,6 @@ export const ToastViewport = /*#__PURE__*/React.forwardRef(function ToastViewpor
+     return mergeCleanups(addEventListener(win, 'keydown', handleGlobalKeyDown), addEventListener(win, 'blur', handleWindowBlur, true), addEventListener(win, 'focus', handleWindowFocus, true), addEventListener(doc, 'pointerdown', store.handleDocumentPointerDown, true));
+   }, [store, windowFocusTimeout, isEmpty]);
+   function handleFocusGuard(event) {
+-    handlingFocusGuardRef.current = true;
+-
+     // If we're coming off the container, move to the first toast that can hold
+     // focus, skipping toasts that are animating out or inert because they're limited.
+     const firstFocusableToast = event.relatedTarget === store.state.viewport ? toasts.find(toast => toast.transitionStatus !== 'ending' && !toast.limited) : undefined;
+@@ -145,9 +142,10 @@ export const ToastViewport = /*#__PURE__*/React.forwardRef(function ToastViewpor
+     touchActiveRef.current = false;
+     flushMouseLeave();
+   }
+-  function handleFocus() {
+-    if (handlingFocusGuardRef.current) {
+-      handlingFocusGuardRef.current = false;
++  function handleFocus(event) {
++    // Native redirects may prevent guard focusin entirely. Ignore the guard's own
++    // event without suppressing a subsequent real focus inside the viewport.
++    if (getTarget(event.nativeEvent)?.hasAttribute?.('data-base-ui-focus-guard')) {
+       return;
+     }
+     if (focused) {
+diff --git a/utils/FocusGuard.d.mts b/utils/FocusGuard.d.mts
+index 8cec2e9ced0d3575a0f7b97c7396d5bcefe0ea5e..f1e6e68bd98169cd6afd9cf9d723e0795ceb1761 100644
+--- a/utils/FocusGuard.d.mts
++++ b/utils/FocusGuard.d.mts
+@@ -1 +1,11 @@
+-export {};
+\ No newline at end of file
++import type * as React from 'react';
++
++/** Native event during the guard callback; currentTarget is cleared after dispatch. */
++export interface FocusGuardEvent extends FocusEvent {
++  readonly currentTarget: HTMLSpanElement;
++}
++export interface FocusGuardProps extends Omit<React.ComponentPropsWithoutRef<'span'>, 'onFocus'> {
++  onFocus?: ((event: FocusGuardEvent) => void) | undefined;
++}
++/** @internal */
++export declare const FocusGuard: React.ForwardRefExoticComponent<FocusGuardProps & React.RefAttributes<HTMLSpanElement>>;
+\ No newline at end of file
+diff --git a/utils/FocusGuard.d.ts b/utils/FocusGuard.d.ts
+index 8cec2e9ced0d3575a0f7b97c7396d5bcefe0ea5e..f1e6e68bd98169cd6afd9cf9d723e0795ceb1761 100644
+--- a/utils/FocusGuard.d.ts
++++ b/utils/FocusGuard.d.ts
+@@ -1 +1,11 @@
+-export {};
+\ No newline at end of file
++import type * as React from 'react';
++
++/** Native event during the guard callback; currentTarget is cleared after dispatch. */
++export interface FocusGuardEvent extends FocusEvent {
++  readonly currentTarget: HTMLSpanElement;
++}
++export interface FocusGuardProps extends Omit<React.ComponentPropsWithoutRef<'span'>, 'onFocus'> {
++  onFocus?: ((event: FocusGuardEvent) => void) | undefined;
++}
++/** @internal */
++export declare const FocusGuard: React.ForwardRefExoticComponent<FocusGuardProps & React.RefAttributes<HTMLSpanElement>>;
+\ No newline at end of file
+diff --git a/utils/FocusGuard.js b/utils/FocusGuard.js
+index 05192b968da8a6194387f849fd7b0b0eb5437545..d22a5ed19577cc39ba512b1b6c999e12a7d56570 100644
+--- a/utils/FocusGuard.js
++++ b/utils/FocusGuard.js
+@@ -8,12 +8,29 @@ Object.defineProperty(exports, "__esModule", {
+ exports.FocusGuard = void 0;
+ var React = _interopRequireWildcard(require("react"));
+ var _useIsoLayoutEffect = require("@base-ui/utils/useIsoLayoutEffect");
++var _useMergedRefs = require("@base-ui/utils/useMergedRefs");
++var _useStableCallback = require("@base-ui/utils/useStableCallback");
+ var _platform = require("@base-ui/utils/platform");
+ var _visuallyHidden = require("@base-ui/utils/visuallyHidden");
+ var _jsxRuntime = require("react/jsx-runtime");
+ /**
+  * @internal
+  */const FocusGuard = exports.FocusGuard = /*#__PURE__*/React.forwardRef(function FocusGuard(props, ref) {
++  const { onFocus, ...elementProps } = props;
++  const elementRef = React.useRef(null);
++  const handleFocus = (0, _useStableCallback.useStableCallback)(onFocus);
++  const hasFocusHandler = onFocus != null;
++  const setElementRef = React.useCallback(element => {
++    if (elementRef.current) {
++      elementRef.current.onfocus = null;
++    }
++    elementRef.current = element;
++    if (element) {
++      // The real redirect owns native focus; do not also dispatch through React focusin.
++      element.onfocus = hasFocusHandler ? handleFocus : null;
++    }
++  }, [handleFocus, hasFocusHandler]);
++  const mergedRef = (0, _useMergedRefs.useMergedRefs)(setElementRef, ref);
+   const [role, setRole] = React.useState();
+   (0, _useIsoLayoutEffect.useIsoLayoutEffect)(() => {
+     // Unlike NVDA and JAWS, VoiceOver's virtual cursor triggers `onFocus` as
+@@ -30,8 +47,8 @@ var _jsxRuntime = require("react/jsx-runtime");
+     role
+   };
+   return /*#__PURE__*/(0, _jsxRuntime.jsx)("span", {
+-    ...props,
+-    ref: ref,
++    ...elementProps,
++    ref: mergedRef,
+     style: _visuallyHidden.visuallyHidden,
+     "aria-hidden": role ? undefined : true,
+     ...restProps,
+diff --git a/utils/FocusGuard.mjs b/utils/FocusGuard.mjs
+index 9e45e5858600ef6c25bd1c887f438cac09ec222d..9f639b807dd02b915a257b777cbd5c638164a6dc 100644
+--- a/utils/FocusGuard.mjs
++++ b/utils/FocusGuard.mjs
+@@ -2,6 +2,8 @@
+ 
+ import * as React from 'react';
+ import { useIsoLayoutEffect } from '@base-ui/utils/useIsoLayoutEffect';
++import { useMergedRefs } from '@base-ui/utils/useMergedRefs';
++import { useStableCallback } from '@base-ui/utils/useStableCallback';
+ import { platform } from '@base-ui/utils/platform';
+ import { visuallyHidden } from '@base-ui/utils/visuallyHidden';
+ 
+@@ -10,6 +12,21 @@ import { visuallyHidden } from '@base-ui/utils/visuallyHidden';
+  */
+ import { jsx as _jsx } from "react/jsx-runtime";
+ export const FocusGuard = /*#__PURE__*/React.forwardRef(function FocusGuard(props, ref) {
++  const { onFocus, ...elementProps } = props;
++  const elementRef = React.useRef(null);
++  const handleFocus = useStableCallback(onFocus);
++  const hasFocusHandler = onFocus != null;
++  const setElementRef = React.useCallback(element => {
++    if (elementRef.current) {
++      elementRef.current.onfocus = null;
++    }
++    elementRef.current = element;
++    if (element) {
++      // The real redirect owns native focus; do not also dispatch through React focusin.
++      element.onfocus = hasFocusHandler ? handleFocus : null;
++    }
++  }, [handleFocus, hasFocusHandler]);
++  const mergedRef = useMergedRefs(setElementRef, ref);
+   const [role, setRole] = React.useState();
+   useIsoLayoutEffect(() => {
+     // Unlike NVDA and JAWS, VoiceOver's virtual cursor triggers `onFocus` as
+@@ -26,8 +43,8 @@ export const FocusGuard = /*#__PURE__*/React.forwardRef(function FocusGuard(prop
+     role
+   };
+   return /*#__PURE__*/_jsx("span", {
+-    ...props,
+-    ref: ref,
++    ...elementProps,
++    ref: mergedRef,
+     style: visuallyHidden,
+     "aria-hidden": role ? undefined : true,
+     ...restProps,
+diff --git a/utils/popups/useTriggerFocusGuards.d.mts b/utils/popups/useTriggerFocusGuards.d.mts
+index eeb43a2b540887964dfef4c94710dab314319f5d..8e860b4f2adaa2e858ecc849055bbd251bd5dff0 100644
+--- a/utils/popups/useTriggerFocusGuards.d.mts
++++ b/utils/popups/useTriggerFocusGuards.d.mts
+@@ -1,4 +1,5 @@
+ import type * as React from 'react';
++import type { FocusGuardEvent } from "../FocusGuard.mjs";
+ import type { BaseUIChangeEventDetails } from "../../internals/createBaseUIEventDetails.mjs";
+ import { REASONS } from "../../internals/reasons.mjs";
+ /**
+@@ -26,7 +27,7 @@ interface TriggerFocusGuardStore {
+  * tabbable element when the guards receive focus (i.e. when the user tabs out).
+  */
+ export declare function useTriggerFocusGuards(store: TriggerFocusGuardStore, triggerElementRef: React.RefObject<HTMLElement | null>): {
+-  handlePreFocusGuardFocus: (event: React.FocusEvent<HTMLElement>) => void;
+-  handleFocusTargetFocus: (event: React.FocusEvent<HTMLElement>) => void;
++  handlePreFocusGuardFocus: (event: FocusGuardEvent) => void;
++  handleFocusTargetFocus: (event: FocusGuardEvent) => void;
+ };
+ export {};
+\ No newline at end of file
+diff --git a/utils/popups/useTriggerFocusGuards.d.ts b/utils/popups/useTriggerFocusGuards.d.ts
+index 497b8668411721eb183a52cbbc1009c0a750f6c8..d180c672c3641a01d5dff062f4f67b2fe6db1830 100644
+--- a/utils/popups/useTriggerFocusGuards.d.ts
++++ b/utils/popups/useTriggerFocusGuards.d.ts
+@@ -1,4 +1,5 @@
+ import type * as React from 'react';
++import type { FocusGuardEvent } from "../FocusGuard.js";
+ import type { BaseUIChangeEventDetails } from "../../internals/createBaseUIEventDetails.js";
+ import { REASONS } from "../../internals/reasons.js";
+ /**
+@@ -26,7 +27,7 @@ interface TriggerFocusGuardStore {
+  * tabbable element when the guards receive focus (i.e. when the user tabs out).
+  */
+ export declare function useTriggerFocusGuards(store: TriggerFocusGuardStore, triggerElementRef: React.RefObject<HTMLElement | null>): {
+-  handlePreFocusGuardFocus: (event: React.FocusEvent<HTMLElement>) => void;
+-  handleFocusTargetFocus: (event: React.FocusEvent<HTMLElement>) => void;
++  handlePreFocusGuardFocus: (event: FocusGuardEvent) => void;
++  handleFocusTargetFocus: (event: FocusGuardEvent) => void;
+ };
+ export {};
+\ No newline at end of file
+diff --git a/utils/popups/useTriggerFocusGuards.js b/utils/popups/useTriggerFocusGuards.js
+index 755f84bf4fb5019350ed77d0bceb33b74e342319..1bd5bfd523b44e6c4bad7715bb61ce14be05d309 100644
+--- a/utils/popups/useTriggerFocusGuards.js
++++ b/utils/popups/useTriggerFocusGuards.js
+@@ -26,7 +26,7 @@ function useTriggerFocusGuards(store, triggerElementRef) {
+   function closeAndFocus(event, direction, positionerElement) {
+     const guard = event.currentTarget;
+     ReactDOM.flushSync(() => {
+-      store.setOpen(false, (0, _createBaseUIEventDetails.createChangeEventDetails)(_reasons.REASONS.focusOut, event.nativeEvent, guard));
++      store.setOpen(false, (0, _createBaseUIEventDetails.createChangeEventDetails)(_reasons.REASONS.focusOut, event, guard));
+     });
+ 
+     // The close callback may change the tab order. Resolve it after the flush, using
+diff --git a/utils/popups/useTriggerFocusGuards.mjs b/utils/popups/useTriggerFocusGuards.mjs
+index beb308e1e6fc8fa3f5758ea8cb88ff0afc7f9522..3bba7602b0aaf3012cca5a48654ea6d9bf310e50 100644
+--- a/utils/popups/useTriggerFocusGuards.mjs
++++ b/utils/popups/useTriggerFocusGuards.mjs
+@@ -21,7 +21,7 @@ export function useTriggerFocusGuards(store, triggerElementRef) {
+   function closeAndFocus(event, direction, positionerElement) {
+     const guard = event.currentTarget;
+     ReactDOM.flushSync(() => {
+-      store.setOpen(false, createChangeEventDetails(REASONS.focusOut, event.nativeEvent, guard));
++      store.setOpen(false, createChangeEventDetails(REASONS.focusOut, event, guard));
+     });
+ 
+     // The close callback may change the tab order. Resolve it after the flush, using

@@ -1,0 +1,11 @@
+@utility text-balance {
+  text-wrap: balance;
+}
+
+/* Marketing backdrop: color, line weight and rhythm can be tuned independently. */
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, var(--border) var(--grid-line-width), transparent var(--grid-line-width)),
+    linear-gradient(to bottom, var(--border) var(--grid-line-width), transparent var(--grid-line-width));
+  background-size: var(--grid-cell-size) var(--grid-cell-size);
+}

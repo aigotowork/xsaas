@@ -1,0 +1,16 @@
+User-agent: *
+Disallow: /private/
+Disallow: /*.pdf$
+Allow: /private/public
+Disallow: /equal
+Allow: /equal
+
+User-agent: Googlebot
+User-agent: Bingbot
+Disallow: /crawler/
+Allow: /crawler/public$
+
+User-agent: Googlebot
+Disallow: /merged/
+
+Sitemap: https://fixture.example/sitemap.xml

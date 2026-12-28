@@ -1,0 +1,21 @@
+/* Foundation scales: values, not component choices. Tailwind's standard spacing
+   utilities keep their quarter-rem rhythm; semantic aliases choose actual roles. */
+:root {
+  --ds-space-unit: 0.25rem;
+  --ds-space-1: var(--ds-space-unit);
+  --ds-space-2: calc(var(--ds-space-unit) * 2);
+  --ds-space-3: calc(var(--ds-space-unit) * 3);
+  --ds-space-4: calc(var(--ds-space-unit) * 4);
+  --ds-space-6: calc(var(--ds-space-unit) * 6);
+  --ds-space-8: calc(var(--ds-space-unit) * 8);
+
+  /* Hairline stays one device-independent pixel; radius offsets preserve Shadcn. */
+  --ds-border-thin: 1px;
+  --ds-radius-offset-sm: 0.125rem;
+  --ds-radius-offset-lg: 0.25rem;
+
+  /* Content caps constrain reading/editor density rather than viewport width. */
+  --ds-content-detail: 90rem;
+  --ds-content-editor: 100rem;
+  --ds-grid-cell: 3.5rem;
+}

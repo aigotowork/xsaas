@@ -1,0 +1,11 @@
+{
+  "Client": {
+    "Auth": {
+      "SignIn": {
+        "errorInvalidCredentials": "Correo electrónico o contraseña no válidos",
+        "errorEmailNotVerified": "Verifica tu correo electrónico antes de iniciar sesión.",
+        "errorAccountSuspended": "Esta cuenta está suspendida. Contacta con el soporte para obtener ayuda."
+      }
+    }
+  }
+}

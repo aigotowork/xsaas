@@ -1,0 +1,13 @@
+{
+  "Client": {
+    "Common": {
+      "close": "Cerrar",
+      "breadcrumb": "Ruta de navegación",
+      "navigationLoading": "Cargando página",
+      "cancel": "Cancelar",
+      "copied": "Copiado",
+      "copyFailed": "No se pudo copiar al portapapeles",
+      "moreTags": "{count, plural, one {# etiqueta más} other {# etiquetas más}}"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "PublicSite": {
+    "Skills": {
+      "meta": {
+        "title": "Agent 技能",
+        "description": "查看并下载带有明确版本、真实 API 权限与安装步骤的工作区操作技能。"
+      },
+      "eyebrow": "面向 Agent",
+      "title": "为 Agent 配置工作区操作指南",
+      "description": "下载面向公开 API 与 MCP 服务的操作指导。每个技能都说明具体用途、所需权限以及如何安全处理用户请求。",
+      "integrationsLink": "连接 Agent",
+      "formatNote": "这些是采用 Agent Skills 目录格式的公开产品技能：一个命名文件夹内包含 SKILL.md。下载 URL 仅用于分发文件，并非通用的 HTTP 技能发现标准。",
+      "version": "版本 {version}",
+      "formatLabel": "SKILL.md",
+      "workspaceTitle": "工作区操作",
+      "workspaceDescription": "查看当前凭证、查找工作区、读取详情和成员，并在用户授权后修改所选工作区的显示名称。",
+      "permissionsTitle": "读取权限",
+      "readPermissions": "读取工作区详情需要 teams:read，查看成员还需要 members:read。不需要成员信息时跳过该调用。",
+      "optionalPermissionTitle": "可选的重命名权限",
+      "writePermission": "重命名需要 teams:write 和当前有效的 edit_team_settings 权限，工作区 slug 与现有链接保持不变。用户已明确授权的具体重命名无需重复确认。",
+      "accessNote": "技能本身不授予访问权。所需 scope 必须由 OAuth 授权或 API 密钥提供，工作区成员身份与角色检查仍然生效。限定工作区的密钥只能操作该工作区。",
+      "download": "下载 SKILL.md",
+      "authLink": "鉴权与权限范围",
+      "installTitle": "安装与使用",
+      "installConnect": "按照连接指南，将 Agent 接入 MCP，或配置公开 API 凭证。",
+      "connectionGuide": "打开连接指南",
+      "installSave": "将文件保存到名为 workspace-operations 的文件夹，保留 SKILL.md 文件名。下方命令会在当前项目的 .agents/skills 下创建该目录。",
+      "installReview": "启用前先阅读文件。从只读权限开始，仅在需要重命名时增加写入权限。",
+      "installActivate": "按照客户端的技能启用说明操作，然后让 Agent 使用 {skill} 列出工作区或查看所选工作区。",
+      "commandLabel": "保存本地技能目录",
+      "copyCommand": "复制技能安装命令",
+      "directoryNote": "不同客户端的技能目录可能不同。如客户端使用其他目录，请将文件夹移到其文档指定的位置。不支持本地技能的客户端可以将文件作为操作指导读取，但收到 URL 并不等于安装技能。",
+      "urlLabel": "公开下载 URL · 固定版本",
+      "copyUrl": "复制公开技能下载 URL",
+      "previewTitle": "下载前阅读完整技能",
+      "previewNote": "面向机器的操作指导使用英文。预览与下载包含相同的版本和内容。"
+    }
+  }
+}

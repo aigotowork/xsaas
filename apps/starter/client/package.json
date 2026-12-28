@@ -1,0 +1,25 @@
+{
+  "name": "@xsaas-app/starter-client",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@xsaas/i18n": "workspace:*",
+    "@xsaas/saas-client": "workspace:*",
+    "@xsaas/saas-server": "workspace:*",
+    "@xsaas/ui": "workspace:*",
+    "next-themes": "^0.4.6",
+    "nuqs": "^2.10.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.5",
+    "sonner": "^2.0.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.2",
+    "@xsaas/saas-cloudflare": "workspace:*",
+    "@xsaas/saas-vinext": "workspace:*",
+    "@xsaas/tooling": "workspace:*",
+    "vite": "^8.3.5"
+  }
+}

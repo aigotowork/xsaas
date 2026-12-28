@@ -1,0 +1,11 @@
+{
+  "collection": "meters",
+  "id": "reference.free-meter",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Un medidor de referencia sin cargos y sujeto a una función",
+  "description": "Comprueba su función requerida sin cargos de cuota ni créditos. La integración real sigue necesitando un recolector de confianza registrado.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

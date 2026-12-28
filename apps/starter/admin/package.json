@@ -1,0 +1,24 @@
+{
+  "name": "@xsaas-app/starter-admin",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@tanstack/react-query": "5.90.16",
+    "@xsaas/i18n": "workspace:*",
+    "@xsaas/saas-admin": "workspace:*",
+    "@xsaas/saas-client": "workspace:*",
+    "@xsaas/saas-server": "workspace:*",
+    "@xsaas/ui": "workspace:*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.2",
+    "@xsaas/saas-cloudflare": "workspace:*",
+    "@xsaas/saas-vinext": "workspace:*",
+    "@xsaas/tooling": "workspace:*",
+    "vite": "^8.3.5"
+  }
+}

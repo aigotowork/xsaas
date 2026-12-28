@@ -1,0 +1,40 @@
+{
+  "PublicSite": {
+    "Integrations": {
+      "meta": {
+        "title": "Integrations",
+        "description": "Connect agent clients through MCP, use the public REST API, or install a versioned workspace skill."
+      },
+      "eyebrow": "Build and automate",
+      "title": "Connect the tools you already use",
+      "description": "Use the public MCP server for an agent, the REST API for your application, and a workspace skill for a repeatable workflow. All use the same live permissions.",
+      "mcpTitle": "Agent clients",
+      "mcpDescription": "Connect a Streamable HTTP client through OAuth, or use a scoped API key in a client that supports authorization headers.",
+      "mcpEndpoint": "MCP server",
+      "mcpLink": "MCP connection guide",
+      "restTitle": "REST API",
+      "restDescription": "Call the documented JSON operations from your application. Use the published OpenAPI document for request schemas and required scopes.",
+      "restEndpoint": "Public API base",
+      "restLink": "API reference",
+      "skillsTitle": "Product skills",
+      "skillsDescription": "Install a versioned workspace playbook. It guides an agent through real operations and leaves access with your configured credential.",
+      "skillDownload": "Workspace skill download",
+      "skillsLink": "Explore agent skills",
+      "copyEndpoint": "Copy connection or download URL",
+      "stepsTitle": "From connection to your first request",
+      "grantTitle": "Choose the access",
+      "grantBody": "Use OAuth consent, or create a scoped key in Settings → API & MCP. Start with teams:read. Choose a workspace-scoped key when the agent should operate on only one workspace.",
+      "connectTitle": "Register the connection",
+      "connectBody": "Choose your client below. For OAuth, register the server and complete browser consent. For an API key, replace the placeholder only in the client’s private configuration.",
+      "inspectTitle": "Check and read",
+      "inspectBody": "Ask the agent to call getCredential, then listTeams. The first reports effective access; the second returns only workspaces the credential can reach. Select a returned id before further calls.",
+      "permissionNote": "Scopes narrow the user’s existing access. Live membership and role checks still apply, and installing a skill does not grant permissions.",
+      "authLink": "Read the authentication guide",
+      "clientsTitle": "Set up your agent client",
+      "clientsBody": "Choose OAuth or an API key to see the setup instructions your client supports. The examples contain a placeholder, never a working credential. Keep API keys out of chat and shared files.",
+      "contractTitle": "One public contract",
+      "contractBody": "The API reference and MCP tools come from the same OpenAPI operations. Discover the connected server’s current tools and schemas before calling; deployments can curate their tool names.",
+      "openApiLink": "Open the OpenAPI JSON"
+    }
+  }
+}

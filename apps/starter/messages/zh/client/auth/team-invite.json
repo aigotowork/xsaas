@@ -1,0 +1,33 @@
+{
+  "Client": {
+    "Auth": {
+      "TeamInvite": {
+        "meta": {
+          "title": "接受团队邀请",
+          "description": "接受加入团队的邀请"
+        },
+        "acceptingTitle": "正在接受邀请",
+        "acceptingDescription": "正在处理你的团队邀请，请稍候…",
+        "errorTitle": "邀请出错",
+        "errorDescriptionFallback": "处理邀请失败",
+        "errorAlreadyMember": "你已是此团队的成员。",
+        "errorTeamLimitReached": "你加入的团队数量已达上限。",
+        "errorExpiredOrRevoked": "邀请可能已过期或被撤销。",
+        "invalidLinkTitle": "邀请链接无效",
+        "invalidLinkDescription": "邀请链接无效或已过期。",
+        "goToDashboard": "前往控制台",
+        "notFoundTitle": "未找到邀请",
+        "notFoundDescription": "你要查找的团队邀请不存在或已过期。",
+        "notFoundReasonsIntro": "可能的原因包括：",
+        "notFoundReasonIncorrectUrl": "邀请链接地址不正确",
+        "notFoundReasonRevoked": "邀请已被团队管理员撤销",
+        "notFoundReasonExpired": "邀请已过期",
+        "toastProcessing": "正在处理你的邀请…",
+        "toastAcceptError": "接受团队邀请失败",
+        "toastAcceptSuccess": "你已成功加入团队！",
+        "toastInvalidToken": "邀请令牌无效",
+        "errorUnexpected": "接受邀请时发生意外错误"
+      }
+    }
+  }
+}

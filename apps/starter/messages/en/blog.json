@@ -1,0 +1,62 @@
+{
+  "Blog": {
+    "Common": {
+      "postCount": "{count, plural, =1 {1 post} other {# posts}}"
+    },
+    "ListPage": {
+      "meta": {
+        "title": "Blog",
+        "titleWithPage": "Blog - Page {page, number}",
+        "description": "Read our latest articles and updates"
+      },
+      "title": "Blog",
+      "description": "Read our latest articles and updates",
+      "browseByTags": "Browse by Tags",
+      "browseByAuthors": "Browse by Authors",
+      "empty": "No blog posts published yet."
+    },
+    "Post": {
+      "backToBlog": "← Back to Blog",
+      "updated": "Updated: {date}",
+      "onThisPage": "On This Page"
+    },
+    "Authors": {
+      "meta": {
+        "title": "Blog Authors",
+        "description": "Browse blog posts by author"
+      },
+      "title": "Blog Authors",
+      "description": "Meet the people behind our content",
+      "backToBlog": "← Back to Blog",
+      "empty": "No authors found."
+    },
+    "AuthorDetail": {
+      "meta": {
+        "title": "{name} - Blog Authors",
+        "description": "Browse blog posts by {name}",
+        "notFound": "Author Not Found"
+      },
+      "unknownAuthor": "Unknown Author",
+      "backToAuthors": "← Back to all authors"
+    },
+    "Tags": {
+      "meta": {
+        "title": "Blog Tags",
+        "description": "Browse blog posts by tag"
+      },
+      "title": "Blog Tags",
+      "description": "Browse articles by topic",
+      "backToBlog": "← Back to Blog",
+      "empty": "No tags found."
+    },
+    "TagDetail": {
+      "meta": {
+        "title": "{name} - Blog Tags",
+        "description": "Browse blog posts tagged with {name}",
+        "notFound": "Tag Not Found"
+      },
+      "backToTags": "← Back to all tags",
+      "empty": "No blog posts found with this tag."
+    }
+  }
+}

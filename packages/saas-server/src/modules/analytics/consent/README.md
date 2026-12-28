@@ -1,0 +1,21 @@
+# Analytics consent
+
+This module owns one browser's optional analytics choice. The event domain's `AnalyticsConsent` is the status contract; the snapshot and persisted-record declarations live in [state.ts](state.ts). Deployment readiness lives in [config](../../../../../../apps/starter/config/README.md#analytics-collection), and [store.ts](store.ts) owns browser I/O. It does not import tag APIs, server actions, account state or business mutations.
+
+| Current state | Input | Result |
+| --- | --- | --- |
+| Unknown or denied | Explicit allow | Granted with a new random revision |
+| Granted | Explicit withdrawal | Denied with a new revision; subscribers run synchronously |
+| Any | Repeat the same unexpired choice | No new revision, notification or lifetime extension |
+| Any | Valid storage change in another tab | Adopt its status and revision |
+| Any | Missing/malformed/expired storage | Unknown; never grants permission |
+
+The public entry is `@/lib/analytics/consent`. The browser API is `getAnalyticsConsentSnapshot()`, `subscribeAnalyticsConsent(listener)`, `grantAnalyticsConsent()`, `denyAnalyticsConsent()` and `withdrawAnalyticsConsent()`. Subscription returns an unsubscribe function. Snapshots are stable immutable `{status, revision}` values; unknown has a null revision. SSR always sees `UNKNOWN_ANALYTICS_CONSENT`. Use that constant for React's server snapshot too. The pure Zustand-backed state has the same transitions and is tested without browser or network mocks.
+
+`analytics_consent_v1` stores only version, status, random revision and exclusive expiry. The maximum preference age is the named 180-day constant in `state.ts`; it applies to allow and decline. Reading past expiry immediately returns unknown; active subscribers also receive expiry via a bounded timer. Storage listeners/timers are attached for the first subscriber and released for the last. No cookie is written here and no account/cross-device preference is inferred. Failed persistence keeps the user's explicit choice in the current tab; a new page without readable saved consent returns unknown. A storage event can still revoke the in-memory choice. No identity, URL, email, Measurement Protocol credential or GA context is stored in this preference record.
+
+[AnalyticsPreferences](../../../../../../apps/starter/host/src/app/[locale]/_components/runtime/analytics/consent/preferences.tsx) is a compact, persistent lower-left entry that opens a Base UI popover. Unknown/denied exposes equal explicit allow/decline controls; granted exposes withdrawal. State feedback is accessible, all copy lives in `Client.AnalyticsConsent`, and the root namespace is declared in `client-namespaces.ts`. A disabled deployment keeps the entry available when a saved grant can still be withdrawn. It never changes the choice on mount, opening, closing or navigation. It is a preference control with factual copy, not a legal consent policy or cross-browser CMP.
+
+The browser collector composes the entry under RootShell and subscribes independently. Unknown, denied, expiry and changed revision must stop collection, drop pending browser work and invalidate the collector's context token through the server owner's revocation action. Every regrant gets a new revision/token; pending results must be checked against the current revision before use. Server context and durable revocation remain in `src/lib/analytics/server/`. The browser boundary is declared in `src/contracts/browser/analytics-context.ts`, bound in `src/actions/operations/analytics-context.ts`, and consumed through `src/actions/generated/analytics-context.ts`; browser wiring lives in `src/app/[locale]/_components/runtime/analytics/browser/`. This synchronous subscription is the notification hook; this module makes no server delivery claim. Existing product CMPs should adapt explicit signals through these choice functions, preserving unknown as fail-closed rather than default-granting.
+
+The focused checks are [state.test.ts](state.test.ts) and [analytics config tests](../../../../../../apps/starter/config/tests/analytics.test.ts). RootShell composition, real browser storage/focus/navigation, durable server withdrawal and a dedicated test Property remain with the [Analytics integration task](../../../../../../.controller/analytics/tasks/integration.md).

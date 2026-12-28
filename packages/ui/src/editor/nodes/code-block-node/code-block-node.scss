@@ -1,0 +1,213 @@
+@use "sass:map";
+@use "../../../styles/content/code-highlighting.tokens" as highlighting;
+@use "./code-block-node.tokens";
+
+.tiptap.ProseMirror {
+  --tt-inline-code-bg-color: var(--tt-gray-light-a-100);
+  --tt-inline-code-text-color: var(--tt-gray-light-a-700);
+  --tt-inline-code-border-color: var(--tt-gray-light-a-200);
+  --tt-codeblock-border: var(--tt-gray-light-a-200);
+
+  .dark & {
+    --tt-inline-code-bg-color: var(--tt-gray-dark-a-100);
+    --tt-inline-code-text-color: var(--tt-gray-dark-a-700);
+    --tt-inline-code-border-color: var(--tt-gray-dark-a-200);
+    --tt-codeblock-border: var(--tt-gray-dark-a-200);
+  }
+}
+
+/* =====================
+   CODE FORMATTING
+   ===================== */
+.tiptap.ProseMirror {
+  // Inline code
+  code {
+    background-color: var(--tt-inline-code-bg-color);
+    color: var(--tt-inline-code-text-color);
+    border: var(--border-width) solid var(--tt-inline-code-border-color);
+    font-family: "JetBrains Mono NL", monospace;
+    font-size: var(--tt-inline-code-size);
+    line-height: var(--tt-inline-code-leading);
+    border-radius: var(--tt-code-radius);
+    padding: var(--tt-inline-code-padding);
+  }
+
+  // Code blocks with syntax highlighting
+  pre {
+    background-color: var(--tt-codeblock-bg);
+    color: var(--tt-codeblock-text);
+    border: var(--border-width) solid var(--tt-codeblock-border);
+    margin-top: var(--tt-block-spacing);
+    margin-bottom: var(--tt-block-spacing);
+    padding: var(--tt-block-inset);
+    font-size: var(--tt-codeblock-size);
+    border-radius: var(--tt-code-radius);
+    overflow-x: auto;
+
+    code {
+      background-color: transparent;
+      border: none;
+      border-radius: 0;
+      -webkit-text-fill-color: inherit;
+      color: inherit;
+      font-family: "JetBrains Mono NL", "SF Mono", Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      line-height: var(--tt-body-line-height);
+      display: block;
+    }
+
+    // Syntax highlighting classes (light mode - GitHub style)
+    .hljs-comment,
+    .hljs-quote {
+      color: map.get(highlighting.$hljs-light, comment);
+      font-style: italic;
+    }
+
+    .hljs-keyword,
+    .hljs-selector-tag,
+    .hljs-subst {
+      color: var(--tt-codeblock-keyword);
+    }
+
+    .hljs-number,
+    .hljs-literal,
+    .hljs-variable,
+    .hljs-template-variable,
+    .hljs-tag .hljs-attr {
+      color: map.get(highlighting.$hljs-light, attr);
+    }
+
+    .hljs-string,
+    .hljs-doctag {
+      color: map.get(highlighting.$hljs-light, string);
+    }
+
+    .hljs-title,
+    .hljs-section,
+    .hljs-selector-id {
+      color: map.get(highlighting.$hljs-light, title);
+      font-weight: bold;
+    }
+
+    .hljs-type,
+    .hljs-class .hljs-title {
+      color: map.get(highlighting.$hljs-light, name);
+    }
+
+    .hljs-tag,
+    .hljs-name,
+    .hljs-attribute {
+      color: map.get(highlighting.$hljs-light, name);
+      font-weight: normal;
+    }
+
+    .hljs-regexp,
+    .hljs-link {
+      color: map.get(highlighting.$hljs-light, string);
+    }
+
+    .hljs-symbol,
+    .hljs-bullet {
+      color: map.get(highlighting.$hljs-light, built-in);
+    }
+
+    .hljs-built_in,
+    .hljs-builtin-name {
+      color: map.get(highlighting.$hljs-light, attr);
+    }
+
+    .hljs-meta {
+      color: map.get(highlighting.$hljs-light, attr);
+    }
+
+    .hljs-deletion {
+      color: var(--tt-code-diff-deletion);
+      background-color: var(--tt-code-diff-deletion-bg);
+    }
+
+    .hljs-addition {
+      color: var(--tt-code-diff-addition);
+      background-color: var(--tt-code-diff-addition-bg);
+    }
+
+    .hljs-emphasis {
+      font-style: italic;
+    }
+
+    .hljs-strong {
+      font-weight: bold;
+    }
+  }
+
+  // Dark mode syntax highlighting
+  .dark & pre {
+    .hljs-comment,
+    .hljs-quote {
+      color: map.get(highlighting.$hljs-dark, comment);
+    }
+
+    .hljs-keyword,
+    .hljs-selector-tag,
+    .hljs-subst {
+      color: var(--tt-codeblock-keyword);
+    }
+
+    .hljs-number,
+    .hljs-literal,
+    .hljs-variable,
+    .hljs-template-variable,
+    .hljs-tag .hljs-attr {
+      color: map.get(highlighting.$hljs-dark, attr);
+    }
+
+    .hljs-string,
+    .hljs-doctag {
+      color: map.get(highlighting.$hljs-dark, string);
+    }
+
+    .hljs-title,
+    .hljs-section,
+    .hljs-selector-id {
+      color: map.get(highlighting.$hljs-dark, title);
+    }
+
+    .hljs-type,
+    .hljs-class .hljs-title {
+      color: map.get(highlighting.$hljs-dark, name);
+    }
+
+    .hljs-tag,
+    .hljs-name,
+    .hljs-attribute {
+      color: map.get(highlighting.$hljs-dark, name);
+    }
+
+    .hljs-regexp,
+    .hljs-link {
+      color: map.get(highlighting.$hljs-dark, string);
+    }
+
+    .hljs-symbol,
+    .hljs-bullet {
+      color: map.get(highlighting.$hljs-dark, built-in);
+    }
+
+    .hljs-built_in,
+    .hljs-builtin-name {
+      color: map.get(highlighting.$hljs-dark, attr);
+    }
+
+    .hljs-meta {
+      color: map.get(highlighting.$hljs-dark, attr);
+    }
+
+    .hljs-deletion {
+      color: var(--tt-code-diff-deletion);
+      background-color: var(--tt-code-diff-deletion-bg);
+    }
+
+    .hljs-addition {
+      color: var(--tt-code-diff-addition);
+      background-color: var(--tt-code-diff-addition-bg);
+    }
+  }
+}

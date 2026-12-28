@@ -1,0 +1,29 @@
+{
+  "name": "@xsaas/saas-vinext",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./*": "./src/*"
+  },
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "^0.10.2",
+    "@orpc/contract": "1.16.1",
+    "@orpc/server": "1.16.1",
+    "@xsaas/i18n": "workspace:*",
+    "@xsaas/saas-client": "workspace:*",
+    "@xsaas/saas-cloudflare": "workspace:*",
+    "@xsaas/saas-server": "workspace:*",
+    "@xsaas/ui": "workspace:*",
+    "better-auth": "1.7.15",
+    "next": "16.4.3",
+    "next-safe-action": "^8.6.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "use-intl": "4.14.9",
+    "vinext": "1.3.0",
+    "vitest": "^4.1.11",
+    "zod": "4.6.7"
+  }
+}

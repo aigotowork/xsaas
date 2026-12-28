@@ -1,0 +1,14 @@
+{
+  "id": "credits",
+  "revision": 1,
+  "name": "Credits",
+  "kind": "credit_wallet",
+  "scope": {
+    "kind": "workspace"
+  },
+  "unit": {
+    "id": "credit",
+    "maximum": 1000000000
+  },
+  "consumption": "earliest_expiry_first"
+}

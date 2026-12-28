@@ -1,0 +1,17 @@
+{
+  "Client": {
+    "Errors": {
+      "unexpected": "Ocurrió un error inesperado",
+      "invalidInput": "Entrada no válida",
+      "notAuthorized": "No autorizado",
+      "notAuthenticated": "No autenticado",
+      "requiresBrowserSession": "Esta acción solo está disponible con la sesión iniciada en la app desde un navegador",
+      "emailVerificationRequired": "Primero verifica tu correo electrónico",
+      "tooManyRequests": "Demasiadas solicitudes. Inténtalo de nuevo más tarde.",
+      "rateLimitExceeded": "Se ha superado el límite de solicitudes. Inténtalo de nuevo en {minutes, plural, =1 {1 minuto} other {# minutos}}.",
+      "pageErrorTitle": "No se pudo cargar esta sección",
+      "retrying": "Reintentando…",
+      "retry": "Reintentar"
+    }
+  }
+}

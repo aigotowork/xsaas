@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "pro-entitlements",
+  "revision": 1,
+  "locale": "en",
+  "summary": "Workspace capacity benefits",
+  "description": "Groups workspace capacity effects. Base and additive effects combine according to each entitlement definition.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

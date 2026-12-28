@@ -1,0 +1,11 @@
+{
+  "Client": {
+    "Auth": {
+      "SignIn": {
+        "errorInvalidCredentials": "The email or password is incorrect.",
+        "errorEmailNotVerified": "Verify your email before signing in.",
+        "errorAccountSuspended": "This account is suspended. Contact support."
+      }
+    }
+  }
+}

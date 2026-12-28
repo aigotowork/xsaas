@@ -1,0 +1,11 @@
+{
+  "OgImage": {
+    "blog": "Blog",
+    "docs": "Documentación",
+    "apiReference": "Referencia de la API",
+    "legal": "Legal",
+    "account": "Cuenta",
+    "tags": "Temas",
+    "authors": "Autores"
+  }
+}

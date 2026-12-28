@@ -1,0 +1,19 @@
+{
+  "Client": {
+    "Settings": {
+      "Profile": {
+        "cardTitle": "个人资料设置",
+        "cardDescription": "更新你的个人信息和联系方式。",
+        "firstNameLabel": "名",
+        "lastNameLabel": "姓",
+        "emailLabel": "邮箱",
+        "emailDescription": "这是你登录时使用的邮箱。",
+        "saveButton": "保存更改",
+        "toastUpdating": "正在更新个人资料…",
+        "toastUpdateSuccess": "个人资料更新成功",
+        "toastUpdateError": "更新个人资料失败",
+        "errorUpdateFailed": "更新个人资料失败"
+      }
+    }
+  }
+}

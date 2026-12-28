@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "enterprise-entitlements",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "固定版本的工作区容量组合",
+  "description": "组织已声明的容量效果。包名称不代表未列出的功能或业务资源。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

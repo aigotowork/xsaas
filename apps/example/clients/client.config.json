@@ -1,0 +1,16 @@
+{
+  "product": "Lumen Library",
+  "version": "0.1.0",
+  "sdkPackage": "@lumen-library/sdk",
+  "cliPackage": "@lumen-library/cli",
+  "command": "lumen-library",
+  "envPrefix": "LUMEN_LIBRARY",
+  "configDirectory": "lumen-library",
+  "admin": {
+    "sdkPackage": "@lumen-library/admin-sdk",
+    "cliPackage": "@lumen-library/admin-cli",
+    "command": "lumen-library-admin",
+    "envPrefix": "LUMEN_LIBRARY_ADMIN",
+    "configDirectory": "lumen-library-admin"
+  }
+}

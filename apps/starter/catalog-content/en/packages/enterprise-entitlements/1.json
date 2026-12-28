@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "enterprise-entitlements",
+  "revision": 1,
+  "locale": "en",
+  "summary": "A fixed bundle of workspace capacity",
+  "description": "Groups the declared capacity effects. Unlisted features or business resources are not implied by this package name.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "Client": {
+    "Auth": {
+      "TeamInvite": {
+        "meta": {
+          "title": "Accept Team Invitation",
+          "description": "Accept an invitation to join a team"
+        },
+        "acceptingTitle": "Accepting Invitation",
+        "acceptingDescription": "Please wait while we process your team invitation...",
+        "errorTitle": "Invitation Error",
+        "errorDescriptionFallback": "Failed to process the invitation",
+        "errorAlreadyMember": "You are already a member of this team.",
+        "errorTeamLimitReached": "You've reached the maximum number of teams you can join.",
+        "errorExpiredOrRevoked": "The invitation may have expired or been revoked.",
+        "invalidLinkTitle": "Invalid Invitation Link",
+        "invalidLinkDescription": "The invitation link is invalid or has expired.",
+        "goToDashboard": "Go to Dashboard",
+        "notFoundTitle": "Invitation Not Found",
+        "notFoundDescription": "The team invitation you're looking for doesn't exist or has expired.",
+        "notFoundReasonsIntro": "This could be because:",
+        "notFoundReasonIncorrectUrl": "The invitation URL is incorrect",
+        "notFoundReasonRevoked": "The invitation has been revoked by the team admin",
+        "notFoundReasonExpired": "The invitation has expired",
+        "toastProcessing": "Processing your invitation...",
+        "toastAcceptError": "Failed to accept team invitation",
+        "toastAcceptSuccess": "You've successfully joined the team!",
+        "toastInvalidToken": "Invalid invitation token",
+        "errorUnexpected": "An unexpected error occurred while accepting the invitation"
+      }
+    }
+  }
+}

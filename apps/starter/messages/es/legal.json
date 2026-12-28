@@ -1,0 +1,65 @@
+{
+  "Legal": {
+    "Privacy": {
+      "meta": {
+        "title": "Política de privacidad",
+        "description": "Descubre cómo recopilamos, usamos y protegemos tus datos"
+      },
+      "title": "Política de privacidad",
+      "lastUpdated": "Última actualización: {date}",
+      "informationWeCollect": {
+        "heading": "1. Información que recopilamos",
+        "body": "Recopilamos la información que nos proporcionas directamente, incluidos, entre otros, tu nombre, tu dirección de correo electrónico y cualquier otra información que decidas proporcionar."
+      },
+      "howWeUseInformation": {
+        "heading": "2. Cómo utilizamos tu información",
+        "intro": "Utilizamos la información que recopilamos para:",
+        "item1": "Prestar, mantener y mejorar nuestros servicios",
+        "item2": "Enviarte avisos técnicos y mensajes de soporte",
+        "item3": "Responder a tus comentarios y preguntas",
+        "item4": "Protegernos frente al fraude y el abuso"
+      },
+      "dataSecurity": {
+        "heading": "3. Seguridad de los datos",
+        "body": "Tomamos medidas razonables para ayudar a proteger tu información frente a pérdida, robo, uso indebido y acceso, divulgación, alteración y destrucción no autorizados."
+      },
+      "contactUs": {
+        "heading": "4. Contáctanos",
+        "body": "Si tienes alguna pregunta sobre esta Política de privacidad, ponte en contacto con nosotros en:",
+        "email": "Correo electrónico: {email}"
+      },
+      "returnToHome": "Volver al inicio"
+    },
+    "Terms": {
+      "meta": {
+        "title": "Términos del servicio",
+        "description": "Lee nuestros términos del servicio y el acuerdo de uso"
+      },
+      "title": "Términos del servicio",
+      "lastUpdated": "Última actualización: {date}",
+      "acceptanceOfTerms": {
+        "heading": "1. Aceptación de los términos",
+        "body": "Al acceder a este sitio web y utilizarlo, aceptas quedar vinculado por los términos y disposiciones de este acuerdo."
+      },
+      "useLicense": {
+        "heading": "2. Licencia de uso",
+        "body": "Se concede permiso para descargar temporalmente una copia de los materiales (información o software) de nuestro sitio web para uso personal, no comercial y de visualización transitoria únicamente."
+      },
+      "disclaimer": {
+        "heading": "3. Aviso legal",
+        "body": "Los materiales de nuestro sitio web se proporcionan \"tal cual\". No ofrecemos garantías, expresas ni implícitas, y por la presente renunciamos y negamos cualquier otra garantía, incluyendo, sin limitación, las garantías implícitas o condiciones de comerciabilidad, idoneidad para un fin particular, o no vulneración de la propiedad intelectual u otra violación de derechos."
+      },
+      "subscriptions": {
+        "heading": "4. Suscripciones y pagos",
+        "body1": "Los planes de pago se facturan como suscripciones recurrentes por equipo. Todos los pagos se procesan de forma segura a través de Stripe, nuestro socio de procesamiento de pagos, y se renuevan automáticamente en cada período de facturación hasta que se cancelen.",
+        "body2": "Puedes cambiar o cancelar tu plan en cualquier momento desde los ajustes de facturación de tu equipo. Al cancelar, tu equipo conserva el acceso hasta el final del período de facturación actual y luego pasa al plan Gratis. Los precios y la disponibilidad de los planes pueden cambiar con previo aviso.",
+        "body3": "Los períodos de prueba opcionales, cuando se ofrezcan, están sujetos a los términos comunicados en el registro. Según tu ubicación, pueden añadirse los impuestos correspondientes en el pago."
+      },
+      "limitations": {
+        "heading": "5. Limitaciones",
+        "body": "En ningún caso seremos responsables, ni nosotros ni nuestros proveedores, de daño alguno (incluyendo, sin limitación, daños por pérdida de datos o beneficios, o por interrupción del negocio) derivado del uso o de la imposibilidad de usar los materiales de nuestro sitio web."
+      },
+      "returnToHome": "Volver al inicio"
+    }
+  }
+}

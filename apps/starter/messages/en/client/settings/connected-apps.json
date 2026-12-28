@@ -1,0 +1,22 @@
+{
+  "Client": {
+    "Settings": {
+      "ConnectedApps": {
+        "title": "Connected apps",
+        "description": "Apps, AI agents, and MCP clients you have granted access to your account.",
+        "emptyTitle": "No connected apps",
+        "emptyDescription": "When you approve an app or connect an AI agent, it appears here.",
+        "unknownApp": "Unknown app",
+        "verifiedBadge": "Verified",
+        "unverifiedBadge": "Unverified",
+        "grantedLabel": "Connected {date}",
+        "revoke": "Revoke access",
+        "revoking": "Revoking…",
+        "revokeConfirmTitle": "Revoke this app's access?",
+        "revokeConfirmDescription": "The app loses access immediately and has to ask for your approval again.",
+        "toastRevokeSuccess": "Access revoked",
+        "toastRevokeError": "Failed to revoke access"
+      }
+    }
+  }
+}

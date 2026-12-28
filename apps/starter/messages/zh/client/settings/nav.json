@@ -1,0 +1,17 @@
+{
+  "Client": {
+    "Settings": {
+      "Nav": {
+        "settings": "设置",
+        "overview": "概览",
+        "profile": "个人资料",
+        "security": "安全",
+        "sessions": "会话",
+        "apiMcp": "API 与 MCP",
+        "changePassword": "修改密码",
+        "toastSigningOut": "正在退出登录…",
+        "toastSignOutError": "退出登录失败"
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "PublicSite": {
+    "About": {
+      "meta": {
+        "title": "Acerca de",
+        "description": "Una base SaaS con código disponible sobre Cloudflare Workers, con cuentas, espacios de trabajo, facturación y una API adaptable."
+      },
+      "eyebrow": "Acerca de {siteName}",
+      "title": "Una base para tu próximo producto SaaS.",
+      "description": "Parte de cuentas, espacios de equipo, facturación y acceso para desarrolladores ya implementados. Adapta la plantilla a tu producto, tu marca y tu forma de operar.",
+      "sourceAction": "Explorar el código",
+      "docsAction": "Leer la documentación",
+      "foundationTitle": "Los cimientos ya están conectados.",
+      "foundationDescription": "Estas funciones comparten servicios de aplicación: el sitio y las herramientas de desarrollo aplican las mismas reglas. Las integraciones disponibles dependen de la configuración de cada despliegue.",
+      "features": {
+        "runtime": {
+          "title": "Pensado para Cloudflare Workers",
+          "description": "Los patrones de Next.js App Router se ejecutan con Vinext y Vite, usando D1, KV y almacenamiento de objetos para los datos."
+        },
+        "identity": {
+          "title": "Cuentas y sesiones",
+          "description": "Better Auth gestiona el acceso con correo y contraseña, las claves de acceso y las sesiones; OAuth de Google y GitHub y OpenID Connect opcional están disponibles cuando se configuran."
+        },
+        "workspaces": {
+          "title": "Equipos con límites claros",
+          "description": "Los espacios de equipo, las invitaciones, los roles y los permisos separan el trabajo compartido de los ajustes personales."
+        },
+        "billing": {
+          "title": "Facturación con reglas comunes",
+          "description": "El catálogo conecta planes, derechos de uso y consumo con compras mediante Stripe cuando se configuran las integraciones de pago."
+        },
+        "api": {
+          "title": "Acceso para desarrolladores y agentes",
+          "description": "Una API REST versionada, la referencia OpenAPI, las credenciales con permisos y MCP permiten usar los servicios fuera del navegador."
+        },
+        "content": {
+          "title": "Un sitio público localizado",
+          "description": "Las páginas en inglés, español y chino comparten el sistema de diseño, con documentación y funciones para publicar contenido público."
+        }
+      },
+      "adaptTitle": "Haz tuya la plantilla.",
+      "adaptDescription": "Es un punto de partida para un producto que tú gestionas. Las promesas de servicio, las políticas y el soporte de una versión derivada dependen de su operador.",
+      "steps": {
+        "define": {
+          "title": "Define el producto y la marca",
+          "description": "Elige el público y el flujo principal. Sustituye el nombre, la identidad visual, los textos públicos y las políticas por los tuyos."
+        },
+        "configure": {
+          "title": "Conecta solo lo que necesites",
+          "description": "Configura tus recursos de Cloudflare y los proveedores de acceso, correo o pagos que use tu producto. Revisa qué funciones están habilitadas."
+        },
+        "operate": {
+          "title": "Revisa, despliega y mantén",
+          "description": "Revisa los permisos y el tratamiento de datos, verifica los recorridos de usuario y establece canales reales de contacto, supervisión y mantenimiento."
+        }
+      },
+      "resourcesTitle": "Conoce los detalles.",
+      "resources": {
+        "security": {
+          "title": "Seguridad y avisos",
+          "description": "Consulta las medidas implementadas y los pasos para comunicar una vulnerabilidad."
+        },
+        "contact": {
+          "title": "¿Preguntas o comentarios?",
+          "description": "Encuentra el canal de contacto y qué incluir para facilitar la revisión de tu mensaje."
+        }
+      }
+    }
+  }
+}

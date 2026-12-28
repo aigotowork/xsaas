@@ -1,0 +1,18 @@
+{
+  "Client": {
+    "Auth": {
+      "EmailVerificationDialog": {
+        "title": "验证你的邮箱",
+        "description": "请验证邮箱地址以使用全部功能。我们已向 {email} 发送验证链接，链接将在 {hours, plural, =1 {1 小时} other {# 小时}}后过期。",
+        "devModeTitle": "开发模式",
+        "devModeDescription": "你可以在控制台中找到验证链接。",
+        "toastSending": "正在发送验证邮件…",
+        "toastSent": "验证邮件已发送",
+        "toastCloseWarning": "请先验证邮箱再继续",
+        "sending": "正在发送…",
+        "cooldown": "请等待 1 分钟后再发送",
+        "resend": "重新发送验证邮件"
+      }
+    }
+  }
+}

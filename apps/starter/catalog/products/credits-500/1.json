@@ -1,0 +1,18 @@
+{
+  "id": "credits-500",
+  "revision": 1,
+  "name": "500 credits",
+  "kind": "one_time",
+  "price": {
+    "amountMinor": 500,
+    "currency": "usd"
+  },
+  "packages": [
+    {
+      "id": "credits-500-entitlements",
+      "revision": 1
+    }
+  ],
+  "meters": [],
+  "maximumQuantity": 100
+}

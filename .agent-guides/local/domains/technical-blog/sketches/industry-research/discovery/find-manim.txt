@@ -1,0 +1,303 @@
+
+Install with npx skills add <owner/repo@skill>
+
+affaan-m/ecc@manim-video 9.8K installs
+└ https://skills.sh/affaan-m/ecc/manim-video
+
+adithya-s-k/manim_skill@manimce-best-practices 4.2K installs
+└ https://skills.sh/adithya-s-k/manim_skill/manimce-best-practices
+
+adithya-s-k/manim_skill@manim-composer 2.7K installs
+└ https://skills.sh/adithya-s-k/manim_skill/manim-composer
+
+adithya-s-k/manim_skill@manimgl-best-practices 2.3K installs
+└ https://skills.sh/adithya-s-k/manim_skill/manimgl-best-practices
+
+iart-ai/manim-skills@manim 857 installs
+└ https://skills.sh/iart-ai/manim-skills/manim
+
+browser-use/video-use@manim-video 188 installs
+└ https://skills.sh/browser-use/video-use/manim-video
+
+davila7/claude-code-templates@manim 439 installs
+└ https://skills.sh/davila7/claude-code-templates/manim
+
+nousresearch/hermes-agent@manim-video 474 installs
+└ https://skills.sh/nousresearch/hermes-agent/manim-video
+
+yusuke710/manim-skill@manim-skill 252 installs
+└ https://skills.sh/yusuke710/manim-skill/manim-skill
+
+calesthio/generative-media-skills@manim-explainer-animation 126 installs
+└ https://skills.sh/calesthio/generative-media-skills/manim-explainer-animation
+
+modelscope.cn@manim-agent 116 installs
+└ https://skills.sh/modelscope.cn/manim-agent
+
+awesome-skills/manim-skill@manim 37 installs
+└ https://skills.sh/awesome-skills/manim-skill/manim
+
+academa-labs/manimgx@manimgx 49 installs
+└ https://skills.sh/academa-labs/manimgx/manimgx
+
+lispking/video-skills@manim-video-teacher 68 installs
+└ https://skills.sh/lispking/video-skills/manim-video-teacher
+
+harleycoops/math-to-manim@hermes-learns-manim 38 installs
+└ https://skills.sh/harleycoops/math-to-manim/hermes-learns-manim
+
+bassimeledath/manimate@manimate 29 installs
+└ https://skills.sh/bassimeledath/manimate/manimate
+
+harleycoops/math-to-manim@Math-To-Manim 27 installs
+└ https://skills.sh/harleycoops/math-to-manim/math-to-manim
+
+skheiller/manim-community-deep-skill@manim-idea-to-export 26 installs
+└ https://skills.sh/skheiller/manim-community-deep-skill/manim-idea-to-export
+
+bassimeledath/manim-video-maker@manimate 24 installs
+└ https://skills.sh/bassimeledath/manim-video-maker/manimate
+
+y-ymmt/cc-manim-video-creator-plugin@manim-video-creator 24 installs
+└ https://skills.sh/y-ymmt/cc-manim-video-creator-plugin/manim-video-creator
+
+shihabshahrier/manim-coding-skill@test-manim 20 installs
+└ https://skills.sh/shihabshahrier/manim-coding-skill/test-manim
+
+cowork-os/cowork-os@manim-video 29 installs
+└ https://skills.sh/cowork-os/cowork-os/manim-video
+
+johnlarkin1/claude-code-extensions@manim 13 installs
+└ https://skills.sh/johnlarkin1/claude-code-extensions/manim
+
+ermaotie/manim-personal-style@manim-personal-style 17 installs
+└ https://skills.sh/ermaotie/manim-personal-style/manim-personal-style
+
+edoardob90/manim-skills@manim 7 installs
+└ https://skills.sh/edoardob90/manim-skills/manim
+
+smithery.ai@manim 10 installs
+└ https://skills.sh/smithery.ai/manim
+
+hmzbo/animation-skills@manim 10 installs
+└ https://skills.sh/hmzbo/animation-skills/manim
+
+rgbmarya/manim-scroll@manim-scroll 13 installs
+└ https://skills.sh/rgbmarya/manim-scroll/manim-scroll
+
+amitsubhash/3brown1blue@manim 9 installs
+└ https://skills.sh/amitsubhash/3brown1blue/manim
+
+dbillion/manim-storytelling-skills@manim-explainer-animations 9 installs
+└ https://skills.sh/dbillion/manim-storytelling-skills/manim-explainer-animations
+
+tusharkrbarman/skills-for-open-code@manim-video 13 installs
+└ https://skills.sh/tusharkrbarman/skills-for-open-code/manim-video
+
+vumichien/manim-skill@manim-video 8 installs
+└ https://skills.sh/vumichien/manim-skill/manim-video
+
+dbillion/manim-storytelling-skills@manim-brilliance-explainer 8 installs
+└ https://skills.sh/dbillion/manim-storytelling-skills/manim-brilliance-explainer
+
+dbillion/manim-storytelling-skills@manim-dsa-explainer 7 installs
+└ https://skills.sh/dbillion/manim-storytelling-skills/manim-dsa-explainer
+
+smithery.ai@manim-skill 10 installs
+└ https://skills.sh/smithery.ai/manim-skill
+
+alexwelcing/copy@manim-composer 10 installs
+└ https://skills.sh/alexwelcing/copy/manim-composer
+
+alexwelcing/copy@manimgl-best-practices 9 installs
+└ https://skills.sh/alexwelcing/copy/manimgl-best-practices
+
+alexwelcing/copy@manimce-best-practices 9 installs
+└ https://skills.sh/alexwelcing/copy/manimce-best-practices
+
+smithery.ai@Math-To-Manim 9 installs
+└ https://skills.sh/smithery.ai/math-to-manim
+
+dbillion/manim-storytelling-skills@manim-dsa-storytelling 6 installs
+└ https://skills.sh/dbillion/manim-storytelling-skills/manim-dsa-storytelling
+
+dbillion/manim-storytelling-skills@manim-dsa-single-path 6 installs
+└ https://skills.sh/dbillion/manim-storytelling-skills/manim-dsa-single-path
+
+internscience/drclaw@manim 1 install
+└ https://skills.sh/internscience/drclaw/manim
+
+autonomous-ai/openharness@manim 1 install
+└ https://skills.sh/autonomous-ai/openharness/manim
+
+2898117012/agent-skills@manimgl-best-practices 7 installs
+└ https://skills.sh/2898117012/agent-skills/manimgl-best-practices
+
+dracohu2025-cloud/draco-skills-collection@manim-video 7 installs
+└ https://skills.sh/dracohu2025-cloud/draco-skills-collection/manim-video
+
+tashangkd/tashan-research-skills@manim-agent 7 installs
+└ https://skills.sh/tashangkd/tashan-research-skills/manim-agent
+
+eugene-ee/affaan-m-ecc@manim-video 6 installs
+└ https://skills.sh/eugene-ee/affaan-m-ecc/manim-video
+
+dracohu2025-cloud/draco-skills-collection@manim-video-with-tts 6 installs
+└ https://skills.sh/dracohu2025-cloud/draco-skills-collection/manim-video-with-tts
+
+gvillarroel/slidev-manim@gjv1-manim 4 installs
+└ https://skills.sh/gvillarroel/slidev-manim/gjv1-manim
+
+apliroai/manim-video-lab@manim-video 3 installs
+└ https://skills.sh/apliroai/manim-video-lab/manim-video
+
+quantitative-ai-hut/manimind@manim-animation 3 installs
+└ https://skills.sh/quantitative-ai-hut/manimind/manim-animation
+
+laplacianai/manimvox@manimvox 2 installs
+└ https://skills.sh/laplacianai/manimvox/manimvox
+
+laplacianai/manimvox@manimvox-voice 2 installs
+└ https://skills.sh/laplacianai/manimvox/manimvox-voice
+
+albertobarnabo/manim-craft@manim-craft 2 installs
+└ https://skills.sh/albertobarnabo/manim-craft/manim-craft
+
+hzsunzixiang/manim-animation-skill@manim-animation 2 installs
+└ https://skills.sh/hzsunzixiang/manim-animation-skill/manim-animation
+
+laplacianai/manimvox@manimvox-pr 1 install
+└ https://skills.sh/laplacianai/manimvox/manimvox-pr
+
+laplacianai/manimvox@manimvox-playlist 1 install
+└ https://skills.sh/laplacianai/manimvox/manimvox-playlist
+
+laplacianai/manimvox@manimvox-paper 1 install
+└ https://skills.sh/laplacianai/manimvox/manimvox-paper
+
+laplacianai/manimvox@manimvox-creative 1 install
+└ https://skills.sh/laplacianai/manimvox/manimvox-creative
+
+laplacianai/manimvox@manimvox-core 1 install
+└ https://skills.sh/laplacianai/manimvox/manimvox-core
+
+laplacianai/manimvox@manimvox-concept 1 install
+└ https://skills.sh/laplacianai/manimvox/manimvox-concept
+
+laplacianai/manimvox@manimvox-cli 1 install
+└ https://skills.sh/laplacianai/manimvox/manimvox-cli
+
+laplacianai/manimvox@manimvox-animation 1 install
+└ https://skills.sh/laplacianai/manimvox/manimvox-animation
+
+divyanshsinghvi/manim_skill@manimgl-best-practices 1 install
+└ https://skills.sh/divyanshsinghvi/manim_skill/manimgl-best-practices
+
+bernoulli2005/manim-skills@manimce-text 1 install
+└ https://skills.sh/bernoulli2005/manim-skills/manimce-text
+
+vrn7712/manim-craft@manimce-codesmith 1 install
+└ https://skills.sh/vrn7712/manim-craft/manimce-codesmith
+
+bernoulli2005/manim-skills@manimce-cli 1 install
+└ https://skills.sh/bernoulli2005/manim-skills/manimce-cli
+
+bernoulli2005/manim-skills@manimce-camera 1 install
+└ https://skills.sh/bernoulli2005/manim-skills/manimce-camera
+
+divyanshsinghvi/manim_skill@manimce-best-practices 1 install
+└ https://skills.sh/divyanshsinghvi/manim_skill/manimce-best-practices
+
+bernoulli2005/manim-skills@manimce-best-practices 1 install
+└ https://skills.sh/bernoulli2005/manim-skills/manimce-best-practices
+
+shortvideo-ai/manim-video-skill@manim-video 1 install
+└ https://skills.sh/shortvideo-ai/manim-video-skill/manim-video
+
+workweonline/hermes-agent-openmontage@manimgl-best-practices 5 installs
+└ https://skills.sh/workweonline/hermes-agent-openmontage/manimgl-best-practices
+
+workweonline/hermes-agent-openmontage@manimce-best-practices 5 installs
+└ https://skills.sh/workweonline/hermes-agent-openmontage/manimce-best-practices
+
+yonatangross/orchestkit@manim-visualizer 5 installs
+└ https://skills.sh/yonatangross/orchestkit/manim-visualizer
+
+alexai-mcp/hermes-ccc@manim-video 5 installs
+└ https://skills.sh/alexai-mcp/hermes-ccc/manim-video
+
+modelscope.cn@manim-video-creator 5 installs
+└ https://skills.sh/modelscope.cn/manim-video-creator
+
+workweonline/hermes-agent-openmontage@manim-composer 5 installs
+└ https://skills.sh/workweonline/hermes-agent-openmontage/manim-composer
+
+pluviobyte/rnskill@manim-video 4 installs
+└ https://skills.sh/pluviobyte/rnskill/manim-video
+
+bolone-sengkuni/hermes-brutal-mod@manim-video 4 installs
+└ https://skills.sh/bolone-sengkuni/hermes-brutal-mod/manim-video
+
+sandbaseai/sandbase-skills@manim-animator 4 installs
+└ https://skills.sh/sandbaseai/sandbase-skills/manim-animator
+
+tosi-n/agentic-frame@animate-manim 4 installs
+└ https://skills.sh/tosi-n/agentic-frame/animate-manim
+
+guyronnen/openmontage@manimgl-best-practices 3 installs
+└ https://skills.sh/guyronnen/openmontage/manimgl-best-practices
+
+smithery.ai@manimce-best-practices 3 installs
+└ https://skills.sh/smithery.ai/manimce-best-practices
+
+hiyabh/claude-video-skills@manimce-best-practices 3 installs
+└ https://skills.sh/hiyabh/claude-video-skills/manimce-best-practices
+
+guyronnen/openmontage@manimce-best-practices 3 installs
+└ https://skills.sh/guyronnen/openmontage/manimce-best-practices
+
+sediman-agent/openskynet@manim-video 3 installs
+└ https://skills.sh/sediman-agent/openskynet/manim-video
+
+mit-network/everything-claude-code@manim-video 3 installs
+└ https://skills.sh/mit-network/everything-claude-code/manim-video
+
+kevinnft/ai-agent-skills@manim-video 3 installs
+└ https://skills.sh/kevinnft/ai-agent-skills/manim-video
+
+oxygenframe/oxframe-sdk@manim-to-oxframe 3 installs
+└ https://skills.sh/oxygenframe/oxframe-sdk/manim-to-oxframe
+
+hiyabh/claude-video-skills@manim-skill 3 installs
+└ https://skills.sh/hiyabh/claude-video-skills/manim-skill
+
+feiniaobf/myskills@manim-recap-video 3 installs
+└ https://skills.sh/feiniaobf/myskills/manim-recap-video
+
+zocomputer/skills@manim-composer 3 installs
+└ https://skills.sh/zocomputer/skills/manim-composer
+
+hiyabh/claude-video-skills@manim-composer 3 installs
+└ https://skills.sh/hiyabh/claude-video-skills/manim-composer
+
+guyronnen/openmontage@manim-composer 3 installs
+└ https://skills.sh/guyronnen/openmontage/manim-composer
+
+skills.volces.com@manim-animation 3 installs
+└ https://skills.sh/skills.volces.com/manim-animation-en
+
+abhinavshrivastava950/montara@manimgl-best-practices 2 installs
+└ https://skills.sh/abhinavshrivastava950/montara/manimgl-best-practices
+
+shepherd8126/shepherdux-skills@manimce-best-practices 2 installs
+└ https://skills.sh/shepherd8126/shepherdux-skills/manimce-best-practices
+
+abhinavshrivastava950/montara@manimce-best-practices 2 installs
+└ https://skills.sh/abhinavshrivastava950/montara/manimce-best-practices
+
+ysyecust/everything-claude-code@manim-video 2 installs
+└ https://skills.sh/ysyecust/everything-claude-code/manim-video
+
+vamseeachanta/workspace-hub@manim-video 2 installs
+└ https://skills.sh/vamseeachanta/workspace-hub/manim-video
+

@@ -1,0 +1,82 @@
+{
+  "PublicSite": {
+    "Security": {
+      "meta": {
+        "title": "安全",
+        "description": "了解账户、会话和 API 中已实现的安全措施，以及疑似漏洞的报告方式。"
+      },
+      "eyebrow": "安全",
+      "title": "了解安全措施，掌握报告方式。",
+      "description": "安全从源码可查的控制措施开始。本页说明模板已实现的保护方式，以及如何向运营方报告疑似漏洞。",
+      "reportAction": "报告安全问题",
+      "authAction": "阅读鉴权指南",
+      "controlsTitle": "应用中已实现的保护。",
+      "controlsDescription": "以下描述的是已实现的机制，并非认证或对所有部署的保证。可选服务和保护能力是否启用，取决于具体配置。",
+      "controls": {
+        "passwords": {
+          "title": "密码哈希",
+          "description": "密码使用加盐的 PBKDF2-SHA-256 哈希存储，迭代次数为 100,000 次。"
+        },
+        "passkeys": {
+          "title": "通行密钥登录",
+          "description": "WebAuthn 支持通行密钥注册与登录，为兼容设备提供密码以外的登录方式。"
+        },
+        "sessions": {
+          "title": "可管理的会话",
+          "description": "身份验证 Cookie 使用 HttpOnly 和 SameSite=Lax，并在 HTTPS 下启用 Secure。账户设置支持查看和撤销会话。"
+        },
+        "authorization": {
+          "title": "服务端权限检查",
+          "description": "工作空间操作受团队成员关系和权限约束，管理功能另有独立的授权检查。"
+        },
+        "credentials": {
+          "title": "限定权限的开发者凭证",
+          "description": "API 密钥以哈希存储，密钥原文仅展示一次。权限范围、撤销机制和 OAuth 同意流程约束开发者及 Agent 的访问。"
+        },
+        "validation": {
+          "title": "输入校验与滥用防护",
+          "description": "有界请求校验和速率限制保护应用入口；配置并启用 Turnstile 后，可增加机器人校验。"
+        }
+      },
+      "reportTitle": "私下报告疑似漏洞。",
+      "reportDescription": "使用自己控制的账户和数据演示问题。如果测试可能暴露他人信息或影响服务，请立即停止。",
+      "steps": {
+        "prepare": {
+          "title": "准备最小报告",
+          "description": "提供受影响的页面或端点、复现步骤、预期与实际行为，以及可能影响。删除密钥和无关个人数据。"
+        },
+        "send": {
+          "title": "通过报告渠道提交",
+          "description": "使用上方报告按钮。如果打开的是反馈表单，请明确标注为安全报告，并留下便于后续联系的邮箱。"
+        },
+        "coordinate": {
+          "title": "公开前先行沟通",
+          "description": "在运营方审阅期间，请勿公开漏洞利用细节。本页不承诺响应时限或漏洞奖励。"
+        }
+      },
+      "channelTitle": "安全报告邮箱",
+      "fallbackTitle": "通过反馈表单提交初步报告。",
+      "fallbackDescription": "当前未配置专用安全邮箱。反馈表单会将消息交给运营方，不会公开发布，但它不是加密披露渠道。请先提交最小摘要和联系方式。",
+      "scopeTitle": "这些说明的适用范围。",
+      "scopeDescription": "源码说明模板中的机制。派生产品的配置、托管实践、数据保留和安全义务由其运营方负责。本页不作审计、认证、在线率或合规声明。",
+      "resources": {
+        "source": {
+          "title": "查阅源码",
+          "description": "查看实现细节，以及控制可选集成的配置。"
+        },
+        "auth": {
+          "title": "API 鉴权",
+          "description": "了解凭证、权限范围、到期和撤销机制。"
+        },
+        "mcp": {
+          "title": "Agent 访问",
+          "description": "按流程所需权限连接 MCP 客户端。"
+        },
+        "privacy": {
+          "title": "隐私政策",
+          "description": "查看运营方公布的个人数据处理说明。"
+        }
+      }
+    }
+  }
+}

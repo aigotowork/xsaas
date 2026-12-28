@@ -1,0 +1,210 @@
+@use "../../shell/workbench.tokens" as workbench;
+@use "./assets.tokens";
+
+.asset-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--ds-space-2);
+}
+
+.asset-filters > input {
+  flex: 1;
+  min-width: var(--asset-tile-size);
+}
+
+.asset-filters label {
+  display: grid;
+  gap: var(--spacing);
+  color: var(--muted-foreground);
+  font-size: var(--asset-text-size);
+}
+
+.asset-filters input,
+.asset-filters select {
+  min-width: 0;
+  max-width: 100%;
+  min-height: var(--asset-control-size);
+  padding-inline: var(--ds-space-2);
+  border: var(--grid-line-width) solid var(--input);
+  border-radius: var(--radius-sm);
+  background: var(--background);
+  color: var(--foreground);
+  font-size: var(--asset-text-size);
+}
+
+.asset-filters label input {
+  width: var(--asset-tile-size);
+}
+
+.asset-result-count,
+.asset-css-resources {
+  margin-block: var(--ds-space-2);
+  color: var(--muted-foreground);
+  font-size: var(--asset-text-size);
+}
+
+.asset-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, var(--asset-detail-size));
+  align-items: start;
+  gap: var(--ds-space-3);
+}
+
+.asset-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--asset-tile-size)), 1fr));
+  gap: var(--ds-space-2);
+}
+
+.asset-tile {
+  min-width: 0;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: var(--ds-space-2);
+  padding: var(--ds-space-3) var(--ds-space-2);
+  border: var(--grid-line-width) solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--background);
+  color: var(--foreground);
+  cursor: pointer;
+}
+
+.asset-tile[aria-pressed="true"] {
+  outline: var(--grid-line-width) solid var(--ring);
+  outline-offset: var(--grid-line-width);
+}
+
+.asset-tile > span,
+.asset-metadata,
+.asset-source {
+  overflow-wrap: anywhere;
+  font-size: var(--asset-text-size);
+}
+
+.asset-artwork {
+  width: var(--asset-icon-size);
+  height: var(--asset-icon-size);
+  object-fit: contain;
+}
+
+.asset-inspector {
+  position: sticky;
+  top: var(--ds-space-3);
+  min-width: 0;
+  max-height: calc(100dvh - var(--workbench-header-size) - var(--asset-inspector-clearance));
+  overflow: auto;
+  padding: var(--ds-space-3);
+  border: var(--grid-line-width) solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.asset-inspector h4 {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-family: var(--font-mono);
+  font-size: var(--asset-heading-size);
+}
+
+.asset-inspector > p {
+  margin-block: var(--ds-space-2);
+  color: var(--muted-foreground);
+  font-size: var(--asset-text-size);
+}
+
+.asset-comparison {
+  display: grid;
+  grid-template-columns: repeat(var(--asset-comparison-columns), minmax(0, 1fr));
+  gap: var(--ds-space-2);
+}
+
+.asset-mode {
+  min-width: 0;
+  display: grid;
+  justify-items: start;
+  gap: var(--ds-space-2);
+  padding: var(--ds-space-3);
+  border: var(--grid-line-width) solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.asset-mode > span:first-child {
+  color: var(--muted-foreground);
+  font-family: var(--font-mono);
+  font-size: var(--asset-text-size);
+}
+
+.asset-source,
+.asset-metadata {
+  width: 100%;
+  display: grid;
+  gap: var(--spacing);
+  margin: 0;
+}
+
+.asset-metadata {
+  margin-top: var(--ds-space-3);
+}
+
+.asset-source dt,
+.asset-metadata dt {
+  color: var(--muted-foreground);
+}
+
+.asset-source dd,
+.asset-metadata dd {
+  min-width: 0;
+  margin: 0 0 var(--spacing);
+}
+
+.asset-missing,
+.asset-empty {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: var(--foreground);
+  font-size: var(--asset-text-size);
+}
+
+.asset-empty {
+  grid-column: 1 / -1;
+}
+
+.asset-css-resources {
+  margin-top: var(--ds-space-4);
+}
+
+.asset-css-resources summary {
+  cursor: pointer;
+}
+
+.asset-mask-example {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--ds-space-2);
+  margin-top: var(--ds-space-2);
+  color: var(--foreground);
+}
+
+.asset-task-check {
+  width: var(--asset-icon-size);
+  height: var(--asset-icon-size);
+  flex: none;
+  background-color: currentColor;
+  mask: var(--asset-editor-task-check) center / contain no-repeat;
+}
+
+@media (max-width: workbench.$compact-max) {
+  .asset-workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .asset-inspector {
+    position: static;
+    max-height: none;
+    grid-row: 1;
+  }
+}

@@ -1,0 +1,23 @@
+// CMS editor geometry; shared rhythm, borders and typography come from the design system.
+$cms-editor-compact-max: 480px;
+
+.simple-editor-wrapper {
+  --cms-editor-min-height: 25rem;
+  --cms-editor-toolbar-layer: 1;
+  --cms-editor-icon-size: var(--ds-space-4);
+  --cms-editor-selection-width: calc(var(--border-width) * 2);
+  --cms-editor-scrollbar-radius: 9999px;
+}
+
+.tiptap-image-upload {
+  --cms-upload-progress-min: 5rem;
+}
+
+.tiptap-media-library-grid {
+  --cms-media-card-min: 8.125rem;
+  --cms-media-grid-min-height: 11.25rem;
+}
+
+.tiptap-media-library-preview {
+  --cms-media-preview-height: 7.5rem;
+}

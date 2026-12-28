@@ -1,0 +1,31 @@
+{
+  "Client": {
+    "Sidebar": {
+      "toggle": "展开或收起侧边栏",
+      "groups": {
+        "platform": "平台"
+      },
+      "nav": {
+        "dashboard": "控制台",
+        "teams": "团队",
+        "billing": "账单",
+        "promotions": "活动与奖励",
+        "settings": "设置",
+        "profile": "个人资料",
+        "security": "安全",
+        "sessions": "会话",
+        "apiMcp": "API 与 MCP",
+        "changePassword": "修改密码",
+        "adminPanel": "管理后台"
+      },
+      "user": {
+        "account": "账户",
+        "billing": "账单",
+        "notifications": "通知",
+        "changeTheme": "切换主题",
+        "changeLanguage": "切换语言",
+        "logOut": "退出登录"
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "PublicSite": {
+    "Contact": {
+      "meta": {
+        "title": "联系",
+        "description": "提交反馈、提出问题，或查看安全报告与故障排查指南。"
+      },
+      "eyebrow": "联系",
+      "title": "带着具体问题，开始沟通。",
+      "description": "通过现有反馈表单提交问题、故障或想法，无需先创建账户。",
+      "feedbackAction": "打开反馈表单",
+      "emailAction": "发送邮件",
+      "optionsTitle": "选择合适的沟通入口。",
+      "optionsDescription": "清楚的描述有助于运营方理解你的请求。页面下方也提供文档和排查入口，方便自行查找答案。",
+      "topics": {
+        "feedback": {
+          "title": "产品建议与反馈",
+          "description": "说明你想完成的任务，以及怎样的体验能更好地解决你的问题。"
+        },
+        "help": {
+          "title": "问题咨询与故障",
+          "description": "提供相关页面、可见错误和触发步骤，并删除敏感信息。"
+        },
+        "security": {
+          "title": "安全问题",
+          "description": "疑似漏洞请遵循安全报告指引，不要在公开 issue 中披露利用细节。"
+        }
+      },
+      "emailTitle": "公开联系邮箱",
+      "fallbackTitle": "通过反馈表单联系。",
+      "fallbackDescription": "当前部署未公布联系邮箱。请使用反馈表单；如希望收到回复，可留下邮箱。此处不承诺回复时限。",
+      "reportTitle": "提供便于处理的信息。",
+      "reportDescription": "简短具体的描述通常就足够。请勿提交密码、会话 Cookie、API 密钥或支付信息。",
+      "steps": {
+        "context": {
+          "title": "说明目标",
+          "description": "说明你想做什么、使用了哪个页面，以及预期出现什么结果。"
+        },
+        "reproduce": {
+          "title": "描述实际情况",
+          "description": "如遇故障，补充操作步骤、大致时间和准确的可见错误，并隐去个人数据和凭证。"
+        },
+        "reply": {
+          "title": "留下回复方式",
+          "description": "表单中的联系邮箱为选填项。未留下邮箱时，运营方可能无法追问详情或回复。"
+        }
+      },
+      "resourcesTitle": "也可以先查看这些资源。",
+      "resources": {
+        "docs": {
+          "title": "文档",
+          "description": "阅读现有指南和开发者参考。"
+        },
+        "security": {
+          "title": "报告安全漏洞",
+          "description": "按照指引准备私下提交的安全报告。"
+        },
+        "status": {
+          "title": "状态与排查",
+          "description": "了解当前可用的监控信息与问题排查方法。"
+        },
+        "privacy": {
+          "title": "隐私信息",
+          "description": "提交个人信息前，请先查看已公布的隐私政策。"
+        }
+      }
+    }
+  }
+}

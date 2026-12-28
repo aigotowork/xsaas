@@ -1,0 +1,12 @@
+{
+  "Client": {
+    "Dashboard": {
+      "Teams": {
+        "errorTeamNotFoundOrNotMember": "This workspace is unavailable to your account.",
+        "errorUpdateSelectedTeam": "The workspace selection could not be saved.",
+        "errorNoAccountEmail": "This account needs an email address to continue.",
+        "errorInvitationEmailNotAllowed": "This email address cannot be used to register."
+      }
+    }
+  }
+}

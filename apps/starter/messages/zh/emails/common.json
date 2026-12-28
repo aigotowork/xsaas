@@ -1,0 +1,9 @@
+{
+  "Emails": {
+    "Common": {
+      "greeting": "{username}，你好：",
+      "fallbackText": "如果无法使用上方按钮，请将以下网址复制并粘贴到浏览器中：",
+      "footerText": "这是一封由 {siteDomain} 自动发送的邮件，请勿直接回复。"
+    }
+  }
+}

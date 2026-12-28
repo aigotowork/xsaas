@@ -1,0 +1,303 @@
+{
+  "target": "http://127.0.0.1:5197/",
+  "results": [
+    {
+      "scenario": "six visual uses, complete canonical discovery and a single collapsed source index",
+      "tokens": 99
+    },
+    {
+      "scenario": "real ruler geometry and inherited alias updates without flattening values",
+      "measure": {
+        "actual": 32,
+        "scale": 1,
+        "drawn": 32
+      }
+    },
+    {
+      "scenario": "distinct padding/gap box models and shared compact specimen",
+      "gap": 20
+    },
+    {
+      "scenario": "explicit scaled large rulers with real end values and an actual CSS grid",
+      "large": [
+        {
+          "name": "--ds-content-detail",
+          "pixels": 1920,
+          "scale": 2.3529411764705883,
+          "width": 816,
+          "drawn": 816,
+          "label": "0\n1920px\n1:2.35 · 缩放"
+        },
+        {
+          "name": "--ds-content-editor",
+          "pixels": 3200,
+          "scale": 3.9215686274509802,
+          "width": 816,
+          "drawn": 816,
+          "label": "0\n3200px\n1:3.92 · 缩放"
+        }
+      ]
+    },
+    {
+      "scenario": "real line width, rounded outline, subtractive offset and derived radius"
+    },
+    {
+      "scenario": "actual font stacks and explicitly local Tailwind type scale",
+      "sizes": [
+        {
+          "name": "text-xs",
+          "size": 12,
+          "text": "中英文 Ag0123"
+        },
+        {
+          "name": "text-sm",
+          "size": 14,
+          "text": "中英文 Ag0123"
+        },
+        {
+          "name": "text-base",
+          "size": 16,
+          "text": "中英文 Ag0123"
+        },
+        {
+          "name": "text-lg",
+          "size": 18,
+          "text": "中英文 Ag0123"
+        },
+        {
+          "name": "text-xl",
+          "size": 20,
+          "text": "中英文 Ag0123"
+        },
+        {
+          "name": "text-2xl",
+          "size": 24,
+          "text": "中英文 Ag0123"
+        },
+        {
+          "name": "text-3xl",
+          "size": 30,
+          "text": "中英文 Ag0123"
+        }
+      ]
+    },
+    {
+      "scenario": "paired text/surface colors and keyboard selection"
+    },
+    {
+      "scenario": "canonical motion lab integration as a separate local preview"
+    },
+    {
+      "scenario": "six categories at narrow, medium and wide widths without horizontal overflow",
+      "geometry": [
+        {
+          "width": 390,
+          "group": "颜色",
+          "client": 390,
+          "scroll": 390,
+          "document": 390,
+          "viewport": 390
+        },
+        {
+          "width": 390,
+          "group": "间距",
+          "client": 390,
+          "scroll": 390,
+          "document": 390,
+          "viewport": 390
+        },
+        {
+          "width": 390,
+          "group": "尺寸",
+          "client": 390,
+          "scroll": 390,
+          "document": 390,
+          "viewport": 390
+        },
+        {
+          "width": 390,
+          "group": "描边",
+          "client": 390,
+          "scroll": 390,
+          "document": 390,
+          "viewport": 390
+        },
+        {
+          "width": 390,
+          "group": "圆角",
+          "client": 390,
+          "scroll": 390,
+          "document": 390,
+          "viewport": 390
+        },
+        {
+          "width": 390,
+          "group": "字体",
+          "client": 390,
+          "scroll": 390,
+          "document": 390,
+          "viewport": 390
+        },
+        {
+          "width": 390,
+          "group": "动效",
+          "client": 390,
+          "scroll": 390,
+          "document": 390,
+          "viewport": 390
+        },
+        {
+          "width": 640,
+          "group": "颜色",
+          "client": 640,
+          "scroll": 640,
+          "document": 640,
+          "viewport": 640
+        },
+        {
+          "width": 640,
+          "group": "间距",
+          "client": 640,
+          "scroll": 640,
+          "document": 640,
+          "viewport": 640
+        },
+        {
+          "width": 640,
+          "group": "尺寸",
+          "client": 640,
+          "scroll": 640,
+          "document": 640,
+          "viewport": 640
+        },
+        {
+          "width": 640,
+          "group": "描边",
+          "client": 640,
+          "scroll": 640,
+          "document": 640,
+          "viewport": 640
+        },
+        {
+          "width": 640,
+          "group": "圆角",
+          "client": 640,
+          "scroll": 640,
+          "document": 640,
+          "viewport": 640
+        },
+        {
+          "width": 640,
+          "group": "字体",
+          "client": 640,
+          "scroll": 640,
+          "document": 640,
+          "viewport": 640
+        },
+        {
+          "width": 640,
+          "group": "动效",
+          "client": 640,
+          "scroll": 640,
+          "document": 640,
+          "viewport": 640
+        },
+        {
+          "width": 1280,
+          "group": "颜色",
+          "client": 1280,
+          "scroll": 1280,
+          "document": 1280,
+          "viewport": 1280
+        },
+        {
+          "width": 1280,
+          "group": "间距",
+          "client": 1280,
+          "scroll": 1280,
+          "document": 1280,
+          "viewport": 1280
+        },
+        {
+          "width": 1280,
+          "group": "尺寸",
+          "client": 1280,
+          "scroll": 1280,
+          "document": 1280,
+          "viewport": 1280
+        },
+        {
+          "width": 1280,
+          "group": "描边",
+          "client": 1280,
+          "scroll": 1280,
+          "document": 1280,
+          "viewport": 1280
+        },
+        {
+          "width": 1280,
+          "group": "圆角",
+          "client": 1280,
+          "scroll": 1280,
+          "document": 1280,
+          "viewport": 1280
+        },
+        {
+          "width": 1280,
+          "group": "字体",
+          "client": 1280,
+          "scroll": 1280,
+          "document": 1280,
+          "viewport": 1280
+        },
+        {
+          "width": 1280,
+          "group": "动效",
+          "client": 1280,
+          "scroll": 1280,
+          "document": 1280,
+          "viewport": 1280
+        }
+      ]
+    },
+    {
+      "scenario": "scoped automated accessibility and runtime errors",
+      "audits": [
+        {
+          "passes": 14,
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "passes": 14,
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "passes": 14,
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "passes": 14,
+          "violations": [],
+          "incomplete": []
+        },
+        {
+          "passes": 14,
+          "violations": [],
+          "incomplete": [
+            "aria-prohibited-attr"
+          ]
+        },
+        {
+          "passes": 16,
+          "violations": [],
+          "incomplete": []
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failures": []
+}

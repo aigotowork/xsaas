@@ -1,0 +1,228 @@
+diff --git a/dist/index.js b/dist/index.js
+index 736fb5d1e487dd7bfd9215a94718f1bb127b5f7d..564b1769b9d008861a8405f6d93e07002d0fe6a4 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -3941,7 +3941,15 @@ export const loadServerActionClient = ${hasServerActions ? `() => import(${JSON.
+ 		createGoogleFontsPlugin(_fontGoogleShimPath, _shimsDir),
+ 		createLocalFontsPlugin(_shimsDir),
+ 		createOptimizeImportsPlugin(() => nextConfig, () => root),
+-		createDynamicPreloadMetadataPlugin(() => nextConfig?.turbopackTranspilePackages ?? []),
++		createDynamicPreloadMetadataPlugin(() => nextConfig?.turbopackTranspilePackages ?? [], async (config) => {
++			if (!rscPluginModulePromise) {
++				return false;
++			}
++			const { getPluginApi } = await rscPluginModulePromise;
++			const pluginApi = getPluginApi(config);
++			// The SSR scan must still discover server actions inside browser-only components.
++			return Boolean(pluginApi && !pluginApi.manager.isScanBuild);
++		}),
+ 		importMetaUrlCapability.vitePlugin,
+ 		createExtensionlessDynamicImportPlugin(),
+ 		createRequireContextPlugin(),
+diff --git a/dist/plugins/dynamic-preload-metadata.d.ts b/dist/plugins/dynamic-preload-metadata.d.ts
+index fe13dc8a84e87145dcd1715851a57fc38131b25a..1fc9e5c8ec921a1747bf4eeb1f991a3513c4f04d 100644
+--- a/dist/plugins/dynamic-preload-metadata.d.ts
++++ b/dist/plugins/dynamic-preload-metadata.d.ts
+@@ -1,4 +1,4 @@
+-import { Plugin } from "vite";
++import { Plugin, ResolvedConfig } from "vite";
+ import MagicString from "magic-string";
+ //#region src/plugins/dynamic-preload-metadata.d.ts
+ type TransformResult = {
+@@ -6,6 +6,6 @@ type TransformResult = {
+   map: ReturnType<MagicString["generateMap"]>;
+ };
+ type ResolveDynamicImport = (specifier: string, importer: string) => Promise<string | null>;
+-export declare function transformNextDynamicPreloadMetadata(code: string, id: string, root: string, resolveDynamicImport: ResolveDynamicImport): Promise<TransformResult | null>;
+-export declare function createDynamicPreloadMetadataPlugin(getTranspiledPackages: () => readonly string[]): Plugin;
++export declare function transformNextDynamicPreloadMetadata(code: string, id: string, root: string, resolveDynamicImport: ResolveDynamicImport, pruneSsrLoader?: boolean): Promise<TransformResult | null>;
++export declare function createDynamicPreloadMetadataPlugin(getTranspiledPackages: () => readonly string[], canPruneSsrLoader?: (config: ResolvedConfig) => boolean | Promise<boolean>): Plugin;
+ //#endregion
+\ No newline at end of file
+diff --git a/dist/plugins/dynamic-preload-metadata.js b/dist/plugins/dynamic-preload-metadata.js
+index 119b226de1416288ad70307a7036034cf91d9018..c941126bce946ab6f078d08b0e3e043a40676016 100644
+--- a/dist/plugins/dynamic-preload-metadata.js
++++ b/dist/plugins/dynamic-preload-metadata.js
+@@ -158,6 +158,34 @@ function dynamicLoaderNode(firstArg) {
+ 	if (firstArg?.type !== "ObjectExpression") return firstArg;
+ 	return (findObjectProperty(firstArg, "loader") ?? findObjectProperty(firstArg, "modules"))?.value;
+ }
++function browserOnlyLoader(args) {
++	const firstArg = args[0];
++	const objectForm = firstArg?.type === "ObjectExpression";
++	if (args.length !== (objectForm ? 1 : 2)) {
++		return null;
++	}
++	const options = objectForm ? firstArg : args[1];
++	if (options?.type !== "ObjectExpression") {
++		return null;
++	}
++	const names = new Set();
++	for (const property of options.properties) {
++		if (property.type !== "Property" || property.computed || property.method || property.kind !== "init") {
++			return null;
++		}
++		const name = propertyKeyName(property);
++		if (name === null || names.has(name)) {
++			return null;
++		}
++		names.add(name);
++	}
++	const ssr = findObjectProperty(options, "ssr")?.value;
++	if (ssr?.type !== "Literal" || ssr.value !== false || (!objectForm && names.has("loader"))) {
++		return null;
++	}
++	const loader = objectForm ? findObjectProperty(options, "loader")?.value : firstArg;
++	return loader?.type === "ArrowFunctionExpression" || loader?.type === "FunctionExpression" ? loader : null;
++}
+ function findLastObjectMember(node) {
+ 	return node.properties.at(-1) ?? null;
+ }
+@@ -234,7 +262,7 @@ function applyLoadableGenerated(output, code, callNode, moduleIds) {
+ 	if (secondArg?.type === "ObjectExpression") return appendObjectProperty(output, secondArg, property);
+ 	return false;
+ }
+-async function transformNextDynamicPreloadMetadata(code, id, root, resolveDynamicImport) {
++async function transformNextDynamicPreloadMetadata(code, id, root, resolveDynamicImport, pruneSsrLoader = false) {
+ 	if (!code.includes("next/dynamic")) return null;
+ 	let ast;
+ 	try {
+@@ -248,11 +276,23 @@ async function transformNextDynamicPreloadMetadata(code, id, root, resolveDynami
+ 	const output = new MagicString(code);
+ 	let changed = false;
+ 	const pending = [];
++	const removedLoaders = [];
+ 	visitDynamicCalls(ast, dynamicLocals, (node) => {
++		if (removedLoaders.some((loader) => node.start >= loader.start && node.end <= loader.end)) {
++			return;
++		}
+ 		const args = node.arguments;
+ 		if (args.length > 2) throw new Error(`next/dynamic only accepts 2 arguments (${id}${formatNodeLocation(code, node)})`);
+ 		const specifiers = collectImportSpecifiers(dynamicLoaderNode(args[0]));
+ 		if (specifiers.length === 0) return;
++		const loader = pruneSsrLoader ? browserOnlyLoader(args) : null;
++		if (loader) {
++			// The SSR shim renders only the fallback; retaining its loader still emits the UI graph.
++			output.overwrite(loader.start, loader.end, "undefined");
++			removedLoaders.push(loader);
++			changed = true;
++			return;
++		}
+ 		pending.push(resolveManifestModuleIds(specifiers, id, root, resolveDynamicImport).then((moduleIds) => {
+ 			if (moduleIds.length === 0) return;
+ 			if (applyLoadableGenerated(output, code, node, moduleIds)) changed = true;
+@@ -262,12 +302,14 @@ async function transformNextDynamicPreloadMetadata(code, id, root, resolveDynami
+ 	if (!changed) return null;
+ 	return magicStringTransformResult(output);
+ }
+-function createDynamicPreloadMetadataPlugin(getTranspiledPackages) {
++function createDynamicPreloadMetadataPlugin(getTranspiledPackages, canPruneSsrLoader = () => false) {
+ 	let root = toSlash(process.cwd());
+ 	let isBuild = false;
++	let resolvedConfig;
+ 	return {
+ 		name: "vinext:dynamic-preload-metadata",
+ 		configResolved(config) {
++			resolvedConfig = config;
+ 			root = config.root;
+ 			isBuild = config.command === "build";
+ 		},
+@@ -280,9 +322,10 @@ function createDynamicPreloadMetadataPlugin(getTranspiledPackages) {
+ 				if (id.startsWith("\0")) return null;
+ 				if (!/\.(tsx?|jsx?|mjs)$/.test(id)) return null;
+ 				if (id.includes("node_modules") && (!isBuild || isForeignNodeModule(id, getTranspiledPackages()))) return null;
++				const pruneSsrLoader = isBuild && this.environment.name === "ssr" && await canPruneSsrLoader(resolvedConfig);
+ 				const result = await transformNextDynamicPreloadMetadata(code, id, root, async (specifier, importer) => {
+ 					return (await this.resolve(specifier, importer, { skipSelf: true }))?.id ?? null;
+-				});
++				}, pruneSsrLoader);
+ 				if (!result) return null;
+ 				return result;
+ 			}
+diff --git a/dist/server/isolate-shared-promise.d.ts b/dist/server/isolate-shared-promise.d.ts
+index 7960fb3d0126030b13466a3ddc4f17a95b1caec3..bb325ffd416f237861688cf1226e1fcf7398016d 100644
+--- a/dist/server/isolate-shared-promise.d.ts
++++ b/dist/server/isolate-shared-promise.d.ts
+@@ -1,10 +1,11 @@
+ import { ExecutionContextLike } from "../shims/request-context.js";
+ //#region src/server/isolate-shared-promise.d.ts
+ /**
+- * Register `promise` with the creating request's `waitUntil()` and return it.
++ * Keep the load alive and return a request-tagged following promise.
+  *
+  * @param ctx - The creating request's execution context. Defaults to the one
+  *   in scope, for callers inside `runWithExecutionContext()`.
+  */
+ export declare function shareIsolatePromise<T>(promise: Promise<T>, ctx?: Partial<Pick<ExecutionContextLike, "waitUntil">> | null): Promise<T>;
++export declare function tagPromiseWithRequest<T>(promise: Promise<T>): Promise<T>;
+ //#endregion
+\ No newline at end of file
+diff --git a/dist/server/isolate-shared-promise.js b/dist/server/isolate-shared-promise.js
+index 8c9952441ad961796ab569e6325650bb7b8c4624..4e5af15a045ba754eb09d1514a1d69e5ebccf745 100644
+--- a/dist/server/isolate-shared-promise.js
++++ b/dist/server/isolate-shared-promise.js
+@@ -1,8 +1,7 @@
+ import { getRequestExecutionContext } from "../shims/request-context.js";
+ //#region src/server/isolate-shared-promise.ts
+ /**
+-* Keep the request that creates an isolate-shared promise alive until it
+-* settles.
++* Keep isolate-shared loads alive and preserve the request tag of their promises.
+ *
+ * workerd binds the I/O a promise waits on (timers, fetches, dynamic
+ * `import()` under the legacy module registry) to the request that started it.
+@@ -17,17 +16,25 @@ import { getRequestExecutionContext } from "../shims/request-context.js";
+ * merely await it need nothing.
+ */
+ function ignore() {}
++// Backport cloudflare/vinext#4567: optimized promise allocations can lose the
++// workerd request tag; Promise.withResolvers() preserves it (workerd#8228).
++function tagPromiseWithRequest(promise) {
++	if (typeof Promise.withResolvers !== "function") return promise;
++	const tagged = Promise.withResolvers();
++	void promise.then(tagged.resolve, tagged.reject);
++	return tagged.promise;
++}
+ /**
+-* Register `promise` with the creating request's `waitUntil()` and return it.
++* Register the load with its creator and return a request-tagged following promise.
+ *
+ * @param ctx - The creating request's execution context. Defaults to the one
+ *   in scope, for callers inside `runWithExecutionContext()`.
+ */
+ function shareIsolatePromise(promise, ctx) {
+ 	(typeof ctx?.waitUntil === "function" ? ctx : getRequestExecutionContext())?.waitUntil?.(promise.then(ignore, ignore));
+-	return promise;
++	return tagPromiseWithRequest(promise);
+ }
+ const SHARE_ISOLATE_PROMISE_KEY = Symbol.for("vinext.shareIsolatePromise");
+ globalThis[SHARE_ISOLATE_PROMISE_KEY] ??= shareIsolatePromise;
+ //#endregion
+-export { shareIsolatePromise };
++export { shareIsolatePromise, tagPromiseWithRequest };
+diff --git a/dist/server/server-reference-loader.js b/dist/server/server-reference-loader.js
+index 97af2344c2dbd846e33a699e2193dca09d543d3b..1a8d30f4999da3269455d2edc33c0d0aabfee5b5 100644
+--- a/dist/server/server-reference-loader.js
++++ b/dist/server/server-reference-loader.js
+@@ -23,13 +23,17 @@ const ISOLATED = Symbol.for("vinext.serverReferenceRequire.isolated");
+ function isolateServerReferenceLoads() {
+ 	const load = globalThis.__vite_rsc_server_require__;
+ 	if (typeof load !== "function" || ISOLATED in load) return;
+-	const started = /* @__PURE__ */ new WeakSet();
++	const shared = /* @__PURE__ */ new WeakMap();
+ 	const isolated = (id) => {
+ 		const ctx = getRequestExecutionContext();
+ 		const loaded = runOutsideRequestScopes(() => load(id));
+-		if (!(loaded instanceof Promise) || started.has(loaded)) return loaded;
+-		started.add(loaded);
+-		return shareIsolatePromise(loaded, ctx);
++		if (!(loaded instanceof Promise)) return loaded;
++		let promise = shared.get(loaded);
++		if (!promise) {
++			promise = shareIsolatePromise(loaded, ctx);
++			shared.set(loaded, promise);
++		}
++		return promise;
+ 	};
+ 	Object.defineProperty(isolated, ISOLATED, { value: true });
+ 	globalThis.__vite_rsc_server_require__ = isolated;

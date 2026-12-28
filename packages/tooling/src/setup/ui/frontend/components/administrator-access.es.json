@@ -1,0 +1,32 @@
+{
+  "title": "Acceso de administrador",
+  "status": {"ready": "Administrador encontrado", "create": "Se puede crear el primer administrador", "promote": "La cuenta existente puede ser el primer administrador", "blocked": "El acceso requiere una acción", "unknown": "Estado del administrador desconocido"},
+  "diagnostics": {
+    "ready": "Existe un administrador verificado, sin bloqueo y con un método de acceso. La comprobación no confirma que aún controles sus credenciales ni que el canal esté habilitado en producción.",
+    "create": "No se encontró un administrador ni una cuenta coincidente. La contraseña solo es necesaria para crear esta cuenta nueva.",
+    "promote": "La cuenta seleccionada está verificada y no está bloqueada. Se puede promover conservando sus credenciales.",
+    "invalid-email": "Introduce un correo válido del operador y vuelve a comprobar.",
+    "email-required": "Selecciona el correo del operador por separado de la dirección de respuesta de las notificaciones.",
+    "ambiguous-email": "Varias cuentas coinciden sin distinguir mayúsculas. Resuelve la identidad mediante la administración de cuentas existente.",
+    "bootstrap-closed": "Ya existe un administrador. Inicia sesión con esa cuenta para gestionar al resto del personal.",
+    "account-ineligible": "La cuenta requiere correo verificado, ausencia de bloqueo y un método de acceso admitido. Usa los procedimientos existentes.",
+    "recovery-required": "Existe un administrador, pero no se pudo confirmar su acceso. Recupera su método original; setup no puede sustituirlo.",
+    "bootstrap-unconfirmed": "No se confirmó la creación o promoción del administrador. Comprueba de nuevo antes de reintentar.",
+    "password-required": "Proporciona una contraseña explícita dentro de los límites indicados solo para el administrador nuevo.",
+    "database-unavailable": "Verifica la cuenta de Cloudflare, la base D1 y su binding. Revisa la preparación de recursos antes de reintentar.",
+    "database-permission": "Autoriza la cuenta de Cloudflare y el acceso a D1 mediante Wrangler o un token API; vuelve a comprobar.",
+    "schema-missing": "Falta una tabla o columna de autenticación. Revisa las migraciones existentes de la base seleccionada; aplicarlas requiere otra acción autorizada.",
+    "query-transport": "D1 rechazó la consulta o el formato del lote. Revisa el adaptador de setup y los parámetros vinculados.",
+    "result-shape": "D1 devolvió un resultado inesperado. Revisa el adaptador y el formato; esto no demuestra que no exista administrador.",
+    "network": "Revisa la conectividad, DNS, TLS, los proxies y la disponibilidad de Cloudflare; vuelve a comprobar.",
+    "inspection-failed": "La inspección no determinó el estado de la cuenta. Revisa el acceso a D1, las migraciones y el transporte."
+  },
+  "recovery": "¿Olvidaste la contraseña? Abre el formulario de recuperación por correo de la aplicación. El hash almacenado no permite recuperar la contraseña original. Tú envías la solicitud allí; setup no envía correo. El restablecimiento completado revoca las sesiones existentes.",
+  "mailbox": "Usa el correo verificado de la cuenta existente y confirma que puedes recibir mensajes. Una dirección de respuesta, un dominio remitente o una ruta de correo entrante no dan acceso al buzón. Para Google, GitHub, OIDC o passkey, prueba el método original habilitado.",
+  "delivery": "La aplicación debe estar desplegada en esta URL exacta, con autenticación, Email Sending de salida y el CAPTCHA habilitado configurados. El mensaje de éxito no prueba la entrega. Si el buzón es inaccesible o la cuenta está bloqueada, usa tus procedimientos establecidos de recuperación.",
+  "missingSite": "Configura el NEXT_PUBLIC_SITE_URL exacto de la aplicación antes de abrir la recuperación. Setup no adivina la URL del despliegue.",
+  "signIn": "Abrir inicio de sesión",
+  "forgotPassword": "Abrir recuperación",
+  "recoveryDetails": "Recuperación de contraseña y requisitos del buzón",
+  "guide": "Guía de diagnóstico y recuperación"
+}

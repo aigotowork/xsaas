@@ -1,0 +1,28 @@
+{
+  "Client": {
+    "Auth": {
+      "Common": {
+        "emailLabel": "Correo electrónico",
+        "emailDescription": "Introduce el correo electrónico de tu cuenta.",
+        "emailPlaceholder": "Correo electrónico",
+        "passwordPlaceholder": "Contraseña",
+        "passwordDescription": "Introduce la contraseña que utilizas para iniciar sesión.",
+        "or": "O",
+        "signIn": "Iniciar sesión",
+        "signInWithProvider": "Iniciar sesión con {provider}",
+        "signUpWithProvider": "Registrarse con {provider}",
+        "linkProvider": "Vincular {provider}",
+        "connectingProvider": "Conectando con {provider}…",
+        "socialStartError": "No se pudo conectar con {provider}. Comprueba tu conexión e inténtalo de nuevo.",
+        "socialCallbackError": "Se canceló el inicio de sesión o no se pudo completar. Inténtalo de nuevo o utiliza otro método de acceso.",
+        "socialLinkConflict": "Esta cuenta del proveedor no se puede vincular a tu cuenta. Utiliza otra cuenta del proveedor o inicia sesión con tu método habitual.",
+        "socialAccountNotLinked": "Ya existe una cuenta con este correo. Inicia sesión con tu método habitual y vincula este proveedor en los ajustes de seguridad.",
+        "backToSignIn": "Volver a iniciar sesión",
+        "backToLogin": "Volver al inicio de sesión",
+        "genericError": "Algo salió mal",
+        "errorCaptcha": "Por favor, completa el captcha",
+        "errorEmailAlreadyVerified": "El correo electrónico ya está verificado"
+      }
+    }
+  }
+}

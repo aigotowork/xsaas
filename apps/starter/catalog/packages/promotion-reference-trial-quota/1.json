@@ -1,0 +1,22 @@
+{
+  "id": "promotion-reference-trial-quota",
+  "revision": 1,
+  "name": "Promotion reference operation quota trial",
+  "kind": "package",
+  "effects": [
+    {
+      "id": "operation-trial-access",
+      "kind": "feature",
+      "entitlement": { "id": "reference.operation-access", "revision": 1 },
+      "validity": "grant_window"
+    },
+    {
+      "id": "operation-trial-quota",
+      "kind": "period_quota",
+      "entitlement": { "id": "reference.monthly-operations", "revision": 1 },
+      "mode": "base",
+      "amount": 100,
+      "validity": "grant_window"
+    }
+  ]
+}

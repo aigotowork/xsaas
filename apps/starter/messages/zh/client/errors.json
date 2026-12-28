@@ -1,0 +1,19 @@
+{
+  "Client": {
+    "Errors": {
+      "cmsDisabled": "此部署已关闭 CMS。修改 FEATURE_CMS_ENABLED 并重新构建部署后可启用。",
+      "unexpected": "发生意外错误",
+      "notAuthenticated": "尚未通过身份验证",
+      "notAuthorized": "没有操作权限",
+      "requiresBrowserSession": "此操作仅限在浏览器中登录应用后使用",
+      "emailVerificationRequired": "请先验证邮箱",
+      "userNotFound": "未找到用户",
+      "invalidInput": "输入无效",
+      "tooManyRequests": "请求过于频繁，请稍后再试。",
+      "rateLimitExceeded": "请求过于频繁，请在 {minutes, plural, =1 {1 分钟} other {# 分钟}}后重试。",
+      "pageErrorTitle": "无法加载此部分内容",
+      "retry": "重试",
+      "retrying": "正在重试…"
+    }
+  }
+}

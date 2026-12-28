@@ -1,0 +1,59 @@
+{
+  "PublicSite": {
+    "Status": {
+      "meta": {
+        "title": "Status and troubleshooting",
+        "description": "Understand available status information, the limits of the Worker liveness probe and practical troubleshooting steps."
+      },
+      "eyebrow": "Service information",
+      "title": "A clear view of what is known.",
+      "description": "Find the status information available for this deployment and the next steps when something does not work. A responding page alone does not establish service health.",
+      "externalAction": "Open the status service",
+      "reportAction": "Report a problem",
+      "externalTitle": "Status updates are published separately.",
+      "externalDescription": "Use the linked status service for its published monitoring and incident information. This page does not fetch or independently verify that information.",
+      "unmonitoredTitle": "Live service status is not available here.",
+      "unmonitoredDescription": "No external status service is configured. This page cannot confirm availability, dependency health or uptime, and it does not maintain an incident history.",
+      "probeTitle": "What the Worker probe tells you.",
+      "probeDescription": "The application exposes a small liveness endpoint. You can open its raw response as one clue when investigating a connection problem.",
+      "probeScopeTitle": "A response from the Worker, with a limited scope",
+      "probeScopeDescription": "A successful response means the Worker can answer that request. It does not check the database, KV, storage, sign-in, email, payments or external providers. It is not an end-to-end health check.",
+      "probeAction": "Open the liveness response",
+      "helpTitle": "When something goes wrong.",
+      "helpDescription": "Use the information already visible in the app. Avoid repeating actions that may create a payment or another durable change.",
+      "steps": {
+        "retry": {
+          "title": "Check the current result",
+          "description": "For a page that did not load, check your connection and reload once. After an uncertain payment or submission, check its recorded result before trying again."
+        },
+        "access": {
+          "title": "Check access and credentials",
+          "description": "For access errors, confirm you are signed into the intended account and workspace. For API calls, check credential expiry and required scopes in the authentication guide."
+        },
+        "report": {
+          "title": "Send a specific report",
+          "description": "Include the time and time zone, affected page, visible error and reproduction steps. Add a request identifier if one is shown, and remove credentials and personal data."
+        }
+      },
+      "resourcesTitle": "Continue investigating.",
+      "resources": {
+        "auth": {
+          "title": "Authentication guide",
+          "description": "Check how credentials, permissions and revocation affect access."
+        },
+        "api": {
+          "title": "API reference",
+          "description": "Compare the request you sent with the documented operation."
+        },
+        "contact": {
+          "title": "Contact and feedback",
+          "description": "Find the existing form and guidance for a useful support request."
+        },
+        "security": {
+          "title": "Security reporting",
+          "description": "Use the reporting steps if the problem may be a vulnerability."
+        }
+      }
+    }
+  }
+}

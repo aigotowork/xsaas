@@ -1,0 +1,70 @@
+{
+  "PublicSite": {
+    "About": {
+      "meta": {
+        "title": "关于",
+        "description": "基于 Cloudflare Workers 的 SaaS 基础，提供账户、工作空间、计费和 API，支持按产品需求派生。"
+      },
+      "eyebrow": "关于 {siteName}",
+      "title": "从已有基础，构建你的 SaaS 产品。",
+      "description": "从已经实现的账户、团队工作空间、计费和开发者接入出发，按自己的产品、品牌和运营方式改造模板。",
+      "sourceAction": "查看源码",
+      "docsAction": "阅读文档",
+      "foundationTitle": "基础能力，已经贯通。",
+      "foundationDescription": "网站和开发者工具共用应用服务，执行同一套规则。各项外部集成是否可用，取决于具体部署的配置。",
+      "features": {
+        "runtime": {
+          "title": "面向 Cloudflare Workers",
+          "description": "通过 Vinext 和 Vite 运行 Next.js App Router 模式，以 D1、KV 和对象存储承载应用数据。"
+        },
+        "identity": {
+          "title": "账户与会话",
+          "description": "Better Auth 提供邮箱密码登录、通行密钥和会话管理；配置后可使用 Google、GitHub OAuth，以及可选的 OpenID Connect。"
+        },
+        "workspaces": {
+          "title": "有明确边界的团队",
+          "description": "团队工作空间、邀请、角色和权限，将协作内容与个人账户设置分开管理。"
+        },
+        "billing": {
+          "title": "规则统一的计费",
+          "description": "计费目录统一描述套餐、权益和用量，配置支付集成后可接入 Stripe 购买流程。"
+        },
+        "api": {
+          "title": "开发者与 Agent 接入",
+          "description": "版本化 REST API、OpenAPI 参考、限定权限的凭证和 MCP，让应用服务也能通过浏览器以外的工具使用。"
+        },
+        "content": {
+          "title": "支持多语言的公共站点",
+          "description": "英语、西班牙语和中文页面共用设计系统，并提供文档及公共内容发布能力。"
+        }
+      },
+      "adaptTitle": "将模板变成自己的产品。",
+      "adaptDescription": "这是由你拥有并运营的产品起点。派生产品的服务承诺、政策和支持方式，由其运营方确定。",
+      "steps": {
+        "define": {
+          "title": "确定产品与品牌",
+          "description": "明确目标用户和核心流程，替换名称、视觉标识、公共文案和政策信息。"
+        },
+        "configure": {
+          "title": "按需连接服务",
+          "description": "配置自己的 Cloudflare 资源，以及产品实际使用的登录、邮件或支付服务，并检查已启用的能力。"
+        },
+        "operate": {
+          "title": "审查、部署并持续维护",
+          "description": "审查权限与数据处理方式，验证用户流程，并建立实际的联系渠道、监控和维护机制。"
+        }
+      },
+      "resourcesTitle": "继续了解。",
+      "resources": {
+        "security": {
+          "title": "安全与漏洞报告",
+          "description": "查看已实现的安全措施和漏洞报告步骤。"
+        },
+        "contact": {
+          "title": "有问题或建议？",
+          "description": "找到联系入口，了解如何提供有助于排查的信息。"
+        }
+      }
+    }
+  }
+}

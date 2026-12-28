@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "free-monthly",
+  "revision": 1,
+  "locale": "es",
+  "summary": "La oferta básica del espacio de trabajo",
+  "description": "Agrupa los beneficios básicos en una versión fija del producto. Consulta sus paquetes y la selección de venta para conocer su disponibilidad.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "extra-seats-entitlements",
+  "revision": 1,
+  "name": "Extra seat",
+  "kind": "package",
+  "effects": [
+    {
+      "id": "seats",
+      "kind": "capacity",
+      "entitlement": {
+        "id": "workspace.seats",
+        "revision": 1
+      },
+      "mode": "add",
+      "amount": 1,
+      "validity": "subscription_access"
+    }
+  ]
+}

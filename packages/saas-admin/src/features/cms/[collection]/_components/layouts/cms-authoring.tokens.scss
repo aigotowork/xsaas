@@ -1,0 +1,21 @@
+@use "@xsaas/ui/tokens/_breakpoints.tokens.scss" as breakpoints;
+
+.cms-editor-layout {
+  --cms-editor-columns: minmax(0, 1fr) minmax(17.5rem, 21.25rem);
+}
+
+.cms-version-history-layout {
+  --cms-version-columns: 13.75rem minmax(0, 1fr);
+}
+
+@media (min-width: breakpoints.$medium-min) {
+  .cms-version-history-layout {
+    grid-template-columns: var(--cms-version-columns);
+  }
+}
+
+@media (min-width: breakpoints.$wide-min) {
+  .cms-editor-layout {
+    grid-template-columns: var(--cms-editor-columns);
+  }
+}

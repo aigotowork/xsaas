@@ -1,0 +1,19 @@
+{
+  "Client": {
+    "PublicSite": {
+      "Discovery": {
+        "notFoundLabel": "404 · Page not found",
+        "notFoundTitle": "We couldn't find that page",
+        "notFoundDescription": "The link may be out of date, or the page may have moved. Check the address or return to the homepage.",
+        "errorLabel": "Page unavailable",
+        "errorTitle": "Something went wrong",
+        "errorDescription": "We couldn't load this page. Try again, or return to the homepage to continue.",
+        "retry": "Try again",
+        "retrying": "Trying again…",
+        "home": "Go to homepage",
+        "helpDescription": "If this keeps happening, tell us what you were trying to do.",
+        "feedback": "Report a problem"
+      }
+    }
+  }
+}

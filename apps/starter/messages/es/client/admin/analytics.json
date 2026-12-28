@@ -1,0 +1,300 @@
+{
+  "Client": {
+    "Admin": {
+      "Analytics": {
+        "inspectEvent": "Ver contrato de {event}",
+        "deliverySnapshot": "Filas locales disponibles",
+        "deliveryNotAvailable": "Estado local no disponible",
+        "deliverySummary": "Pendientes {pending, number} · reintentos {retry, number} · desconocidos {unknown, number}",
+        "title": "Analítica",
+        "description": "Elige una pregunta de negocio, revisa su población y copia una consulta de GA.",
+        "configuration": "Configuración de recopilación",
+        "openConfiguration": "Abrir configuración",
+        "missingConfiguration": "Configuración ausente o no válida",
+        "observationLimit": "GA solo observa identidades de navegador con consentimiento. Los bloqueos, retrasos, umbrales y la atribución ausente afectan al resultado. Un contexto de consentimiento válido no demuestra una sesión reciente de GA; los hechos tardíos del servidor pueden carecer de atribución al canal de sesión.",
+        "localDelivery": "Instantánea de entrega local",
+        "browserConfigured": "Navegador listo para intentar",
+        "serverConfigured": "Servidor listo para intentar",
+        "yes": "Sí",
+        "no": "No",
+        "deliveryUnavailable": "Los datos de entrega local no están disponibles. No se pueden inferir ceros ni resultados de entrega.",
+        "deliveryLimit": "Los recuentos corresponden a filas locales conservadas al cargar la página, no al período de GA. La aceptación HTTP no demuestra la incorporación a los informes de GA. Recarga para obtener otra instantánea.",
+        "openJobs": "Abrir tareas programadas",
+        "category": "Área de negocio",
+        "allCategories": "Todas las áreas",
+        "filters": "Filtros",
+        "search": "Buscar preguntas, eventos o campos",
+        "reset": "Restablecer filtros",
+        "scenarioDirectory": "Escenarios de análisis",
+        "scenarioCount": "{count, number} escenarios",
+        "chooseScenario": "Elegir escenario",
+        "emptyScenarios": "Ningún escenario coincide con los filtros.",
+        "unknownScenario": "El escenario solicitado no está disponible en esta selección.",
+        "denominator": "Población y denominador",
+        "dateWindow": "Período del informe",
+        "windowValue": "Los {days, number} días completos anteriores hasta ayer, en la zona horaria de la propiedad",
+        "conversionWindow": "Intervalo Within entre pasos",
+        "conversionValue": "Dentro de {days, number} días después del paso anterior (no desde la entrada)",
+        "notSpecified": "Sin plazo de conversión ordenada",
+        "unit": "Unidad de recuento",
+        "technique": "Técnica de GA",
+        "dimensions": "Dimensiones",
+        "metrics": "Métricas",
+        "exploreSteps": "Pasos en la interfaz de GA",
+        "limitations": "Límites e interpretación",
+        "fallback": "Fuente de negocio autoritativa",
+        "copySteps": "Copiar pasos de GA",
+        "copyJson": "Copiar JSON de solicitud",
+        "copyEndpoint": "Copiar endpoint",
+        "events": "Eventos / pasos del embudo",
+        "optionalEvents": "Pasos opcionales del producto",
+        "noGaEvents": "Sin eventos de GA; usa la fuente operativa correspondiente.",
+        "prerequisites": "Capacidades necesarias",
+        "noCapabilities": "Sin capacidades adicionales",
+        "wiringUnverified": "La conexión describe los productores presentes en el código, dentro del alcance documentado. Los interruptores de despliegue, el consentimiento, la configuración y los datos observados en GA se comprueban por separado.",
+        "querySetup": "Preparar Data API",
+        "queryRequirements": "Sustituye el marcador de Property ID del endpoint por un ID numérico. Aporta tus propias credenciales OAuth con acceso de lectura a la propiedad en tu cliente de API. Registra las dimensiones de evento indicadas en Administrar → Definiciones personalizadas; no son retroactivas. El JSON es el cuerpo de solicitud y no incluye credenciales.",
+        "queryLimits": "GA solo observa identidades de navegador con consentimiento. Los bloqueos, retrasos, umbrales y la atribución ausente afectan al resultado. Un contexto de consentimiento válido no demuestra una sesión reciente de GA; los hechos tardíos del servidor pueden carecer de atribución al canal de sesión.\nComprueba dimensiones y métricas con metadata y checkCompatibility de Data API. Revisa el muestreo, los umbrales y rowCount; pagina con offset si hace falta. Los recuentos de runReport no demuestran el orden de eventos.\nProperty ID no es Measurement ID. Se necesitan OAuth y acceso de lectura a la propiedad. Las definiciones personalizadas son de evento y no retroactivas. Mantén tokens y secretos fuera de la receta.",
+        "requestBody": "Cuerpo de solicitud de Data API",
+        "customDefinitions": "Dimensiones personalizadas necesarias",
+        "none": "Ninguno",
+        "eventName": "Nombre / origen del evento",
+        "meaning": "Hecho persistido / significado",
+        "requiredFields": "Parámetros obligatorios",
+        "optionalFields": "Parámetros opcionales",
+        "keyEvent": "Evento clave sugerido",
+        "eventDeclarations": "Directorio de contratos de eventos",
+        "emptyEvents": "Ningún evento coincide con estos filtros.",
+        "fieldValues": "Valores permitidos y ajustes de GA",
+        "customDefinitionSetup": "Registra estos parámetros de evento en Administrar → Definiciones personalizadas antes de usar sus dimensiones customEvent:. Los eventos clave sugeridos requieren otro ajuste en GA.",
+        "privacyFields": "Solo se permiten valores seguros registrados. Los identificadores y nombres de artículos provienen del catálogo público; no se muestran IDs personales, búsquedas originales, texto privado ni payloads de cola.",
+        "states": {
+          "off": "Función desactivada",
+          "incomplete": "Configuración incompleta",
+          "configured-to-attempt": "Listo para intentar recopilar"
+        },
+        "deliveryStates": {
+          "pending": "Pendiente",
+          "retry": "Reintento programado",
+          "accepted": "HTTP aceptado (incorporación sin verificar)",
+          "unknown": "Resultado de transporte desconocido",
+          "skipped": "Omitido",
+          "expired": "Caducado"
+        },
+        "views": {
+          "analysis": "Análisis de escenarios",
+          "queries": "Consultas de Data API",
+          "events": "Contratos de eventos"
+        },
+        "categories": {
+          "acquisition": "Adquisición",
+          "account": "Cuentas e identidad",
+          "collaboration": "Colaboración",
+          "commerce": "Catálogo y comercio",
+          "content": "Páginas, acciones y búsquedas",
+          "operations": "Operaciones de máquinas"
+        },
+        "units": {
+          "users": "Usuarios observados",
+          "events": "Eventos",
+          "transactions": "Transacciones",
+          "items": "Unidades de artículos"
+        },
+        "techniques": {
+          "funnel": "Exploración de embudo cerrado",
+          "free_form": "Exploración de formato libre",
+          "none": "Solo fuente operativa"
+        },
+        "capabilities": {
+          "accounts": "Cuentas",
+          "email_verification": "Verificación de correo",
+          "workspaces": "Espacios de trabajo",
+          "invitations": "Invitaciones",
+          "catalog": "Catálogo público",
+          "checkout": "Checkout",
+          "payments": "Pagos confirmados",
+          "refunds": "Reembolsos confirmados",
+          "search": "Búsqueda enviada"
+        },
+        "sources": {
+          "browser": "Navegador",
+          "auth": "Autenticación",
+          "workspace": "Espacio de trabajo",
+          "commerce": "Comercio"
+        },
+        "scenarios": {
+          "acquisition": {
+            "title": "De adquisición a adopción explícita de espacios",
+            "question": "¿Qué canales de sesión generan registros, verificaciones y adopción explícita del espacio?",
+            "denominator": "Usuarios de navegador con consentimiento que entran en session_start dentro del mismo embudo cerrado y período; no todas las cuentas.",
+            "steps": "Explorar → Exploración de embudos; embudo cerrado de usuarios con los últimos 30 días completos como fechas del informe.\nAñade session_start → sign_up → email_verified → workspace_created; permite eventos intermedios y configura Within 30 días después del paso anterior en cada transición.\nWithin se aplica por paso, no como plazo total de 30 días desde la entrada. Las fechas recortan el seguimiento; usa D1 para un plazo exacto de cohorte.\nDesglosa por canal de sesión o sessionSourceMedium, no por adquisición del primer usuario.\nAñade un primer evento de valor del producto solo cuando exista su contrato de éxito persistido.",
+            "limits": "La consulta desglosa registros, no demuestra una conversión de activación ordenada. Crear un espacio indica adopción, no un primer valor genérico. Se excluye la creación automática del espacio personal; los productos que solo tienen espacios personales deben sustituir ese paso por su propio hecho duradero de primer valor.\nEl límite Within de Explore se aplica desde el paso anterior; las fechas del informe truncan el seguimiento en lugar de dar el mismo tiempo de observación a toda la cohorte de entrada. Las cohortes exactas de activación en 30 días y los tiempos P50/P95 requieren D1.",
+            "fallback": "Relaciona la cohorte completa de registros con verificación, creación explícita de espacio y primer valor del producto dentro de los mismos 30 días.",
+            "queryQuestions": "¿Qué canales de sesión generaron registros y usuarios observados?"
+          },
+          "authentication": {
+            "title": "Métodos de registro e inicio de sesión",
+            "question": "¿Qué métodos de autenticación habilitados eligen los usuarios?",
+            "denominator": "Usuarios observados de cada evento por separado; los inicios repetidos no son cuentas nuevas.",
+            "steps": "Explorar → Formato libre; filas por method y filtros exactos separados de sign_up y login.\nCompara eventos con usuarios; usa el embudo de adquisición para la activación posterior.",
+            "limits": "Los inicios repetidos pueden superar el número de usuarios. Las cuentas OAuth existentes y la vinculación no son sign_up.",
+            "fallback": "Cuentas nuevas autoritativas y hechos de autenticación persistidos, cuando se conserven; no infieras un inicio desde la hidratación de sesión.",
+            "queryQuestions": "¿Qué métodos crean cuentas nuevas?\n¿Qué métodos autentican a usuarios que vuelven?"
+          },
+          "collaboration": {
+            "title": "Adopción de espacios e invitaciones",
+            "question": "¿Las personas crean espacios, invitan colaboradores y aceptan invitaciones de forma explícita?",
+            "denominator": "Eventos observados y usuarios de navegador distintos por evento; invite_accepted / invite_sent no es una tasa de aceptación enlazada por invitación.",
+            "steps": "Explorar → Formato libre; filas eventName con filtros exactos workspace_created, invite_sent e invite_accepted.\nDesglosa por workspace_type; member_role solo existe en eventos de invitación.\nNo crees un embudo sent → accepted del mismo usuario: emisor y destinatario son personas diferentes.",
+            "limits": "GA no recibe IDs de espacios ni invitaciones. No puede enlazar emisor y destinatario ni calcular adopción por tenant o aceptación exacta.",
+            "fallback": "Invitaciones creadas en una cohorte fija enlazadas por identidad con membresías aceptadas en 7 días; el denominador incluye pendientes y caducadas.",
+            "queryQuestions": "¿Cuánta actividad colaborativa se observó?"
+          },
+          "catalog_browsing": {
+            "title": "Navegación de planes y artículos",
+            "question": "¿Qué planes y complementos comprables se muestran, seleccionan y consultan?",
+            "denominator": "Exposiciones de lista para la selección; las vistas de detalle son otra población. Una exposición repetida no es un comprador único.",
+            "steps": "Explorar → Formato libre; compara vistas y selecciones con los mismos filtros de lista, artículo y fecha.\nUsa otro informe por itemId para detalles; mostrar una cuadrícula de precios no es view_item.\nSi el detalle sigue a la selección, configura el embudo en ese orden real; algunos productos no tienen ambos pasos.",
+            "limits": "Divide selecciones por exposiciones solo con los mismos filtros de período, lista y artículo; es una proporción de exposición, no conversión de usuarios.\nUsa IDs y nombres públicos estables; no IDs de precios de Stripe ni descripciones privadas.",
+            "fallback": "Las selecciones publicadas y precios verificados del proveedor definen la disponibilidad; no registran navegación sin otra fuente con consentimiento.",
+            "queryQuestions": "¿Qué listas y artículos se mostraron realmente?\n¿Qué artículos de lista se seleccionaron activamente?\n¿Qué detalles de artículos se consultaron?"
+          },
+          "checkout_funnel": {
+            "title": "Del detalle al pago confirmado",
+            "question": "¿Dónde abandonan los compradores observados entre el detalle, el checkout utilizable y el pago?",
+            "denominator": "Usuarios con consentimiento que entran en view_item en un embudo cerrado ordenado; usuarios compradores divididos por entrantes, no compras entre eventos de checkout.",
+            "steps": "Explorar → Exploración de embudos; cerrado view_item → begin_checkout → purchase, últimos 28 días completos y eventos intermedios permitidos.\nConfigura Within 7 días después del paso anterior en cada transición. Dos transiciones pueden abarcar 14 días; no es un plazo total de 7 días desde la entrada.\nAñade select_item solo si la navegación real lo incluye; cada transición añadida tiene su propio intervalo Within.\nUsa desgloses compatibles de evento o usuario; las métricas de artículo van en otro informe y sus condiciones requieren comprobar compatibilidad.\nbegin_checkout significa sesión utilizable creada por el proveedor; purchase exige pago positivo confirmado y el mismo contexto de atribución consentido.",
+            "limits": "runReport no impone orden, tiempo transcurrido, pertenencia al embudo ni enlaces del mismo artículo. Los cocientes de eventos no son conversión.\nExplore Within limita cada transición. Las fechas recortan el seguimiento; una cohorte exacta con un total de 7 días de entrada a compra requiere D1 o una API verificada aparte.\nLa ausencia de consentimiento o identidad, la atribución caducada o pagos fuera del plazo dejan huecos. runFunnelReport tiene otro contrato v1alpha y no se genera aquí.",
+            "fallback": "Intentos persistidos de checkout enlazados con transacciones económicas confirmadas en 7 días; concilia todos los pagos, incluidos los no observables en GA.",
+            "queryQuestions": "¿Qué pasos tienen actividad observada? (no es conversión)"
+          },
+          "purchase_trend": {
+            "title": "Tendencia de compras confirmadas",
+            "question": "¿Cómo cambian las transacciones y los ingresos brutos observados con el tiempo?",
+            "denominator": "Transacciones económicas positivas confirmadas, una vez por transaction_id canónico; una factura con varios artículos es una compra.",
+            "steps": "Explorar → Formato libre; filas date (o yearWeek/yearMonth), filtro exacto eventName = purchase.\nUsa ecommercePurchases para transacciones y grossPurchaseRevenue para ingresos brutos; evita dimensiones de artículo en este informe.\nCompara períodos completos iguales en la zona horaria de la propiedad; elige explícitamente la moneda del informe si operas con varias.",
+            "limits": "Si value no es fiable se omite; nunca se sustituye por el precio de lista. La conversión de GA no es la liquidación del proveedor.\nNo sumes transacciones entre filas de artículos ni interpretes ingresos brutos como MRR o netos. Las renovaciones sin contexto consentido solo quedan en facturación.",
+            "fallback": "Pagos canónicos confirmados agrupados por fecha original y moneda; agrega las líneas una vez y concilia la liquidación del proveedor.",
+            "queryQuestions": "¿Cuál es la tendencia diaria de compras confirmadas observadas?"
+          },
+          "item_purchase_mix": {
+            "title": "Composición de artículos comprados",
+            "question": "¿Qué artículos y cantidades contribuyen a las ventas observadas?",
+            "denominator": "Unidades de artículos compradas en el mismo período, no facturas ni clientes distintos.",
+            "steps": "Informes → Monetización → Compras de comercio electrónico, o Explorar → Formato libre.\nFilas itemId/itemName, filtro exacto purchase y métricas itemsPurchased e itemRevenue.\nDivide las unidades del artículo entre todas las unidades observadas con los mismos filtros; no uses usuarios como denominador.",
+            "limits": "Los ingresos por artículo requieren precios unitarios fiables con descuento. Un reparto fraccional de unidades monetarias mínimas puede omitir el precio conservando un total fiable.\nNo copies filtros de IDs arbitrarios de datos privados; usa el catálogo seguro publicado.",
+            "fallback": "Líneas de facturas canónicas pagadas enlazadas con revisiones fijadas del catálogo, importes netos con descuento y cantidades reales.",
+            "queryQuestions": "¿Qué artículos componen las compras observadas?"
+          },
+          "refund_trend": {
+            "title": "Reembolsos confirmados",
+            "question": "¿Cómo cambian los importes reales reembolsados y los artículos afectados?",
+            "denominator": "Hechos de reembolso confirmados dentro del período; varios parciales pueden referirse a una compra original.",
+            "steps": "Explorar → Formato libre; filtro exacto eventName = refund, filas date y métricas eventCount/refundAmount.\nUsa otro informe itemId/itemRefundAmount solo si el reparto por artículo es fiable.\nUn reembolso actual puede corresponder a una compra anterior; no lo dividas por compras actuales como tasa de cohorte.",
+            "limits": "El transaction_id del reembolso es el de la compra original; deduplica por hecho de reembolso, no solo por transaction_id.\nCancelación, disputa, contracargo y reversión de derechos no son refund. GA no garantiza reembolsos exactamente una vez de forma general.",
+            "fallback": "Reembolsos confirmados enlazados con pagos originales y cohortes de compra; calcula parciales, totales e ingresos netos por moneda y concilia.",
+            "queryQuestions": "¿Cuándo se observaron reembolsos reales?\n¿Qué artículos con reparto fiable se reembolsaron?"
+          },
+          "subscription_lifecycle": {
+            "title": "Señales del ciclo de suscripción",
+            "question": "¿Qué transiciones reales de suscripción se observaron?",
+            "denominator": "Transiciones efectivas observadas, no suscripciones activas ni ingresos recurrentes.",
+            "steps": "Explorar → Formato libre; filtro exacto subscription_status_changed y filas subscription_status.\nInterpreta canceled/ended en su transición efectiva; una cancelación programada no es ended.",
+            "limits": "Leer una instantánea no es una transición. Un estado no implica pago, denominador de abandono ni MRR; no se envía identidad de suscripción a GA.",
+            "fallback": "Historial de suscripciones con fechas efectivas y población activa al inicio del período para calcular abandono y MRR reales.",
+            "queryQuestions": "¿Qué transiciones reales de suscripción se observaron?"
+          },
+          "content_actions": {
+            "title": "Contenido y acciones del producto",
+            "question": "¿Qué tipos de contenido público y acciones registradas usan los visitantes observados?",
+            "denominator": "Visitas y activaciones CTA por separado; sin impresiones de CTA, clics/vistas no es CTR del botón.",
+            "steps": "Explorar → Formato libre; informes separados con filtros exactos page_view y cta_click.\nUsa page_type/app_locale para vistas y cta_id/placement para acciones.\nPara contenido → registro, crea un embudo cerrado page_view → cta_click → sign_up con condición exacta de cta_id registrado y período fijo.",
+            "limits": "Las páginas privadas usan plantillas seguras y títulos fijos; sin consultas originales, IDs de objetos, texto DOM ni títulos privados.\nUna activación CTA expresa intención, no éxito de registro o pago. Vistas y clics tienen poblaciones distintas.",
+            "fallback": "Resultados persistidos de registro o contacto de todos los usuarios; no se reconstruye navegación ni impresiones históricas desde filas de negocio.",
+            "queryQuestions": "¿Qué tipos seguros de página se visitaron?\n¿Qué acciones registradas y ubicaciones se activaron?"
+          },
+          "site_search": {
+            "title": "Uso de búsqueda y cobertura de resultados",
+            "question": "¿Con qué frecuencia una búsqueda enviada no devuelve resultados?",
+            "denominator": "Búsquedas enviadas completadas del mismo search_scope y período; eventos sin resultados divididos por todos esos eventos.",
+            "steps": "Explorar → Formato libre; filtro exacto site_search y filas search_scope/result_count_bucket.\nDivide eventCount del grupo 0 entre eventCount de todos los grupos del mismo ámbito y período; no sumes usuarios distintos entre grupos.",
+            "limits": "No se envían search_term, autocompletado, pulsaciones ni consulta original. Este evento personalizado evita deliberadamente search recomendado y la recopilación automática.",
+            "fallback": "Recuentos agregados autorizados del servicio de búsqueda, si se conservan; no se requieren consultas originales ni se recuperan desde GA.",
+            "queryQuestions": "¿Cuántas búsquedas completadas devuelven resultados en cada ámbito?"
+          },
+          "machine_operations": {
+            "title": "Operaciones de API, MCP y correo",
+            "question": "¿Qué operaciones de máquinas o resultados de entrega de correo cambiaron?",
+            "denominator": "Llamadas de API, herramientas y hechos de entrega en sus sistemas propios; nunca sesiones de navegador.",
+            "steps": "Usa consumo de API, auditoría/tracing y estado de tareas o entrega de correo; no es un informe de GA.",
+            "limits": "Clientes de máquina y destinatarios no comparten la población de navegador con consentimiento. Abrir correo no prueba una interacción deliberada.",
+            "fallback": "Consulta llamadas, resultados, costes y entrega confirmada en el dominio correspondiente; considera el muestreo de tracing.",
+            "queryQuestions": "No corresponde una consulta de GA. Usa los registros de consumo de API, auditoría/tracing y entrega de correo de sus sistemas respectivos."
+          }
+        },
+        "eventFacts": {
+          "page_view": "Página actual con consentimiento o navegación de ruta confirmada; excluye cambios solo de consulta o fragmento.",
+          "cta_click": "Activación de un CTA registrado y habilitado; no es el resultado posterior.",
+          "site_search": "Búsqueda enviada y completada; sin autocompletado, consulta original ni search_term.",
+          "sign_up": "Primera inserción persistida de cuenta mediante registro nativo u OAuth; un fallo posterior de correo o sesión no la revierte. Excluye cuentas existentes, vinculación OAuth y registro de credenciales Passkey.",
+          "login": "La autenticación explícita de una cuenta existente estableció una sesión; excluye registro, actualización e hidratación de sesión.",
+          "email_verified": "Un token válido o una afirmación de correo verificado de un proveedor fiable causó el primer estado verificado persistido.",
+          "workspace_created": "Creación explícita de espacio solicitada por el usuario y confirmada; excluye inicialización automática.",
+          "invite_sent": "Nueva invitación insertada; excluye reenvío pendiente, colisión única y rechazo por bloqueo. La entrega de correo es otro hecho.",
+          "invite_accepted": "Una invitación verificada creó una membresía o reactivó una inactiva; excluye membresía ya activa y repetición.",
+          "view_item_list": "Lista comprable publicada y mostrada realmente; excluye precarga.",
+          "view_item": "Detalle de artículo comprable publicado y visto realmente; excluye exposición solo en lista.",
+          "select_item": "El usuario seleccionó activamente un artículo de una lista registrada.",
+          "begin_checkout": "El proveedor creó una sesión de checkout utilizable; excluye fallo y repetición.",
+          "purchase": "Transacción económica completa con pago positivo confirmado; agrega las líneas de factura una vez.",
+          "refund": "Reembolso real confirmado que referencia la compra original; excluye cancelación y disputa.",
+          "subscription_status_changed": "Transición real de suscripción; cancelación programada no significa ended."
+        },
+        "sourceCoverage": "Cobertura en código",
+        "catalogSummary": "{visible, number} / {total, number} tipos de evento",
+        "coverageSummary": "{wired, number} / {total, number} tipos de evento declarados conectados",
+        "automaticEventDependency": "Evento automático de Google tag; depende de una etiqueta funcional con consentimiento y debe verificarse en la propiedad.",
+        "eventSource": "Origen del evento",
+        "allSources": "Todos los orígenes",
+        "allWiring": "Todos los estados de conexión",
+        "sourceLocations": "Rutas de los productores",
+        "noProducer": "La plantilla no tiene un productor; requiere implementación del producto.",
+        "gaRecommended": "Evento recomendado de GA",
+        "wiring": {
+          "wired": "Conectado en código",
+          "product_extension": "Extensión del producto"
+        },
+        "coverage": {
+          "wired": "Productores declarados conectados",
+          "partial": "Faltan algunos productores",
+          "product_extension": "Requiere implementación del producto",
+          "operational": "Solo fuente operativa"
+        },
+        "wiringNotes": {
+          "approved_routes": "Solo cubre rutas aprobadas y plantillas de página seguras. Excluye contenido dinámico y rutas desconocidas; la atribución se limita a orígenes de referencia aprobados, sin texto de campañas ni UTM.",
+          "declared_ctas": "Solo cubre CTA habilitadas y registradas explícitamente; excluye clics arbitrarios y resultados de negocio.",
+          "search_completion_required": "La búsqueda de documentación actual solo ofrece autocompletado con espera y navegación. Hace falta una devolución de llamada del producto para una búsqueda enviada y completada; no se recopilan términos.",
+          "pricing_only": "Solo cubre entradas publicadas y comprables del catálogo nativo en la página de precios, con monedas admitidas por la política de comercio compartida. Excluye ofertas gratuitas o no disponibles; la recopilación requiere consentimiento actual, una etiqueta preparada y un documento visible en la ruta y el idioma correspondientes a la página de precios.",
+          "explicit_workspace_only": "Solo cubre la creación explícita de espacios. La creación automática del espacio personal se excluye y no equivale a activación ni al primer valor del producto.",
+          "browser_attribution": "Requiere contexto válido de un navegador con consentimiento. Se omite la atribución ausente o caducada; la conexión no hace que todos los hechos sean observables o recuperables en GA.",
+          "native_commerce_only": "Solo cubre hechos de comercio nativo admitidos con catálogo y atribución seguros. No se infieren suscripciones heredadas ni eventos ajenos del proveedor.",
+          "product_detail_required": "La plantilla no tiene una pantalla independiente de detalle de artículo. Hay que implementar una vista real antes de producir este evento.",
+          "viewport_per_card": "Se añade a la cola local un evento de lista de artículos cuando una tarjeta es realmente visible en el área de visualización, una sola vez mientras no cambien los datos del evento de esa tarjeta montada. Un cambio en esos datos o volver a montarla puede contar otra exposición; compare exposiciones por artículo, no visitas a toda la cuadrícula ni compradores únicos.",
+          "billing_link_only": "Solo cuenta la activación primaria o por teclado confiable del enlace de revisión de facturación de la tarjeta. No preselecciona el artículo, crea checkout ni implica pago."
+        },
+        "setupGuide": "Configuración y tareas de GA",
+        "openResources": "Abrir directorio de recursos",
+        "setupProperty": "Use una propiedad GA4 dedicada por producto y entorno. Cree o seleccione un flujo web; su Measurement ID y el secreto de Measurement Protocol deben pertenecer al mismo flujo. Son tareas manuales; Admin no crea recursos de Google.",
+        "setupSwitch": "Interruptor de despliegue, false por defecto. Actívelo solo cuando el destino y el consentimiento estén preparados; no sustituye el consentimiento explícito ni demuestra recopilación.",
+        "setupMeasurement": "Identificador público G- de GA Admin → Data streams → Web. Obligatorio para recopilar en el navegador; permitido en la configuración pública segura.",
+        "setupPropertyId": "Property ID numérico de GA Admin → Property details. Solo se usa para enlaces a recursos e informes; no activa la recopilación ni se deriva del Measurement ID.",
+        "setupSecret": "Secreto de Measurement Protocol del mismo flujo web. Guárdelo solo como secreto de Worker para entregas del servidor; el navegador no lo necesita. Nunca incluya su valor en esta página, configuración pública, registros o repositorio.",
+        "setupEnhancedMeasurement": "En Enhanced measurement del flujo web, desactive cambios automáticos de historial, formularios, búsquedas, clics salientes, descargas, desplazamiento y vídeo. Elimine instalaciones GA/GTM duplicadas; la plantilla controla las vistas manuales.",
+        "setupKeyEvents": "Revise y marque solo los eventos clave sugeridos que correspondan en GA Admin → Events:",
+        "setupProductScope": "Elija escenarios adecuados al producto. Los productos solo personales necesitan su propio hecho duradero de primer valor en vez de creación explícita de espacio. Extensiones de productores pendientes:",
+        "setupObservation": "En una propiedad de prueba dedicada, verifique el consentimiento y su retirada, la navegación ya completada, la atribución del navegador a los hechos de negocio y la aparición real de los datos en los informes. Compruebe los metadatos de Data API y la compatibilidad de dimensiones y métricas; guarde los informes útiles en GA. La preparación local, la carga del script y la aceptación HTTP no demuestran recopilación. Aquí no se ejecutan consultas de GA.",
+        "producerScope": "Alcance y límites de productores"
+      }
+    }
+  }
+}

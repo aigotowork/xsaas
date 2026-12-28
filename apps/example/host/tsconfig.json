@@ -1,0 +1,11 @@
+{
+  "extends": "../tsconfig.json",
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "../generated/**/*.ts",
+    "../config/**/*.ts",
+    "worker-configuration.d.ts",
+    "virtual-modules.d.ts"
+  ]
+}

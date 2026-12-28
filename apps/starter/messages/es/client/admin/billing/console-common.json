@@ -1,0 +1,17 @@
+{
+  "Client": {
+    "Admin": {
+      "Billing": {
+        "ConsoleCommon": {
+          "navigation": "Gestión de facturación",
+          "workbench": "Panel de trabajo",
+          "catalog": "Productos y derechos",
+          "purchases": "Compras y suscripciones",
+          "workspaces": "Activos de clientes",
+          "operations": "Registros de uso",
+          "audit": "Registro de auditoría"
+        }
+      }
+    }
+  }
+}

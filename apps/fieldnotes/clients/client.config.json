@@ -1,0 +1,16 @@
+{
+  "product": "Fieldnotes",
+  "version": "0.1.0",
+  "sdkPackage": "@fieldnotes/sdk",
+  "cliPackage": "@fieldnotes/cli",
+  "command": "fieldnotes",
+  "envPrefix": "FIELDNOTES",
+  "configDirectory": "fieldnotes",
+  "admin": {
+    "sdkPackage": "@fieldnotes/admin-sdk",
+    "cliPackage": "@fieldnotes/admin-cli",
+    "command": "fieldnotes-admin",
+    "envPrefix": "FIELDNOTES_ADMIN",
+    "configDirectory": "fieldnotes-admin"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "Client": {
+    "OAuth": {
+      "metaTitle": "Autorizar aplicación",
+      "metaDescription": "Revisa y aprueba el acceso que solicita una aplicación",
+      "title": "{app} quiere acceder a tu cuenta",
+      "unknownApp": "Una aplicación",
+      "verifiedBadge": "App verificada",
+      "unverifiedBadge": "App sin verificar",
+      "signedInAs": "Sesión iniciada como {email}.",
+      "switchAccount": "Cambiar de cuenta",
+      "unverifiedWarningTitle": "{app} no está verificada",
+      "unverifiedWarningBody": "Cualquiera puede registrar una app con este nombre, y esta pide permiso para modificar tus datos, no solo leerlos. Continúa solo si iniciaste tú el proceso y confías en la app.",
+      "permissionsTitle": "Podrá:",
+      "permissionCount": "{granted, number} / {requested, number}",
+      "readGroup": "Acceso de lectura",
+      "writeGroup": "Acceso de escritura",
+      "noScopes": "No se solicitaron permisos.",
+      "clampedScopes": "Estos permisos solicitados no están disponibles para apps sin verificar y no se concederán: {scopes}",
+      "clientIdHostLabel": "Host del ID de cliente",
+      "clientIdLabel": "ID de cliente",
+      "redirectHostLabel": "Host de la URI de redirección",
+      "localRedirectWarning": "Redirección local: esta aplicación recibe el código de autorización en este dispositivo. Continúa solo si confías en la aplicación que abrió esta página.",
+      "grantCapWarning": "{count, plural, one {Has alcanzado el límite de aplicaciones conectadas. Aprobar desconecta {apps}, la aplicación que conectaste primero.} other {Has alcanzado el límite de aplicaciones conectadas. Aprobar desconecta {apps}, las aplicaciones que conectaste primero.}}",
+      "approve": "Aprobar",
+      "deny": "Denegar",
+      "toastDecisionError": "No se pudo completar la autorización",
+      "errorMissingRedirect": "La aplicación no proporcionó una dirección de redirección, por lo que la solicitud no se puede completar",
+      "invalidRequestTitle": "Esta solicitud de autorización no es válida",
+      "invalidRequestDescription": "La aplicación envió un cliente desconocido o una dirección de redirección que no ha registrado. Vuelve a la app e inténtalo de nuevo.",
+      "adminVerifyTitle": "{app} solicita acceso administrativo",
+      "adminVerifyBody": "Estos permisos alcanzan todas las cuentas de esta instalación, así que solo se conceden a una app por la que alguien responde. Verificarla marca {app} como verificada para todos aquí, no solo para ti.",
+      "adminVerifyButton": "Verificar esta app y permitir el acceso administrativo",
+      "adminVerifyToastSuccess": "App verificada. Los permisos administrativos de abajo ya se pueden conceder.",
+      "adminVerifyToastError": "No se pudo verificar esta app",
+      "adminHintTitle": "Esta app solicitaba acceso administrativo",
+      "adminHintUnknownClient": "Esta instalación no reconoce el cliente, así que la solicitud se rechazó antes de considerar ningún permiso. Un cliente de agente identificado por una URL solo se conoce cuando este servidor puede descargar su documento de metadatos, lo que falla en un host que bloquea la petición.",
+      "adminHintVerifyNext": "Los permisos administrativos requieren además que la app esté verificada. Cuando el cliente se registre, verifícalo en la pantalla de consentimiento o en <code>{path}</code>, y vuelve a iniciar la conexión."
+    }
+  }
+}

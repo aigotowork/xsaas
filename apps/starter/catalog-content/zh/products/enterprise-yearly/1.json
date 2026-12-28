@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "enterprise-yearly",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "具有独立容量规则的按年商品",
+  "description": "按年付费并引用固定权益包。请核对具体规则，不根据商品名称推断额外权益。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

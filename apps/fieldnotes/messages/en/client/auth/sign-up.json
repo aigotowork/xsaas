@@ -1,0 +1,26 @@
+{
+  "Client": {
+    "Auth": {
+      "SignUp": {
+        "meta": {
+          "title": "Sign Up",
+          "description": "Create a new account"
+        },
+        "heading": "Create your account",
+        "hasAccountPrompt": "Already have an account?",
+        "signInLink": "Sign in",
+        "createAccountWithPassword": "Create Account with Password",
+        "firstNamePlaceholder": "First Name",
+        "lastNamePlaceholder": "Last Name",
+        "agreementPrefix": "By signing up, you agree to our",
+        "termsOfService": "Terms of Service",
+        "and": "and",
+        "privacyPolicy": "Privacy Policy",
+        "toastCreatingAccount": "Creating your account...",
+        "toastAccountCreated": "Account created successfully",
+        "errorEmailTaken": "Email already taken",
+        "errorEmailNotAllowed": "This email address cannot be used to register."
+      }
+    }
+  }
+}

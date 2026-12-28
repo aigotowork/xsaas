@@ -1,0 +1,110 @@
+@use "@xsaas/ui/adapters/tiptap/_content.tokens.scss" as *;
+@use "@xsaas/ui/adapters/tiptap/_editor.tokens.scss" as *;
+@use "@xsaas/ui/adapters/tiptap/_keyframes.scss" as *;
+@use "../cms-editor.tokens.scss" as *;
+
+.simple-editor-wrapper {
+  --tt-theme-text: var(--tt-gray-light-900);
+
+  .dark & {
+    --tt-theme-text: var(--tt-gray-dark-900);
+  }
+
+  font-family: var(--font-sans);
+  color: var(--tt-theme-text);
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+  overscroll-behavior: none;
+  background-color: var(--tt-bg-color);
+  scrollbar-width: thin;
+  scrollbar-color: var(--tt-scrollbar-color) transparent;
+  width: 100%;
+  min-height: var(--cms-editor-min-height);
+  max-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow-y: auto;
+  border: var(--border-width) solid var(--tt-toolbar-border-color);
+  border-radius: var(--tt-radius-lg);
+
+  &,
+  :where(*) {
+    scrollbar-width: thin;
+    scrollbar-color: var(--tt-scrollbar-color) transparent;
+  }
+
+  &::-webkit-scrollbar,
+  :where(*)::-webkit-scrollbar {
+    width: var(--ds-space-1);
+  }
+
+  &::-webkit-scrollbar-thumb,
+  :where(*)::-webkit-scrollbar-thumb {
+    background-color: var(--tt-scrollbar-color);
+    border-radius: var(--cms-editor-scrollbar-radius);
+  }
+
+  &::-webkit-scrollbar-track,
+  :where(*)::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .tiptap.ProseMirror {
+    font-family: var(--font-sans);
+  }
+
+  > .simple-editor-toolbar {
+    flex-shrink: 0;
+  }
+}
+
+.simple-editor-content {
+  max-width: 100%;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.simple-editor-wrapper .simple-editor {
+  flex: 1;
+  padding: var(--ds-space-4);
+  min-height: var(--cms-editor-min-height);
+}
+
+@media screen and (max-width: $cms-editor-compact-max) {
+  .simple-editor-wrapper .simple-editor {
+    padding: var(--layout-gutter-compact);
+  }
+}
+
+.simple-editor-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: var(--cms-editor-toolbar-layer);
+  padding: var(--control-gap);
+  border-bottom: var(--border-width) solid;
+
+  .ant-space,
+  .ant-space-item {
+    min-width: 0;
+    max-width: 100%;
+  }
+}
+
+.simple-editor-wrapper .tiptap-button-icon,
+.ant-dropdown .tiptap-button-icon,
+.ant-popover .tiptap-button-icon {
+  width: var(--ds-space-4);
+  height: var(--ds-space-4);
+  flex-shrink: 0;
+}
+
+.simple-editor-wrapper .tiptap-alert-selected {
+  outline: var(--cms-editor-selection-width) solid currentColor;
+  outline-offset: var(--cms-editor-selection-width);
+}

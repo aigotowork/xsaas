@@ -1,0 +1,19 @@
+@use "@xsaas/ui/tokens/_breakpoints.tokens.scss" as breakpoints;
+
+/* Navigation owns its reading geometry; theme colors remain inherited. */
+.cms-navigation-workbench {
+  --cms-navigation-gap: var(--ds-space-4);
+  --cms-navigation-row-gap: var(--control-gap);
+  --cms-navigation-tree-height: clamp(12rem, 24dvh, 18rem);
+  --cms-navigation-icon-size: 1rem;
+  --cms-navigation-title-min-width: 8rem;
+  --cms-navigation-title-leading: 1.4;
+  --cms-navigation-columns: minmax(0, 1fr);
+}
+
+@media (min-width: breakpoints.$wide-min) {
+  .cms-navigation-workbench {
+    --cms-navigation-tree-height: 65dvh;
+    --cms-navigation-columns: minmax(0, 1.5fr) minmax(20rem, 1fr);
+  }
+}

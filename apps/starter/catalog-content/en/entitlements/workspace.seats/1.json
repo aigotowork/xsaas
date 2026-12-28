@@ -1,0 +1,11 @@
+{
+  "collection": "entitlements",
+  "id": "workspace.seats",
+  "revision": 1,
+  "locale": "en",
+  "summary": "Workspace member capacity",
+  "description": "Defines seat capacity. The business admission service enforces growth; this definition alone does not create or remove members.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

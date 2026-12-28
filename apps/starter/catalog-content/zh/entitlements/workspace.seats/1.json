@@ -1,0 +1,11 @@
+{
+  "collection": "entitlements",
+  "id": "workspace.seats",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "工作区成员容量定义",
+  "description": "定义席位容量。增长由业务准入服务约束，定义本身不会创建或移除成员。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

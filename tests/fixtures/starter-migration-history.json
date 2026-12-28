@@ -1,0 +1,10 @@
+{
+  "source": "HEAD before XSAASR-1 relocation",
+  "root": "apps/starter/db/migrations",
+  "blobs": {
+    "20261102215317_initial_better_auth/migration.sql": "6524d8092bd90d97e94508c346f05fd5c5de24e2",
+    "20261102215317_initial_better_auth/snapshot.json": "85cd079105769f6bf61f9ee63f85c84f3aa2a57a",
+    "20261103073340_restore_cms_search/migration.sql": "0dd62aff6dfdc5391d87206349f2c4ee1dd63abc",
+    "20261103073340_restore_cms_search/snapshot.json": "0f8326ee06f0f152ba43d2fc45f93fd418ef4e1f"
+  }
+}

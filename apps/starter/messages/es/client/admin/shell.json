@@ -1,0 +1,50 @@
+{
+  "Client": {
+    "Admin": {
+      "Shell": {
+        "entryLoadError": "Esta vista de administración no está disponible.",
+        "entryNotFound": "No se encontró esta vista de administración.",
+        "retry": "Reintentar",
+        "cancel": "Volver",
+        "analytics": "Analítica",
+        "config": "Configuración",
+        "admin": "Administración",
+        "panel": "Panel de administración",
+        "navigation": "Navegación de administración",
+        "users": "Usuarios",
+        "teams": "Equipos",
+        "blockedEmails": "Correos bloqueados",
+        "debug": "Depuración",
+        "jobs": "Tareas programadas",
+        "system": "Sistema",
+        "oauthApps": "Aplicaciones OAuth",
+        "internalApi": "API interna",
+        "cms": "CMS",
+        "overview": "Resumen",
+        "media": "Biblioteca multimedia",
+        "tags": "Etiquetas",
+        "openMenu": "Abrir menú",
+        "actions": "Acciones",
+        "zonePurgeTitle": "La purga de zona de Cloudflare no está configurada",
+        "zonePurgeSetup": "Configura CLOUDFLARE_API_TOKEN con el permiso Zone Cache Purge. El Worker también necesita la zona: configura CLOUDFLARE_ZONE_ID, o configura CLOUDFLARE_ACCOUNT_ID y concede al token el permiso Workers Scripts Read para que el Worker encuentre la zona.",
+        "zonePurgeEffect": "Hasta entonces, editar el CMS y la acción Purgar caché HTML del borde solo borran las páginas HTML almacenadas en el centro de datos que las ejecuta. Los demás centros seguirán sirviendo las páginas antiguas hasta que caduquen, en un máximo de {minutes, number} minutos. Las demás acciones de purga siguen funcionando.",
+        "cannotBanSelf": "No puedes suspender tu propia cuenta.",
+        "billing": "Facturación",
+        "database": "Base de datos",
+        "mail": "Correo",
+        "feedback": "Comentarios",
+        "notifications": "Notificaciones",
+        "seo": "SEO",
+        "customersAndAccess": "Clientes y acceso",
+        "commercialOperations": "Operaciones comerciales",
+        "contentAndDiscovery": "Contenido y descubrimiento",
+        "communicationsAndSupport": "Comunicación y soporte",
+        "platformAndDevelopment": "Plataforma y desarrollo",
+        "workspaces": "Espacios de trabajo",
+        "externalResources": "Recursos externos",
+        "expandMenu": "Expandir navegación",
+        "collapseMenu": "Contraer navegación"
+      }
+    }
+  }
+}

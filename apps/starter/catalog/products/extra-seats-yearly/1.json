@@ -1,0 +1,19 @@
+{
+  "id": "extra-seats-yearly",
+  "revision": 1,
+  "name": "Extra seat",
+  "kind": "subscription",
+  "price": {
+    "amountMinor": 4800,
+    "currency": "usd",
+    "interval": "year"
+  },
+  "packages": [
+    {
+      "id": "extra-seats-entitlements",
+      "revision": 1
+    }
+  ],
+  "meters": [],
+  "maximumQuantity": 20
+}

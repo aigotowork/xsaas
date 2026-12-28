@@ -1,0 +1,40 @@
+{
+  "PublicSite": {
+    "Integrations": {
+      "meta": {
+        "title": "Integraciones",
+        "description": "Conecta clientes de agentes mediante MCP, usa la API REST pública o instala una habilidad de espacios de trabajo con versión."
+      },
+      "eyebrow": "Desarrolla y automatiza",
+      "title": "Conecta las herramientas que ya usas",
+      "description": "Usa el servidor MCP público para un agente, la API REST para tu aplicación y una habilidad de espacios para repetir un flujo de trabajo. Todos respetan los mismos permisos vigentes.",
+      "mcpTitle": "Clientes de agentes",
+      "mcpDescription": "Conecta un cliente Streamable HTTP mediante OAuth o usa una clave de API con ámbitos en un cliente que admita cabeceras de autorización.",
+      "mcpEndpoint": "Servidor MCP",
+      "mcpLink": "Guía de conexión MCP",
+      "restTitle": "API REST",
+      "restDescription": "Llama desde tu aplicación a las operaciones JSON documentadas. Consulta los esquemas de solicitud y los ámbitos en el documento OpenAPI publicado.",
+      "restEndpoint": "Base de la API pública",
+      "restLink": "Referencia de la API",
+      "skillsTitle": "Habilidades del producto",
+      "skillsDescription": "Instala una guía de espacios de trabajo con versión. Orienta al agente en operaciones reales y mantiene el acceso en tu credencial configurada.",
+      "skillDownload": "Descarga de la habilidad de espacios",
+      "skillsLink": "Explorar habilidades para agentes",
+      "copyEndpoint": "Copiar la URL de conexión o descarga",
+      "stepsTitle": "De la conexión a tu primera solicitud",
+      "grantTitle": "Elige el acceso",
+      "grantBody": "Usa el consentimiento OAuth o crea una clave con ámbitos en Ajustes → API y MCP. Empieza con teams:read. Elige una clave limitada a un espacio si el agente solo debe actuar en él.",
+      "connectTitle": "Registra la conexión",
+      "connectBody": "Elige tu cliente abajo. Con OAuth, registra el servidor y completa el consentimiento en el navegador. Con una clave de API, sustituye el marcador solo en la configuración privada del cliente.",
+      "inspectTitle": "Comprueba y consulta",
+      "inspectBody": "Pide al agente que llame a getCredential y después a listTeams. La primera muestra el acceso efectivo; la segunda solo devuelve espacios accesibles para esa credencial. Elige un id devuelto antes de seguir.",
+      "permissionNote": "Los ámbitos limitan el acceso que ya tiene el usuario. Se siguen comprobando la pertenencia y el rol; instalar una habilidad no concede permisos.",
+      "authLink": "Leer la guía de autenticación",
+      "clientsTitle": "Configura tu cliente de agente",
+      "clientsBody": "Elige OAuth o una clave de API para ver las instrucciones compatibles con tu cliente. Los ejemplos incluyen un marcador, nunca una credencial válida. No pongas claves en chats ni archivos compartidos.",
+      "contractTitle": "Un contrato público compartido",
+      "contractBody": "La referencia de la API y las herramientas MCP se generan a partir de las mismas operaciones OpenAPI. Consulta las herramientas y los esquemas actuales del servidor antes de llamar; cada despliegue puede personalizar sus nombres.",
+      "openApiLink": "Abrir el JSON de OpenAPI"
+    }
+  }
+}

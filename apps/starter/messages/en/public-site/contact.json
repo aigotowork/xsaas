@@ -1,0 +1,69 @@
+{
+  "PublicSite": {
+    "Contact": {
+      "meta": {
+        "title": "Contact",
+        "description": "Send feedback, ask a question or find security reporting and troubleshooting guidance."
+      },
+      "eyebrow": "Contact",
+      "title": "Start with a useful conversation.",
+      "description": "Share a question, a problem or an idea through the existing feedback form. You can submit without creating an account.",
+      "feedbackAction": "Open the feedback form",
+      "emailAction": "Send an email",
+      "optionsTitle": "Choose the right starting point.",
+      "optionsDescription": "A clear description helps the operator understand your request. The links below also cover questions you may be able to resolve yourself.",
+      "topics": {
+        "feedback": {
+          "title": "Ideas and product feedback",
+          "description": "Explain the task you were trying to complete and how the experience could work better for you."
+        },
+        "help": {
+          "title": "Questions and problems",
+          "description": "Include the page, the visible error and the steps that led to it, with sensitive details removed."
+        },
+        "security": {
+          "title": "Security concerns",
+          "description": "Use the security reporting guidance for suspected vulnerabilities. Keep exploit details out of public issues."
+        }
+      },
+      "emailTitle": "Public contact email",
+      "fallbackTitle": "The feedback form is the contact channel.",
+      "fallbackDescription": "No public contact email is listed for this deployment. Use the form and include an email address if you would like a reply. No response time is guaranteed.",
+      "reportTitle": "Help make your message actionable.",
+      "reportDescription": "A short, specific report is often enough. Never include passwords, session cookies, API keys or payment details.",
+      "steps": {
+        "context": {
+          "title": "Describe the goal",
+          "description": "Tell us what you wanted to do, which page you used and what you expected to happen."
+        },
+        "reproduce": {
+          "title": "Share what happened",
+          "description": "For a problem, add the steps, approximate time and exact visible error. Redact personal data and credentials."
+        },
+        "reply": {
+          "title": "Leave a way to reply",
+          "description": "The form accepts an optional contact email. Without one, the operator may not be able to ask follow-up questions or reply."
+        }
+      },
+      "resourcesTitle": "You may find the answer here.",
+      "resources": {
+        "docs": {
+          "title": "Documentation",
+          "description": "Read the available guides and developer reference."
+        },
+        "security": {
+          "title": "Report a vulnerability",
+          "description": "Prepare a private security report with the right context."
+        },
+        "status": {
+          "title": "Status and troubleshooting",
+          "description": "Understand the monitoring information available and how to investigate an issue."
+        },
+        "privacy": {
+          "title": "Privacy information",
+          "description": "Review the published privacy policy before sending personal information."
+        }
+      }
+    }
+  }
+}

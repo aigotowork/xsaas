@@ -1,0 +1,22 @@
+{
+  "Client": {
+    "Mcp": {
+      "title": "Conecta un agente de IA",
+      "description": "Se puede acceder a esta cuenta mediante el Model Context Protocol, así que un agente puede ejecutar las mismas operaciones que tú, limitado a los permisos que le concedas.",
+      "docsCrossLink": "¿Es la primera vez? Lee la <link>guía para conectar agentes de IA</link>.",
+      "endpointLabel": "Endpoint MCP",
+      "endpointHint": "Streamable HTTP. La mayoría de clientes solo necesitan esta URL.",
+      "oauthTab": "Iniciar sesión (OAuth)",
+      "apiKeyTab": "Clave de API",
+      "oauthHint": "El cliente abre una ventana del navegador y apruebas los permisos solicitados una sola vez. No hay nada que copiar, y puedes revocarlo después en la lista de apps conectadas de Ajustes → API y MCP.",
+      "apiKeyHint": "El cliente envía una clave como token bearer. Ideal para clientes de línea de comandos y scripts.",
+      "placeholderNote": "Sustituye {placeholder} por una clave creada arriba.",
+      "freshKeyNote": "Estos fragmentos ya contienen tu nueva clave. Solo se muestran mientras este diálogo está abierto.",
+      "copySnippet": "Copiar",
+      "clientDocs": "Documentación del cliente",
+      "pasteUrl": "Pega esta URL en los ajustes de conectores del cliente.",
+      "runCommand": "Ejecuta este comando.",
+      "addToFile": "Añade esto a <code>{file}</code>."
+    }
+  }
+}

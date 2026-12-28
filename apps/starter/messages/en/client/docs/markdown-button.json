@@ -1,0 +1,13 @@
+{
+  "Client": {
+    "Docs": {
+      "MarkdownButton": {
+        "copyMarkdown": "Copy Markdown",
+        "moreOptions": "More options",
+        "openAsMarkdown": "Open as Markdown",
+        "llmsTxt": "llms.txt",
+        "download": "Download"
+      }
+    }
+  }
+}

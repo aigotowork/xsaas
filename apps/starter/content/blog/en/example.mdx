@@ -1,0 +1,38 @@
+---
+id: example
+title: File article example
+description: A draft article demonstrating repository authors, tags, and MDX components.
+status: draft
+authors: [editor]
+tags: [guides]
+---
+## File article
+
+Write the article here using Markdown and registered React components. The page
+uses the frontmatter title as its main heading, so body headings start at level two.
+
+<Callout>
+
+To publish, set `status: published` and add a quoted ISO `publishedAt` containing
+the actual publication time. Select this file's source in `src/config/content-sources.ts`.
+
+</Callout>
+
+## Authors and tags
+
+The IDs in `authors` and `tags` refer to `content/blog/authors.json` and
+`content/blog/tags.json`. Replace the example profile and tag with your own public
+information. Published articles use the same Blog listing, author pages, and tag
+pages as CMS articles.
+
+## Code and tables
+
+```ts
+const contentSource = "mdx";
+```
+
+| Field | Purpose |
+| --- | --- |
+| `id` | Stable identity shared across translations |
+| `slug` | Optional public slug; defaults to the filename |
+| `publishedAt` | Actual publication timestamp, required when publishing a Blog article |

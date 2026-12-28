@@ -1,0 +1,318 @@
+--- a/crates/api/src/lib.rs
++++ b/crates/api/src/lib.rs
+@@ -321,6 +321,9 @@
+ /// Shared options for all one-shot analyses.
+ #[derive(Debug, Clone, Default)]
+ pub struct AnalysisOptions {
++    /// Snapshot being analyzed. Audit selects `Base` for its historical pass;
++    /// the default is `Current`. Applies `audit.baseTsconfig` only to that pass.
++    pub analysis_snapshot: fallow_config::AnalysisSnapshot,
+     /// Project root to analyze. `None` resolves to the current working
+     /// directory.
+     pub root: Option<PathBuf>,
+--- a/crates/api/src/runtime/audit.rs
++++ b/crates/api/src/runtime/audit.rs
+@@ -216,13 +216,17 @@
+             .config_path
+             .clone()
+             .or_else(|| fallow_config::FallowConfig::find_config_path(head_root));
+-        let base_analysis = AnalysisOptions {
++        let mut base_analysis = AnalysisOptions {
++            analysis_snapshot: fallow_config::AnalysisSnapshot::Base,
+             root: Some(base_root.to_path_buf()),
+             config_path,
+             changed_since: None,
+             explain: false,
+             ..self.options.analysis.clone()
+         };
++        if let Some(program) = &self.config.audit.base_tsconfig {
++            base_analysis.type_aware.projects = vec![program.clone()];
++        }
+         let coverage = crate::audit_run::base_coverage_inputs(
+             head_root,
+             self.options.coverage.as_deref(),
+@@ -331,6 +335,8 @@
+     config: &fallow_config::AuditConfig,
+ ) -> AuditOptions {
+     let fallow_config::AuditConfig {
++        // The base runner applies this program to its own tree only.
++        base_tsconfig: _,
+         gate,
+         worsened,
+         dead_code,
+@@ -1076,6 +1082,93 @@
+     }
+ 
+     #[test]
++    fn run_audit_uses_historical_program_without_hiding_new_findings() {
++        let project = audit_fixture();
++        let root = project.path();
++        std::fs::write(
++            root.join("tsconfig.json"),
++            r#"{"compilerOptions":{"baseUrl":".","paths":{"@selected/value":["src/value.ts"]}}}"#,
++        )
++        .unwrap();
++        std::fs::write(root.join("src/value.ts"), "export const value = 1;\n").unwrap();
++        std::fs::write(root.join("src/shared.ts"), "import { value } from '@selected/value'; export const used = value; export const legacyUnused = 1;\n").unwrap();
++        std::fs::write(
++            root.join("src/index.ts"),
++            "import { used } from './shared'; console.log(used);\n",
++        )
++        .unwrap();
++        std::fs::remove_file(root.join("src/feature.ts")).unwrap();
++        git(root, &["add", "."]);
++        git(
++            root,
++            &[
++                "-c",
++                "user.email=test@example.com",
++                "-c",
++                "user.name=Test",
++                "-c",
++                "commit.gpgsign=false",
++                "commit",
++                "-m",
++                "historical program",
++            ],
++        );
++        std::fs::create_dir_all(root.join("apps/selected")).unwrap();
++        std::fs::write(
++            root.join("apps/selected/tsconfig.json"),
++            r#"{"extends":"../../tsconfig.json"}"#,
++        )
++        .unwrap();
++        std::fs::write(root.join(".fallowrc.json"), r#"{"resolve":{"tsconfig":"apps/selected/tsconfig.json"},"audit":{"baseTsconfig":"tsconfig.json"}}"#).unwrap();
++        std::fs::write(root.join("src/shared.ts"), "import { value } from '@selected/value'; export const used = value; export const legacyUnused = 1; export const introducedUnused = 2;\n").unwrap();
++        let output = run_audit(&AuditOptions {
++            analysis: AnalysisOptions {
++                root: Some(root.to_path_buf()),
++                no_cache: true,
++                threads: Some(1),
++                ..AnalysisOptions::default()
++            },
++            base: Some("HEAD".to_owned()),
++            dead_code: Some(true),
++            health: Some(false),
++            duplication: Some(false),
++            ..AuditOptions::default()
++        })
++        .unwrap();
++        let json = crate::serialize_audit_programmatic_json(output).unwrap();
++        assert_eq!(json["verdict"], "fail");
++        let findings = json["dead_code"]["unused_exports"].as_array().unwrap();
++        assert!(
++            findings
++                .iter()
++                .any(|finding| finding["export_name"] == "legacyUnused"
++                    && finding["introduced"] == false)
++        );
++        assert!(
++            findings
++                .iter()
++                .any(|finding| finding["export_name"] == "introducedUnused"
++                    && finding["introduced"] == true)
++        );
++        std::fs::write(root.join(".fallowrc.json"), r#"{"resolve":{"tsconfig":"apps/selected/tsconfig.json"},"audit":{"baseTsconfig":"missing.json"}}"#).unwrap();
++        let error = run_audit(&AuditOptions {
++            analysis: AnalysisOptions {
++                root: Some(root.to_path_buf()),
++                no_cache: true,
++                threads: Some(1),
++                ..AnalysisOptions::default()
++            },
++            base: Some("HEAD".to_owned()),
++            dead_code: Some(true),
++            health: Some(false),
++            duplication: Some(false),
++            ..AuditOptions::default()
++        })
++        .unwrap_err();
++        assert_eq!(error.exit_code, 2);
++    }
++
++    #[test]
+     fn run_audit_default_new_only_marks_untracked_added_file_introduced() {
+         let project = audit_fixture();
+         let output = run_audit(&AuditOptions {
+--- a/crates/api/src/runtime/dead_code.rs
++++ b/crates/api/src/runtime/dead_code.rs
+@@ -835,7 +835,15 @@
+             .with_code("FALLOW_CONFIG_LOAD_FAILED")
+             .with_context("analysis.configPath")
+     })?;
+-    let project_config = configure_project_for_dead_code(project_config, options);
++    let mut project_config = configure_project_for_dead_code(project_config, options);
++    project_config
++        .config
++        .apply_analysis_snapshot(options.analysis.analysis_snapshot)
++        .map_err(|message| {
++            ProgrammaticError::new(message, 2)
++                .with_code("FALLOW_INVALID_BASE_TSCONFIG")
++                .with_context("audit.baseTsconfig")
++        })?;
+     Ok(attach_cancellation(
+         AnalysisSession::from_config(project_config),
+         resolved,
+--- a/crates/cli/src/check/mod.rs
++++ b/crates/cli/src/check/mod.rs
+@@ -806,7 +806,6 @@
+         },
+         fallow_config::ProductionAnalysis::DeadCode,
+     )?;
+-    config.analysis_snapshot = opts.analysis_snapshot;
+     if opts.include_entry_exports {
+         config.include_entry_exports = true;
+     }
+@@ -817,6 +816,9 @@
+         config.fail_on_parse_error = true;
+     }
+     apply_type_aware_overrides(opts, &mut config)?;
++    config
++        .apply_analysis_snapshot(opts.analysis_snapshot)
++        .map_err(|message| emit_error(&message, 2, opts.output))?;
+     opts.filters.activate_explicit_opt_ins(&mut config.rules);
+     apply_type_aware_private_leak_default(&mut config, opts.filters.any_active());
+     Ok(config)
+--- a/crates/config/src/config/mod.rs
++++ b/crates/config/src/config/mod.rs
+@@ -781,6 +781,10 @@
+ #[derive(Debug, Default, Clone, Deserialize, Serialize, JsonSchema)]
+ #[serde(rename_all = "camelCase")]
+ pub struct AuditConfig {
++    /// Explicit TypeScript program for the historical audit snapshot. Relative to the base root, it selects both native resolution and semantic project input without changing rules or completeness. Unset preserves the head program input. The program must exist inside the historical tree; absolute, escaping and missing paths fail rather than reading the head tree or falling back to automatic discovery.
++    #[serde(default, skip_serializing_if = "Option::is_none")]
++    pub base_tsconfig: Option<PathBuf>,
++
+     /// Selects which findings affect the `fallow audit` verdict: `new-only` (default) fails only on findings introduced by the current changeset (running a base-snapshot attribution pass), while `all` fails on every finding in changed files and skips that pass. Set to `all` to gate the full backlog in changed files; the `--gate` CLI flag overrides this.
+     #[serde(default, skip_serializing_if = "AuditGate::is_default")]
+     pub gate: AuditGate,
+@@ -834,7 +838,8 @@
+     /// True when every field is unset, so serialization can omit the section.
+     #[must_use]
+     pub fn is_empty(&self) -> bool {
+-        self.gate.is_default()
++        self.base_tsconfig.is_none()
++            && self.gate.is_default()
+             && self.worsened.is_default()
+             && self.dead_code.is_none()
+             && self.health.is_none()
+--- a/crates/config/src/config/resolution.rs
++++ b/crates/config/src/config/resolution.rs
+@@ -1026,6 +1026,45 @@
+ }
+ 
+ impl ResolvedConfig {
++    /// Select the explicit historical program only for a base snapshot.
++    /// Rules, gates, discovery and semantic completeness retain their values.
++    ///
++    /// # Errors
++    /// Returns an error if an explicit base program is missing or escapes the base tree.
++    pub fn apply_analysis_snapshot(&mut self, snapshot: AnalysisSnapshot) -> Result<(), String> {
++        self.analysis_snapshot = snapshot;
++        if !snapshot.is_base() {
++            return Ok(());
++        }
++        let Some(program) = self.audit.base_tsconfig.as_ref() else {
++            return Ok(());
++        };
++        if program.is_absolute()
++            || program
++                .components()
++                .any(|component| matches!(component, std::path::Component::ParentDir))
++        {
++            return Err("audit.baseTsconfig must be relative to the historical tree".to_owned());
++        }
++        let selected = self.root.join(program);
++        let root = self
++            .root
++            .canonicalize()
++            .map_err(|err| format!("invalid base root: {err}"))?;
++        let canonical = selected.canonicalize().map_err(|err| {
++            format!(
++                "audit.baseTsconfig does not exist in the historical tree: {} ({err})",
++                selected.display()
++            )
++        })?;
++        if !canonical.starts_with(&root) || !canonical.is_file() {
++            return Err("audit.baseTsconfig must be a file inside the historical tree".to_owned());
++        }
++        self.resolve.tsconfig = Some(program.clone());
++        self.type_aware.projects = vec![program.to_string_lossy().into_owned()];
++        Ok(())
++    }
++
+     /// Apply a `FALLOW_PACKAGE_BASELINES` value: a false value empties
+     /// `workspaces.changedSince`, so no run of the process reads the map.
+     pub fn apply_package_baselines_env(&mut self, raw: Option<&OsStr>) {
+@@ -2703,3 +2742,71 @@
+         assert!(resolved.boundaries.is_empty());
+     }
+ }
++
++#[cfg(test)]
++mod selected_audit_program_tests {
++    use super::*;
++
++    #[test]
++    fn historical_program_is_explicit_scoped_and_keeps_policy() {
++        let tree = tempfile::tempdir().unwrap();
++        std::fs::write(tree.path().join("tsconfig.json"), "{}").unwrap();
++        let config: FallowConfig = serde_json::from_value(serde_json::json!({
++            "resolve": {"tsconfig": "apps/selected/tsconfig.json"},
++            "audit": {"baseTsconfig": "tsconfig.json", "gate": "new-only"},
++            "typeAware": {"projects": ["apps/selected/tsconfig.json"], "require": "complete"},
++            "entry": ["actual/main.ts"],
++            "rules": {"unused-exports": "error"}
++        }))
++        .unwrap();
++        assert!(!config.audit.is_empty());
++        let mut resolved = config.resolve(
++            tree.path().to_path_buf(),
++            OutputFormat::Json,
++            1,
++            true,
++            true,
++            None,
++        );
++        resolved
++            .apply_analysis_snapshot(AnalysisSnapshot::Current)
++            .unwrap();
++        assert_eq!(
++            resolved.resolve.tsconfig,
++            Some(PathBuf::from("apps/selected/tsconfig.json"))
++        );
++        let original = resolved.clone();
++        resolved
++            .apply_analysis_snapshot(AnalysisSnapshot::Base)
++            .unwrap();
++        assert_eq!(
++            resolved.resolve.tsconfig,
++            Some(PathBuf::from("tsconfig.json"))
++        );
++        assert_eq!(resolved.type_aware.projects, ["tsconfig.json"]);
++        assert_eq!(resolved.type_aware.require, original.type_aware.require);
++        assert_eq!(resolved.audit.gate, original.audit.gate);
++        assert_eq!(resolved.entry_patterns, original.entry_patterns);
++        for invalid in [
++            PathBuf::from("missing.json"),
++            tree.path().join("tsconfig.json"),
++            PathBuf::from("../tsconfig.json"),
++        ] {
++            let mut rejected = original.clone();
++            rejected.audit.base_tsconfig = Some(invalid);
++            assert!(
++                rejected
++                    .apply_analysis_snapshot(AnalysisSnapshot::Base)
++                    .is_err()
++            );
++            assert_eq!(rejected.resolve.tsconfig, original.resolve.tsconfig);
++        }
++        let mut unchanged = original.clone();
++        unchanged.audit.base_tsconfig = None;
++        unchanged
++            .apply_analysis_snapshot(AnalysisSnapshot::Base)
++            .unwrap();
++        assert_eq!(unchanged.resolve.tsconfig, original.resolve.tsconfig);
++        assert_eq!(unchanged.type_aware.projects, original.type_aware.projects);
++    }
++}

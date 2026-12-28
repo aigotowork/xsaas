@@ -1,0 +1,19 @@
+--- a/crates/graph/src/resolve/specifier.rs
++++ b/crates/graph/src/resolve/specifier.rs
+@@ -1958,6 +1958,16 @@
+     is_bare: bool,
+     matches_tsconfig_path_alias: bool,
+ ) -> ResolveResult {
++    // A selected program owns its matching aliases even when their target is
++    // missing. The global plugin table may contain a sibling program's paths.
++    if matches_tsconfig_path_alias
++        && matches!(
++            ctx.resolver.options().tsconfig,
++            Some(oxc_resolver::TsconfigDiscovery::Manual(_))
++        )
++    {
++        return ResolveResult::Unresolvable(specifier.to_string());
++    }
+     if let Some(result) = try_path_alias_fallback(ctx, specifier, style_context) {
+         return result;
+     }

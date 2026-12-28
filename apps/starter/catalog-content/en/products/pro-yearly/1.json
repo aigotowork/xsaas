@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "pro-yearly",
+  "revision": 1,
+  "locale": "en",
+  "summary": "A yearly workspace subscription",
+  "description": "Provides recurring workspace access under annual billing terms. Payment cadence and any grant cadence are separate rules.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

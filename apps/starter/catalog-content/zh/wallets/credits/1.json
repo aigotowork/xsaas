@@ -1,0 +1,11 @@
+{
+  "collection": "wallets",
+  "id": "credits",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "余额批次所使用的积分单位",
+  "description": "定义兼容积分批次的消耗顺序。积分不是现金，钱包定义也不是某个客户的余额。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

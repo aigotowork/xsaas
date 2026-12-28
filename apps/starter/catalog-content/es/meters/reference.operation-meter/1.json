@@ -1,0 +1,11 @@
+{
+  "collection": "meters",
+  "id": "reference.operation-meter",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Un medidor de referencia con cargos simultáneos de cuota y créditos",
+  "description": "Cada cargo se aplica al mismo uso medido. No cambia a créditos al agotarse la cuota; requiere un recolector de uso de confianza.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "reference.quota-only-meter",
+  "revision": 1,
+  "name": "reference.quota-only-meter",
+  "kind": "meter",
+  "scope": {
+    "kind": "workspace"
+  },
+  "usageUnit": {
+    "id": "operation",
+    "maximum": 1000000
+  },
+  "debits": [
+    {
+      "kind": "period_quota",
+      "entitlement": {
+        "id": "reference.monthly-operations",
+        "revision": 1
+      },
+      "strategy": {
+        "kind": "per_unit",
+        "amount": 1
+      }
+    }
+  ],
+  "requiredFeatures": [
+    {
+      "id": "reference.operation-access",
+      "revision": 1
+    }
+  ]
+}

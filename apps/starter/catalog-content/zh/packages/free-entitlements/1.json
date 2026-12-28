@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "free-entitlements",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "工作区基础权益包",
+  "description": "定义引用此包的商品所使用的基础容量效果。包定义不等于客户已经获得授予。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

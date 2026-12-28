@@ -1,0 +1,53 @@
+{
+  "Client": {
+    "Docs": {
+      "ApiReference": {
+        "title": "API 参考",
+        "description": "浏览公共 REST 接口，选择接口查看参数、请求示例和响应。",
+        "agentGuidance": "AI 代理：在当前路径后加 .md 可读取 Markdown 目录，再通过接口链接查看完整说明。每个接口页面也提供 Markdown 版本。生成客户端、工具或精确校验 schema 时使用 OpenAPI；支持 MCP 的客户端可连接 {mcpPath}。",
+        "oauthFlow": "OAuth 2.1 使用带 PKCE 的授权码流程。将用户引导至 {authorizationPath}，然后在 {tokenPath} 交换授权码。",
+        "wireFormat": "通过 Authorization: Bearer TOKEN 发送 API 密钥或 OAuth 访问令牌。请求正文使用 {jsonContentType}，错误响应使用 {problemJsonContentType}。根据 code 决定处理分支，并在采取下一步操作前阅读 detail。",
+        "rateLimit": "通过身份验证的 API 请求按凭据限流，每 {windowInSeconds, number} 秒最多 {limit, number} 次。每个响应都包含 RateLimit-Limit、RateLimit-Remaining 和 RateLimit-Reset（距离当前窗口重置的秒数）；429 响应还包含 retry-after。",
+        "markdownLink": "打开 Markdown 版 API 参考",
+        "specLink": "打开 OpenAPI 文档",
+        "authLink": "身份验证的工作原理",
+        "errorsLink": "错误码",
+        "mcpLink": "通过 MCP 连接 AI 智能体",
+        "baseUrlLabel": "基础 URL",
+        "copyBaseUrl": "复制基础 URL",
+        "endpointsLabel": "端点",
+        "searchPlaceholder": "筛选端点、字段和授权范围…",
+        "clearFilters": "清除筛选条件",
+        "allMethods": "全部",
+        "resultCount": "显示 {visible, number} 个端点，共 {total, number} 个",
+        "noResults": "没有符合筛选条件的端点。",
+        "scopeLabel": "授权范围",
+        "anyScopeLabel": "任意凭据",
+        "anyScopeDescription": "此端点需要凭据，但不要求特定的授权范围。",
+        "mcpToolLabel": "MCP 工具",
+        "operationIdLabel": "操作",
+        "parametersLabel": "参数",
+        "requestBodyLabel": "请求正文",
+        "requestLabel": "请求",
+        "responseLabel": "响应",
+        "errorResponsesLabel": "错误响应",
+        "errorResponsesHint": "所有失败响应均为 RFC 9457 问题文档，其中的 <errors>code</errors> 保持稳定且不翻译。",
+        "expandLabel": "展开",
+        "exampleLabel": "示例",
+        "copyExample": "复制示例数据",
+        "copyRequest": "复制请求",
+        "anchorLabel": "链接到 {operation}",
+        "required": "必填",
+        "optional": "选填",
+        "nullable": "可为 null",
+        "meta": {
+          "title": "API 参考",
+          "description": "浏览公开 REST API 的端点、授权范围、请求与响应模式以及错误码。"
+        },
+        "playgroundLink": "打开 Swagger",
+        "protocolDetails": "鉴权、数据格式与限流",
+        "backToDirectory": "返回接口目录"
+      }
+    }
+  }
+}

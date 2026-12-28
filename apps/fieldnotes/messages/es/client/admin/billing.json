@@ -1,0 +1,9 @@
+{
+  "Client": {
+    "Admin": {
+      "Billing": {
+        "title": "Administración de facturación"
+      }
+    }
+  }
+}

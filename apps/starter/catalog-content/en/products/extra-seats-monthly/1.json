@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "extra-seats-monthly",
+  "revision": 1,
+  "locale": "en",
+  "summary": "Monthly additional seat capacity",
+  "description": "Adds seat capacity through its package. The selected quantity multiplies the package effects within the product quantity limit.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

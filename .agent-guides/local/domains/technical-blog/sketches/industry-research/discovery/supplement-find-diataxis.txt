@@ -1,0 +1,303 @@
+
+Install with npx skills add <owner/repo@skill>
+
+sammcj/agentic-coding@writing-documentation-with-diataxis 618 installs
+└ https://skills.sh/sammcj/agentic-coding/writing-documentation-with-diataxis
+
+rlespinasse/agent-skills@diataxis 207 installs
+└ https://skills.sh/rlespinasse/agent-skills/diataxis
+
+pproenca/dot-skills@diataxis 140 installs
+└ https://skills.sh/pproenca/dot-skills/diataxis
+
+keithpatton/diataxis-agent-skill@diataxis 73 installs
+└ https://skills.sh/keithpatton/diataxis-agent-skill/diataxis
+
+joshuadavidthomas/agent-skills@diataxis 61 installs
+└ https://skills.sh/joshuadavidthomas/agent-skills/diataxis
+
+tronghieu/agent-skills@diataxis-writer 116 installs
+└ https://skills.sh/tronghieu/agent-skills/diataxis-writer
+
+smithery.ai@diataxis 47 installs
+└ https://skills.sh/smithery.ai/diataxis
+
+smithery.ai@diataxis-documentation 75 installs
+└ https://skills.sh/smithery.ai/diataxis-documentation
+
+trogonstack/agentskills@diataxis-organize-docs 61 installs
+└ https://skills.sh/trogonstack/agentskills/diataxis-organize-docs
+
+trancee/skills@diataxis 26 installs
+└ https://skills.sh/trancee/skills/diataxis
+
+trogonstack/agentskills@diataxis-gen-readme 33 installs
+└ https://skills.sh/trogonstack/agentskills/diataxis-gen-readme
+
+cachemoney/agent-toolkit@diataxis 16 installs
+└ https://skills.sh/cachemoney/agent-toolkit/diataxis
+
+bmad-code-org/bmad-method@bmad-os-diataxis-style-fix 31 installs
+└ https://skills.sh/bmad-code-org/bmad-method/bmad-os-diataxis-style-fix
+
+anivar/developer-docs-framework@diataxis-docs-framework 24 installs
+└ https://skills.sh/anivar/developer-docs-framework/diataxis-docs-framework
+
+abatilo/vimrc@diataxis-documentation 21 installs
+└ https://skills.sh/abatilo/vimrc/diataxis-documentation
+
+hackmamba-io/creator-skills@diataxis-scaffolder 13 installs
+└ https://skills.sh/hackmamba-io/creator-skills/diataxis-scaffolder
+
+robdefeo/agent-skills@diataxis-documentation-guidance 13 installs
+└ https://skills.sh/robdefeo/agent-skills/diataxis-documentation-guidance
+
+oxidecomputer/claude-plugins@diataxis 6 installs
+└ https://skills.sh/oxidecomputer/claude-plugins/diataxis
+
+skills.volces.com@diataxis-writing 9 installs
+└ https://skills.sh/skills.volces.com/diataxis-writing
+
+ryan-yuuu/skills-for-dummies@diataxis-docs-writer 9 installs
+└ https://skills.sh/ryan-yuuu/skills-for-dummies/diataxis-docs-writer
+
+warstellar/agent-skills@diataxis-check 8 installs
+└ https://skills.sh/warstellar/agent-skills/diataxis-check
+
+matteodelseppia/skills@diataxis 4 installs
+└ https://skills.sh/matteodelseppia/skills/diataxis
+
+scaledockhq/scaledock-skills@diataxis 3 installs
+└ https://skills.sh/scaledockhq/scaledock-skills/diataxis
+
+pfeff/claude-skills@diataxis 3 installs
+└ https://skills.sh/pfeff/claude-skills/diataxis
+
+jayteealao/agent-skills@diataxis 3 installs
+└ https://skills.sh/jayteealao/agent-skills/diataxis
+
+arisng/github-copilot-fc@diataxis 3 installs
+└ https://skills.sh/arisng/github-copilot-fc/diataxis
+
+kokjinsam/agent-config@diataxis 2 installs
+└ https://skills.sh/kokjinsam/agent-config/diataxis
+
+esond/skills@diataxis 2 installs
+└ https://skills.sh/esond/skills/diataxis
+
+aeyeops/aeo-skill-marketplace@diataxis 2 installs
+└ https://skills.sh/aeyeops/aeo-skill-marketplace/diataxis
+
+canonical/copilot-collections@documentation-diataxis 7 installs
+└ https://skills.sh/canonical/copilot-collections/documentation-diataxis
+
+the-artificer-of-ciphers-llc/skills-from-the-artificer@writing-docs-with-diataxis 7 installs
+└ https://skills.sh/the-artificer-of-ciphers-llc/skills-from-the-artificer/writing-docs-with-diataxis
+
+andrewsrigom/agent-skills@documentation-diataxis-and-technical-writing 6 installs
+└ https://skills.sh/andrewsrigom/agent-skills/documentation-diataxis-and-technical-writing
+
+bmad-code-org/bmad-utility-skills@bmad-os-diataxis 6 installs
+└ https://skills.sh/bmad-code-org/bmad-utility-skills/bmad-os-diataxis
+
+peterknego/diataxis-docs-skill@diataxis-docs 3 installs
+└ https://skills.sh/peterknego/diataxis-docs-skill/diataxis-docs
+
+88lin/diataxis-docs-skill@diataxis-docs 2 installs
+└ https://skills.sh/88lin/diataxis-docs-skill/diataxis-docs
+
+jetteim/diataxis-documentation-skill@writing-diataxis-documentation 2 installs
+└ https://skills.sh/jetteim/diataxis-documentation-skill/writing-diataxis-documentation
+
+smithery.ai@docs-applying-diataxis-framework 4 installs
+└ https://skills.sh/smithery.ai/docs-applying-diataxis-framework
+
+jayteealao/agent-skills@diataxis:tutorial 3 installs
+└ https://skills.sh/jayteealao/agent-skills/diataxistutorial
+
+jayteealao/agent-skills@diataxis:review 3 installs
+└ https://skills.sh/jayteealao/agent-skills/diataxisreview
+
+jayteealao/agent-skills@diataxis:reference 3 installs
+└ https://skills.sh/jayteealao/agent-skills/diataxisreference
+
+jayteealao/agent-skills@diataxis:readme 3 installs
+└ https://skills.sh/jayteealao/agent-skills/diataxisreadme
+
+jayteealao/agent-skills@diataxis:plan 3 installs
+└ https://skills.sh/jayteealao/agent-skills/diataxisplan
+
+jayteealao/agent-skills@diataxis:how-to 3 installs
+└ https://skills.sh/jayteealao/agent-skills/diataxishow-to
+
+jayteealao/agent-skills@diataxis:explanation 3 installs
+└ https://skills.sh/jayteealao/agent-skills/diataxisexplanation
+
+pmndrs/glyph@diataxis-docs 3 installs
+└ https://skills.sh/pmndrs/glyph/diataxis-docs
+
+esond/skills@diataxis-tutorial 2 installs
+└ https://skills.sh/esond/skills/diataxis-tutorial
+
+esond/skills@diataxis-reference 2 installs
+└ https://skills.sh/esond/skills/diataxis-reference
+
+esond/skills@diataxis-how-to 2 installs
+└ https://skills.sh/esond/skills/diataxis-how-to
+
+esond/skills@diataxis-explanation 2 installs
+└ https://skills.sh/esond/skills/diataxis-explanation
+
+arisng/github-copilot-fc@diataxis-categorizer 2 installs
+└ https://skills.sh/arisng/github-copilot-fc/diataxis-categorizer
+
+hoon-ch/skills@apply-diataxis 2 installs
+└ https://skills.sh/hoon-ch/skills/apply-diataxis
+
+smithery.ai@abatilo-diataxis-documentation 2 installs
+└ https://skills.sh/smithery.ai/abatilo-diataxis-documentation
+
+ethan-rio/skills@document-with-diataxis 2 installs
+└ https://skills.sh/ethan-rio/skills/document-with-diataxis
+
+github/awesome-copilot@documentation-writer 28.2K installs
+└ https://skills.sh/github/awesome-copilot/documentation-writer
+
+samber/developer-relations-skills@developer-docs-structure-audit 13.3K installs
+└ https://skills.sh/samber/developer-relations-skills/developer-docs-structure-audit
+
+backnotprop/pstack@technical-writing 7.6K installs
+└ https://skills.sh/backnotprop/pstack/technical-writing
+
+cursor/plugins@technical-writing 5.8K installs
+└ https://skills.sh/cursor/plugins/technical-writing
+
+mcollina/skills@documentation 1.9K installs
+└ https://skills.sh/mcollina/skills/documentation
+
+mblode/agent-skills@docs-writing 949 installs
+└ https://skills.sh/mblode/agent-skills/docs-writing
+
+michael-denyer/pstack-claude@technical-writing 931 installs
+└ https://skills.sh/michael-denyer/pstack-claude/technical-writing
+
+github/gh-aw@documentation 62 installs
+└ https://skills.sh/github/gh-aw/documentation
+
+rysweet/amplihack@documentation-writing 308 installs
+└ https://skills.sh/rysweet/amplihack/documentation-writing
+
+garrytan/gstack@document-generate 300 installs
+└ https://skills.sh/garrytan/gstack/document-generate
+
+mdsmithaustin/pstack@technical-writing 173 installs
+└ https://skills.sh/mdsmithaustin/pstack/technical-writing
+
+mariusflorescu/pstack-t3@technical-writing 93 installs
+└ https://skills.sh/mariusflorescu/pstack-t3/technical-writing
+
+smithery.ai@documentation 68 installs
+└ https://skills.sh/smithery.ai/documentation
+
+existential-birds/beagle@improve-doc 67 installs
+└ https://skills.sh/existential-birds/beagle/improve-doc
+
+hachej/boring-stack@technical-writing 60 installs
+└ https://skills.sh/hachej/boring-stack/technical-writing
+
+q-qp-p/pstack@technical-writing 49 installs
+└ https://skills.sh/q-qp-p/pstack/technical-writing
+
+mckinsey/agents-at-scale-ark@ark-documentation 38 installs
+└ https://skills.sh/mckinsey/agents-at-scale-ark/ark-documentation
+
+miguelspizza/skills@write-good-docs 35 installs
+└ https://skills.sh/miguelspizza/skills/write-good-docs
+
+bgauryy/octocode@octocode-documentation 33 installs
+└ https://skills.sh/bgauryy/octocode/octocode-documentation
+
+ericlitman/open-pstack@technical-writing 30 installs
+└ https://skills.sh/ericlitman/open-pstack/technical-writing
+
+petalas/skills@technical-writing 23 installs
+└ https://skills.sh/petalas/skills/technical-writing
+
+olibyte/agent-toolkit@technical-writing 22 installs
+└ https://skills.sh/olibyte/agent-toolkit/technical-writing
+
+hcaiano/p3-stack@technical-writing 21 installs
+└ https://skills.sh/hcaiano/p3-stack/technical-writing
+
+shipshitdev/skills@technical-writing 21 installs
+└ https://skills.sh/shipshitdev/skills/technical-writing
+
+jeffabailey/skills-writing@write-article 20 installs
+└ https://skills.sh/jeffabailey/skills-writing/write-article
+
+codingrookie98/cr-agent-arsenal@doc-governance 20 installs
+└ https://skills.sh/codingrookie98/cr-agent-arsenal/doc-governance
+
+neozenith/agentic-dotfiles@gooddocs 20 installs
+└ https://skills.sh/neozenith/agentic-dotfiles/gooddocs
+
+leoluyi/skills@knowledge-doc-writing 19 installs
+└ https://skills.sh/leoluyi/skills/knowledge-doc-writing
+
+andabove/skills@technical-writing 17 installs
+└ https://skills.sh/andabove/skills/technical-writing
+
+oskarrough/robots@arbe-documentation 16 installs
+└ https://skills.sh/oskarrough/robots/arbe-documentation
+
+tinyorbit-ai/skills@forge-docs 16 installs
+└ https://skills.sh/tinyorbit-ai/skills/forge-docs
+
+go7hic/ystack@technical-writing 16 installs
+└ https://skills.sh/go7hic/ystack/technical-writing
+
+conscientiousness/herdr-pstack-orchestrator@technical-writing 16 installs
+└ https://skills.sh/conscientiousness/herdr-pstack-orchestrator/technical-writing
+
+finografic/pstack@technical-writing 15 installs
+└ https://skills.sh/finografic/pstack/technical-writing
+
+creedants/pstack-t3@technical-writing 15 installs
+└ https://skills.sh/creedants/pstack-t3/technical-writing
+
+anis-dr/skills@technical-writing 14 installs
+└ https://skills.sh/anis-dr/skills/technical-writing
+
+automagik-dev/genie@dx-docs 14 installs
+└ https://skills.sh/automagik-dev/genie/dx-docs
+
+mateuszromek/skills@technical-writing 13 installs
+└ https://skills.sh/mateuszromek/skills/technical-writing
+
+chhoumann/t3-pstack@technical-writing 13 installs
+└ https://skills.sh/chhoumann/t3-pstack/technical-writing
+
+legout/skills@documentation-writer 11 installs
+└ https://skills.sh/legout/skills/documentation-writer
+
+dhruvjainin/absolute@absolute-documentations 11 installs
+└ https://skills.sh/dhruvjainin/absolute/absolute-documentations
+
+uzairansaruzi/p3-stack@technical-writing 11 installs
+└ https://skills.sh/uzairansaruzi/p3-stack/technical-writing
+
+maou-shonen/skills@technical-writing 11 installs
+└ https://skills.sh/maou-shonen/skills/technical-writing
+
+itsn1ch/xstack@technical-writing 11 installs
+└ https://skills.sh/itsn1ch/xstack/technical-writing
+
+dyegolara/skillbook@technical-writing 11 installs
+└ https://skills.sh/dyegolara/skillbook/technical-writing
+
+ahmadmcer/skills@project-documentation 11 installs
+└ https://skills.sh/ahmadmcer/skills/project-documentation
+
+nwave-ai/nwave@nw-divio-framework 10 installs
+└ https://skills.sh/nwave-ai/nwave/nw-divio-framework
+

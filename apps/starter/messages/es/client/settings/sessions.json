@@ -1,0 +1,23 @@
+{
+  "Client": {
+    "Settings": {
+      "Sessions": {
+        "metaTitle": "Sesiones",
+        "metaDescription": "Gestiona tus sesiones activas",
+        "unknownLocation": "Ubicación desconocida",
+        "currentSessionBadge": "Sesión actual",
+        "authenticatedWith": "Autenticado con {method}",
+        "authMethodPassword": "Contraseña",
+        "authMethodPasskey": "Passkey",
+        "authMethodGoogleOauth": "Google",
+        "deleteSession": "Eliminar sesión",
+        "deletingSession": "Eliminando…",
+        "deleteSessionConfirmTitle": "¿Eliminar la sesión?",
+        "deleteSessionConfirmDescription": "Esto cerrará la sesión de este dispositivo. Esta acción no se puede deshacer.",
+        "toastDeleteSuccess": "Sesión eliminada",
+        "toastDeleteError": "No se pudo eliminar la sesión",
+        "errorUnauthorized": "No autorizado"
+      }
+    }
+  }
+}

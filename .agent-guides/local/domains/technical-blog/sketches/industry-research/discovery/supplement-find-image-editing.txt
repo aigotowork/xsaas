@@ -1,0 +1,267 @@
+
+Install with npx skills add <owner/repo@skill>
+
+layerai/skills@layer-image-editing 4.3K installs
+└ https://skills.sh/layerai/skills/layer-image-editing
+
+101-skills/superpowers@ai-video-generation 949.5K installs
+└ https://skills.sh/101-skills/superpowers/ai-video-generation
+
+magentosh/superpowers@ai-video-generation 838.5K installs
+└ https://skills.sh/magentosh/superpowers/ai-video-generation
+
+skills-shell/superpowers@ai-video-generation 634.5K installs
+└ https://skills.sh/skills-shell/superpowers/ai-video-generation
+
+qu-skills/superpowers@ai-video-generation 631.2K installs
+└ https://skills.sh/qu-skills/superpowers/ai-video-generation
+
+its-a-skill-issue/superpowers@ai-video-generation 479.4K installs
+└ https://skills.sh/its-a-skill-issue/superpowers/ai-video-generation
+
+bankai-skills/superpowers@ai-video-generation 464.8K installs
+└ https://skills.sh/bankai-skills/superpowers/ai-video-generation
+
+openai/skills@imagegen 6K installs
+└ https://skills.sh/openai/skills/imagegen
+
+pilioai/skills@gpt-image-2 20.4K installs
+└ https://skills.sh/pilioai/skills/gpt-image-2
+
+pilioai/skills@nano-banana-2 13.5K installs
+└ https://skills.sh/pilioai/skills/nano-banana-2
+
+101-skills/superpowers@gpt-image 13.5K installs
+└ https://skills.sh/101-skills/superpowers/gpt-image
+
+volcengine/mediakit-cli@byted-mediakit-shared 12.3K installs
+└ https://skills.sh/volcengine/mediakit-cli/byted-mediakit-shared
+
+hexiaochun/seedance2-api@seedance2-api 12K installs
+└ https://skills.sh/hexiaochun/seedance2-api/seedance2-api
+
+magentosh/superpowers@gpt-image 11.1K installs
+└ https://skills.sh/magentosh/superpowers/gpt-image
+
+gargantuax/openskills@nanobanana 10.6K installs
+└ https://skills.sh/gargantuax/openskills/nanobanana
+
+google-gemini/gemini-skills@gemini-omni-flash-api 2.1K installs
+└ https://skills.sh/google-gemini/gemini-skills/gemini-omni-flash-api
+
+qu-skills/superpowers@gpt-image 8.6K installs
+└ https://skills.sh/qu-skills/superpowers/gpt-image
+
+skills-shell/superpowers@gpt-image 8.3K installs
+└ https://skills.sh/skills-shell/superpowers/gpt-image
+
+its-a-skill-issue/superpowers@gpt-image 6.2K installs
+└ https://skills.sh/its-a-skill-issue/superpowers/gpt-image
+
+qianwen-ai/qianwen-ai@qianwen-image-generation 5.9K installs
+└ https://skills.sh/qianwen-ai/qianwen-ai/qianwen-image-generation
+
+qianwen-ai/qianwen-ai@qianwen-video-generation 5.8K installs
+└ https://skills.sh/qianwen-ai/qianwen-ai/qianwen-video-generation
+
+bankai-skills/superpowers@gpt-image 5.7K installs
+└ https://skills.sh/bankai-skills/superpowers/gpt-image
+
+manaflow-ai/cmux@cmux-backend 4.9K installs
+└ https://skills.sh/manaflow-ai/cmux/cmux-backend
+
+intellectronica/agent-skills@nano-banana-pro 3.2K installs
+└ https://skills.sh/intellectronica/agent-skills/nano-banana-pro
+
+majidmanzarpour/threejs-game-skills@threejs-image-generator 3.1K installs
+└ https://skills.sh/majidmanzarpour/threejs-game-skills/threejs-image-generator
+
+samuraigpt/generative-media-skills@muapi-seedance-2 3K installs
+└ https://skills.sh/samuraigpt/generative-media-skills/muapi-seedance-2
+
+resciencelab/opc-skills@nanobanana 3K installs
+└ https://skills.sh/resciencelab/opc-skills/nanobanana
+
+k-dense-ai/scientific-agent-skills@generate-image 2.1K installs
+└ https://skills.sh/k-dense-ai/scientific-agent-skills/generate-image
+
+styleof/superpowers@ai-video-generation 2K installs
+└ https://skills.sh/styleof/superpowers/ai-video-generation
+
+everyinc/compound-engineering-plugin@ce-gemini-imagegen 1.7K installs
+└ https://skills.sh/everyinc/compound-engineering-plugin/ce-gemini-imagegen
+
+qwencloud/qwencloud-ai@qwencloud-image-generation 1.7K installs
+└ https://skills.sh/qwencloud/qwencloud-ai/qwencloud-image-generation
+
+qwencloud/qwencloud-ai@qwencloud-video-generation 1.6K installs
+└ https://skills.sh/qwencloud/qwencloud-ai/qwencloud-video-generation
+
+jezweb/claude-skills@ai-image-generator 1.4K installs
+└ https://skills.sh/jezweb/claude-skills/ai-image-generator
+
+calesthio/openmontage@grok-media 1.2K installs
+└ https://skills.sh/calesthio/openmontage/grok-media
+
+smixs/visual-skills@video 1.1K installs
+└ https://skills.sh/smixs/visual-skills/video
+
+digitalsamba/claude-code-video-toolkit@qwen-edit 1.1K installs
+└ https://skills.sh/digitalsamba/claude-code-video-toolkit/qwen-edit
+
+samuraigpt/generative-media-skills@muapi-workflow 1K installs
+└ https://skills.sh/samuraigpt/generative-media-skills/muapi-workflow
+
+inference-sh/skills@ai-video-generation 14 installs
+└ https://skills.sh/inference-sh/skills/ai-video-generation
+
+inference-sh/skills@ai-image-generation 14 installs
+└ https://skills.sh/inference-sh/skills/ai-image-generation
+
+skills-101/superpowers@ai-video-generation 13 installs
+└ https://skills.sh/skills-101/superpowers/ai-video-generation
+
+inference-sh/skills@python-executor 12 installs
+└ https://skills.sh/inference-sh/skills/python-executor
+
+halt-catch-fire/superpowers@ai-video-generation 11 installs
+└ https://skills.sh/halt-catch-fire/superpowers/ai-video-generation
+
+halt-catch-fire/mutiny@ai-video-generation 11 installs
+└ https://skills.sh/halt-catch-fire/mutiny/ai-video-generation
+
+inference-sh/skills@p-image 10 installs
+└ https://skills.sh/inference-sh/skills/p-image
+
+inference-sh/skills@gpt-image 10 installs
+└ https://skills.sh/inference-sh/skills/gpt-image
+
+inference-sh/skills@happyhorse 9 installs
+└ https://skills.sh/inference-sh/skills/happyhorse
+
+skills-101/superpowers@gpt-image 8 installs
+└ https://skills.sh/skills-101/superpowers/gpt-image
+
+halt-catch-fire/superpowers@gpt-image 7 installs
+└ https://skills.sh/halt-catch-fire/superpowers/gpt-image
+
+inference-sh/skills@nano-banana-2 7 installs
+└ https://skills.sh/inference-sh/skills/nano-banana-2
+
+inference-sh/skills@background-removal 6 installs
+└ https://skills.sh/inference-sh/skills/background-removal
+
+inference-sh/skills@nano-banana 6 installs
+└ https://skills.sh/inference-sh/skills/nano-banana
+
+101-skills/superpowers@ai-image-generation 948K installs
+└ https://skills.sh/101-skills/superpowers/ai-image-generation
+
+magentosh/superpowers@ai-image-generation 838.9K installs
+└ https://skills.sh/magentosh/superpowers/ai-image-generation
+
+skills-shell/superpowers@ai-image-generation 634.5K installs
+└ https://skills.sh/skills-shell/superpowers/ai-image-generation
+
+qu-skills/superpowers@ai-image-generation 631.2K installs
+└ https://skills.sh/qu-skills/superpowers/ai-image-generation
+
+its-a-skill-issue/superpowers@ai-image-generation 479.7K installs
+└ https://skills.sh/its-a-skill-issue/superpowers/ai-image-generation
+
+bankai-skills/superpowers@ai-image-generation 464.9K installs
+└ https://skills.sh/bankai-skills/superpowers/ai-image-generation
+
+101-skills/superpowers@python-executor 119.5K installs
+└ https://skills.sh/101-skills/superpowers/python-executor
+
+magentosh/superpowers@python-executor 104.9K installs
+└ https://skills.sh/magentosh/superpowers/python-executor
+
+skills-shell/superpowers@python-executor 80.3K installs
+└ https://skills.sh/skills-shell/superpowers/python-executor
+
+qu-skills/superpowers@python-executor 79.5K installs
+└ https://skills.sh/qu-skills/superpowers/python-executor
+
+its-a-skill-issue/superpowers@python-executor 60.2K installs
+└ https://skills.sh/its-a-skill-issue/superpowers/python-executor
+
+bankai-skills/superpowers@python-executor 58.8K installs
+└ https://skills.sh/bankai-skills/superpowers/python-executor
+
+101-skills/superpowers@happyhorse 13.5K installs
+└ https://skills.sh/101-skills/superpowers/happyhorse
+
+101-skills/superpowers@p-image 13.4K installs
+└ https://skills.sh/101-skills/superpowers/p-image
+
+magentosh/superpowers@p-image 11K installs
+└ https://skills.sh/magentosh/superpowers/p-image
+
+magentosh/superpowers@happyhorse 11K installs
+└ https://skills.sh/magentosh/superpowers/happyhorse
+
+qu-skills/superpowers@happyhorse 8.6K installs
+└ https://skills.sh/qu-skills/superpowers/happyhorse
+
+qu-skills/superpowers@p-image 8.4K installs
+└ https://skills.sh/qu-skills/superpowers/p-image
+
+skills-shell/superpowers@happyhorse 8.3K installs
+└ https://skills.sh/skills-shell/superpowers/happyhorse
+
+skills-shell/superpowers@p-image 8.3K installs
+└ https://skills.sh/skills-shell/superpowers/p-image
+
+its-a-skill-issue/superpowers@happyhorse 6.3K installs
+└ https://skills.sh/its-a-skill-issue/superpowers/happyhorse
+
+its-a-skill-issue/superpowers@p-image 6.3K installs
+└ https://skills.sh/its-a-skill-issue/superpowers/p-image
+
+bankai-skills/superpowers@happyhorse 5.8K installs
+└ https://skills.sh/bankai-skills/superpowers/happyhorse
+
+bankai-skills/superpowers@p-image 5.7K installs
+└ https://skills.sh/bankai-skills/superpowers/p-image
+
+agents365-ai/365-skills@video-podcast-maker 2.7K installs
+└ https://skills.sh/agents365-ai/365-skills/video-podcast-maker
+
+styleof/superpowers@ai-image-generation 2.1K installs
+└ https://skills.sh/styleof/superpowers/ai-image-generation
+
+calesthio/openmontage@flux-best-practices 1.2K installs
+└ https://skills.sh/calesthio/openmontage/flux-best-practices
+
+skills-101/superpowers@ai-image-generation 13 installs
+└ https://skills.sh/skills-101/superpowers/ai-image-generation
+
+halt-catch-fire/superpowers@ai-image-generation 11 installs
+└ https://skills.sh/halt-catch-fire/superpowers/ai-image-generation
+
+skills-101/superpowers@python-executor 11 installs
+└ https://skills.sh/skills-101/superpowers/python-executor
+
+halt-catch-fire/mutiny@ai-image-generation 11 installs
+└ https://skills.sh/halt-catch-fire/mutiny/ai-image-generation
+
+halt-catch-fire/superpowers@python-executor 9 installs
+└ https://skills.sh/halt-catch-fire/superpowers/python-executor
+
+halt-catch-fire/mutiny@python-executor 8 installs
+└ https://skills.sh/halt-catch-fire/mutiny/python-executor
+
+skills-101/superpowers@p-image 8 installs
+└ https://skills.sh/skills-101/superpowers/p-image
+
+skills-101/superpowers@happyhorse 8 installs
+└ https://skills.sh/skills-101/superpowers/happyhorse
+
+halt-catch-fire/superpowers@happyhorse 7 installs
+└ https://skills.sh/halt-catch-fire/superpowers/happyhorse
+
+halt-catch-fire/superpowers@p-image 7 installs
+└ https://skills.sh/halt-catch-fire/superpowers/p-image
+

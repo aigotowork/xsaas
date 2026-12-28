@@ -1,0 +1,69 @@
+{
+  "PublicSite": {
+    "Contact": {
+      "meta": {
+        "title": "Contacto",
+        "description": "Envía comentarios, haz una consulta o encuentra orientación sobre seguridad y resolución de problemas."
+      },
+      "eyebrow": "Contacto",
+      "title": "Empecemos con información útil.",
+      "description": "Comparte una pregunta, un problema o una idea mediante el formulario de comentarios. Puedes enviarlo sin crear una cuenta.",
+      "feedbackAction": "Abrir el formulario",
+      "emailAction": "Enviar un correo",
+      "optionsTitle": "Elige por dónde empezar.",
+      "optionsDescription": "Una descripción clara ayuda al operador a entender tu solicitud. Los enlaces de esta página también cubren dudas que puedes resolver por tu cuenta.",
+      "topics": {
+        "feedback": {
+          "title": "Ideas y comentarios sobre el producto",
+          "description": "Explica qué intentabas hacer y cómo podría mejorar la experiencia para tu caso."
+        },
+        "help": {
+          "title": "Preguntas y problemas",
+          "description": "Incluye la página, el error visible y los pasos que lo causaron, sin información sensible."
+        },
+        "security": {
+          "title": "Cuestiones de seguridad",
+          "description": "Sigue la guía de seguridad si sospechas una vulnerabilidad. No publiques los detalles de explotación en incidencias públicas."
+        }
+      },
+      "emailTitle": "Correo público de contacto",
+      "fallbackTitle": "El formulario es el canal de contacto.",
+      "fallbackDescription": "Este despliegue no publica un correo de contacto. Usa el formulario e incluye tu dirección si deseas una respuesta. No se garantiza un plazo de respuesta.",
+      "reportTitle": "Ayuda a que tu mensaje sea útil.",
+      "reportDescription": "Suele bastar un mensaje breve y concreto. Nunca incluyas contraseñas, cookies de sesión, claves de API ni datos de pago.",
+      "steps": {
+        "context": {
+          "title": "Describe el objetivo",
+          "description": "Indica qué querías hacer, en qué página y qué esperabas que ocurriera."
+        },
+        "reproduce": {
+          "title": "Cuenta qué ocurrió",
+          "description": "Si hay un problema, añade los pasos, la hora aproximada y el error exacto que aparece. Oculta los datos personales y las credenciales."
+        },
+        "reply": {
+          "title": "Deja un medio de respuesta",
+          "description": "El formulario permite indicar un correo de contacto opcional. Sin él, el operador quizá no pueda pedir aclaraciones ni responder."
+        }
+      },
+      "resourcesTitle": "Quizá encuentres aquí la respuesta.",
+      "resources": {
+        "docs": {
+          "title": "Documentación",
+          "description": "Consulta las guías disponibles y la referencia para desarrolladores."
+        },
+        "security": {
+          "title": "Comunicar una vulnerabilidad",
+          "description": "Prepara un aviso privado de seguridad con el contexto necesario."
+        },
+        "status": {
+          "title": "Estado y resolución de problemas",
+          "description": "Conoce la información de supervisión disponible y cómo investigar un problema."
+        },
+        "privacy": {
+          "title": "Información de privacidad",
+          "description": "Consulta la política de privacidad publicada antes de enviar información personal."
+        }
+      }
+    }
+  }
+}

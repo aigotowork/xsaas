@@ -1,0 +1,17 @@
+{
+  "Client": {
+    "Errors": {
+      "unexpected": "The service is unavailable. Try again.",
+      "invalidInput": "Check the submitted values.",
+      "notAuthorized": "This operation is unavailable.",
+      "notAuthenticated": "Sign in to continue.",
+      "requiresBrowserSession": "Sign in through this browser to continue.",
+      "emailVerificationRequired": "Verify your email to continue.",
+      "tooManyRequests": "Too many requests. Try again later.",
+      "rateLimitExceeded": "Too many requests. Try again in {minutes, number} minutes.",
+      "pageErrorTitle": "This page is unavailable.",
+      "retrying": "Retrying…",
+      "retry": "Retry"
+    }
+  }
+}

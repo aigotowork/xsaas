@@ -1,0 +1,11 @@
+// Ant Design's large breakpoint switches from sidebar to the mobile selector.
+$stacked-max: 991px;
+
+.analytics-frame {
+  --analytics-navigation-min-width: 15rem;
+  --analytics-content-ratio: 3fr;
+  --analytics-heading-gap: 0.5em;
+  --analytics-navigation-touch-height: 2.5em;
+  --analytics-navigation-line-height: 1.5;
+  --analytics-recipe-max-height: 28rem;
+}

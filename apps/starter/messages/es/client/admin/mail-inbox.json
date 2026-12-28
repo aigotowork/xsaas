@@ -1,0 +1,47 @@
+{
+  "Client": {
+    "Admin": {
+      "MailInbox": {
+        "inbox": "Bandeja de entrada",
+        "collections": "Colecciones de correo",
+        "filters": "Filtros de conversaciones",
+        "title": "Buzón",
+        "description": "Conversaciones de soporte, mensajes originales y archivos adjuntos.",
+        "all": "Todas las conversaciones",
+        "attention": "Requiere atención",
+        "empty": "Todavía no hay conversaciones.",
+        "subject": "Asunto",
+        "contact": "Contacto",
+        "activity": "Última actividad",
+        "noSubject": "Sin asunto",
+        "unknownContact": "Remitente desconocido",
+        "next": "Página siguiente",
+        "back": "Volver al buzón",
+        "conversation": "Conversación",
+        "inbound": "Entrante",
+        "outbound": "Saliente",
+        "received": "Recibido",
+        "envelopeFrom": "Remitente del sobre",
+        "envelopeTo": "Destinatario del sobre",
+        "headerFrom": "Cabecera From",
+        "replyAddress": "Dirección de respuesta",
+        "recipient": "Destinatario",
+        "unavailable": "No disponible",
+        "matchedUser": "Cuenta coincidente: {userId}. La coincidencia del correo solo indica una relación; no autentica al remitente.",
+        "differentReply": "La dirección de respuesta difiere de la cabecera From. Revísala antes de responder.",
+        "raw": "Descargar original (.eml)",
+        "attachment": "Descargar adjunto",
+        "attachments": "Archivos adjuntos",
+        "noText": "Este mensaje no tiene texto sin formato. Descarga el original para consultar su contenido.",
+        "pending": "El original está guardado. El cuerpo y los adjuntos siguen procesándose.",
+        "parseFailed": "El análisis falló o superó sus límites. Descarga el original; la lista de adjuntos está incompleta.",
+        "purging": "Se está eliminando el contenido del mensaje.",
+        "expired": "El contenido del mensaje ha caducado.",
+        "submission": "Envío: {state}",
+        "delivery": "Entrega: {state}",
+        "providerId": "ID del proveedor: {id}",
+        "emptyConversation": "Esta conversación ya no contiene mensajes."
+      }
+    }
+  }
+}

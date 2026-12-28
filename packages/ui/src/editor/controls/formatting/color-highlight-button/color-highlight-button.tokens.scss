@@ -1,0 +1,11 @@
+.tiptap-button-highlight {
+  --tt-highlight-swatch-size: 1.25rem;
+  --tt-highlight-swatch-overlap: -0.175rem;
+  --tt-highlight-edge-brightness: 95%;
+  --tt-highlight-edge-active-brightness: 80%;
+
+  .dark & {
+    --tt-highlight-edge-brightness: 140%;
+    --tt-highlight-edge-active-brightness: 180%;
+  }
+}

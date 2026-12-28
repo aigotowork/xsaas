@@ -1,0 +1,39 @@
+{
+  "PublicSite": {
+    "Skills": {
+      "meta": {
+        "title": "Agent skills",
+        "description": "Inspect and download a versioned workspace operations skill with real API permissions and installation instructions."
+      },
+      "eyebrow": "For agents",
+      "title": "Give your agent a workspace playbook",
+      "description": "Download focused instructions for the public API and MCP server. Each skill explains what it can do, which permissions it needs, and how to handle a request safely.",
+      "integrationsLink": "Connect an agent",
+      "formatNote": "These are public product skills in the Agent Skills directory format: a named folder containing SKILL.md. The download URL is a distribution link, not a universal HTTP skill discovery standard.",
+      "version": "Version {version}",
+      "formatLabel": "SKILL.md",
+      "workspaceTitle": "Workspace operations",
+      "workspaceDescription": "Inspect the current credential, find a workspace, read its details and members, and rename its display name when the user authorizes that change.",
+      "permissionsTitle": "Read permissions",
+      "readPermissions": "Workspace details need teams:read. Reading members also needs members:read; skip that call when it is not needed.",
+      "optionalPermissionTitle": "Optional rename permission",
+      "writePermission": "Renaming needs teams:write and the live edit_team_settings permission. It preserves the workspace slug and existing links. An exact rename already authorized by the user does not need another confirmation.",
+      "accessNote": "A skill grants no access. OAuth consent or an API key must provide the scopes, and workspace membership and role checks still apply. A workspace-scoped key stays within that workspace.",
+      "download": "Download SKILL.md",
+      "authLink": "Authentication and scopes",
+      "installTitle": "Install and use",
+      "installConnect": "Connect your agent to MCP or configure a public API credential using the connection guide.",
+      "connectionGuide": "Open the guide",
+      "installSave": "Save the file into a folder named workspace-operations, keeping the filename SKILL.md. The command below creates that folder under .agents/skills in your current project.",
+      "installReview": "Read the file before enabling it. Start with read access and add write access only when you need a rename.",
+      "installActivate": "Follow your client’s skill activation instructions, then ask it to use {skill} to list your workspaces or inspect a selected one.",
+      "commandLabel": "Save the local skill folder",
+      "copyCommand": "Copy skill installation command",
+      "directoryNote": "Skill directories differ by client. If your client uses another directory, move this folder to its documented location. Clients without local skill support can read the file as instructions, but do not install skills by receiving its URL.",
+      "urlLabel": "Public download URL · pinned version",
+      "copyUrl": "Copy public skill download URL",
+      "previewTitle": "Read the full skill before downloading",
+      "previewNote": "The machine instruction document is in English. This preview and the download contain the same version and instructions."
+    }
+  }
+}

@@ -1,0 +1,4 @@
+schema: package
+description: "Reusable TipTap interaction and rendering infrastructure. CMS requests and product workflows stay in the CMS editor owner."
+content: |
+  Editor controls use Ant Design App/ConfigProvider and explicit EditorMessagesProvider labels. The consuming feature binds its catalog to the structural EditorMessages contract; UI imports no product messages. Provide an EditorContext or the exported editor prop, and register required extensions. Import node SCSS only where editor/static content is rendered; do not load editor resources in the global system entry.

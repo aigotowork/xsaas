@@ -1,0 +1,35 @@
+{
+  "name": "@xsaas-app/fieldnotes",
+  "private": true,
+  "type": "module",
+  "xsaas": {
+    "id": "fieldnotes",
+    "billingCatalog": false,
+    "httpComposition": "browser",
+    "ports": {
+      "host": 4420,
+      "client": 4421,
+      "admin": 4422
+    },
+    "migrations": "db/migrations",
+    "projectName": "fieldnotes"
+  },
+  "scripts": {
+    "dev": "node ../../packages/tooling/src/application/command.mjs --app fieldnotes dev",
+    "build": "node ../../packages/tooling/src/application/command.mjs --app fieldnotes build",
+    "dev:client": "node ../../packages/tooling/src/application/command.mjs --app fieldnotes dev:client",
+    "dev:admin": "node ../../packages/tooling/src/application/command.mjs --app fieldnotes dev:admin",
+    "generate": "node ../../packages/tooling/src/application/command.mjs --app fieldnotes generate",
+    "db:generate": "node ../../packages/tooling/src/application/command.mjs --app fieldnotes db:generate"
+  },
+  "dependencies": {
+    "drizzle-orm": "1.0.0-rc.4",
+    "@xsaas/saas-server": "workspace:*",
+    "@xsaas/saas-client": "workspace:*",
+    "@xsaas/ui": "workspace:*",
+    "@xsaas/i18n": "workspace:*",
+    "@xsaas/saas-vinext": "workspace:*",
+    "@xsaas/saas-cloudflare": "workspace:*",
+    "@xsaas/tooling": "workspace:*"
+  }
+}

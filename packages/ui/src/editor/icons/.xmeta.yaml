@@ -1,0 +1,4 @@
+schema: package
+description: "Vendored TipTap SVG symbols grouped by editing meaning; these do not replace the semantic asset catalogue."
+content: |
+  These files own physical editor glyphs. Controls consume their semantic bindings from @/design-system/assets/families/editor/<category>; do not import these source files directly. Decorative SVGs use aria-hidden; actionable icons receive an accessible name through their control.

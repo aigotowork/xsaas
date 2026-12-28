@@ -1,0 +1,22 @@
+{
+  "Client": {
+    "Settings": {
+      "ConnectedApps": {
+        "title": "已连接的应用",
+        "description": "你已授予账号访问权限的应用、AI 智能体和 MCP 客户端。",
+        "emptyTitle": "尚无已连接的应用",
+        "emptyDescription": "你授权应用或连接 AI 智能体后，它们会显示在这里。",
+        "unknownApp": "未知应用",
+        "verifiedBadge": "已验证",
+        "unverifiedBadge": "未验证",
+        "grantedLabel": "连接于 {date}",
+        "revoke": "撤销访问权限",
+        "revoking": "正在撤销…",
+        "revokeConfirmTitle": "撤销此应用的访问权限？",
+        "revokeConfirmDescription": "此应用将立即失去访问权限，需重新请求你的授权。",
+        "toastRevokeSuccess": "访问权限已撤销",
+        "toastRevokeError": "撤销访问权限失败"
+      }
+    }
+  }
+}

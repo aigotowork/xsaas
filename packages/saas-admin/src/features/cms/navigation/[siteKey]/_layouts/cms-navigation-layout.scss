@@ -1,0 +1,97 @@
+@use "./cms-navigation.tokens.scss";
+
+.cms-navigation-workbench {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: var(--cms-navigation-gap);
+}
+
+.cms-navigation-regions {
+  display: grid;
+  grid-template-columns: var(--cms-navigation-columns);
+  align-items: start;
+  gap: var(--cms-navigation-gap);
+}
+
+.cms-navigation-tree-region,
+.cms-navigation-panel-region {
+  min-width: 0;
+}
+
+.cms-navigation-tree-card .ant-card-body {
+  padding: var(--cms-navigation-row-gap);
+}
+
+.cms-navigation-tree-instructions {
+  margin-block-end: var(--cms-navigation-row-gap);
+  font-size: var(--text-xs);
+}
+
+.cms-navigation-tree-scroll {
+  max-block-size: var(--cms-navigation-tree-height);
+  overflow: auto;
+}
+
+.cms-navigation-tree-scroll .ant-tree-node-content-wrapper {
+  flex: 1;
+  min-width: 0;
+}
+
+.cms-navigation-tree-scroll .ant-tree-title {
+  display: block;
+}
+
+.cms-navigation-row {
+  display: grid;
+  grid-template-columns: var(--cms-navigation-icon-size) minmax(0, 1fr);
+  min-inline-size: calc(var(--cms-navigation-icon-size) + var(--cms-navigation-row-gap) + var(--cms-navigation-title-min-width));
+  align-items: start;
+  gap: var(--cms-navigation-row-gap);
+  padding-block: var(--spacing);
+  white-space: normal;
+}
+
+.cms-navigation-row-icon {
+  width: var(--cms-navigation-icon-size);
+  height: var(--cms-navigation-icon-size);
+  margin-block-start: var(--spacing);
+}
+
+.cms-navigation-row-label,
+.cms-navigation-panel-title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.cms-navigation-row-title {
+  display: block;
+  line-height: var(--cms-navigation-title-leading);
+}
+
+.cms-navigation-row-path {
+  font-size: var(--text-xs);
+  line-height: var(--cms-navigation-title-leading);
+  overflow-wrap: anywhere;
+}
+
+.cms-navigation-row-status {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing);
+}
+
+.cms-navigation-panel-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--cms-navigation-row-gap);
+  white-space: normal;
+}
+
+.cms-navigation-panel-title {
+  flex: 1;
+}
+

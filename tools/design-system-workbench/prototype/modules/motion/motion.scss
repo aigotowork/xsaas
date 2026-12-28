@@ -1,0 +1,26 @@
+@use "./motion.tokens";
+@use "../../../../../packages/ui/src/tokens/breakpoints.tokens" as breakpoints;
+.motion-lab { min-width: 0; padding-block: var(--motion-inset); border-top: var(--motion-border); }
+.motion-lab header { display: flex; align-items: baseline; gap: var(--motion-gap); margin-bottom: var(--motion-gap); }
+.motion-lab h3 { margin: 0; font-size: inherit; }
+.motion-lab small { color: var(--muted-foreground); font-size: var(--motion-text); }
+.motion-workspace { display: grid; grid-template-columns: var(--motion-columns); gap: var(--motion-inset); }
+.motion-stage { min-width: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: var(--motion-gap); padding: var(--motion-inset); border: var(--motion-border); border-radius: var(--motion-radius); }
+.motion-stage code { grid-column: 1 / -1; font-size: var(--motion-text); overflow-wrap: anywhere; }
+.motion-curve { width: var(--motion-curve-width); height: var(--motion-curve-height); overflow: visible; }
+.motion-curve-axis { fill: none; stroke: var(--muted-foreground); stroke-width: var(--motion-curve-axis-stroke); }
+.motion-curve-line { fill: none; stroke: var(--primary); stroke-width: var(--motion-curve-stroke); }
+.motion-track { display: flex; justify-content: center; align-items: center; min-width: 0; overflow: hidden; height: var(--motion-curve-height); }
+.motion-target { display: grid; place-items: center; width: var(--motion-block-size); height: var(--motion-block-size); border-radius: var(--motion-radius); color: var(--primary-foreground); background: var(--primary); animation-duration: var(--motion-duration); animation-timing-function: var(--motion-easing); animation-fill-mode: both; }
+.motion-controls { display: flex; flex-direction: column; gap: var(--motion-gap); font-size: var(--motion-text); }
+.motion-controls label:not(.motion-reduced) { display: grid; gap: var(--motion-gap); }
+.motion-controls output { float: inline-end; }
+.motion-controls select, .motion-actions button { min-width: 0; min-height: var(--motion-control-size); border: var(--motion-border); border-radius: var(--motion-radius); padding-inline: var(--motion-gap); background: var(--background); color: var(--foreground); font: inherit; }
+.motion-controls input[type="range"] { width: 100%; accent-color: var(--primary); }
+.motion-actions { display: flex; gap: var(--motion-gap); }
+.motion-actions button { cursor: pointer; }
+.motion-actions button:disabled { cursor: default; color: var(--muted-foreground); }
+.motion-reduced { display: flex; align-items: center; gap: var(--motion-gap); }
+@media (max-width: breakpoints.$compact-max) {
+  .motion-workspace { grid-template-columns: minmax(0, 1fr); }
+}

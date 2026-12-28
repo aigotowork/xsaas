@@ -1,0 +1,47 @@
+{
+  "Client": {
+    "Admin": {
+      "MailInbox": {
+        "inbox": "Inbox",
+        "collections": "Mail collections",
+        "filters": "Conversation filters",
+        "title": "Mailbox",
+        "description": "Support conversations, original messages and attachments.",
+        "all": "All conversations",
+        "attention": "Needs attention",
+        "empty": "No conversations yet.",
+        "subject": "Subject",
+        "contact": "Contact",
+        "activity": "Last activity",
+        "noSubject": "No subject",
+        "unknownContact": "Unknown sender",
+        "next": "Next page",
+        "back": "Back to mailbox",
+        "conversation": "Conversation",
+        "inbound": "Incoming",
+        "outbound": "Outgoing",
+        "received": "Received",
+        "envelopeFrom": "Envelope sender",
+        "envelopeTo": "Envelope recipient",
+        "headerFrom": "From header",
+        "replyAddress": "Reply address",
+        "recipient": "Recipient",
+        "unavailable": "Unavailable",
+        "matchedUser": "Matched account: {userId}. Email match is an association only; it does not authenticate the sender.",
+        "differentReply": "The reply address differs from the From header. Check it before replying.",
+        "raw": "Download original (.eml)",
+        "attachment": "Download attachment",
+        "attachments": "Attachments",
+        "noText": "This message has no plain-text body. Download the original to inspect its content.",
+        "pending": "The original is saved. Body and attachments are still being parsed.",
+        "parseFailed": "Parsing failed or exceeded its limits. Download the original; the attachment list is incomplete.",
+        "purging": "Message content is being removed.",
+        "expired": "Message content has expired.",
+        "submission": "Submission: {state}",
+        "delivery": "Delivery: {state}",
+        "providerId": "Provider ID: {id}",
+        "emptyConversation": "This conversation no longer contains messages."
+      }
+    }
+  }
+}

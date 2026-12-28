@@ -1,0 +1,11 @@
+{
+  "Client": {
+    "PublicSite": {
+      "Pricing": {
+        "billingPeriod": "Billing period",
+        "month": "Monthly",
+        "year": "Yearly"
+      }
+    }
+  }
+}

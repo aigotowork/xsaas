@@ -1,0 +1,12 @@
+{
+  "product": "Lumen Library",
+  "version": "0.1.0",
+  "command": "lumen-library-admin",
+  "envPrefix": "LUMEN_LIBRARY_ADMIN",
+  "configDirectory": "lumen-library-admin",
+  "endpoint": "http://localhost:4410",
+  "oauth": {
+    "scopes": []
+  },
+  "allowOAuth": false
+}

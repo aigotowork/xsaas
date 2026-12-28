@@ -1,0 +1,50 @@
+{
+  "Client": {
+    "Admin": {
+      "BlockedEmails": {
+        "metaTitle": "邮箱屏蔽",
+        "metaDescription": "禁止注册账户的邮箱匹配规则",
+        "title": "邮箱屏蔽",
+        "description": "禁止创建账户的匹配规则，按最新添加排序。已有账户需通过封禁来阻止访问。",
+        "loadError": "加载屏蔽列表失败",
+        "removeError": "无法移除该规则。",
+        "removed": "已移除屏蔽规则。",
+        "loading": "加载中…",
+        "error": "错误：{message}",
+        "empty": "暂无屏蔽规则",
+        "itemSingular": "条规则",
+        "itemPlural": "条规则",
+        "pattern": "匹配规则",
+        "matches": "匹配范围",
+        "reason": "原因",
+        "addedBy": "添加人",
+        "added": "添加时间",
+        "oneAddress": "单个邮箱地址",
+        "wholeDomain": "整个域名",
+        "domainAndSubdomains": "域名及其子域名",
+        "remove": "移除",
+        "removing": "移除中…",
+        "removeTitle": "移除此屏蔽规则？",
+        "removeDescription": "<pattern>{value}</pattern> 将可以重新注册。已有账户不受影响；屏蔽规则不会封禁已有账户。",
+        "addError": "无法添加该规则。",
+        "addedToast": "已添加屏蔽规则。",
+        "blockAddress": "屏蔽邮箱",
+        "addTitle": "屏蔽邮箱地址",
+        "addDescription": "屏蔽规则仅阻止新账户注册，不会封禁已有账户；请在用户列表中逐个封禁这些账户。",
+        "patternHelp": "<email>spam@example.com</email> 屏蔽单个邮箱，<domain>*@example.com</domain> 屏蔽整个域名，<suffix>*@*.example.com</suffix> 屏蔽该域名及其所有子域名。",
+        "noMatches": "没有已有账户匹配此规则。",
+        "matchPreview": "有 {count, number} 个已有账户匹配此规则，它们仍可访问。<review>查看这些账户</review>。",
+        "optionalReason": "原因（可选）",
+        "reasonPlaceholder": "临时邮箱服务商",
+        "reasonHelp": "仅供管理员查看，不会对管理面板以外的用户显示。",
+        "cancel": "取消",
+        "adding": "添加中…",
+        "add": "添加屏蔽规则",
+        "actions": "操作",
+        "scopeNotice": "注册限制仅阻止创建新账号。现有账号保持访问权限，需逐个封禁才能停止其访问。",
+        "previewLoading": "正在核对现有账号…",
+        "previewError": "无法预览匹配账号。再次离开规则输入框可重试。"
+      }
+    }
+  }
+}

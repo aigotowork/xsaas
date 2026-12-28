@@ -1,0 +1,72 @@
+{
+  "categories": {
+    "correctness": "off"
+  },
+  "jsPlugins": [
+    "../index.js"
+  ],
+  "rules": {
+    "project/repository-boundaries": "error",
+    "project/no-app-imports-in-core": "error",
+    "project/module-public-entry-imports": [
+      "error",
+      {
+        "modules": [
+          "lib/notifications",
+          "lib/notifications/model",
+          "lib/notifications/policy",
+          "lib/analytics/model",
+          "lib/analytics/policy",
+          "lib/feedback/model",
+          "lib/teams/model",
+          "lib/teams/trials/model",
+          "lib/workspaces/model",
+          "lib/account/model",
+          "lib/api-keys/model",
+          "lib/oauth/model",
+          "lib/cms/model",
+          "lib/billing/model",
+          "repo/notifications",
+          "repo/feedback",
+          "repo/analytics",
+          "repo/scheduler",
+          "repo/maintenance",
+          "repo/teams",
+          "repo/workspaces",
+          "repo/cms",
+          "repo/billing",
+          "repo/promotion",
+          "repo/email",
+          "repo/account",
+          "repo/identity",
+          "repo/api-keys",
+          "repo/oauth",
+          "repo/database-inspector",
+          "repo/query"
+        ]
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/src/lib/notifications/index.ts",
+        "**/src/lib/notifications/{model,policy}/index.ts",
+        "**/src/repo/**/index.ts"
+      ],
+      "rules": {
+        "project/module-index-exports-only": "error"
+      }
+    },
+    {
+      "files": [
+        "**/src/lib/notifications/contracts.ts",
+        "**/src/lib/notifications/model/contracts.ts",
+        "**/src/repo/**/contracts.ts"
+      ],
+      "rules": {
+        "project/module-contracts-declarations-only": "error"
+      }
+    }
+  ]
+}

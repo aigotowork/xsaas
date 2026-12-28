@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "id": "initial",
+      "definitions": [
+        "entitlements/workspace.seats/1.json",
+        "entitlements/workspace.projects/1.json",
+        "wallets/credits/1.json",
+        "packages/free-entitlements/1.json",
+        "packages/pro-entitlements/1.json",
+        "packages/enterprise-entitlements/1.json",
+        "packages/extra-seats-entitlements/1.json",
+        "packages/credits-500-entitlements/1.json",
+        "products/free-monthly/1.json",
+        "products/pro-monthly/1.json",
+        "products/pro-yearly/1.json",
+        "products/enterprise-monthly/1.json",
+        "products/enterprise-yearly/1.json",
+        "products/extra-seats-monthly/1.json",
+        "products/extra-seats-yearly/1.json",
+        "products/credits-500/1.json"
+      ]
+    },
+    {
+      "id": "reference-examples",
+      "definitions": [
+        "entitlements/reference.operation-access/1.json",
+        "entitlements/reference.monthly-operations/1.json",
+        "packages/reference-operations-entitlements/1.json",
+        "meters/reference.operation-meter/1.json",
+        "meters/reference.quota-only-meter/1.json",
+        "meters/reference.free-meter/1.json"
+      ]
+    },
+    {
+      "id": "promotion-reference-examples",
+      "definitions": [
+        "packages/promotion-reference-credit-unit/1.json",
+        "packages/promotion-reference-trial/1.json"
+      ]
+    },
+    {
+      "id": "promotion-reference-onboarding",
+      "definitions": [
+        "packages/promotion-reference-credit-7d/1.json",
+        "packages/promotion-reference-trial-quota/1.json"
+      ]
+    }
+  ],
+  "sales": [
+    {
+      "id": "plan.free.month",
+      "product": {
+        "id": "free-monthly",
+        "revision": 1
+      }
+    },
+    {
+      "id": "plan.pro.month",
+      "product": {
+        "id": "pro-monthly",
+        "revision": 1
+      }
+    },
+    {
+      "id": "plan.pro.year",
+      "product": {
+        "id": "pro-yearly",
+        "revision": 1
+      }
+    },
+    {
+      "id": "plan.enterprise.month",
+      "product": {
+        "id": "enterprise-monthly",
+        "revision": 1
+      }
+    },
+    {
+      "id": "plan.enterprise.year",
+      "product": {
+        "id": "enterprise-yearly",
+        "revision": 1
+      }
+    },
+    {
+      "id": "addon.extra-seats.month",
+      "product": {
+        "id": "extra-seats-monthly",
+        "revision": 1
+      }
+    },
+    {
+      "id": "addon.extra-seats.year",
+      "product": {
+        "id": "extra-seats-yearly",
+        "revision": 1
+      }
+    }
+  ]
+}

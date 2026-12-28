@@ -1,0 +1,42 @@
+.preparation-actions,
+.preparation-result {
+  display: flex;
+  flex-direction: column;
+  gap: var(--setup-space-3);
+  min-width: 0;
+}
+
+.preparation-action-label {
+  font-weight: var(--setup-medium-weight);
+}
+
+.preparation-command,
+.preparation-output {
+  margin: 0;
+  padding: var(--setup-space-3);
+  overflow: auto;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  font-family: var(--setup-code-font);
+  font-size: var(--setup-small-size);
+  background: var(--muted);
+  color: var(--foreground);
+  border: var(--setup-border) solid var(--border);
+  border-radius: var(--setup-mark-radius);
+}
+
+.preparation-output {
+  max-height: var(--setup-log-height);
+}
+
+.guide-command-actions {
+  margin-block: var(--setup-space-3);
+}
+
+.guide-content .guide-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: var(--setup-border) solid var(--border);
+  border-radius: var(--setup-mark-radius);
+}

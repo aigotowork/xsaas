@@ -1,0 +1,24 @@
+{
+  "name": "@lumen-library/admin-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "files": [
+    "lumen-library-admin-cli",
+    "README.md",
+    "COMMANDS.md"
+  ],
+  "bin": {
+    "lumen-library-admin": "./lumen-library-admin-cli"
+  },
+  "publishConfig": {
+    "directory": "../../.build/clients/lumen-library-admin-cli"
+  },
+  "scripts": {
+    "build": "node ../../../../packages/tooling/src/application/command.mjs --app example build:clients --surface admin"
+  }
+}

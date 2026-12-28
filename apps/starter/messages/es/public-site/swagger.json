@@ -1,0 +1,32 @@
+{
+  "PublicSite": {
+    "Swagger": {
+      "meta": {
+        "title": "Explorador de la API",
+        "description": "Explora la API pública en Swagger UI y prueba solicitudes GET y HEAD de forma explícita con el mismo documento OpenAPI de la referencia."
+      },
+      "title": "Explora la API y prueba una solicitud",
+      "description": "Consulta endpoints, parámetros y esquemas de respuesta en Swagger UI. Este explorador usa el mismo documento OpenAPI público que la referencia de la API.",
+      "reference": "Leer la referencia de la API",
+      "download": "Descargar el JSON de OpenAPI",
+      "requestTitle": "Antes de enviar una solicitud",
+      "requestBody": "Aquí solo se pueden probar operaciones GET y HEAD. Abre una operación, selecciona Try it out, revisa sus parámetros y selecciona Execute. Las solicitudes se envían a este sitio y respetan los permisos y límites habituales de la API.",
+      "credentialsBody": "Para los endpoints protegidos, introduce una clave de API con los permisos necesarios o un token de acceso existente en el campo bearer de Authorize. No se rellena ni guarda ninguna credencial. No se envían cookies; al cerrar el panel se borran sus credenciales.",
+      "authentication": "Leer la guía de autenticación",
+      "browserTitle": "Explorador de la API pública",
+      "browserBody": "Abre Swagger cuando quieras. Su interfaz y las descripciones de la API conservan el inglés original; las instrucciones de esta página siguen tu idioma.",
+      "fallback": "La referencia de la API y la descarga de OpenAPI siguen disponibles si el explorador interactivo no se puede cargar.",
+      "frame": {
+        "open": "Abrir Swagger",
+        "close": "Cerrar y borrar credenciales",
+        "idle": "El explorador interactivo aún no se ha cargado.",
+        "loading": "Cargando el explorador y el documento de la API pública…",
+        "ready": "Listo. Las solicitudes solo se envían al seleccionar Execute.",
+        "failed": "No se pudo cargar el explorador interactivo",
+        "failureBody": "Puede que un recurso del explorador o el documento de la API no esté disponible. Reintenta, lee la referencia de la API o descarga el JSON de OpenAPI con los enlaces de arriba.",
+        "retry": "Reintentar cargar Swagger",
+        "title": "Explorador de la API pública con Swagger UI"
+      }
+    }
+  }
+}

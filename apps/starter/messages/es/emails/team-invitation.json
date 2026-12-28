@@ -1,0 +1,13 @@
+{
+  "Emails": {
+    "TeamInvitation": {
+      "subject": "Has sido invitado a unirte a un equipo en {siteDomain}",
+      "title": "Has sido invitado a unirte a un equipo en {siteDomain}",
+      "greeting": "Hola,",
+      "intro": "{inviterName} te ha invitado a unirte al equipo \"{teamName}\" en {siteDomain}.",
+      "buttonLabel": "Aceptar Invitación",
+      "secondaryText": "Esta invitación se envió a {recipientEmail}. Si aún no tienes una cuenta, podrás crear una al aceptar la invitación.",
+      "fallbackText": "Si no esperabas recibir una invitación a este equipo, puedes ignorar este correo electrónico de forma segura."
+    }
+  }
+}

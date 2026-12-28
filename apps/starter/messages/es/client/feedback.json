@@ -1,0 +1,24 @@
+{
+  "Client": {
+    "Feedback": {
+      "title": "Enviar comentarios",
+      "description": "Comparte un problema o una sugerencia. El envío termina cuando se guarda.",
+      "message": "Comentarios",
+      "email": "Correo de contacto (opcional)",
+      "emailHint": "Puedes dejarlo vacío. Esta dirección no está verificada y es independiente de tu cuenta.",
+      "submit": "Enviar comentarios",
+      "submitting": "Enviando…",
+      "successTitle": "Comentarios enviados",
+      "successDescription": "Tus comentarios se han guardado. Gracias por compartirlos.",
+      "another": "Enviar otros comentarios",
+      "unknown": "El resultado es incierto. Mantén esta página abierta y reintenta con el mismo contenido.",
+      "identityChanged": "Tu sesión ha cambiado. El resultado anterior es incierto; no vuelvas a enviarlo con otra cuenta.",
+      "retry": "Reintentar este envío",
+      "errorConflict": "Este envío entra en conflicto con un intento anterior. Mantén esta página abierta; no inicies otro intento automáticamente.",
+      "errorUnavailable": "Los comentarios no están disponibles temporalmente. Mantén esta página abierta y reintenta.",
+      "errorOrigin": "Los comentarios deben enviarse desde el mismo sitio.",
+      "errorPayload": "La solicitud de comentarios es demasiado grande.",
+      "errorMedia": "Utiliza un cuerpo JSON."
+    }
+  }
+}

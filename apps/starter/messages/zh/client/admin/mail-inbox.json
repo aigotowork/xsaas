@@ -1,0 +1,47 @@
+{
+  "Client": {
+    "Admin": {
+      "MailInbox": {
+        "inbox": "收件箱",
+        "collections": "邮件集合",
+        "filters": "会话筛选",
+        "title": "邮箱",
+        "description": "查看客服往来、邮件原件和附件。",
+        "all": "全部往来",
+        "attention": "需要关注",
+        "empty": "暂无邮件往来。",
+        "subject": "主题",
+        "contact": "联系人",
+        "activity": "最近活动",
+        "noSubject": "无主题",
+        "unknownContact": "未知发件人",
+        "next": "下一页",
+        "back": "返回邮箱",
+        "conversation": "邮件往来",
+        "inbound": "来信",
+        "outbound": "发信",
+        "received": "接收时间",
+        "envelopeFrom": "信封发件人",
+        "envelopeTo": "信封收件人",
+        "headerFrom": "From 邮件头",
+        "replyAddress": "回复地址",
+        "recipient": "收件人",
+        "unavailable": "不可用",
+        "matchedUser": "匹配账号：{userId}。邮箱匹配仅作关联，不代表发件人已通过账号认证。",
+        "differentReply": "回复地址与 From 邮件头不同，回复前请核对。",
+        "raw": "下载邮件原件（.eml）",
+        "attachment": "下载附件",
+        "attachments": "附件",
+        "noText": "此邮件没有纯文本正文，请下载原件查看内容。",
+        "pending": "邮件原件已保存，正文和附件正在解析。",
+        "parseFailed": "解析失败或超出限制，请下载原件；当前附件列表不完整。",
+        "purging": "邮件内容正在清除。",
+        "expired": "邮件内容已到期清除。",
+        "submission": "提交状态：{state}",
+        "delivery": "投递状态：{state}",
+        "providerId": "平台标识：{id}",
+        "emptyConversation": "此往来已没有邮件。"
+      }
+    }
+  }
+}

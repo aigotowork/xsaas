@@ -1,0 +1,56 @@
+import { Meta, Canvas } from '@storybook/addon-docs/blocks';
+import * as PageStories from './landing.stories';
+import * as FaqStories from './faq.stories';
+import * as CloneStories from './cta.stories';
+
+<Meta title="Marketing/Landing/Feature guide" />
+
+# Landing: discover, evaluate and try
+
+The visitor is evaluating the SaaS template before signing in. The page introduces its purpose,
+explains its platform and capabilities, answers questions and exposes repository/demo entry points.
+This is the feature's scenario guide; story descriptions and play steps supply executable examples.
+
+## Read the page
+
+Precondition: a public visitor, no session, one selected language and theme.
+Read introduction → scan stack and capabilities → inspect questions → copy the clone command or choose a demo.
+Repository destinations derive from project configuration. Preview links use Storybook's router adapter;
+they do not establish real route loading, authentication or redirect behavior.
+
+<Canvas of={PageStories.Overview} />
+
+## State and journey obligations
+
+| Case | Starting condition | Action and expected result |
+| --- | --- | --- |
+| LAND-01–04 | Default, dark, Chinese or Spanish environment | Content and entry points remain reachable at desktop and mobile widths |
+| LAND-FAQ-01 | Initial questions | All questions closed; answers retained for find-in-page |
+| LAND-FAQ-02 | Closed accordion | Keyboard opens first → pointer opens another and closes first → keyboard collapses active item |
+| LAND-FAQ-03 | Closed accordion | Enter opens first named panel → Tab reaches answer link → Shift+Tab restores question focus; scan with answer expanded |
+| LAND-CTA-01–02 | Clipboard available | Exact command → copy succeeds → copied feedback → idle action returns |
+| LAND-CTA-03 | Clipboard denied | No success feedback → retry remains available → permission allows success |
+| LAND-CTA-04 | Clipboard denied | Named copy action retains focus and remains available; scan with refusal state mounted |
+| LAND-TERM-01–02 | Reduced or regular motion | Immediate transcript or typing followed by final illustrative state |
+
+<Canvas of={FaqStories.ReadAndSwitch} />
+<Canvas of={CloneStories.CopyAndReset} />
+
+## Compare environments
+
+The gallery shares fixture catalogues with the interactive stories. It compares FAQ and clone sections
+across languages, with separate light and dark documents to keep repeated landmark names unique and
+avoid mixing inherited dark styles with light examples. Both use the production components.
+
+<Canvas of={PageStories.StateGallery} />
+
+## Evidence boundaries
+
+Storybook uses real production sections, real translation catalogues and the shared design-system CSS.
+GitHub stars are deterministic preview data. Clipboard denial and motion preferences are browser-boundary
+simulations. Browser tests run interactions, axe accessibility checks configured as failures and selected
+geometry assertions. They do not establish total accessibility, every descendant's clipping, SEO/RSC
+streaming, real GitHub caching, deployment, navigation or persistent service effects.
+
+Routine successful tests do not require screenshot inspection or AI image reading. Inspect rendered
+pixels when making a design judgment or debugging an unexplained layout/visual difference.

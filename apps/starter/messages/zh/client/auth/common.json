@@ -1,0 +1,28 @@
+{
+  "Client": {
+    "Auth": {
+      "Common": {
+        "emailLabel": "邮箱",
+        "emailDescription": "请输入账户使用的电子邮箱地址。",
+        "emailPlaceholder": "邮箱地址",
+        "passwordPlaceholder": "密码",
+        "passwordDescription": "请输入用于登录的账户密码。",
+        "or": "或",
+        "signIn": "登录",
+        "signInWithProvider": "使用 {provider} 登录",
+        "signUpWithProvider": "使用 {provider} 注册",
+        "linkProvider": "关联 {provider}",
+        "connectingProvider": "正在连接 {provider}…",
+        "socialStartError": "无法连接 {provider}。请检查网络连接后重试。",
+        "socialCallbackError": "登录已取消或未能完成。请重试或使用其他登录方式。",
+        "socialLinkConflict": "无法将此提供方账户关联到你的账户。请使用其他提供方账户，或使用现有方式登录。",
+        "socialAccountNotLinked": "此邮箱已有账户。请使用现有方式登录，然后在安全设置中关联此提供方。",
+        "backToSignIn": "返回登录",
+        "backToLogin": "返回登录",
+        "genericError": "出了点问题",
+        "errorCaptcha": "请完成人机验证",
+        "errorEmailAlreadyVerified": "邮箱已验证"
+      }
+    }
+  }
+}

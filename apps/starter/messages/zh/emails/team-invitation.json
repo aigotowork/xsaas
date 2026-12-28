@@ -1,0 +1,13 @@
+{
+  "Emails": {
+    "TeamInvitation": {
+      "subject": "你受邀加入 {siteDomain} 上的团队",
+      "title": "你受邀加入 {siteDomain} 上的团队",
+      "greeting": "你好：",
+      "intro": "{inviterName} 邀请你加入 {siteDomain} 上的“{teamName}”团队。",
+      "buttonLabel": "接受邀请",
+      "secondaryText": "此邀请已发送至 {recipientEmail}。如果你还没有账户，可以在接受邀请时创建。",
+      "fallbackText": "如果你并未预期收到此团队的邀请，可以直接忽略此邮件。"
+    }
+  }
+}

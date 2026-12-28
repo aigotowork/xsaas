@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "reference-operations-entitlements",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Un paquete de referencia de concesión explícita",
+  "description": "Demuestra una función, una cuota y créditos para operaciones de confianza. No crea un endpoint de negocio ni beneficios automáticos.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

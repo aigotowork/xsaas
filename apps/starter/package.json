@@ -1,0 +1,33 @@
+{
+  "name": "@xsaas-app/starter",
+  "private": true,
+  "type": "module",
+  "xsaas": {
+    "id": "starter",
+    "billingCatalog": true,
+    "ports": {
+      "host": 4310,
+      "client": 4311,
+      "admin": 4312
+    },
+    "legacyCatalogRoot": "src/catalog",
+    "legacyBindingsPath": "src/catalog-bindings/stripe.json",
+    "projectName": "xsaas"
+  },
+  "scripts": {
+    "dev": "node ../../packages/tooling/src/application/command.mjs --app starter dev",
+    "build": "node ../../packages/tooling/src/application/command.mjs --app starter build",
+    "dev:client": "node ../../packages/tooling/src/application/command.mjs --app starter dev:client",
+    "dev:admin": "node ../../packages/tooling/src/application/command.mjs --app starter dev:admin",
+    "generate": "node ../../packages/tooling/src/application/command.mjs --app starter generate"
+  },
+  "dependencies": {
+    "@xsaas/saas-server": "workspace:*",
+    "@xsaas/saas-client": "workspace:*",
+    "@xsaas/ui": "workspace:*",
+    "@xsaas/i18n": "workspace:*",
+    "@xsaas/saas-vinext": "workspace:*",
+    "@xsaas/saas-cloudflare": "workspace:*",
+    "@xsaas/tooling": "workspace:*"
+  }
+}

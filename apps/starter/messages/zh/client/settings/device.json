@@ -1,0 +1,15 @@
+{
+  "Client": {
+    "Settings": {
+      "Device": {
+        "deviceDescription": "{browserName} {browserVersion}，设备：{deviceVendor} {deviceModel} {deviceType}（{osName} {osVersion}）",
+        "unknownBrowser": "未知浏览器",
+        "unknownVersion": "未知版本",
+        "unknownDevice": "未知设备",
+        "unknownModel": "未知型号",
+        "unknownType": "未知类型",
+        "unknownOs": "未知操作系统"
+      }
+    }
+  }
+}

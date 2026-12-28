@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "pro-monthly",
+  "revision": 1,
+  "locale": "en",
+  "summary": "A monthly workspace subscription",
+  "description": "Packages workspace capacity for recurring access. Billing cadence, trials and benefit amounts are shown from this exact version.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

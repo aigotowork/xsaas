@@ -1,0 +1,22 @@
+{
+  "Client": {
+    "Settings": {
+      "ConnectedApps": {
+        "title": "Apps conectadas",
+        "description": "Apps, agentes de IA y clientes MCP a los que has concedido acceso a tu cuenta.",
+        "emptyTitle": "No hay apps conectadas",
+        "emptyDescription": "Cuando apruebes una app o conectes un agente de IA, aparecerá aquí.",
+        "unknownApp": "App desconocida",
+        "verifiedBadge": "Verificada",
+        "unverifiedBadge": "Sin verificar",
+        "grantedLabel": "Conectada el {date}",
+        "revoke": "Revocar acceso",
+        "revoking": "Revocando…",
+        "revokeConfirmTitle": "¿Revocar el acceso de esta app?",
+        "revokeConfirmDescription": "La app pierde el acceso de inmediato y tendrá que pedir tu aprobación otra vez.",
+        "toastRevokeSuccess": "Acceso revocado",
+        "toastRevokeError": "No se pudo revocar el acceso"
+      }
+    }
+  }
+}

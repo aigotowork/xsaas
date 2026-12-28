@@ -1,0 +1,17 @@
+{
+  "id": "promotion-reference-credit-7d",
+  "revision": 1,
+  "name": "Promotion reference seven-day credit unit",
+  "kind": "package",
+  "effects": [
+    {
+      "id": "seven-day-credit",
+      "kind": "credit_grant",
+      "wallet": { "id": "credits", "revision": 1 },
+      "amount": 1,
+      "schedule": { "kind": "payment_once" },
+      "eligibility": "explicit_grant",
+      "expiry": { "kind": "after_days", "days": 7 }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "credits-500-entitlements",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "依付款资格发放积分的规则",
+  "description": "明确积分发放的付款资格、周期与有效期。发放规则不代表钱包当前余额。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "Server": {
+    "mailOutbound": {
+      "invalid": "Invalid email request",
+      "conflict": "This request key was already used for different content",
+      "retired": "The original request has expired",
+      "unavailable": "Email service is unavailable",
+      "notFound": "Email not found",
+      "expired": "This request has expired"
+    }
+  }
+}

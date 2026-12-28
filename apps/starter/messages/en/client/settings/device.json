@@ -1,0 +1,15 @@
+{
+  "Client": {
+    "Settings": {
+      "Device": {
+        "deviceDescription": "{browserName} {browserVersion} on {deviceVendor} {deviceModel} {deviceType} ({osName} {osVersion})",
+        "unknownBrowser": "Unknown browser",
+        "unknownVersion": "Unknown version",
+        "unknownDevice": "Unknown device",
+        "unknownModel": "Unknown model",
+        "unknownType": "Unknown type",
+        "unknownOs": "Unknown OS"
+      }
+    }
+  }
+}

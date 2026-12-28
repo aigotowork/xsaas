@@ -1,0 +1,126 @@
+/* Syntax highlighting (GitHub theme) - light and dark.
+   Applied to the tiptap editor and, via .hljs-code, to any other lowlight-rendered block. */
+@use "sass:map";
+
+@use "./code-highlighting.tokens" as *;
+
+@mixin hljs-tokens($theme) {
+  .hljs-doctag,
+  .hljs-keyword,
+  .hljs-meta .hljs-keyword,
+  .hljs-template-tag,
+  .hljs-template-variable,
+  .hljs-type,
+  .hljs-variable.language_ {
+    color: map.get($theme, keyword);
+  }
+
+  .hljs-title,
+  .hljs-title.class_,
+  .hljs-title.class_.inherited__,
+  .hljs-title.function_ {
+    color: map.get($theme, title);
+  }
+
+  .hljs-attr,
+  .hljs-attribute,
+  .hljs-literal,
+  .hljs-meta,
+  .hljs-number,
+  .hljs-operator,
+  .hljs-variable,
+  .hljs-selector-attr,
+  .hljs-selector-class,
+  .hljs-selector-id {
+    color: map.get($theme, attr);
+  }
+
+  .hljs-regexp,
+  .hljs-string,
+  .hljs-meta .hljs-string {
+    color: map.get($theme, string);
+  }
+
+  .hljs-built_in,
+  .hljs-symbol {
+    color: map.get($theme, built-in);
+  }
+
+  .hljs-comment,
+  .hljs-code,
+  .hljs-formula {
+    color: map.get($theme, comment);
+  }
+
+  .hljs-name,
+  .hljs-quote,
+  .hljs-selector-tag,
+  .hljs-selector-pseudo {
+    color: map.get($theme, name);
+  }
+
+  .hljs-subst {
+    color: map.get($theme, subst);
+  }
+
+  .hljs-section {
+    color: map.get($theme, section);
+    font-weight: bold;
+  }
+
+  .hljs-bullet {
+    color: map.get($theme, bullet);
+  }
+
+  .hljs-emphasis {
+    color: map.get($theme, subst);
+    font-style: italic;
+  }
+
+  .hljs-strong {
+    color: map.get($theme, subst);
+    font-weight: bold;
+  }
+
+  .hljs-addition {
+    color: map.get($theme, addition);
+    background-color: map.get($theme, addition-bg);
+  }
+
+  .hljs-deletion {
+    color: map.get($theme, deletion);
+    background-color: map.get($theme, deletion-bg);
+  }
+}
+
+.tiptap.ProseMirror {
+  /* Override Tailwind prose styles to ensure code block background works correctly */
+  pre {
+    background-color: var(--tt-codeblock-bg) !important;
+    color: var(--tt-codeblock-text) !important;
+  }
+
+  pre code {
+    @include hljs-tokens($hljs-light);
+  }
+}
+
+.hljs-code {
+  @include hljs-tokens($hljs-light);
+}
+
+.dark .tiptap.ProseMirror {
+  /* Override Tailwind prose styles for dark mode */
+  pre {
+    background-color: var(--tt-codeblock-bg) !important;
+    color: var(--tt-codeblock-text) !important;
+  }
+
+  pre code {
+    @include hljs-tokens($hljs-dark);
+  }
+}
+
+.dark .hljs-code {
+  @include hljs-tokens($hljs-dark);
+}

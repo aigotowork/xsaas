@@ -1,0 +1,344 @@
+{
+  "target": "http://127.0.0.1:5197/",
+  "results": [
+    {
+      "scenario": "canonical runtime tokens, aliases, build-time separation and editor selection",
+      "names": [
+        "--ds-space-unit",
+        "--ds-space-1",
+        "--ds-space-2",
+        "--ds-space-3",
+        "--ds-space-4",
+        "--ds-space-6",
+        "--ds-space-8",
+        "--ds-border-thin",
+        "--ds-radius-offset-sm",
+        "--ds-radius-offset-lg",
+        "--ds-content-detail",
+        "--ds-content-editor",
+        "--ds-grid-cell",
+        "--layout-gutter-compact",
+        "--admin-header-height",
+        "--layout-detail-max",
+        "--layout-editor-max",
+        "--control-gap",
+        "--surface-padding",
+        "--border-width",
+        "--grid-line-width",
+        "--grid-cell-size",
+        "--spacing",
+        "--color-background",
+        "--color-foreground",
+        "--color-edge",
+        "--color-edge-foreground",
+        "--font-sans",
+        "--font-display",
+        "--font-mono",
+        "--color-sidebar-ring",
+        "--color-sidebar-border",
+        "--color-sidebar-accent-foreground",
+        "--color-sidebar-accent",
+        "--color-sidebar-primary-foreground",
+        "--color-sidebar-primary",
+        "--color-sidebar-foreground",
+        "--color-sidebar",
+        "--color-chart-5",
+        "--color-chart-4",
+        "--color-chart-3",
+        "--color-chart-2",
+        "--color-chart-1",
+        "--color-ring",
+        "--color-input",
+        "--color-border",
+        "--color-destructive",
+        "--color-destructive-foreground",
+        "--color-accent-foreground",
+        "--color-accent",
+        "--color-muted-foreground",
+        "--color-muted",
+        "--color-secondary-foreground",
+        "--color-secondary",
+        "--color-primary-foreground",
+        "--color-primary",
+        "--color-popover-foreground",
+        "--color-popover",
+        "--color-card-foreground",
+        "--color-card",
+        "--radius-sm",
+        "--radius-md",
+        "--radius-lg",
+        "--radius-xl",
+        "--radius",
+        "--background",
+        "--foreground",
+        "--card",
+        "--card-foreground",
+        "--popover",
+        "--popover-foreground",
+        "--primary",
+        "--primary-foreground",
+        "--secondary",
+        "--secondary-foreground",
+        "--muted",
+        "--muted-foreground",
+        "--accent",
+        "--accent-foreground",
+        "--destructive",
+        "--destructive-foreground",
+        "--border",
+        "--input",
+        "--ring",
+        "--chart-1",
+        "--chart-2",
+        "--chart-3",
+        "--chart-4",
+        "--chart-5",
+        "--sidebar",
+        "--sidebar-foreground",
+        "--sidebar-primary",
+        "--sidebar-primary-foreground",
+        "--sidebar-accent",
+        "--sidebar-accent-foreground",
+        "--sidebar-border",
+        "--sidebar-ring",
+        "--edge",
+        "--edge-foreground"
+      ],
+      "count": 99,
+      "derived": 54,
+      "breakpoints": [
+        {
+          "name": "$compact-max",
+          "value": "575px",
+          "source": "src/design-system/tokens/_breakpoints.tokens.scss"
+        }
+      ],
+      "required": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "scenario": "four style/mode cells, retained references and JSON/CSS roundtrip"
+    },
+    {
+      "scenario": "invalid CSS, dependency cycles, derived radius, strict schema and atomic rejection",
+      "failures": [
+        {
+          "name": "unknown reference",
+          "error": "只允许引用受管 token；不接受未知变量或备用分支。"
+        },
+        {
+          "name": "direct cycle",
+          "error": "--primary 存在未知引用或引用循环，未应用。"
+        },
+        {
+          "name": "alias cycle",
+          "error": "--ds-space-unit 存在未知引用或引用循环，未应用。"
+        },
+        {
+          "name": "wrong color type",
+          "error": "--color-primary 不是有效的 color 值。"
+        },
+        {
+          "name": "negative length",
+          "error": "--grid-cell-size 长度必须有效、非负且不超过 16384px；基础间距不能为零。"
+        },
+        {
+          "name": "negative calculation",
+          "error": "--grid-cell-size 长度必须有效、非负且不超过 16384px；基础间距不能为零。"
+        },
+        {
+          "name": "percentage length",
+          "error": "--layout-detail-max 需要确定长度，不能是百分比或 auto。"
+        },
+        {
+          "name": "zero spacing",
+          "error": "--ds-space-unit 长度必须有效、非负且不超过 16384px；基础间距不能为零。"
+        },
+        {
+          "name": "radius relationship",
+          "error": "--radius-sm 长度必须有效、非负且不超过 16384px；基础间距不能为零。"
+        },
+        {
+          "name": "oversized length",
+          "error": "--layout-detail-max 长度必须有效、非负且不超过 16384px；基础间距不能为零。"
+        },
+        {
+          "name": "rule injection",
+          "error": "--primary 必须是受管 CSS 值，不能含规则、外部资源或继承关键字。"
+        },
+        {
+          "name": "external asset",
+          "error": "--primary 必须是受管 CSS 值，不能含规则、外部资源或继承关键字。"
+        },
+        {
+          "name": "unclosed function",
+          "error": "CSS 字符串或函数未闭合。 "
+        },
+        {
+          "name": "unclosed font string",
+          "error": "CSS 字符串或函数未闭合。 "
+        }
+      ],
+      "valid": "",
+      "rejected": true,
+      "unchanged": true,
+      "shapeCases": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "scenario": "canonical grid variables, admin widths/variants and real Drawer interaction"
+    },
+    {
+      "scenario": "canonical default/ocean × light/dark switching",
+      "stylesSeen": [
+        {
+          "style": "default",
+          "mode": "light",
+          "primary": "oklch(0.216 0.006 56.043)"
+        },
+        {
+          "style": "default",
+          "mode": "dark",
+          "primary": "oklch(0.923 0.003 48.717)"
+        },
+        {
+          "style": "ocean",
+          "mode": "light",
+          "primary": "oklch(0.47 0.14 245)"
+        },
+        {
+          "style": "ocean",
+          "mode": "dark",
+          "primary": "oklch(0.78 0.1 235)"
+        }
+      ]
+    },
+    {
+      "scenario": "vendor fade variants, real overflow, terminal scroll state and RTL",
+      "masks": [
+        {
+          "name": "scroll-fade",
+          "mask": "linear-gradient(rgba(0, 0, 0, 0) 0px, rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-y",
+          "mask": "linear-gradient(rgba(0, 0, 0, 0) 0px, rgb(0, 0, 0) 40px, rgb(0, 0, 0) 100%, rgba(0, 0, 0, 0) 100%)",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-x",
+          "mask": "linear-gradient(to left, rgba(0, 0, 0, 0) 0px, rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-t",
+          "mask": "linear-gradient(rgba(0, 0, 0, 0) 0px, rgb(0, 0, 0) 0px, rgb(0, 0, 0) 100%)",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-b",
+          "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-l",
+          "mask": "linear-gradient(to right, rgba(0, 0, 0, 0) 0px, rgb(0, 0, 0) 0px, rgb(0, 0, 0) 100%)",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-r",
+          "mask": "linear-gradient(to right, rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-s",
+          "mask": "linear-gradient(to left, rgba(0, 0, 0, 0) 0px, rgb(0, 0, 0) 0px, rgb(0, 0, 0) 100%)",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-e",
+          "mask": "linear-gradient(to left, rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 40px), rgba(0, 0, 0, 0) 100%)",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-none",
+          "mask": "none",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-8",
+          "mask": "linear-gradient(rgba(0, 0, 0, 0) 0px, rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 32px), rgba(0, 0, 0, 0) 100%)",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-t-8",
+          "mask": "linear-gradient(rgba(0, 0, 0, 0) 0px, rgb(0, 0, 0) 0px, rgb(0, 0, 0) 100%)",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-b-8",
+          "mask": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 32px), rgba(0, 0, 0, 0) 100%)",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-s-8",
+          "mask": "linear-gradient(to left, rgba(0, 0, 0, 0) 0px, rgb(0, 0, 0) 0px, rgb(0, 0, 0) 100%)",
+          "overflow": true
+        },
+        {
+          "name": "scroll-fade-e-8",
+          "mask": "linear-gradient(to left, rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 32px), rgba(0, 0, 0, 0) 100%)",
+          "overflow": true
+        }
+      ]
+    },
+    {
+      "scenario": "narrow/desktop layout and actual Sass compact boundary",
+      "geometry": [
+        {
+          "width": 390,
+          "viewport": 390,
+          "content": 390,
+          "padding": "17px"
+        },
+        {
+          "width": 575,
+          "viewport": 575,
+          "content": 575,
+          "padding": "17px"
+        },
+        {
+          "width": 576,
+          "viewport": 576,
+          "content": 576,
+          "padding": "24px"
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "content": 1024,
+          "padding": "24px"
+        },
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "content": 1440,
+          "padding": "24px"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

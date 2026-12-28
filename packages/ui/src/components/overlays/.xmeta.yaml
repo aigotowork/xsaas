@@ -1,0 +1,4 @@
+schema: package
+description: "Compose dialogs, menus, command surfaces, popovers and accessible descriptions."
+content: |
+  Keep titles and accessible trigger names. Respect each primitive library contract: Base UI render is not interchangeable with Radix asChild. Command has a local contract; inspect it before composing items.

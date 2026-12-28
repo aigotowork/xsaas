@@ -1,0 +1,37 @@
+$viewer-compact-max: 54rem;
+
+:root {
+  --viewer-font: ui-sans-serif, system-ui, sans-serif;
+  --viewer-viewport-height: 100dvh;
+  --viewer-mono: ui-monospace, monospace;
+  --viewer-font-body: 0.8125rem;
+  --viewer-font-small: 0.75rem;
+  --viewer-font-heading: 1.125rem;
+  --viewer-leading: 1.5;
+  --viewer-weight: 600;
+  --viewer-rail: 16rem;
+  --viewer-inset: var(--ds-space-4);
+  --viewer-gap: var(--ds-space-3);
+  --viewer-gap-small: var(--ds-space-2);
+  --viewer-cell-inset: var(--ds-space-2) var(--ds-space-3);
+  --viewer-control-height: 2.125rem;
+  --viewer-border: var(--ds-border-thin) solid var(--border);
+  --viewer-focus: 2px solid var(--foreground);
+  --viewer-focus-offset: 2px;
+  --viewer-radius: calc(var(--radius) - var(--ds-radius-offset-lg));
+  --viewer-table-min: 48rem;
+  --viewer-request-list-height: 23rem;
+  --viewer-span-list-height: 28rem;
+  --viewer-timeline-min: 20rem;
+  --viewer-timeline-height: 0.75rem;
+  --viewer-timeline-width: 20rem;
+  --viewer-tree-indent: var(--ds-space-4);
+  --viewer-detail-max: 34rem;
+  --viewer-disabled: 0.5;
+  --viewer-selection: color-mix(in oklch, var(--chart-2) 12%, var(--background));
+  --viewer-zero-marker: var(--ds-border-thin);
+  --viewer-timeline-stroke: 3px;
+  --viewer-timeline-dash: 8 8;
+  --viewer-hidden-size: 1px;
+  --viewer-hidden-inset: 50%;
+}

@@ -1,0 +1,11 @@
+{
+  "Client": {
+    "Blog": {
+      "PostNotFound": {
+        "title": "未找到博客文章",
+        "description": "你要查看的博客文章不存在或已被删除。",
+        "backToBlog": "返回博客"
+      }
+    }
+  }
+}

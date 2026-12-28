@@ -1,0 +1,4 @@
+schema: package
+description: "Compose editor commands with explicit editor/context and extension prerequisites."
+content: |
+  Hooks expose can/active/visibility and command callbacks from the editor state. A rendered button is not proof that an extension is registered. Keep upload persistence, media queries and navigation with the consumer.

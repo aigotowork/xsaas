@@ -1,0 +1,65 @@
+{
+  "Legal": {
+    "Privacy": {
+      "meta": {
+        "title": "Privacy Policy",
+        "description": "Learn how we collect, use, and protect your data"
+      },
+      "title": "Privacy Policy",
+      "lastUpdated": "Last updated: {date}",
+      "informationWeCollect": {
+        "heading": "1. Information We Collect",
+        "body": "We collect information you provide directly to us, including but not limited to your name, email address, and any other information you choose to provide."
+      },
+      "howWeUseInformation": {
+        "heading": "2. How We Use Your Information",
+        "intro": "We use the information we collect to:",
+        "item1": "Provide, maintain, and improve our services",
+        "item2": "Send you technical notices and support messages",
+        "item3": "Respond to your comments and questions",
+        "item4": "Protect against fraud and abuse"
+      },
+      "dataSecurity": {
+        "heading": "3. Data Security",
+        "body": "We take reasonable measures to help protect information about you from loss, theft, misuse and unauthorized access, disclosure, alteration, and destruction."
+      },
+      "contactUs": {
+        "heading": "4. Contact Us",
+        "body": "If you have any questions about this Privacy Policy, please contact us at:",
+        "email": "Email: {email}"
+      },
+      "returnToHome": "Return to Home"
+    },
+    "Terms": {
+      "meta": {
+        "title": "Terms of Service",
+        "description": "Read our terms of service and usage agreement"
+      },
+      "title": "Terms of Service",
+      "lastUpdated": "Last updated: {date}",
+      "acceptanceOfTerms": {
+        "heading": "1. Acceptance of Terms",
+        "body": "By accessing and using this website, you accept and agree to be bound by the terms and provision of this agreement."
+      },
+      "useLicense": {
+        "heading": "2. Use License",
+        "body": "Permission is granted to temporarily download one copy of the materials (information or software) on our website for personal, non-commercial transitory viewing only."
+      },
+      "disclaimer": {
+        "heading": "3. Disclaimer",
+        "body": "The materials on our website are provided on an 'as is' basis. We make no warranties, expressed or implied, and hereby disclaim and negate all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights."
+      },
+      "subscriptions": {
+        "heading": "4. Subscriptions and Payments",
+        "body1": "Paid plans are billed as recurring subscriptions per team. All payments are processed securely through Stripe, our payment processing partner, and renew automatically each billing period until canceled.",
+        "body2": "You can change or cancel your plan at any time from your team's billing settings. When you cancel, your team retains access until the end of the current billing period and is then moved to the Free plan. Prices and plan availability may change with prior notice.",
+        "body3": "Optional trial periods, where offered, are subject to the terms communicated at sign-up. Applicable taxes may be added at checkout depending on your location."
+      },
+      "limitations": {
+        "heading": "5. Limitations",
+        "body": "In no event shall we or our suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on our website."
+      },
+      "returnToHome": "Return to Home"
+    }
+  }
+}

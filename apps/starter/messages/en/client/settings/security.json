@@ -1,0 +1,33 @@
+{
+  "Client": {
+    "Settings": {
+      "Security": {
+        "passkeysHeading": "Passkeys",
+        "passkeysSubheading": "Manage your passkeys for passwordless authentication.",
+        "registerButton": "Register Passkey",
+        "registering": "Registering...",
+        "unknownAuthenticator": "Passkey",
+        "deletePasskey": "Delete passkey",
+        "deletingPasskey": "Deleting…",
+        "deletePasskeyConfirmTitle": "Delete passkey?",
+        "deletePasskeyConfirmDescription": "This will remove this passkey from your account. This action cannot be undone.",
+        "emptyState": "No passkeys found. Add a passkey to enable passwordless authentication.",
+        "toastRegisterSuccess": "Passkey registered successfully",
+        "toastRegisterError": "Failed to register passkey",
+        "toastDeleteSuccess": "Passkey deleted",
+        "toastDeleteError": "Failed to delete passkey",
+        "errorPasskeyLimit": "You have reached the passkey limit for your account.",
+        "errorDeleteLastPasskey": "Add a password or link another sign-in method before deleting your last passkey.",
+        "loadingPasskeys": "Loading passkeys…",
+        "errorLoadPasskeys": "Could not load your passkeys. Try again.",
+        "retry": "Try again",
+        "errorFreshSessionRequired": "Sign in again before adding a passkey.",
+        "errorEmailNotVerified": "Verify your email before adding a passkey.",
+        "errorAlreadyRegistered": "This passkey is already registered. Choose another authenticator.",
+        "errorRegistrationCancelled": "Passkey registration was cancelled. Try again when you are ready.",
+        "connectedAccountsHeading": "Connected accounts",
+        "connectedAccountsDescription": "Link another account to use it when signing in."
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+@use "../../../../../packages/ui/src/tokens/breakpoints.tokens" as breakpoints;
+
+.ds-editor-module {
+  --ds-editor-gap: var(--ds-space-3);
+  --ds-editor-inset: var(--ds-space-4);
+  --ds-editor-small: var(--text-sm, 0.875rem);
+  --ds-editor-caption-size: var(--text-xs, 0.75rem);
+  --ds-editor-border: var(--ds-border-thin) solid var(--border);
+  --ds-editor-radius: var(--radius-md, 0.5rem);
+  --ds-editor-height: min(64dvh, 44rem);
+  --ds-editor-min-height: 18rem;
+  --ds-editor-toolbar-max: 10rem;
+  --ds-editor-toolbar-group-border: 1px solid var(--border);
+  --ds-editor-glyph-size: 1.25rem;
+  --ds-editor-icon-column: 13rem;
+  --ds-editor-line-height: 1.6;
+  --ds-editor-control-inset: 0.3rem 0.55rem;
+  --ds-editor-contract-term: 9rem;
+  --ds-editor-table-column: 12rem;
+  --ds-editor-outline: 2px solid var(--ring);
+  --ds-editor-outline-offset: 2px;
+}
+
+@media (max-width: breakpoints.$compact-max) {
+  .ds-editor-module {
+    --ds-editor-min-height: 14rem;
+    --ds-editor-icon-column: 10rem;
+  }
+}

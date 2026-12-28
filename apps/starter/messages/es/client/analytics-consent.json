@@ -1,0 +1,18 @@
+{
+  "Client": {
+    "AnalyticsConsent": {
+      "preferences": "Preferencias de analítica",
+      "title": "Analítica de uso",
+      "description": "Permite que este navegador envíe el uso del sitio y la actividad relacionada a Google Analytics. Puedes cambiar tu elección aquí en cualquier momento.",
+      "status": {
+        "unknown": "No hay una elección guardada. La analítica permanece desactivada.",
+        "denied": "Analítica rechazada.",
+        "granted": "Analítica permitida."
+      },
+      "allow": "Permitir analítica",
+      "reject": "Rechazar analítica",
+      "withdraw": "Retirar consentimiento",
+      "unavailable": "La analítica no está disponible actualmente para esta implementación."
+    }
+  }
+}

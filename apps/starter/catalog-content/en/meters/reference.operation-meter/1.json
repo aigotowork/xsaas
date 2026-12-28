@@ -1,0 +1,11 @@
+{
+  "collection": "meters",
+  "id": "reference.operation-meter",
+  "revision": 1,
+  "locale": "en",
+  "summary": "A reference meter with simultaneous quota and credit debits",
+  "description": "Each declared debit applies to the same measured usage. This is not a quota-first fallback to credits; a trusted usage collector is required.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

@@ -1,0 +1,4 @@
+schema: package
+description: "Copy the CMS editor document as Markdown through the admin copy feedback adapter."
+content: |
+  Requires the active editor and admin providers. This adapter imports useAdminCopy and remains outside the reusable editor controls.

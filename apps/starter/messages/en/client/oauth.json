@@ -1,0 +1,41 @@
+{
+  "Client": {
+    "OAuth": {
+      "metaTitle": "Authorize application",
+      "metaDescription": "Review and approve the access an application is requesting",
+      "title": "{app} wants access to your account",
+      "unknownApp": "An application",
+      "verifiedBadge": "Verified app",
+      "unverifiedBadge": "Unverified app",
+      "signedInAs": "Signed in as {email}.",
+      "switchAccount": "Switch account",
+      "unverifiedWarningTitle": "{app} has not been verified",
+      "unverifiedWarningBody": "Anyone can register an app under this name, and this one is asking to change your data, not just read it. Continue only if you started this yourself and trust the app.",
+      "permissionsTitle": "It will be able to:",
+      "permissionCount": "{granted, number} / {requested, number}",
+      "readGroup": "Read access",
+      "writeGroup": "Write access",
+      "noScopes": "No permissions were requested.",
+      "clampedScopes": "These requested permissions are not available to unverified apps and will not be granted: {scopes}",
+      "clientIdHostLabel": "Client ID hostname",
+      "clientIdLabel": "Client ID",
+      "redirectHostLabel": "Redirect URI hostname",
+      "localRedirectWarning": "Local redirect: this app receives the authorization code on this device. Continue only if you trust the application that opened this page.",
+      "grantCapWarning": "{count, plural, one {You have reached the limit of connected apps. Approving disconnects {apps}, the app you connected first.} other {You have reached the limit of connected apps. Approving disconnects {apps}, the apps you connected first.}}",
+      "approve": "Approve",
+      "deny": "Deny",
+      "toastDecisionError": "Could not complete the authorization",
+      "errorMissingRedirect": "The app did not provide a redirect address, so the request cannot be completed",
+      "invalidRequestTitle": "This authorization request is not valid",
+      "invalidRequestDescription": "The application sent an unknown client or a redirect address it has not registered. Go back to the app and start again.",
+      "adminVerifyTitle": "{app} is asking for administrative access",
+      "adminVerifyBody": "These permissions reach every account on this deployment, so they are only granted to an app someone has vouched for. Verifying marks {app} as verified for everyone here, not just for you.",
+      "adminVerifyButton": "Verify this app and allow administrative access",
+      "adminVerifyToastSuccess": "App verified. The administrative permissions below are now grantable.",
+      "adminVerifyToastError": "Could not verify this app",
+      "adminHintTitle": "This app was asking for administrative access",
+      "adminHintUnknownClient": "This deployment does not recognise the client, so the request was refused before any permission was considered. An agent client identified by a URL is only known once this server can fetch its metadata document, which fails on a host that blocks the request.",
+      "adminHintVerifyNext": "Administrative permissions additionally require the app to be verified. Once the client registers, verify it on the consent screen or at <code>{path}</code>, then start the connection again."
+    }
+  }
+}

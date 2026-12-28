@@ -1,0 +1,14 @@
+{
+  "Client": {
+    "Docs": {
+      "Page": {
+        "docs": "文档",
+        "sectionFallbackDescription": "浏览本节中的页面。",
+        "section": "章节",
+        "noChildPages": "本节暂无公开子页面。",
+        "groupListName": "{group} 文档",
+        "onThisPage": "本页内容"
+      }
+    }
+  }
+}

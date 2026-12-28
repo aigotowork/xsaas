@@ -1,0 +1,47 @@
+.tiptap.ProseMirror {
+  // Reading rhythm is shared by editable nodes and published CMS content.
+  --tt-body-font-size: 1rem;
+  --tt-body-line-height: 1.6;
+  --tt-font-weight-strong: 600;
+  --tt-font-weight-heading: 700;
+  --tt-block-spacing: 1.5em;
+  --tt-block-inset: 1em;
+  --tt-paragraph-spacing: 20px;
+  --tt-node-outline-width: 0.125rem;
+  --tt-node-outline-emphasis-width: var(--ds-space-1);
+
+  --tt-quote-padding-block: 0.375em;
+  --tt-quote-rule-width: 0.25em;
+  --tt-heading-1-size: 1.5em;
+  --tt-heading-2-size: 1.25em;
+  --tt-heading-3-size: 1.125em;
+  --tt-heading-4-size: 1em;
+  --tt-heading-1-spacing: 1em;
+  --tt-heading-2-spacing: 0.75em;
+  --tt-heading-compact-spacing: 0.5em;
+  --tt-divider-spacing: 2.25em;
+
+  --tt-task-list-inset: 0.25em;
+  --tt-list-indent: 1.5em;
+  --tt-task-control-offset: 0.375rem;
+  --tt-task-control-size: 1em;
+  --tt-task-check-size: 0.75em;
+  --tt-task-toggle-duration: 80ms;
+
+  --tt-caret-label-size: 0.75rem;
+  --tt-caret-label-leading: 1;
+  --tt-caret-label-padding: 0.125rem 0.375rem;
+  --tt-caret-label-offset: -1.3em;
+  --tt-emoji-size: 1.25em;
+  --tt-thread-underline-width: 2px;
+  --tt-thread-resolved-opacity: 0.5;
+  --tt-thread-block-spacing: calc(var(--ds-space-6) * 2);
+
+  --tt-table-cell-min-width: 1em;
+  --tt-table-resize-handle-outset: 2px;
+}
+
+// ProseMirror mounts drop cursors outside the content element.
+:root {
+  --tt-dropcursor-thickness: 0.188rem;
+}

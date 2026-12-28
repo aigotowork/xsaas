@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "collection": {
+    "queryStatus": "COMPLETED",
+    "truncated": false,
+    "headSamplingRate": 0.1,
+    "eventLimit": 100
+  },
+  "samples": [
+    {
+      "traceId": "fixture-trace",
+      "requestId": "fixture-request",
+      "scenarioId": "synthetic-dashboard",
+      "complete": true,
+      "expectedSpanCount": 9,
+      "streamCompleteMs": 150
+    }
+  ],
+  "telemetry": {
+    "success": true,
+    "result": {
+      "run": {
+        "status": "COMPLETED"
+      },
+      "events": {
+        "count": 10,
+        "events": [
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "root",
+              "spanName": "GET",
+              "startTime": 1000,
+              "endTime": 1150,
+              "requestId": "fixture-request"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cpu_time_ms": 8,
+              "wall_time_ms": 220
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "handler",
+              "spanName": "app.request",
+              "startTime": 1000,
+              "endTime": 1100,
+              "parentSpanId": "root"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "http.request.method": "GET",
+              "url.path": "/en/dashboard/teams"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "auth",
+              "spanName": "app.auth.session.validate",
+              "startTime": 1005,
+              "endTime": 1085,
+              "parentSpanId": "handler"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              }
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "d1-0",
+              "spanName": "d1_all",
+              "startTime": 1010,
+              "endTime": 1050,
+              "parentSpanId": "auth"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "D1",
+              "db.system.name": "cloudflare-d1",
+              "cloudflare.d1.response.sql_duration_ms": 1,
+              "cloudflare.d1.response.served_by_colo": "SJC"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "d1-1",
+              "spanName": "d1_all",
+              "startTime": 1030,
+              "endTime": 1070,
+              "parentSpanId": "auth"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "D1",
+              "db.system.name": "cloudflare-d1",
+              "cloudflare.d1.response.sql_duration_ms": 1,
+              "cloudflare.d1.response.served_by_colo": "SJC"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "d1-2",
+              "spanName": "d1_all",
+              "startTime": 1070,
+              "endTime": 1080,
+              "parentSpanId": "auth"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "D1",
+              "db.system.name": "cloudflare-d1",
+              "cloudflare.d1.response.sql_duration_ms": 1,
+              "cloudflare.d1.response.served_by_colo": "SJC"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "feature",
+              "spanName": "app.operation",
+              "startTime": 1085,
+              "endTime": 1090,
+              "parentSpanId": "handler"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "app.operation.id": "listTeams"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "kv",
+              "spanName": "kv_get",
+              "startTime": 1086,
+              "endTime": 1089,
+              "parentSpanId": "feature"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "KV"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "deferred",
+              "spanName": "kv_put",
+              "startTime": 1160,
+              "endTime": 1200,
+              "parentSpanId": "root"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "KV"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "cf-worker-event",
+              "traceId": "fixture-trace",
+              "requestId": "fixture-request"
+            },
+            "$workers": {
+              "eventType": "fetch",
+              "cpuTimeMs": 8,
+              "wallTimeMs": 220,
+              "truncated": false,
+              "event": {
+                "request": {
+                  "url": "https://fixture.invalid/en/dashboard/teams",
+                  "method": "GET",
+                  "cf": {
+                    "colo": "HKG"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

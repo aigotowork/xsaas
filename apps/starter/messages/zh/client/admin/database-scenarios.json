@@ -1,0 +1,322 @@
+{
+  "Client": {
+    "Admin": {
+      "DatabaseScenarios": {
+        "team-members": {
+          "title": "团队成员关系与用户",
+          "description": "单次读取团队成员关系、成员用户与可空的邀请人。",
+          "whenToUse": "用于理解团队成员关系，并区分成员与邀请人角色。",
+          "resultDescription": "每行是一条成员关系（含未启用记录），按成员关系ID排序。成员用户必需，邀请人可为空。最多返回 {maxRows, number} 行。",
+          "emptyDescription": "该团队没有匹配的成员关系。"
+        },
+        "scheduled-jobs": {
+          "title": "待投递定时任务",
+          "description": "读取 D1 中等待投递到调度队列的任务。",
+          "whenToUse": "用于排查定时操作延迟、尚未进入队列的情况。",
+          "resultDescription": "每行是一个 D1 待投递任务，按 runAt 升序；投递成功后删除。这不是队列全量内容，也不是执行历史。结果省略 payload。",
+          "emptyDescription": "没有符合筛选条件的 D1 待投递任务；已投递任务和执行结果不在此范围内。"
+        },
+        "billing-balances": {
+          "title": "工作区有效余额",
+          "description": "读取工作区自身账户的权威有效余额。",
+          "whenToUse": "用于查看可用额度、冻结量和消耗量，查询不触发恢复或发放。",
+          "resultDescription": "每行是一种工作区余额维度；账本统一处理有效期、过期、撤销、冻结和配额上限。资源账户独立核算，不包含在内。最多返回 {maxRows, number} 个维度。",
+          "emptyDescription": "该工作区自身账户没有余额维度；不包含独立的资源账户。"
+        },
+        "billing-fulfillments": {
+          "title": "权益发放排障",
+          "description": "读取原始履约状态和失败码，不触发重试或补发。",
+          "whenToUse": "用于排查付款或人工发放后未获得预期权益的情况。",
+          "resultDescription": "每行是一条工作区或其资源的原始履约记录。时间范围按 createdAt 筛选，计费存储单位为 UTC 毫秒。code 是已记录的失败码，reason 是原始发放业务原因。",
+          "emptyDescription": "没有符合工作区、状态和创建时间范围的履约记录。"
+        },
+        "feature-changes": {
+          "title": "功能开关变更",
+          "description": "读取已声明运行时开关的近期人工变更。",
+          "whenToUse": "用于确认谁因何原因更改了覆盖值，以及何时恢复继承部署默认值。",
+          "resultDescription": "先读取全局最新 {historyLimit, number} 条变更，再按可选开关名称筛选。null 表示继承部署默认值，不表示关闭。达到窗口上限时可能还有更早记录。",
+          "emptyDescription": "全局最新 {historyLimit, number} 条记录中没有匹配变更；更早记录仍可能存在匹配项。"
+        },
+        "parameters": {
+          "teamId": {
+            "label": "团队ID",
+            "description": "必填，精确的团队标识。"
+          },
+          "workspaceId": {
+            "label": "工作区 ID",
+            "description": "必填的精确工作区标识。余额只查工作区账户；履约包含其资源分支。"
+          },
+          "type": {
+            "label": "任务类型",
+            "description": "可选的已声明调度任务类型，留空查询全部类型。"
+          },
+          "from": {
+            "label": "起始时间（含）",
+            "description": "带时区的 ISO 时间。任务筛选 runAt，履约筛选 createdAt。"
+          },
+          "until": {
+            "label": "结束时间（不含）",
+            "description": "带时区的 ISO 时间，必须晚于起始时间，采用不含上限。"
+          },
+          "limit": {
+            "label": "结果数量",
+            "description": "1 到 {maxRows, number} 的整数，默认 {defaultRows, number}；存在下一条匹配记录时提示截断。"
+          },
+          "status": {
+            "label": "履约状态",
+            "description": "可选的原始履约状态，留空查询全部状态。"
+          },
+          "key": {
+            "label": "开关名称",
+            "description": "可选的已声明开关名称，仅在全局最新 {historyLimit, number} 条变更内筛选。"
+          },
+          "userId": {
+            "label": "用户 ID",
+            "description": "必填，精确指定个人回执所属用户。"
+          },
+          "unreadOnly": {
+            "label": "仅未读",
+            "description": "true 表示只读取首次阅读时间为空的回执。"
+          },
+          "beforeAt": {
+            "label": "早于发布时间",
+            "description": "可选 ISO 时间，必须与游标通知 ID 同时提供。"
+          },
+          "beforeId": {
+            "label": "早于通知 ID",
+            "description": "与游标发布时间配套提供的通知 ID。"
+          }
+        },
+        "columns": {
+          "inviterEmail": {
+            "label": "邀请人邮箱",
+            "description": "邀请人的邮箱，无邀请人时为空。"
+          },
+          "inviterUserId": {
+            "label": "邀请人用户ID",
+            "description": "邀请人角色对应用户的主键，无邀请人时为空。"
+          },
+          "memberEmail": {
+            "label": "成员邮箱",
+            "description": "成员角色对应用户的邮箱。"
+          },
+          "memberUserId": {
+            "label": "成员用户ID",
+            "description": "成员角色对应用户的主键。"
+          },
+          "roleId": {
+            "label": "角色ID",
+            "description": "团队角色引用，可为空。"
+          },
+          "isActive": {
+            "label": "成员关系已启用",
+            "description": "此成员关系是否启用；结果包含未启用记录。"
+          },
+          "membershipInvitedBy": {
+            "label": "邀请人引用",
+            "description": "成员关系保存的邀请人引用，可为空。"
+          },
+          "membershipUserId": {
+            "label": "成员关系的用户ID",
+            "description": "成员关系保存的成员用户引用。"
+          },
+          "membershipTeamId": {
+            "label": "成员关系的团队ID",
+            "description": "成员关系保存的团队引用。"
+          },
+          "membershipId": {
+            "label": "成员关系ID",
+            "description": "成员关系记录的主键。"
+          },
+          "teamName": {
+            "label": "团队名称",
+            "description": "关联团队的名称。"
+          },
+          "teamId": {
+            "label": "团队ID",
+            "description": "关联团队的主键。"
+          },
+          "id": {
+            "label": "记录 ID",
+            "description": "原始记录标识。"
+          },
+          "type": {
+            "label": "任务类型",
+            "description": "已声明的调度任务类型。"
+          },
+          "dedupeKey": {
+            "label": "去重键",
+            "description": "该任务类型内的去重标识。"
+          },
+          "runAt": {
+            "label": "计划投递时间",
+            "description": "UTC ISO；scheduled_job 以 Unix 秒存储。"
+          },
+          "createdAt": {
+            "label": "创建时间",
+            "description": "UTC ISO；scheduled_job 以 Unix 秒存储。"
+          },
+          "updatedAt": {
+            "label": "更新时间",
+            "description": "UTC ISO；scheduled_job 以 Unix 秒存储。"
+          },
+          "kind": {
+            "label": "余额类型",
+            "description": "信用额度或周期配额维度。"
+          },
+          "definitionId": {
+            "label": "定义 ID",
+            "description": "原始钱包或权益定义标识。"
+          },
+          "revision": {
+            "label": "修订号",
+            "description": "余额定义修订号，或开关变更修订号。"
+          },
+          "unit": {
+            "label": "单位",
+            "description": "定义声明的整数计量单位。"
+          },
+          "available": {
+            "label": "可用量",
+            "description": "应用有效期和配额上限后的可消费量。"
+          },
+          "held": {
+            "label": "冻结量",
+            "description": "等待结算的持久预留量。"
+          },
+          "consumed": {
+            "label": "已消耗",
+            "description": "该余额维度已确认的消费量。"
+          },
+          "periodStart": {
+            "label": "周期起始",
+            "description": "毫秒转换的 UTC ISO；非周期余额为 null。"
+          },
+          "periodEnd": {
+            "label": "周期结束",
+            "description": "不含上限的 UTC ISO 周期结束时间；无周期为 null。"
+          },
+          "nextExpiry": {
+            "label": "下一到期时间",
+            "description": "可消费额度的最近到期时间，UTC ISO；不存在为 null。"
+          },
+          "workspaceId": {
+            "label": "工作区 ID",
+            "description": "原始履约记录所属工作区。"
+          },
+          "resourceKind": {
+            "label": "资源类型",
+            "description": "资源账户类型；工作区自身账户为 null。"
+          },
+          "resourceId": {
+            "label": "资源 ID",
+            "description": "资源账户标识；工作区自身账户为 null。"
+          },
+          "sourceId": {
+            "label": "来源 ID",
+            "description": "原始购买或人工发放来源。"
+          },
+          "status": {
+            "label": "状态",
+            "description": "原始履约状态；查询不会推进状态。"
+          },
+          "code": {
+            "label": "失败码",
+            "description": "已记录的履约失败码；未记录时为 null。"
+          },
+          "packageId": {
+            "label": "权益包 ID",
+            "description": "原始权益包定义标识。"
+          },
+          "packageRevision": {
+            "label": "权益包修订号",
+            "description": "保留的原始权益包定义修订号。"
+          },
+          "effectId": {
+            "label": "效果 ID",
+            "description": "权益包内的原始效果标识。"
+          },
+          "startsAt": {
+            "label": "生效时间",
+            "description": "效果有效期起始，毫秒转换为 UTC ISO。"
+          },
+          "expiresAt": {
+            "label": "失效时间",
+            "description": "效果有效期结束，UTC ISO；null 表示无固定结束。"
+          },
+          "grantId": {
+            "label": "发放 ID",
+            "description": "已发放权益标识；尚未发放时为 null。"
+          },
+          "reason": {
+            "label": "业务原因",
+            "description": "原始发放原因或管理员填写的开关变更原因，不代表失败码。"
+          },
+          "key": {
+            "label": "开关名称",
+            "description": "已声明的运行时功能标识。"
+          },
+          "previousValue": {
+            "label": "原覆盖值",
+            "description": "原布尔覆盖值；null 表示继承部署默认值。"
+          },
+          "value": {
+            "label": "新覆盖值",
+            "description": "新布尔覆盖值；null 表示继承部署默认值。"
+          },
+          "actorId": {
+            "label": "操作者 ID",
+            "description": "记录的管理员身份，账号删除后仍保留。"
+          },
+          "changedAt": {
+            "label": "变更时间",
+            "description": "以文本存储的 UTC ISO 时间。"
+          },
+          "notificationId": {
+            "label": "通知 ID",
+            "description": "不可变已发布通知的标识。"
+          },
+          "category": {
+            "label": "分类",
+            "description": "通知发布时的原始分类。"
+          },
+          "recipientCount": {
+            "label": "收件人数",
+            "description": "原子发布时固定的收件人数。"
+          },
+          "readAt": {
+            "label": "阅读时间",
+            "description": "首次阅读时间；null 表示未读。"
+          },
+          "receiptNotificationId": {
+            "label": "回执通知",
+            "description": "个人回执对应的通知标识。"
+          },
+          "receiptUserId": {
+            "label": "回执所属用户",
+            "description": "个人回执所属用户的标识。"
+          },
+          "publishedAt": {
+            "label": "发布时间",
+            "description": "通知完成发布的 UTC 时间。"
+          }
+        },
+        "errors": {
+          "forbidden": "需要管理员浏览器会话。",
+          "origin": "禁止跨源数据库请求。",
+          "contentType": "请求内容必须为 application/json。",
+          "tooLarge": "场景查询请求过大。",
+          "invalid": "场景或参数无效，请检查必填值、ISO 日期与数量上限。",
+          "failed": "场景读取失败，请重试。"
+        },
+        "notification-inbox": {
+          "title": "通知收件箱",
+          "description": "通过个人收件箱的同一查询检查某位用户可见的通知回执。",
+          "whenToUse": "排查通知可见性、未读状态及游标分页边界。",
+          "resultDescription": "每行表示已发布且未过期的通知及其个人回执，按发布时间和 ID 降序排列，省略通知内容，最多返回 {maxRows, number} 行。",
+          "emptyDescription": "该用户在当前未读筛选和游标边界下没有可见通知。"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "Client": {
+    "Admin": {
+      "Config": {
+        "metaTitle": "配置工作区",
+        "title": "配置",
+        "description": "管理运行开关，并按服务查看部署配置。",
+        "noticeTitle": "部署配置",
+        "noticeDescription": "此处仅查看部署配置状态。凭据和任意配置不能在工作区内编辑。",
+        "updateHelp": "此页面只读。修改 .env 不会更新已部署的服务。请在所列位置更新配置，再按现有 setup 和 GitHub Actions 流程按需构建或部署。",
+        "featuresTitle": "运行开关",
+        "featuresDescription": "请求状态采用数据库覆盖值，未覆盖时继承部署默认值。实际启用还需要有效的服务配置；测试模式仍会跳过 Turnstile。",
+        "readiness": "配置就绪",
+        "activationState": "启用状态",
+        "configured": "已配置",
+        "notReady": "未就绪",
+        "enabled": "已启用",
+        "disabled": "已停用",
+        "missingKeys": "缺少的设置",
+        "variablesTitle": "配置变量",
+        "variablesDescription": "状态反映当前服务端环境。本地 setup 输入在此可能显示未设置；请用 setup --check 检查本地准备情况。此处不显示配置值。",
+        "variable": "变量",
+        "status": "状态",
+        "purpose": "用途与要求",
+        "source": "来源",
+        "updateLocation": "更新位置与生效方式",
+        "sensitive": "敏感信息",
+        "features": {
+          "googleLogin": {
+            "title": "Google 登录",
+            "description": "Google OAuth 凭据与登录开关。"
+          },
+          "turnstile": {
+            "title": "Turnstile",
+            "description": "组件凭据、验证开关与测试模式。"
+          },
+          "billing": {
+            "title": "计费结账",
+            "description": "计费配置就绪情况与新结账启用状态。"
+          }
+        },
+        "statuses": {
+          "configured": "已配置",
+          "missing": "缺失",
+          "invalid": "无效",
+          "unset": "未设置"
+        },
+        "issues": {
+          "missing": "此功能需要该设置。",
+          "invalid": "格式无效或配置存在冲突。"
+        },
+        "destinations": {
+          "local": "本地 .env 或 setup 输入",
+          "worker-var": "wrangler.jsonc → vars",
+          "worker-secret": "Worker 密钥",
+          "github-variable": "GitHub Actions → Variables",
+          "github-secret": "GitHub Actions → Secrets"
+        },
+        "activation": {
+          "local": "下次运行本地工具时使用；生成的部署变更仍需按流程发布。",
+          "deploy": "部署后生效。",
+          "build": "重新构建并部署后生效。"
+        },
+        "variables": {
+          "SETUP_PROJECT": {
+            "purpose": "项目名与资源名前缀。",
+            "source": "CLI、环境或 package.json name。",
+            "requirement": "可选；默认当前项目名。"
+          },
+          "SETUP_DOMAIN": {
+            "purpose": "生产域名。",
+            "source": "CLI、环境或 Wrangler 自定义域名。",
+            "requirement": "新项目必需；更换项目名时须指定新域名。"
+          },
+          "SETUP_REPO": {
+            "purpose": "GitHub 仓库，格式 OWNER/REPO。",
+            "source": "CLI、环境、现有仓库或 gh 登录账户。",
+            "requirement": "可选；新建仓库默认为私有。"
+          },
+          "SETUP_EMAIL": {
+            "purpose": "通知邮件回复地址，不授予管理权限。",
+            "source": "CLI、环境或 Wrangler EMAIL_REPLY_TO。",
+            "requirement": "可选。"
+          },
+          "SETUP_ADMIN_EMAIL": {
+            "purpose": "首位平台管理员邮箱。",
+            "source": "CLI、环境或交互式 setup。",
+            "requirement": "首次建立管理员时必需；保留已有账户。"
+          },
+          "SETUP_ADMIN_PASSWORD": {
+            "purpose": "新建管理员的密码。",
+            "source": "环境、本地 .env 或隐藏交互输入。",
+            "requirement": "创建管理员时必需；不自动保存或上传。"
+          },
+          "SETUP_STRIPE": {
+            "purpose": "控制 setup 是否准备 Stripe 测试资源。",
+            "source": "CLI 或环境。",
+            "requirement": "可选；留空按已有 Stripe 配置判断。false 不关闭已部署计费。"
+          },
+          "SETUP_GOOGLE_CLIENT": {
+            "purpose": "Google Web OAuth 客户端 JSON 路径。",
+            "source": "Google Cloud Console 导出的客户端 JSON。",
+            "requirement": "导入客户端时使用；存在多个文件时须明确选择。"
+          },
+          "CLOUDFLARE_ACCOUNT_ID": {
+            "purpose": "Cloudflare 账户 ID；显式值限制目标账户。",
+            "source": "setup 根据生产域名发现。",
+            "requirement": "Cloudflare 管理操作需要。"
+          },
+          "CLOUDFLARE_API_TOKEN": {
+            "purpose": "用于部署、迁移与缓存清理的长期 token。",
+            "source": "Cloudflare 控制台 → API Tokens。",
+            "requirement": "CI 部署必需；权限与范围见 docs/setup.md。"
+          },
+          "CLOUDFLARE_ZONE_ID": {
+            "purpose": "生产域名的 zone ID；可省去运行时查找。",
+            "source": "setup 根据域名发现。",
+            "requirement": "可选；显式值须匹配域名。"
+          },
+          "CLOUDFLARE_S3_ACCESS_KEY": {
+            "purpose": "供外部客户端使用的 R2 S3 Access Key ID。",
+            "source": "Cloudflare R2 S3 API 凭据。",
+            "requirement": "应用使用 R2_BUCKET 绑定，无需此项。"
+          },
+          "CLOUDFLARE_S3_SECRET_KEY": {
+            "purpose": "与 Access Key ID 配对的 R2 S3 签名密钥。",
+            "source": "Cloudflare R2 S3 API 凭据。",
+            "requirement": "外部 S3 客户端按需使用；setup 不上传。"
+          },
+          "CLOUDFLARE_S3_ENDPOINT": {
+            "purpose": "外部客户端使用的 R2 S3 服务地址。",
+            "source": "Cloudflare R2 控制台提供的 endpoint。",
+            "requirement": "外部 S3 客户端按需使用；不同 jurisdiction 可能不同。"
+          },
+          "NEXT_PUBLIC_TURNSTILE_SITE_KEY": {
+            "purpose": "Turnstile 组件的公开 Site Key。",
+            "source": "Cloudflare Turnstile；setup 创建或复用组件。",
+            "requirement": "启用验证时须与私钥配对。"
+          },
+          "TURNSTILE_SECRET_KEY": {
+            "purpose": "同一 Turnstile 组件的服务端验证私钥。",
+            "source": "Cloudflare Turnstile 组件。",
+            "requirement": "启用验证时必需；保留已有组件的密钥。"
+          },
+          "NEXT_PUBLIC_SITE_URL": {
+            "purpose": "站点的完整公开 origin。",
+            "source": "setup 根据 --domain 生成。",
+            "requirement": "发布时必需；本地使用开发 origin。"
+          },
+          "GITHUB_TOKEN": {
+            "purpose": "提高网站星标查询的 GitHub API 限额。",
+            "source": "GitHub 设置 → Tokens。",
+            "requirement": "可选；setup 不上传。不同于 gh 登录与 Actions 内置 token。"
+          },
+          "AUTH_SECRET": {
+            "purpose": "Better Auth 会话与 OAuth 状态的私密签名密钥。",
+            "source": "使用 openssl rand -base64 32 生成随机值。",
+            "requirement": "认证必需；至少 32 个字符。本地和生产使用不同且稳定的值。"
+          },
+          "GITHUB_CLIENT_ID": {
+            "purpose": "用于用户登录的 GitHub OAuth App 客户端 ID。",
+            "source": "GitHub 设置 → Developer settings → OAuth Apps。",
+            "requirement": "须与同一客户端的密钥配对；独立于查询仓库统计的 GITHUB_TOKEN。"
+          },
+          "GITHUB_CLIENT_SECRET": {
+            "purpose": "对应 GitHub OAuth App 的客户端密钥。",
+            "source": "GitHub OAuth App → Generate a new client secret。",
+            "requirement": "GitHub 登录必需；在提供方登记 /api/auth/callback/github 回调。"
+          },
+          "OIDC_ISSUER_URL": {
+            "purpose": "可选 OpenID Connect 提供方的 HTTPS issuer，可包含租户路径。",
+            "source": "身份提供方的应用或租户配置。",
+            "requirement": "五项 OIDC 配置均必需；发现地址为 issuer/.well-known/openid-configuration。"
+          },
+          "OIDC_CLIENT_ID": {
+            "purpose": "可选 OpenID Connect 应用的客户端 ID。",
+            "source": "OIDC 提供方的应用注册。",
+            "requirement": "须与客户端密钥、issuer、提供方标识和显示名称一并配置。"
+          },
+          "OIDC_CLIENT_SECRET": {
+            "purpose": "可选 OpenID Connect 应用的客户端密钥。",
+            "source": "与客户端 ID 对应的同一 OIDC 应用。",
+            "requirement": "OIDC 登录必需；保存为 Worker secret。"
+          },
+          "OIDC_PROVIDER_ID": {
+            "purpose": "可选 OpenID Connect 提供方的稳定标识。",
+            "source": "项目自选标识，例如 company。",
+            "requirement": "最多 64 个小写字母、数字或短横线，且以字母开头；google、github 和 credential 为保留值。回调：/api/auth/callback/'{providerId}'。"
+          },
+          "OIDC_PROVIDER_NAME": {
+            "purpose": "可选 OpenID Connect 登录按钮上的公开显示名称。",
+            "source": "项目自选的提供方显示名称。",
+            "requirement": "OIDC 登录必需；最多 100 个字符，名称中不得包含凭据。"
+          },
+          "GOOGLE_CLIENT_ID": {
+            "purpose": "Google Web OAuth Client ID。",
+            "source": "Google Cloud Console → Auth → Clients，或客户端 JSON。",
+            "requirement": "启用 Google 登录时必需；须与私钥属于同一客户端。"
+          },
+          "GOOGLE_CLIENT_SECRET": {
+            "purpose": "对应 Google Web OAuth 客户端的私钥。",
+            "source": "Google Cloud Console 或客户端 JSON。",
+            "requirement": "启用 Google 登录时必需；在 Google 配置生产 origin 与 /api/auth/callback/google。"
+          },
+          "STRIPE_SECRET_KEY": {
+            "purpose": "Stripe 服务端 Secret 或 Restricted key。",
+            "source": "Stripe Dashboard → API keys。",
+            "requirement": "启用计费时必需；setup 只准备测试资源。"
+          },
+          "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY": {
+            "purpose": "Stripe.js 展示与确认付款使用的公开密钥。",
+            "source": "同一 Stripe 账户和模式的 API keys。",
+            "requirement": "启用计费时必需；不能替代服务端密钥。"
+          },
+          "STRIPE_ACCOUNT_ID": {
+            "purpose": "计费校验所用的预期 Stripe 账户 ID。",
+            "source": "Stripe 账户标识。",
+            "requirement": "可选；按需手动设置 Wrangler vars，不能替代私钥。"
+          },
+          "STRIPE_MODE": {
+            "purpose": "预期 Stripe 模式：test 或 live。",
+            "source": "部署配置；默认从私钥推导。",
+            "requirement": "可选；模式不匹配时拒绝操作，不使 setup 支持正式资源准备。"
+          },
+          "STRIPE_WEBHOOK_SECRET": {
+            "purpose": "生产 /api/stripe/webhook 端点的签名密钥。",
+            "source": "Stripe webhook 端点；setup 新建时获得。",
+            "requirement": "启用计费时必需；stripe listen 本地密钥不能替代生产密钥。"
+          },
+          "STRIPE_PORTAL_CONFIG_ID": {
+            "purpose": "Stripe 客户门户配置 ID。",
+            "source": "setup 创建或复用。",
+            "requirement": "可选；留空使用账户默认门户配置。"
+          },
+          "ICONIFY_API_ORIGIN": {
+            "purpose": "CMS 图标搜索和图标内容请求的服务 origin。",
+            "source": "Wrangler vars；默认使用已配置的 Iconify 服务。",
+            "requirement": "使用 CMS 图标时需要；更换服务须手动修改 Wrangler vars 并重新部署。"
+          },
+          "EMAIL_FROM": {
+            "purpose": "通知邮件发信地址。",
+            "source": "Wrangler vars。",
+            "requirement": "发信时需要；存在不代表域名验证或投递成功。"
+          },
+          "EMAIL_FROM_NAME": {
+            "purpose": "通知邮件的发件人显示名称。",
+            "source": "Wrangler vars。",
+            "requirement": "可选。"
+          },
+          "EMAIL_REPLY_TO": {
+            "purpose": "通知邮件回复地址，与管理员身份无关。",
+            "source": "Wrangler vars 或 setup --email。",
+            "requirement": "可选。"
+          },
+          "INSPECTION_PLUGIN_ENTRY": {
+            "purpose": "外部开发 Inspection 插件的绝对 ESM 入口。",
+            "source": "本地安装或解包的 Inspection 工具链。",
+            "requirement": "可选；仅在明确启用开发观察时加载。"
+          },
+          "INSPECTION_APP_CONFIG": {
+            "purpose": "SaaS 开发页面的私有 Inspection 配置文件路径。",
+            "source": "中央 Inspection 服务签发的项目凭据。",
+            "requirement": "可选；文件放在仓库外、仅当前用户可读，并匹配实际开发 Origin。"
+          },
+          "INSPECTION_WORKBENCH_CONFIG": {
+            "purpose": "设计系统工作台的私有 Inspection 配置文件路径。",
+            "source": "为工作台 Origin 签发的项目凭据。",
+            "requirement": "可选；仅开发预览读取，不影响离线 HTML。"
+          },
+          "APP_TEST_MODE": {
+            "purpose": "应用测试模式；true 跳过 Turnstile 验证。",
+            "source": "Wrangler vars。",
+            "requirement": "可选；默认 false。"
+          },
+          "FEATURE_API_KEYS_ENABLED": {
+            "purpose": "API Key 认证、签发及权限修改的部署默认开关。",
+            "source": "部署配置。",
+            "requirement": "可选，默认 true。保留浏览器查看、撤销及功能恢复。"
+          },
+          "FEATURE_GOOGLE_LOGIN_ENABLED": {
+            "purpose": "Google 登录部署开关。",
+            "source": "部署配置。",
+            "requirement": "可选；默认 true，还需配置凭据。"
+          },
+          "FEATURE_TURNSTILE_ENABLED": {
+            "purpose": "Turnstile 验证部署开关。",
+            "source": "部署配置。",
+            "requirement": "可选；默认 true，测试模式仍跳过验证。"
+          },
+          "FEATURE_CMS_ENABLED": {
+            "purpose": "CMS 管理、API、媒体和公开 CMS 来源的部署能力；关闭时保留数据。",
+            "source": "构建与部署配置。",
+            "requirement": "可选；默认 true。变更后须重新构建部署。"
+          },
+          "FEATURE_SEO_INDEXING_ENABLED": {
+            "purpose": "允许此部署被索引；预览和新 fork 默认禁索引。",
+            "source": "构建与部署配置。",
+            "requirement": "可选；默认 false。生产须显式启用并重新构建部署。"
+          },
+          "FEATURE_BILLING_CHECKOUT_ENABLED": {
+            "purpose": "发起新结账的部署开关。",
+            "source": "部署配置。",
+            "requirement": "可选；默认 true，不关闭 webhook、结算、续费、取消或恢复。"
+          },
+          "FEATURE_PROMOTION_ADMISSIONS_ENABLED": {
+            "purpose": "接纳新促销参与者与领取请求的部署开关。",
+            "source": "部署配置。",
+            "requirement": "可选；默认 false。历史查询、已受理奖励和恢复仍可用，本地奖励不要求 Stripe。"
+          },
+          "STRIPE_PRICE": {
+            "purpose": "项目目录中商品或加购的 Stripe 价格 ID。",
+            "source": "Setup 或 Stripe Dashboard。",
+            "requirement": "对应商品启用时需要；年付价格仅在启用年付时需要。"
+          },
+          "unknown": {
+            "purpose": "项目配置定义的设置。",
+            "source": "src/config/definitions.ts",
+            "requirement": "请查看配置定义中的要求。"
+          },
+          "CLOUDFLARE_QUEUE_IDS": {
+            "purpose": "用于定位当前项目 Queues 的账户、名称和 ID 记录，不包含密钥。",
+            "source": "Setup 通过已认证的队列查询或创建响应获取，并保存到 Wrangler vars。",
+            "requirement": "可选；setup 自动生成，变更后需重新构建。记录缺失或不匹配时打开 Queues 平台入口。"
+          },
+          "GITHUB_REPOSITORY": {
+            "purpose": "当前项目的 GitHub OWNER/REPO，用于源码与部署入口。",
+            "source": "当前项目仓库，不能使用模板上游仓库代替。",
+            "requirement": "可选；缺少时打开 GitHub 平台入口。"
+          },
+          "GOOGLE_CLOUD_PROJECT_ID": {
+            "purpose": "Google 登录客户端所属的 Cloud Project ID。",
+            "source": "Google Cloud Console 的项目选择器。",
+            "requirement": "可选；用于定位 OAuth 配置，不改变登录能力。"
+          },
+          "GOOGLE_ANALYTICS_PROPERTY_ID": {
+            "purpose": "用于打开 GA4 报表的数字 Property ID。",
+            "source": "Google Analytics → 管理 → 媒体资源详情。",
+            "requirement": "可选；不启用采集，也不是 G- 开头的 Measurement ID。"
+          },
+          "GOOGLE_SEARCH_CONSOLE_PROPERTY": {
+            "purpose": "Search Console 的完整域资源或 URL 前缀资源。",
+            "source": "Search Console 的资源选择器。",
+            "requirement": "可选；填写 sc-domain:example.com 或完整 https://example.com/ 前缀。"
+          },
+          "FEATURE_ANALYTICS_ENABLED": {
+            "purpose": "允许此部署在浏览器明确同意后尝试采集分析数据。",
+            "source": "部署配置。",
+            "requirement": "可选；默认 false。配置就绪与用户同意分别校验。"
+          },
+          "GOOGLE_ANALYTICS_MEASUREMENT_ID": {
+            "purpose": "供浏览器标签与 Measurement Protocol 共用的 GA4 Web 数据流 G- Measurement ID。",
+            "source": "Google Analytics → 管理 → 数据流 → Web 数据流。",
+            "requirement": "浏览器与服务端采集均需要；不是数字 Property ID。"
+          },
+          "GOOGLE_ANALYTICS_API_SECRET": {
+            "purpose": "对应同一 GA4 Web 数据流的 Measurement Protocol 私钥。",
+            "source": "Google Analytics → 管理 → 数据流 → Web 数据流 → Measurement Protocol API 密钥。",
+            "requirement": "仅服务端投递需要；保存为 Worker secret，不向浏览器、报表或复制内容暴露。"
+          },
+          "FEATURE_GITHUB_LOGIN_ENABLED": {
+            "purpose": "GitHub 登录部署开关。",
+            "source": "部署配置。",
+            "requirement": "可选；默认 true，还需配置 GitHub OAuth 的两项凭据。"
+          },
+          "FEATURE_OIDC_LOGIN_ENABLED": {
+            "purpose": "单个已配置 OIDC 提供方的登录部署开关。",
+            "source": "部署配置。",
+            "requirement": "可选；默认 true，还需五项 OIDC 配置有效且齐全。"
+          },
+          "HTTP_PROXY": {
+            "purpose": "setup 与受支持子命令的本地 HTTP 代理；地址可能包含私密认证信息。",
+            "source": "代理客户端的 HTTP 或混合监听地址与实际端口。",
+            "requirement": "可选。使用 HTTP(S) 地址，不使用 SOCKS 端口。进程环境优先于 .env，同一来源中小写变量优先；不会同步到 Worker 或 GitHub。"
+          },
+          "http_proxy": {
+            "purpose": "setup 与受支持子命令的本地 HTTP 代理；地址可能包含私密认证信息。",
+            "source": "代理客户端的 HTTP 或混合监听地址与实际端口。",
+            "requirement": "可选。使用 HTTP(S) 地址，不使用 SOCKS 端口。进程环境优先于 .env，同一来源中小写变量优先；不会同步到 Worker 或 GitHub。"
+          },
+          "HTTPS_PROXY": {
+            "purpose": "HTTPS 请求使用的本地代理，通常指向支持 CONNECT 的 HTTP 监听地址。",
+            "source": "代理客户端的 HTTP 或混合监听地址与实际端口。",
+            "requirement": "可选。Node 24.5+ fetch 与受支持命令在下次启动时读取；认证信息仅保存在本地，不会同步到 Worker 或 GitHub。"
+          },
+          "https_proxy": {
+            "purpose": "HTTPS 请求使用的本地代理，通常指向支持 CONNECT 的 HTTP 监听地址。",
+            "source": "代理客户端的 HTTP 或混合监听地址与实际端口。",
+            "requirement": "可选。Node 24.5+ fetch 与受支持命令在下次启动时读取；认证信息仅保存在本地，不会同步到 Worker 或 GitHub。"
+          },
+          "NO_PROXY": {
+            "purpose": "逗号分隔的本地代理绕过主机。",
+            "source": "本地网络与代理绕过需求。",
+            "requirement": "可选。setup 始终追加 localhost、127.0.0.1 与 IPv6 回环。进程环境优先于 .env，同一来源中小写变量优先；不会同步到远端。"
+          },
+          "no_proxy": {
+            "purpose": "逗号分隔的本地代理绕过主机。",
+            "source": "本地网络与代理绕过需求。",
+            "requirement": "可选。setup 始终追加 localhost、127.0.0.1 与 IPv6 回环。进程环境优先于 .env，同一来源中小写变量优先；不会同步到远端。"
+          }
+        },
+        "deploymentDetails": "查看来源与更新方法",
+        "sections": {
+          "label": "配置分区",
+          "switches": "运行开关",
+          "integrations": "外部服务",
+          "infrastructure": "基础设施 / 站点",
+          "setup": "初始化输入"
+        },
+        "sectionHelp": {
+          "switches": "填写审计原因后保存全局开关覆盖值。部署默认值的配置说明见下方。",
+          "integrations": "按服务检查必需配置及其更新方法。配置存在不代表服务已验证可用。",
+          "infrastructure": "检查站点与部署输入。资源绑定由部署配置管理。",
+          "setup": "这些输入供本地初始化工具使用。服务器显示未设置不代表本地初始化失败；请在本地运行 setup --check。"
+        },
+        "summary": {
+          "missing": "缺失 {count, number} 项",
+          "invalid": "无效 {count, number} 项",
+          "total": "共 {count, number} 项配置"
+        },
+        "bindings": {
+          "title": "资源绑定由部署管理",
+          "description": "D1、KV、R2、Images、队列和邮件绑定通过 wrangler.jsonc 与部署准备配置。输入状态不能证明资源已绑定、资源健康、权限正确或服务已成功投递。"
+        },
+        "switches": {
+          "default": "部署默认值",
+          "source": "生效来源",
+          "override": "已保存覆盖值",
+          "requested": "请求状态",
+          "deploymentSource": "部署配置",
+          "databaseSource": "数据库覆盖",
+          "revision": "修订号",
+          "edit": "修改运行开关",
+          "choice": "覆盖方式",
+          "inherit": "继承部署默认值",
+          "on": "开启",
+          "off": "关闭",
+          "reason": "变更原因",
+          "save": "保存覆盖值",
+          "saving": "正在保存…",
+          "refresh": "刷新当前状态",
+          "timingTitle": "变更何时生效",
+          "timing": "保存后，新服务器请求会读取变更。请导航或刷新页面以更新页面控件；已打开页面不会收到推送。服务器会独立检查准入条件，不依赖页面显示状态。",
+          "notReadyHelp": "选择开启不能补齐缺失或无效的服务配置。请检查外部服务分区；Turnstile 还受测试模式影响。",
+          "saved": "覆盖值已保存，正在刷新当前状态和历史。",
+          "conflict": "其他管理员已修改此开关。当前草稿未保存，请刷新当前状态后重新选择。",
+          "invalid": "开关变更无效。请刷新当前状态并检查选择和原因。",
+          "unknownResult": "无法确认保存结果，变更可能已经保存。再次提交前，请刷新当前状态和历史。",
+          "unavailableTitle": "暂时无法读取运行状态",
+          "unavailable": "无法加载当前开关和历史。部署默认值不会作为实际状态展示。修改前请刷新并读取已持久化的状态。",
+          "updated": "由 {actor} 更新 · {date}",
+          "historyTitle": "最近开关变更",
+          "historyDescription": "按时间倒序显示所有开关最近 {count, number} 次变更。原因和操作者 ID 按提交内容记录。",
+          "noHistory": "尚无开关变更记录。",
+          "changed": "{previous} → {next}",
+          "features": {
+            "apiKeys": {
+              "title": "API Key",
+              "effect": "暂停 REST 和 MCP 的 API Key 认证、签发及权限修改。仍可通过浏览器查看和撤销。重新开启后，仍存活的凭证可恢复使用；撤销不可恢复。"
+            },
+            "googleLogin": {
+              "title": "Google 登录",
+              "effect": "OAuth 凭据就绪时允许新的 Google 登录。关闭后，现有会话和密码登录仍可使用。"
+            },
+            "turnstile": {
+              "title": "Turnstile 验证",
+              "effect": "配置就绪时要求人机验证。即使请求开启，测试模式仍会跳过验证。"
+            },
+            "billingCheckout": {
+              "title": "新建计费结账",
+              "effect": "控制新结账的准入。关闭后，Webhook、结算、续费、订阅管理、取消及恢复继续运行。"
+            },
+            "githubLogin": {
+              "title": "GitHub 登录",
+              "effect": "OAuth 凭据就绪时允许新的 GitHub 登录和账户关联。关闭后保留已有账户关联与会话。"
+            },
+            "oidcLogin": {
+              "title": "OIDC 登录",
+              "effect": "配置就绪时允许通过单个已配置 OIDC 提供方登录和关联账户。关闭后保留已有账户关联与会话。"
+            }
+          },
+          "historyFeature": "开关",
+          "historyChange": "变更",
+          "historyActor": "管理员 ID",
+          "historyTime": "变更时间"
+        },
+        "groups": {
+          "auth": "认证",
+          "github-auth": "GitHub 登录",
+          "oidc": "OpenID Connect 登录",
+          "setup": "初始化输入",
+          "cloudflare": "Cloudflare 账户与部署",
+          "storage": "外部存储客户端",
+          "turnstile": "Turnstile 人机验证",
+          "site": "站点信息",
+          "cms": "CMS 服务",
+          "google": "Google 登录",
+          "billing": "Stripe 计费",
+          "email": "邮件发送",
+          "testing": "测试模式",
+          "features": "部署开关默认值",
+          "other": "其他配置",
+          "resources": "外部资源定位",
+          "analytics": "Google Analytics 分析",
+          "proxy": "本地代理"
+        }
+      }
+    }
+  }
+}

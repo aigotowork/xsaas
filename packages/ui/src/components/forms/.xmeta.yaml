@@ -1,0 +1,4 @@
+schema: package
+description: "Collect input and connect field semantics to React Hook Form; callers own schemas and submission."
+content: |
+  Input, Label, Select, Checkbox and Textarea use their public accessibility contracts. Form* slots require FormProvider/useForm plus FormField/FormItem. Inject validation translation through FormValidationProvider; the feature owns the catalog, schemas and submission.

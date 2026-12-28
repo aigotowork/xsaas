@@ -1,0 +1,18 @@
+{
+  "PublicSite": {
+    "Navigation": {
+      "product": "Producto",
+      "pricing": "Precios",
+      "integrations": "Integraciones",
+      "skills": "Habilidades para agentes",
+      "changelog": "Novedades",
+      "api": "Referencia de API",
+      "swagger": "Swagger UI",
+      "about": "Acerca de",
+      "contact": "Contacto",
+      "status": "Estado del servicio",
+      "security": "Seguridad",
+      "description": "Una base conectada para cuentas, equipos, facturación y flujos de agentes. Explora el producto, conoce sus límites y construye tu próximo servicio."
+    }
+  }
+}

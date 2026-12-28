@@ -1,0 +1,215 @@
+{
+  "Client": {
+    "Admin": {
+      "Operations": {
+        "admin": "管理后台",
+        "Api": {
+          "metaTitle": "内部 API",
+          "metaDescription": "内部管理 REST API、MCP 服务器及其访问密钥。",
+          "siteTitle": "{siteName} 内部管理 API",
+          "description": "内部 REST API 和 MCP 服务器。两者均使用内部 API 密钥或具有 <scope>admin:*</scope> 权限的 OAuth 访问令牌进行认证，并在每次请求时重新检查管理员角色。",
+          "discovery": "这两个端点不会出现在客户端可发现的位置。为智能体配置 MCP URL，并使用内部密钥作为 Bearer 令牌。",
+          "documentTitle": "面向 AI 智能体的 OpenAPI 文档",
+          "documentDescription": "此接口的操作统一描述在机器可读文档中。可将该文档交给智能体使用。",
+          "documentAccess": "该 URL 返回内部 OpenAPI 3.1 文档。以管理员身份登录后，可在浏览器中打开并保存。",
+          "documentUsage": "先在上方为智能体创建内部 API 密钥。然后为 MCP 客户端配置 MCP URL，并以该密钥作为 Bearer 令牌，工具由同一文档生成；也可以向智能体提供文档和 REST 基础 URL，让其在每次调用中发送 <authorization>Authorization: Bearer</authorization>。例如：",
+          "keyWarning": "该端点不会对外公布。请勿将密钥粘贴到共享提示词中。",
+          "scopeRead": "读取此部署中所有账户的内部管理数据。",
+          "scopeWrite": "对此部署中的所有账户执行内部管理操作。",
+          "keysTitle": "内部密钥",
+          "keysDescription": "你账户中具有内部权限的密钥。这些密钥不会显示在账户设置或公共 API 密钥列表中，只能在此查看或撤销。用户被降级时，其内部密钥会自动撤销。通过 OAuth 登录的智能体使用授权，显示在下方卡片中。",
+          "noKeys": "暂无内部密钥。",
+          "revokeError": "无法撤销该密钥。",
+          "revoked": "密钥已撤销。",
+          "created": "创建于 {date}",
+          "lastUsed": "上次使用于 {date}",
+          "neverUsed": "从未使用",
+          "expires": "到期时间 {date}",
+          "noExpiry": "永不过期",
+          "revoke": "撤销",
+          "revoking": "撤销中…",
+          "revokeTitle": "撤销此内部密钥？",
+          "revokeDescription": "使用此密钥的智能体将立即停止工作。此操作无法撤销。",
+          "grantsTitle": "具有内部访问权限的智能体应用",
+          "grantsDescription": "你通过授权页面登录、具有 <scope>admin:*</scope> 权限的应用。它们也会与普通连接一起显示在“设置 → API 与 MCP”中；此卡片仅显示管理授权。要查看其他用户的授权，请从用户页面打开该用户。",
+          "noGrants": "暂无具有内部权限的智能体应用。通过授权页面登录后，应用将显示在此处。",
+          "grantRevokeError": "无法撤销此应用的授权。",
+          "grantRevoked": "访问权限已撤销。",
+          "verified": "已验证",
+          "unverified": "未验证",
+          "approved": "批准于 {date}",
+          "approvalUnknown": "批准日期未知",
+          "grantRevokeTitle": "撤销此应用的访问权限？",
+          "grantRevokeDescription": "其令牌将立即失效，应用必须重新登录。此操作无法撤销。",
+          "createTrigger": "创建内部密钥",
+          "createError": "无法创建密钥。",
+          "createdToast": "内部密钥已创建。",
+          "createTitle": "创建内部密钥",
+          "createDescription": "这是为 API 密钥添加 <scope>admin:*</scope> 权限的唯一方式。账户设置不会提供这些权限，也不会显示此密钥。OAuth 授权页面只允许当前管理员为已验证客户端批准这些权限，该流程创建的是授权。每次请求也会重新检查你是否仍具有管理员角色。",
+          "name": "名称",
+          "namePlaceholder": "运维手册智能体",
+          "internalScopes": "内部权限范围",
+          "expiry": "有效期",
+          "neverExpires": "永不过期",
+          "days": "{days, number} 天",
+          "cancel": "取消",
+          "createKey": "创建密钥",
+          "secretTitle": "请立即复制此密钥",
+          "secretDescription": "此密钥仅显示一次，之后无法恢复。它仅可访问下列内部端点。",
+          "secretUsage": "通过 <authorization>Authorization: Bearer</authorization> 发送。两个端点均不会出现在公共 OpenAPI 文档、API 目录或 llms.txt 中。",
+          "endpointsTitle": "内部端点",
+          "createdAt": "创建时间",
+          "lastUsedAt": "最近使用",
+          "expiresAt": "到期时间",
+          "approvedAt": "授权时间",
+          "clientId": "客户端 ID",
+          "copyKey": "复制密钥",
+          "done": "完成"
+        },
+        "Debug": {
+          "metaTitle": "环境调试 | 管理后台",
+          "metaDescription": "查看运行时环境变量",
+          "title": "环境调试",
+          "breadcrumb": "调试",
+          "description": "运行时 Worker 环境绑定和进程环境变量。缓存清理工具位于“系统”页面。",
+          "hideValue": "隐藏 {label} 的值",
+          "revealValue": "显示 {label} 的值"
+        },
+        "Jobs": {
+          "metaTitle": "计划任务 | 管理后台",
+          "metaDescription": "查看 D1 和 Cloudflare Queues 中的计划任务",
+          "title": "计划任务",
+          "description": "查看 D1 中延迟执行的调度任务数据，以及 Cloudflare 调度队列中等待处理的消息。",
+          "type": "类型",
+          "dedupeKey": "去重键",
+          "runAt": "执行时间",
+          "status": "状态",
+          "due": "已到期",
+          "scheduled": "已计划",
+          "payload": "消息内容",
+          "message": "消息",
+          "published": "发布时间",
+          "attempts": "尝试次数",
+          "metadata": "元数据",
+          "previewNotConfigured": "未配置 Cloudflare Queue 预览",
+          "configHelp": "请在 Worker 环境中添加 <names></names>。API 令牌需要 Queues 读取权限。",
+          "previewUnavailable": "Cloudflare Queue 预览不可用",
+          "queueNotFound": "此账户中未找到名为“{queueName}”的 Cloudflare Queue。",
+          "previewError": "无法预览 Cloudflare Queue 消息。",
+          "metricsUnavailable": "Cloudflare Queue 指标不可用",
+          "missingBinding": "Worker 环境中未提供 SCHEDULER_QUEUE 绑定。",
+          "metricsError": "无法加载调度队列指标。",
+          "backlogMessages": "积压消息数",
+          "backlogSize": "积压大小",
+          "oldestMessage": "最早消息",
+          "none": "无",
+          "d1Title": "D1 待投递记录",
+          "d1Description": "超出 Cloudflare Queue 延迟窗口而持久化保存的任务。",
+          "jobSingular": "个任务",
+          "jobPlural": "个任务",
+          "queueTitle": "Cloudflare Queue",
+          "queueDescription": "来自 {queueName} 的消息预览。预览不会租用或确认消息。",
+          "messageSingular": "条消息",
+          "messagePlural": "条消息",
+          "d1Scope": "按计划时间读取了 {count, number} 条记录，最多读取 {limit, number} 条。这是有上限的待投递视图，并非执行历史或完整 Queue 积压。",
+          "previewScope": "本次预览返回 {count, number} 条消息，每次最多 {limit, number} 条。分页仅覆盖此样本，积压指标来自独立来源。",
+          "noPendingJobs": "本次读取未发现 D1 待投递记录。",
+          "noPreviewMessages": "本次 Queue 预览未返回消息。"
+        },
+        "System": {
+          "metaTitle": "系统 | 管理后台",
+          "metaDescription": "执行搜索索引和缓存的系统维护任务",
+          "title": "系统",
+          "description": "CMS 搜索索引、数据缓存和 CDN 缓存的维护任务。",
+          "apiHelp": "同样的任务也可通过内部管理 API 和 MCP 服务器的“System”标签访问。操作列表位于<api>内部 API</api>页面链接的 OpenAPI 文档中。",
+          "actionsTitle": "系统操作",
+          "actionsDescription": "CMS 搜索索引、数据缓存、已存储的边缘 HTML，以及 Workers 和 Cloudflare CDN 缓存的维护任务。",
+          "completed": "系统维护任务已完成",
+          "failed": "系统维护任务失败",
+          "running": "运行中…",
+          "run": "运行",
+          "cancel": "取消",
+          "confirm": "确认",
+          "Actions": {
+            "rebuildAll": {
+              "title": "重建所有搜索索引",
+              "description": "重建所有可搜索集合的搜索索引。批量修改内容后可运行此操作。",
+              "confirmTitle": "重建所有搜索索引？",
+              "confirmDescription": "将重建所有可搜索集合的搜索索引。大量内容更新后，此操作可能需要一些时间。"
+            },
+            "clearSearch": {
+              "title": "清除搜索缓存",
+              "description": "移除所有集合中缓存的搜索结果。新查询将重新访问索引。",
+              "confirmTitle": "清除所有集合的搜索缓存？",
+              "confirmDescription": "将移除缓存的搜索结果。后续搜索将从索引读取最新数据。"
+            },
+            "clearCms": {
+              "title": "清除 CMS 缓存",
+              "description": "使缓存的 CMS 内容重新验证。页面将在下次请求时重新从数据库获取数据。",
+              "confirmTitle": "清除所有 CMS 缓存？",
+              "confirmDescription": "缓存的 CMS 内容将重新验证。在缓存重新预热之前，请求可能会暂时直接访问数据库。"
+            },
+            "purgeVinext": {
+              "title": "清空 Vinext KV 缓存",
+              "description": "删除 KV 中所有 Vinext 数据缓存和 Markdown 页面缓存键。缓存将在请求时按需重建。",
+              "confirmTitle": "清空 Vinext 和 Markdown KV 缓存？",
+              "confirmDescription": "将永久删除所有匹配 {vinextPrefix}* 或 {markdownPrefix}* 的 KV 键。缓存的页面和数据将在请求时重建。"
+            },
+            "purgeWorkers": {
+              "title": "清空 Workers CDN 缓存",
+              "description": "仅清空 Workers Caching：站点地图、robots、llms.txt、OpenGraph 卡片、/markdown/*、文档搜索和 OpenAPI 文档。不会清除已存储的 HTML 页面或 KV。",
+              "confirmTitle": "清空全部 Workers CDN 缓存？",
+              "confirmDescription": "将使 Workers Caching 为此区域保存的所有机器响应失效，包括站点地图、robots.txt、llms.txt、OpenGraph 卡片、/markdown/* 及对应的 .md 页面、文档搜索响应和 OpenAPI 文档。重新预热之前，这些响应将无法命中缓存。不会清除已存储的匿名 HTML 页面，也不会删除任何 KV 键。"
+            },
+            "purgeHtml": {
+              "title": "清空边缘 HTML 缓存",
+              "description": "从 Cache API 删除已存储的匿名 HTML 页面。配置区域清理时会影响所有数据中心；否则仅影响当前数据中心，其他位置的副本将在 {minutes, number} 分钟内过期。不会影响 KV 或 Workers Caching。",
+              "confirmTitle": "清空已存储的边缘 HTML 页面？",
+              "confirmDescription": "将删除执行清理的数据中心在 Cache API 中存储的所有匿名页面；启用 Smart Placement 时，该中心即为存储页面的位置。若配置了区域清理，还会删除所有其他位置存储的页面；否则其他位置的副本将在 {minutes, number} 分钟内过期。修改环境变量或密钥后可使用此操作。不会影响 KV 或 Workers Caching。"
+            },
+            "purgeCloudflare": {
+              "title": "清空 Cloudflare CDN 缓存",
+              "description": "清空 Cloudflare 的整个区域缓存：Worker 提供的每个 URL，以及所有数据中心中 Cache API 的页面副本。Workers Static Assets（/_next/static/*）保留独立缓存。此全局操作与部署步骤执行的清理相同。",
+              "confirmTitle": "清空整个 Cloudflare 区域缓存？",
+              "confirmDescription": "将清理所有位置的区域缓存，包括 Worker 提供的每个 URL 及所有数据中心中存储的 HTML 页面副本。不会影响 Workers Static Assets 提供的文件（如 /_next/static/*），这些文件使用独立缓存。此操作与部署工作流在发布后执行的清理相同。所有位置随后会重新从 Worker 获取内容，因此可能出现流量高峰和首次响应变慢。须配置具有 Cache Purge 权限的 CLOUDFLARE_API_TOKEN 和账户 ID 后才可使用。"
+            }
+          },
+          "lastResult": "最近一次维护结果",
+          "Groups": {
+            "search": {
+              "title": "搜索索引与结果",
+              "description": "重建可搜索内容集合的索引，或使搜索结果缓存失效。"
+            },
+            "data": {
+              "title": "CMS 与应用数据缓存",
+              "description": "刷新缓存内容，或移除 KV 中的应用和 Markdown 缓存条目。"
+            },
+            "edge": {
+              "title": "边缘 HTML 与 CDN 缓存",
+              "description": "清理前核对缓存层与地理范围。这些操作可能触发重新读取，并使首次响应变慢。"
+            }
+          }
+        },
+        "KeyLedger": {
+          "created": "创建于 <date></date>",
+          "lastUsed": "上次使用于 <date></date>",
+          "expires": "到期时间 <date></date>",
+          "never": "从未",
+          "neverExpires": "永不",
+          "revoke": "撤销",
+          "revokeTitle": "撤销 API 密钥",
+          "description": "{name} 将立即失效且无法恢复。使用它的服务需要重新获取密钥。",
+          "revoking": "撤销中…",
+          "name": "名称／密钥提示",
+          "subject": "所属对象",
+          "createdAt": "创建时间",
+          "lastUsedAt": "最近使用",
+          "expiresAt": "到期时间",
+          "scopes": "权限范围",
+          "cancel": "取消",
+          "revokeError": "无法撤销密钥。"
+        }
+      }
+    }
+  }
+}

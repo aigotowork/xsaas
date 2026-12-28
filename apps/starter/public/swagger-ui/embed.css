@@ -1,0 +1,135 @@
+:root {
+  color-scheme: light dark;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  background: #fafaf9;
+}
+
+body {
+  margin: 0;
+}
+
+.swagger-ui .wrapper {
+  max-width: none;
+  padding: 0 12px;
+}
+
+.swagger-ui .info {
+  margin: 24px 0;
+}
+
+.swagger-ui .info .title {
+  overflow-wrap: anywhere;
+  font-size: 26px;
+}
+
+.swagger-ui .opblock-summary-path {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.swagger-ui .opblock .opblock-summary {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.swagger-ui pre,
+.swagger-ui .highlight-code {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.swagger-ui :focus-visible {
+  outline: 2px solid #b45309;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .swagger-ui .opblock .opblock-summary-description {
+    flex-basis: 100%;
+  }
+
+  .swagger-ui .opblock-body,
+  .swagger-ui .responses-wrapper {
+    overflow-x: auto;
+  }
+
+  .swagger-ui .dialog-ux .modal-ux {
+    width: calc(100% - 24px);
+    min-width: 0;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    background: #171717;
+  }
+
+  .swagger-ui,
+  .swagger-ui .info .title,
+  .swagger-ui .info p,
+  .swagger-ui .info li,
+  .swagger-ui .opblock-tag,
+  .swagger-ui .opblock .opblock-summary-path,
+  .swagger-ui .opblock .opblock-summary-description,
+  .swagger-ui .opblock .opblock-section-header h4,
+  .swagger-ui .opblock-description-wrapper p,
+  .swagger-ui .opblock-title_normal,
+  .swagger-ui .response-col_status,
+  .swagger-ui .response-col_description,
+  .swagger-ui .parameter__name,
+  .swagger-ui .parameter__type,
+  .swagger-ui .parameter__in,
+  .swagger-ui .model-title,
+  .swagger-ui .model,
+  .swagger-ui section.models h4,
+  .swagger-ui table thead tr th,
+  .swagger-ui table thead tr td,
+  .swagger-ui label,
+  .swagger-ui .tab li,
+  .swagger-ui .btn,
+  .swagger-ui .dialog-ux .modal-ux-header h3,
+  .swagger-ui .dialog-ux .modal-ux-content h4,
+  .swagger-ui .dialog-ux .modal-ux-content p {
+    color: #e7e5e4;
+  }
+
+  .swagger-ui .scheme-container,
+  .swagger-ui .opblock .opblock-section-header,
+  .swagger-ui .dialog-ux .modal-ux,
+  .swagger-ui input,
+  .swagger-ui textarea,
+  .swagger-ui select {
+    background-color: #262626;
+    color: #e7e5e4;
+  }
+
+  .swagger-ui .opblock-tag,
+  .swagger-ui section.models,
+  .swagger-ui table thead tr th,
+  .swagger-ui table thead tr td {
+    border-color: #57534e;
+  }
+
+  .swagger-ui svg {
+    fill: currentColor;
+  }
+
+  .swagger-ui a,
+  .swagger-ui .info a {
+    color: #fbbf24;
+  }
+
+  .swagger-ui :focus-visible {
+    outline-color: #fbbf24;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .swagger-ui *,
+  .swagger-ui *::before,
+  .swagger-ui *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

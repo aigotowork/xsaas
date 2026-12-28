@@ -1,0 +1,33 @@
+import { mergeContractDomains } from "@xsaas/saas-server/contracts/domains.ts";
+import { apiKeyContract } from "./api-keys";
+import { authenticationContract } from "@xsaas/saas-server/contracts/authentication/reset-password.ts";
+import { forgotPasswordContract } from "@xsaas/saas-server/contracts/authentication/forgot-password.ts";
+import { verifyEmailContract } from "@xsaas/saas-server/contracts/authentication/verify-email.ts";
+import { billingPlatformContract } from "./billing-platform";
+import { billingContract } from "./billing";
+import { credentialContract } from "./credential";
+import { invitationContract } from "./invitations";
+import { meContract } from "./me";
+import { memberContract } from "./members";
+import { promotionContract } from "./promotion";
+import { teamContract } from "./teams";
+import { contentContract } from "./content";
+import { feedbackContract } from "./feedback";
+export const publicContractDomains = {
+  content: { contract: contentContract, contractSource: { module: "@xsaas/saas-server/contracts/public/content.ts", export: "contentContract" }, module: "@xsaas/saas-server/runtime/http/routes/content.ts", router: "publicContentRouter", contextProviders: { docs: { module: "@xsaas/saas-server/composition/content/index.ts", export: "createApplicationDocsReader" } } },
+  feedback: { contract: feedbackContract, contractSource: { module: "@xsaas/saas-server/contracts/public/feedback.ts", export: "feedbackContract" }, module: "@xsaas/saas-server/runtime/http/routes/feedback.ts", router: "feedbackRouter", contextProviders: { feedback: { module: "@xsaas/saas-server/composition/communications/feedback.ts", export: "createApplicationFeedbackService" } } },
+  authentication: { contract: authenticationContract, contractSource: { module: "@xsaas/saas-server/contracts/authentication/reset-password.ts", export: "authenticationContract" }, module: "@xsaas/saas-server/runtime/http/routes/authentication/authentication.ts", router: "authenticationRouter", contextProviders: { recovery: { module: "@xsaas/saas-server/composition/identity/index.ts", export: "createApplicationAccountRecovery" } } },
+  "forgot-password": { contract: forgotPasswordContract, contractSource: { module: "@xsaas/saas-server/contracts/authentication/forgot-password.ts", export: "forgotPasswordContract" }, module: "@xsaas/saas-server/runtime/http/routes/authentication/forgot-password.ts", router: "forgotPasswordRouter", contextProviders: { recovery: { module: "@xsaas/saas-server/composition/identity/index.ts", export: "createApplicationAccountRecovery" } } },
+  "verify-email": { contract: verifyEmailContract, contractSource: { module: "@xsaas/saas-server/contracts/authentication/verify-email.ts", export: "verifyEmailContract" }, module: "@xsaas/saas-server/runtime/http/routes/authentication/verify-email.ts", router: "verifyEmailRouter", contextProviders: { recovery: { module: "@xsaas/saas-server/composition/identity/index.ts", export: "createApplicationAccountRecovery" } } },
+  "api-keys": { contract: apiKeyContract, contractSource: { module: "@xsaas/saas-server/contracts/public/api-keys.ts", export: "apiKeyContract" }, module: "@xsaas/saas-server/runtime/http/routes/account/api-keys.ts", router: "apiKeyRouter", contextProviders: { keys: { module: "@xsaas/saas-server/composition/identity/index.ts", export: "createApplicationApiKeyService" } } },
+  "billing-platform": { contract: billingPlatformContract, contractSource: { module: "@xsaas/saas-server/contracts/public/billing-platform.ts", export: "billingPlatformContract" }, module: "@xsaas/saas-server/runtime/http/routes/billing-platform.ts", router: "billingPlatformRouter", contextProviders: { billing: { module: "@xsaas/saas-server/composition/billing/index.ts", export: "createApplicationBillingService", member: "customer" }, getTeamAnalyticsAttribution: { module: "@xsaas/saas-server/composition/teams/index.ts", export: "createApplicationTeamAttributionReader", withOperation: true } } },
+  billing: { contract: billingContract, contractSource: { module: "@xsaas/saas-server/contracts/public/billing.ts", export: "billingContract" }, module: "@xsaas/saas-server/runtime/http/routes/billing.ts", router: "billingRouter", contextProviders: { billingTeams: { module: "@xsaas/saas-server/composition/billing/index.ts", export: "createApplicationBillingTeamReader" } } },
+  credential: { contract: credentialContract, contractSource: { module: "@xsaas/saas-server/contracts/public/credential.ts", export: "credentialContract" }, module: "@xsaas/saas-server/runtime/http/routes/account/credential.ts", router: "credentialRouter", contextProviders: {} },
+  invitations: { contract: invitationContract, contractSource: { module: "@xsaas/saas-server/contracts/public/invitations.ts", export: "invitationContract" }, module: "@xsaas/saas-server/runtime/http/routes/invitations.ts", router: "invitationRouter", createContext: { module: "@xsaas/saas-server/composition/teams/index.ts", export: "createApplicationTeamOperationContext", withOperation: true } },
+  me: { contract: meContract, contractSource: { module: "@xsaas/saas-server/contracts/public/me.ts", export: "meContract" }, module: "@xsaas/saas-server/runtime/http/routes/account/me.ts", router: "meRouter", contextProviders: { account: { module: "@xsaas/saas-server/composition/identity/index.ts", export: "createApplicationAccountService" } } },
+  members: { contract: memberContract, contractSource: { module: "@xsaas/saas-server/contracts/public/members.ts", export: "memberContract" }, module: "@xsaas/saas-server/runtime/http/routes/members.ts", router: "memberRouter", createContext: { module: "@xsaas/saas-server/composition/teams/index.ts", export: "createApplicationTeamOperationContext", withOperation: true } },
+  promotion: { contract: promotionContract, contractSource: { module: "@xsaas/saas-server/contracts/public/promotion.ts", export: "promotionContract" }, module: "@xsaas/saas-server/runtime/http/routes/promotion/index.ts", router: "promotionRouter", contextProviders: { promotion: { module: "@xsaas/saas-server/composition/promotion/customer.ts", export: "createApplicationPromotionCustomerService" } } },
+  teams: { contract: teamContract, contractSource: { module: "@xsaas/saas-server/contracts/public/teams.ts", export: "teamContract" }, module: "@xsaas/saas-server/runtime/http/routes/teams.ts", router: "teamRouter", onSuccess: { module: "@xsaas/saas-vinext/actions/completion/workspaces.ts", export: "completeTeamAction" }, createContext: { module: "@xsaas/saas-server/composition/teams/index.ts", export: "createApplicationTeamOperationContext", withOperation: true } },
+};
+
+export const publicContract = mergeContractDomains(publicContractDomains);

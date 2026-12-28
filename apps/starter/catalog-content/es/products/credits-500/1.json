@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "credits-500",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Una definición de recarga puntual de créditos",
+  "description": "Define un paquete de créditos de pago único. Requiere una selección de venta explícita y un vínculo de pago verificado para comprarse.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

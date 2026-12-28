@@ -1,0 +1,11 @@
+{
+  "Client": {
+    "GithubStars": {
+      "starTheRepo": "为仓库加星标",
+      "stars": "星标",
+      "github": "GitHub",
+      "starAria": "在 GitHub 上为仓库加星标",
+      "starAriaWithCount": "在 GitHub 上为仓库加星标，已有 {count, number} 个星标"
+    }
+  }
+}

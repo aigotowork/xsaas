@@ -1,0 +1,12 @@
+{
+  "Emails": {
+    "EmailVerification": {
+      "subject": "Verifica tu correo electrónico de {siteDomain}",
+      "title": "Verifica tu correo electrónico de {siteDomain}",
+      "intro": "¡Gracias por registrarte en {siteDomain}! Necesitamos verificar tu dirección de correo electrónico para completar tu registro. Haz clic en el botón de abajo para verificar tu dirección de correo electrónico.",
+      "buttonLabel": "Verificar Correo Electrónico",
+      "secondaryText": "Este enlace de verificación caducará en {expirationHours, plural, =1 {1 hora} other {# horas}}. Después de eso, deberás solicitar un nuevo correo electrónico de verificación.",
+      "fallbackText": "Si no creaste una cuenta en {siteDomain}, puedes ignorar este correo electrónico de forma segura."
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "extra-seats-yearly",
+  "revision": 1,
+  "locale": "en",
+  "summary": "Yearly additional seat capacity",
+  "description": "Adds seat capacity under annual billing terms. Existing purchases retain their exact product and package versions.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

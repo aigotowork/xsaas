@@ -1,0 +1,16 @@
+{
+  "product": "xsaas",
+  "version": "0.1.0",
+  "command": "xsaas-admin",
+  "envPrefix": "XSAAS_ADMIN",
+  "configDirectory": "xsaas-admin",
+  "endpoint": "http://localhost:4310",
+  "oauth": {
+    "clientId": null,
+    "scopes": [
+      "admin:read",
+      "admin:write"
+    ]
+  },
+  "allowOAuth": false
+}

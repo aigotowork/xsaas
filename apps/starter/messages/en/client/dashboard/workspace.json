@@ -1,0 +1,16 @@
+{
+  "Client": {
+    "Dashboard": {
+      "Workspace": {
+        "personalName": "Personal workspace",
+        "personalRole": "Just you",
+        "personalDescription": "Your projects and resources, with a subscription of your own.",
+        "sharedDescription": "Work with your team in this shared workspace. Its subscription and resources stay separate from your personal workspace.",
+        "billingDescription": "Manage your personal subscription and plan. Shared workspace subscriptions are billed separately.",
+        "historicalDescription": "Open and manage your existing shared workspaces. New collaboration is disabled.",
+        "switchWorkspace": "Switch workspace",
+        "switcherLabel": "Workspaces"
+      }
+    }
+  }
+}

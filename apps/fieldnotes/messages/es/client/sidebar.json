@@ -1,0 +1,12 @@
+{
+  "Client": {
+    "Sidebar": {
+      "user": {
+        "account": "Cuenta",
+        "changeTheme": "Cambiar tema",
+        "changeLanguage": "Cambiar idioma",
+        "logOut": "Cerrar sesión"
+      }
+    }
+  }
+}

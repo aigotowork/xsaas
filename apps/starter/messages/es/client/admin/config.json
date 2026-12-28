@@ -1,0 +1,509 @@
+{
+  "Client": {
+    "Admin": {
+      "Config": {
+        "metaTitle": "Espacio de configuración",
+        "title": "Configuración",
+        "description": "Gestiona interruptores operativos y consulta la configuración de despliegue por servicio.",
+        "noticeTitle": "Ajustes de despliegue",
+        "noticeDescription": "Los valores de despliegue son de solo lectura. Este espacio no permite editar credenciales ni configuración arbitraria.",
+        "updateHelp": "Esta página es de solo lectura. Editar .env no actualiza los servicios desplegados. Actualiza el destino indicado y usa el flujo existente de setup y GitHub Actions para compilar o desplegar cuando corresponda.",
+        "featuresTitle": "Interruptores operativos",
+        "featuresDescription": "El estado solicitado procede de la excepción de base de datos o del valor de despliegue. La activación requiere una configuración válida del proveedor; el modo de prueba omite Turnstile.",
+        "readiness": "Configuración",
+        "activationState": "Activación",
+        "configured": "Configurada",
+        "notReady": "No preparada",
+        "enabled": "Activada",
+        "disabled": "Desactivada",
+        "missingKeys": "Ajustes ausentes",
+        "variablesTitle": "Variables de configuración",
+        "variablesDescription": "El estado refleja el entorno actual del servidor. Las entradas locales de setup pueden aparecer sin definir; usa setup --check para comprobar la preparación local. No se muestran valores.",
+        "variable": "Variable",
+        "status": "Estado",
+        "purpose": "Finalidad y requisito",
+        "source": "Origen",
+        "updateLocation": "Dónde actualizar y cómo activar",
+        "sensitive": "Confidencial",
+        "features": {
+          "googleLogin": {
+            "title": "Acceso con Google",
+            "description": "Credenciales de Google OAuth e interruptor de acceso."
+          },
+          "turnstile": {
+            "title": "Turnstile",
+            "description": "Credenciales del widget, interruptor de verificación y modo de prueba."
+          },
+          "billing": {
+            "title": "Nuevos pagos",
+            "description": "Preparación de la facturación y activación de nuevos pagos."
+          }
+        },
+        "statuses": {
+          "configured": "Configurada",
+          "missing": "Ausente",
+          "invalid": "No válida",
+          "unset": "Sin definir"
+        },
+        "issues": {
+          "missing": "Necesaria para esta función.",
+          "invalid": "Formato no válido o configuración incompatible."
+        },
+        "destinations": {
+          "local": ".env local o entrada de setup",
+          "worker-var": "wrangler.jsonc → vars",
+          "worker-secret": "Secretos del Worker",
+          "github-variable": "GitHub Actions → Variables",
+          "github-secret": "GitHub Actions → Secrets"
+        },
+        "activation": {
+          "local": "Se aplica en la siguiente ejecución local; los cambios de despliegue generados aún requieren desplegar.",
+          "deploy": "Despliega para aplicar los cambios.",
+          "build": "Vuelve a compilar y despliega para aplicar los cambios."
+        },
+        "variables": {
+          "SETUP_PROJECT": {
+            "purpose": "Nombre del proyecto y prefijo de recursos.",
+            "source": "CLI, entorno o name de package.json.",
+            "requirement": "Opcional; usa el nombre actual del proyecto."
+          },
+          "SETUP_DOMAIN": {
+            "purpose": "Dominio de producción.",
+            "source": "CLI, entorno o dominio personalizado de Wrangler.",
+            "requirement": "Necesario para un proyecto nuevo; indica un dominio nuevo al renombrar."
+          },
+          "SETUP_REPO": {
+            "purpose": "Repositorio de GitHub con formato OWNER/REPO.",
+            "source": "CLI, entorno, repositorio existente o cuenta de gh.",
+            "requirement": "Opcional; los repositorios nuevos son privados."
+          },
+          "SETUP_EMAIL": {
+            "purpose": "Dirección de respuesta para avisos; no concede acceso de administrador.",
+            "source": "CLI, entorno o EMAIL_REPLY_TO de Wrangler.",
+            "requirement": "Opcional."
+          },
+          "SETUP_ADMIN_EMAIL": {
+            "purpose": "Correo del primer administrador de la plataforma.",
+            "source": "CLI, entorno o setup interactivo.",
+            "requirement": "Necesario para el primer administrador; se conservan las cuentas existentes."
+          },
+          "SETUP_ADMIN_PASSWORD": {
+            "purpose": "Contraseña de un administrador nuevo.",
+            "source": "Entorno, .env local o entrada interactiva oculta.",
+            "requirement": "Necesaria al crear un administrador; nunca se guarda ni sube automáticamente."
+          },
+          "SETUP_STRIPE": {
+            "purpose": "Decide si setup prepara recursos de prueba de Stripe.",
+            "source": "CLI o entorno.",
+            "requirement": "Opcional; sin definir sigue la configuración de Stripe. False conserva la facturación desplegada."
+          },
+          "SETUP_GOOGLE_CLIENT": {
+            "purpose": "Ruta al JSON de un cliente web de Google OAuth.",
+            "source": "JSON exportado desde Google Cloud Console.",
+            "requirement": "Se usa al importar el cliente; elige el archivo si hay varios."
+          },
+          "CLOUDFLARE_ACCOUNT_ID": {
+            "purpose": "ID de cuenta de Cloudflare; el valor explícito limita la cuenta destino.",
+            "source": "Setup lo descubre a partir del dominio de producción.",
+            "requirement": "Necesario para operaciones de administración de Cloudflare."
+          },
+          "CLOUDFLARE_API_TOKEN": {
+            "purpose": "Token duradero para despliegues, migraciones y purgas de caché.",
+            "source": "Panel de Cloudflare → API Tokens.",
+            "requirement": "Necesario para desplegar desde CI; permisos y alcance en docs/setup.md."
+          },
+          "CLOUDFLARE_ZONE_ID": {
+            "purpose": "ID de zona del dominio de producción; evita descubrir la zona en ejecución.",
+            "source": "Setup lo descubre a partir del dominio.",
+            "requirement": "Opcional; el valor explícito debe corresponder al dominio."
+          },
+          "CLOUDFLARE_S3_ACCESS_KEY": {
+            "purpose": "ID de clave de acceso S3 de R2 para clientes externos.",
+            "source": "Credenciales de la API S3 de Cloudflare R2.",
+            "requirement": "La aplicación usa el enlace R2_BUCKET y no necesita este valor."
+          },
+          "CLOUDFLARE_S3_SECRET_KEY": {
+            "purpose": "Secreto de firma S3 de R2 asociado al ID de acceso.",
+            "source": "Credenciales de la API S3 de Cloudflare R2.",
+            "requirement": "Opcional para clientes S3 externos; setup no lo sube."
+          },
+          "CLOUDFLARE_S3_ENDPOINT": {
+            "purpose": "Endpoint S3 de R2 para un cliente externo.",
+            "source": "Endpoint del panel de Cloudflare R2.",
+            "requirement": "Opcional para clientes S3 externos; puede variar según la jurisdicción."
+          },
+          "NEXT_PUBLIC_TURNSTILE_SITE_KEY": {
+            "purpose": "Clave pública del sitio del widget de Turnstile.",
+            "source": "Cloudflare Turnstile; setup crea o reutiliza el widget.",
+            "requirement": "Debe corresponder a la clave secreta al activar la verificación."
+          },
+          "TURNSTILE_SECRET_KEY": {
+            "purpose": "Secreto de verificación del servidor para el mismo widget.",
+            "source": "Widget de Cloudflare Turnstile.",
+            "requirement": "Necesario para verificar; conserva el secreto de un widget existente."
+          },
+          "NEXT_PUBLIC_SITE_URL": {
+            "purpose": "Origen completo del sitio público.",
+            "source": "Setup lo genera a partir de --domain.",
+            "requirement": "Necesario en producción; usa el origen de desarrollo en local."
+          },
+          "GITHUB_TOKEN": {
+            "purpose": "Aumenta el límite de la API de GitHub para el contador de estrellas.",
+            "source": "Ajustes de GitHub → Tokens.",
+            "requirement": "Opcional; setup no lo sube. Distinto de la autenticación de gh y del token de Actions."
+          },
+          "AUTH_SECRET": {
+            "purpose": "Secreto privado de firma de Better Auth para las sesiones y el estado de OAuth.",
+            "source": "Genera un valor aleatorio con openssl rand -base64 32.",
+            "requirement": "Necesario para la autenticación; al menos 32 caracteres. Mantén valores distintos y estables para desarrollo y producción."
+          },
+          "GITHUB_CLIENT_ID": {
+            "purpose": "ID de cliente de la aplicación OAuth de GitHub para el acceso de usuarios.",
+            "source": "GitHub → Settings → Developer settings → OAuth Apps.",
+            "requirement": "Requiere el secreto del mismo cliente. Es independiente del token de estadísticas del repositorio GITHUB_TOKEN."
+          },
+          "GITHUB_CLIENT_SECRET": {
+            "purpose": "Secreto privado de la aplicación OAuth de GitHub correspondiente.",
+            "source": "Aplicación OAuth de GitHub → Generate a new client secret.",
+            "requirement": "Necesario para acceder con GitHub; registra /api/auth/callback/github en el proveedor."
+          },
+          "OIDC_ISSUER_URL": {
+            "purpose": "Issuer HTTPS del proveedor opcional de OpenID Connect, incluida la ruta del inquilino si existe.",
+            "source": "Configuración de la aplicación o del inquilino en tu proveedor de identidad.",
+            "requirement": "Los cinco ajustes OIDC son obligatorios. El descubrimiento utiliza issuer/.well-known/openid-configuration."
+          },
+          "OIDC_CLIENT_ID": {
+            "purpose": "ID de cliente de la aplicación opcional de OpenID Connect.",
+            "source": "Registro de la aplicación en tu proveedor OIDC.",
+            "requirement": "Necesario junto con el secreto del mismo cliente, el issuer, el identificador y el nombre del proveedor."
+          },
+          "OIDC_CLIENT_SECRET": {
+            "purpose": "Secreto privado del cliente de la aplicación opcional de OpenID Connect.",
+            "source": "La misma aplicación OIDC que el ID de cliente.",
+            "requirement": "Necesario para acceder con OIDC; guárdalo como secreto del Worker."
+          },
+          "OIDC_PROVIDER_ID": {
+            "purpose": "Identificador estable del proveedor opcional de OpenID Connect.",
+            "source": "Identificador elegido para el proyecto, como company.",
+            "requirement": "Hasta 64 letras minúsculas, dígitos o guiones; debe empezar por una letra. google, github y credential están reservados. Callback: /api/auth/callback/'{providerId}'."
+          },
+          "OIDC_PROVIDER_NAME": {
+            "purpose": "Nombre público que aparece en el botón de acceso opcional de OpenID Connect.",
+            "source": "Nombre visible del proveedor elegido para el proyecto.",
+            "requirement": "Necesario para acceder con OIDC; hasta 100 caracteres. No incluyas credenciales en este nombre."
+          },
+          "GOOGLE_CLIENT_ID": {
+            "purpose": "ID de cliente web de Google OAuth.",
+            "source": "Google Cloud Console → Auth → Clients o JSON del cliente.",
+            "requirement": "Necesario para el acceso con Google; usa el mismo cliente que el secreto."
+          },
+          "GOOGLE_CLIENT_SECRET": {
+            "purpose": "Secreto del cliente web de Google OAuth correspondiente.",
+            "source": "Google Cloud Console o JSON del cliente.",
+            "requirement": "Necesario para acceder con Google; configura en Google el origen de producción y /api/auth/callback/google."
+          },
+          "STRIPE_SECRET_KEY": {
+            "purpose": "Clave secreta o restringida de Stripe para el servidor.",
+            "source": "Stripe Dashboard → API keys.",
+            "requirement": "Necesaria para la facturación; setup solo prepara recursos de prueba."
+          },
+          "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY": {
+            "purpose": "Clave pública de Stripe.js para mostrar y confirmar pagos.",
+            "source": "Claves API de la misma cuenta y modo de Stripe.",
+            "requirement": "Necesaria para facturar; no sustituye al secreto del servidor."
+          },
+          "STRIPE_ACCOUNT_ID": {
+            "purpose": "ID de cuenta de Stripe esperado para las comprobaciones de facturación.",
+            "source": "Identificador de cuenta de Stripe.",
+            "requirement": "Opcional; configura vars de Wrangler manualmente si hace falta; no sustituye a la clave secreta."
+          },
+          "STRIPE_MODE": {
+            "purpose": "Modo esperado de Stripe: test o live.",
+            "source": "Configuración de despliegue; si falta, se deduce del secreto.",
+            "requirement": "Opcional; se rechazan las discrepancias. No habilita recursos live en setup."
+          },
+          "STRIPE_WEBHOOK_SECRET": {
+            "purpose": "Secreto de firma del endpoint de producción /api/stripe/webhook.",
+            "source": "Endpoint webhook de Stripe; setup recibe el secreto al crearlo.",
+            "requirement": "Necesario para facturar; el secreto local de stripe listen no es el de producción."
+          },
+          "STRIPE_PORTAL_CONFIG_ID": {
+            "purpose": "ID de configuración del portal de clientes de Stripe.",
+            "source": "Setup lo crea o reutiliza.",
+            "requirement": "Opcional; usa la configuración del portal de la cuenta."
+          },
+          "ICONIFY_API_ORIGIN": {
+            "purpose": "Origen del servicio de búsqueda y contenido de iconos del CMS.",
+            "source": "Vars de Wrangler; el servicio Iconify ya configurado de forma predeterminada.",
+            "requirement": "Necesario para los iconos del CMS; modifica vars de Wrangler y vuelve a desplegar si cambias de servicio."
+          },
+          "EMAIL_FROM": {
+            "purpose": "Dirección del remitente de las notificaciones.",
+            "source": "Vars de Wrangler.",
+            "requirement": "Necesaria para enviar correo; su presencia no confirma el dominio ni la entrega."
+          },
+          "EMAIL_FROM_NAME": {
+            "purpose": "Nombre visible del remitente de las notificaciones.",
+            "source": "Vars de Wrangler.",
+            "requirement": "Opcional."
+          },
+          "EMAIL_REPLY_TO": {
+            "purpose": "Dirección de respuesta de las notificaciones; no define al administrador.",
+            "source": "Vars de Wrangler o setup --email.",
+            "requirement": "Opcional."
+          },
+          "INSPECTION_PLUGIN_ENTRY": {
+            "purpose": "Entrada ESM absoluta del complemento externo Inspection para desarrollo.",
+            "source": "Herramientas Inspection instaladas o descomprimidas localmente.",
+            "requirement": "Opcional; se carga solo cuando se habilita explícitamente la observación de desarrollo."
+          },
+          "INSPECTION_APP_CONFIG": {
+            "purpose": "Ruta de configuración privada de Inspection para la página SaaS de desarrollo.",
+            "source": "Credenciales del proyecto emitidas por el servicio central Inspection.",
+            "requirement": "Opcional; conserva el archivo fuera del repositorio, accesible solo por su propietario, y usa el origen de desarrollo real."
+          },
+          "INSPECTION_WORKBENCH_CONFIG": {
+            "purpose": "Ruta de configuración privada de Inspection para el espacio de diseño.",
+            "source": "Credenciales emitidas para el origen del espacio de diseño.",
+            "requirement": "Opcional; solo la vista previa de desarrollo la utiliza, sin afectar al HTML sin conexión."
+          },
+          "APP_TEST_MODE": {
+            "purpose": "Modo de prueba de la aplicación; true omite la verificación Turnstile.",
+            "source": "Vars de Wrangler.",
+            "requirement": "Opcional; el valor predeterminado es false."
+          },
+          "FEATURE_API_KEYS_ENABLED": {
+            "purpose": "Estado predeterminado de autenticación, creación y cambios de permisos de claves API.",
+            "source": "Configuración de despliegue.",
+            "requirement": "Opcional; true por defecto. Se conservan la consulta, revocación y recuperación por navegador."
+          },
+          "FEATURE_GOOGLE_LOGIN_ENABLED": {
+            "purpose": "Interruptor de despliegue del acceso con Google.",
+            "source": "Configuración de despliegue.",
+            "requirement": "Opcional; el valor predeterminado es true. También requiere credenciales."
+          },
+          "FEATURE_TURNSTILE_ENABLED": {
+            "purpose": "Interruptor de despliegue de la verificación Turnstile.",
+            "source": "Configuración de despliegue.",
+            "requirement": "Opcional; el valor predeterminado es true. El modo de prueba sigue omitiendo la verificación."
+          },
+          "FEATURE_CMS_ENABLED": {
+            "purpose": "Capacidad de despliegue para la administración, las API, los medios y las fuentes públicas del CMS; conserva los datos al desactivarse.",
+            "source": "Configuración de compilación y despliegue.",
+            "requirement": "Opcional; true por defecto. Los cambios requieren compilar y desplegar de nuevo."
+          },
+          "FEATURE_SEO_INDEXING_ENABLED": {
+            "purpose": "Permite la indexación de este despliegue. Las vistas previas y los proyectos nuevos no permiten indexación por defecto.",
+            "source": "Configuración de compilación y despliegue.",
+            "requirement": "Opcional; false por defecto. La producción debe activarlo explícitamente y volver a compilar."
+          },
+          "FEATURE_BILLING_CHECKOUT_ENABLED": {
+            "purpose": "Interruptor de despliegue para iniciar nuevos pagos.",
+            "source": "Configuración de despliegue.",
+            "requirement": "Opcional; el valor predeterminado es true. Continúan los webhooks, la liquidación, las renovaciones, las cancelaciones y la recuperación."
+          },
+          "FEATURE_PROMOTION_ADMISSIONS_ENABLED": {
+            "purpose": "Interruptor de despliegue para admitir nuevos participantes y solicitudes de promociones.",
+            "source": "Configuración de despliegue.",
+            "requirement": "Opcional; false por defecto. El historial, las recompensas aceptadas y la recuperación siguen disponibles. Las recompensas locales no requieren Stripe."
+          },
+          "STRIPE_PRICE": {
+            "purpose": "ID de precio de un producto o complemento del catálogo del proyecto.",
+            "source": "Setup o Stripe Dashboard.",
+            "requirement": "Necesario para el elemento correspondiente; los precios anuales solo se necesitan si se activa el pago anual."
+          },
+          "unknown": {
+            "purpose": "Ajuste definido por la configuración del proyecto.",
+            "source": "src/config/definitions.ts",
+            "requirement": "Consulta los requisitos en la definición de configuración."
+          },
+          "CLOUDFLARE_QUEUE_IDS": {
+            "purpose": "Registros no secretos de cuenta, nombre e ID para localizar las colas de este proyecto.",
+            "source": "Respuestas autenticadas de consulta o creación de colas, guardadas por setup en las variables de Wrangler.",
+            "requirement": "Opcional; setup lo genera automáticamente. Vuelve a compilar tras los cambios. Si faltan registros o no coinciden, se abre la plataforma de Queues."
+          },
+          "GITHUB_REPOSITORY": {
+            "purpose": "OWNER/REPO de GitHub para los enlaces de código y despliegue de este proyecto.",
+            "source": "El repositorio del proyecto actual, no el de la plantilla original.",
+            "requirement": "Opcional; si falta, se abre la plataforma de GitHub."
+          },
+          "GOOGLE_CLOUD_PROJECT_ID": {
+            "purpose": "Proyecto de Google Cloud que contiene el cliente de inicio de sesión.",
+            "source": "Selector de proyectos de Google Cloud Console.",
+            "requirement": "Opcional; localiza la configuración OAuth sin cambiar el inicio de sesión."
+          },
+          "GOOGLE_ANALYTICS_PROPERTY_ID": {
+            "purpose": "ID numérico de la propiedad GA4 para abrir informes.",
+            "source": "Google Analytics → Administrar → Detalles de la propiedad.",
+            "requirement": "Opcional; no activa la recopilación. No es el ID de medición G-."
+          },
+          "GOOGLE_SEARCH_CONSOLE_PROPERTY": {
+            "purpose": "Propiedad exacta de dominio o prefijo de URL de Search Console.",
+            "source": "Selector de propiedades de Search Console.",
+            "requirement": "Opcional; use sc-domain:example.com o el prefijo completo https://example.com/."
+          },
+          "FEATURE_ANALYTICS_ENABLED": {
+            "purpose": "Permite que este despliegue intente recopilar datos de Analytics tras el consentimiento del navegador.",
+            "source": "Configuración del despliegue.",
+            "requirement": "Opcional; false por defecto. La configuración y el consentimiento se comprueban por separado."
+          },
+          "GOOGLE_ANALYTICS_MEASUREMENT_ID": {
+            "purpose": "ID de medición G- del flujo web de GA4 usado por la etiqueta del navegador y Measurement Protocol.",
+            "source": "Google Analytics → Administrar → Flujos de datos → Flujo web.",
+            "requirement": "Necesario para la recopilación en navegador y servidor. No es el ID numérico de la propiedad."
+          },
+          "GOOGLE_ANALYTICS_API_SECRET": {
+            "purpose": "Credencial privada de Measurement Protocol para el mismo flujo web de GA4.",
+            "source": "Google Analytics → Administrar → Flujos de datos → Flujo web → Secretos de API de Measurement Protocol.",
+            "requirement": "Necesaria solo para el envío desde el servidor. Guárdala como secreto de Worker; nunca la expongas en el navegador ni en los informes."
+          },
+          "FEATURE_GITHUB_LOGIN_ENABLED": {
+            "purpose": "Interruptor de despliegue del acceso con GitHub.",
+            "source": "Configuración de despliegue.",
+            "requirement": "Opcional; el valor predeterminado es true. También requiere las dos credenciales OAuth de GitHub."
+          },
+          "FEATURE_OIDC_LOGIN_ENABLED": {
+            "purpose": "Interruptor de despliegue del acceso mediante el único proveedor OIDC configurado.",
+            "source": "Configuración de despliegue.",
+            "requirement": "Opcional; el valor predeterminado es true. Los cinco valores de OIDC también deben ser válidos y estar completos."
+          },
+          "HTTP_PROXY": {
+            "purpose": "Proxy HTTP local para setup y los comandos secundarios compatibles. La URL puede contener credenciales privadas.",
+            "source": "La dirección HTTP o mixta y el puerto real configurados en el cliente del proxy.",
+            "requirement": "Opcional. Usa HTTP(S), no un puerto SOCKS. El proceso prevalece sobre .env y las variantes en minúsculas prevalecen dentro de cada origen. Nunca se sincroniza con Worker ni GitHub."
+          },
+          "http_proxy": {
+            "purpose": "Proxy HTTP local para setup y los comandos secundarios compatibles. La URL puede contener credenciales privadas.",
+            "source": "La dirección HTTP o mixta y el puerto real configurados en el cliente del proxy.",
+            "requirement": "Opcional. Usa HTTP(S), no un puerto SOCKS. El proceso prevalece sobre .env y las variantes en minúsculas prevalecen dentro de cada origen. Nunca se sincroniza con Worker ni GitHub."
+          },
+          "HTTPS_PROXY": {
+            "purpose": "Proxy local para solicitudes HTTPS; normalmente un listener HTTP compatible con CONNECT.",
+            "source": "La dirección HTTP o mixta y el puerto real configurados en el cliente del proxy.",
+            "requirement": "Opcional. El fetch de Node 24.5+ y los comandos compatibles lo leen en su próximo inicio. Las credenciales permanecen locales y nunca se sincronizan con Worker ni GitHub."
+          },
+          "https_proxy": {
+            "purpose": "Proxy local para solicitudes HTTPS; normalmente un listener HTTP compatible con CONNECT.",
+            "source": "La dirección HTTP o mixta y el puerto real configurados en el cliente del proxy.",
+            "requirement": "Opcional. El fetch de Node 24.5+ y los comandos compatibles lo leen en su próximo inicio. Las credenciales permanecen locales y nunca se sincronizan con Worker ni GitHub."
+          },
+          "NO_PROXY": {
+            "purpose": "Hosts que omiten el proxy local, separados por comas.",
+            "source": "Las necesidades de la red local y las exclusiones del proxy.",
+            "requirement": "Opcional. Setup siempre añade localhost, 127.0.0.1 e IPv6 local. El proceso prevalece sobre .env y las variantes en minúsculas prevalecen dentro de cada origen. Nunca se sincroniza remotamente."
+          },
+          "no_proxy": {
+            "purpose": "Hosts que omiten el proxy local, separados por comas.",
+            "source": "Las necesidades de la red local y las exclusiones del proxy.",
+            "requirement": "Opcional. Setup siempre añade localhost, 127.0.0.1 e IPv6 local. El proceso prevalece sobre .env y las variantes en minúsculas prevalecen dentro de cada origen. Nunca se sincroniza remotamente."
+          }
+        },
+        "deploymentDetails": "Origen e instrucciones de actualización",
+        "sections": {
+          "label": "Secciones de configuración",
+          "switches": "Interruptores operativos",
+          "integrations": "Servicios externos",
+          "infrastructure": "Infraestructura / sitio",
+          "setup": "Datos de preparación"
+        },
+        "sectionHelp": {
+          "switches": "Aplica excepciones globales con un motivo de auditoría. Los valores de despliegue aparecen debajo.",
+          "integrations": "Consulta los ajustes necesarios y las instrucciones de cada servicio. Su presencia no verifica el funcionamiento del proveedor.",
+          "infrastructure": "Consulta los datos del sitio y del despliegue. Los enlaces a recursos se gestionan en la configuración de despliegue.",
+          "setup": "Estos datos pertenecen a las herramientas locales de preparación. Que no estén definidos en el servidor no implica un fallo local; ejecuta setup --check en tu entorno."
+        },
+        "summary": {
+          "missing": "{count, number} ausentes",
+          "invalid": "{count, number} no válidos",
+          "total": "{count, number} ajustes"
+        },
+        "bindings": {
+          "title": "Los enlaces a recursos son capacidades del despliegue",
+          "description": "Los enlaces de D1, KV, R2, Images, colas y correo se configuran en wrangler.jsonc y en la preparación del despliegue. Estos estados no verifican enlaces, disponibilidad, permisos ni entregas del proveedor."
+        },
+        "switches": {
+          "default": "Valor de despliegue",
+          "source": "Origen efectivo",
+          "override": "Excepción guardada",
+          "requested": "Estado solicitado",
+          "deploymentSource": "Configuración de despliegue",
+          "databaseSource": "Excepción de base de datos",
+          "revision": "Revisión",
+          "edit": "Cambiar interruptor operativo",
+          "choice": "Elección de excepción",
+          "inherit": "Heredar valor de despliegue",
+          "on": "Activado",
+          "off": "Desactivado",
+          "reason": "Motivo del cambio",
+          "save": "Guardar excepción",
+          "saving": "Guardando…",
+          "refresh": "Actualizar estado actual",
+          "timingTitle": "Cuándo se aplican los cambios",
+          "timing": "Los cambios guardados se aplican a nuevas solicitudes al servidor. Navega o actualiza la página para cargar los controles actuales; las páginas abiertas no reciben actualizaciones automáticas. El servidor verifica el acceso de forma independiente.",
+          "notReadyHelp": "Activar no proporciona los ajustes ausentes o no válidos del proveedor. Revisa Servicios externos; Turnstile también respeta el modo de prueba.",
+          "saved": "Excepción guardada. Actualizando el estado y el historial.",
+          "conflict": "Otro administrador cambió este interruptor. Tu borrador no se guardó. Actualiza el estado antes de elegir de nuevo.",
+          "invalid": "El cambio no es válido. Actualiza el estado y revisa la elección y el motivo.",
+          "unknownResult": "No se pudo confirmar el resultado. El cambio puede haberse guardado. Actualiza el estado y el historial antes de enviarlo de nuevo.",
+          "unavailableTitle": "El estado operativo no está disponible",
+          "unavailable": "No se pudieron cargar los interruptores y el historial. Los valores de despliegue no se muestran como estado actual. Actualiza para consultar el estado persistido antes de cambiarlo.",
+          "updated": "Actualizado por {actor} · {date}",
+          "historyTitle": "Cambios recientes de interruptores",
+          "historyDescription": "Los {count, number} cambios más recientes de todos los interruptores, del más nuevo al más antiguo. Los motivos e identificadores se registran tal como se enviaron.",
+          "noHistory": "No hay cambios de interruptores registrados.",
+          "changed": "{previous} → {next}",
+          "features": {
+            "apiKeys": {
+              "title": "Claves API",
+              "effect": "Pausa la autenticación, creación y cambios de permisos de claves API en REST y MCP. La consulta y revocación por navegador siguen disponibles. Al reactivar vuelven las claves vigentes; la revocación es permanente."
+            },
+            "googleLogin": {
+              "title": "Acceso con Google",
+              "effect": "Permite nuevos accesos con Google cuando las credenciales OAuth están listas. Desactivarlo conserva las sesiones existentes y el acceso con contraseña."
+            },
+            "turnstile": {
+              "title": "Verificación Turnstile",
+              "effect": "Exige verificación captcha cuando está configurada. El modo de prueba sigue omitiendo la verificación aunque se solicite activarla."
+            },
+            "billingCheckout": {
+              "title": "Nuevos pagos",
+              "effect": "Controla el acceso a nuevos pagos. Desactivarlo mantiene webhooks, liquidaciones, renovaciones, gestión de suscripciones, cancelaciones y recuperación."
+            },
+            "githubLogin": {
+              "title": "Acceso con GitHub",
+              "effect": "Permite nuevos accesos y vinculaciones de cuentas con GitHub cuando las credenciales OAuth están listas. Desactivarlo conserva las vinculaciones y sesiones existentes."
+            },
+            "oidcLogin": {
+              "title": "Acceso con OIDC",
+              "effect": "Permite acceder y vincular cuentas mediante el único proveedor OIDC configurado cuando su configuración está lista. Desactivarlo conserva las vinculaciones y sesiones existentes."
+            }
+          },
+          "historyFeature": "Interruptor",
+          "historyChange": "Cambio",
+          "historyActor": "ID del administrador",
+          "historyTime": "Fecha del cambio"
+        },
+        "groups": {
+          "auth": "Autenticación",
+          "github-auth": "Acceso con GitHub",
+          "oidc": "Acceso con OpenID Connect",
+          "setup": "Datos de preparación",
+          "cloudflare": "Cuenta y despliegue de Cloudflare",
+          "storage": "Clientes de almacenamiento externos",
+          "turnstile": "Verificación Turnstile",
+          "site": "Identidad del sitio",
+          "cms": "Servicios del CMS",
+          "google": "Acceso con Google",
+          "billing": "Facturación con Stripe",
+          "email": "Envío de correo",
+          "testing": "Pruebas",
+          "features": "Valores de despliegue de los interruptores",
+          "other": "Otros ajustes",
+          "resources": "Ubicación de recursos externos",
+          "analytics": "Google Analytics",
+          "proxy": "Proxy local"
+        }
+      }
+    }
+  }
+}

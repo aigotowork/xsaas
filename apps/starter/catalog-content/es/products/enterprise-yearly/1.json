@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "enterprise-yearly",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Una oferta anual con límites de capacidad propios",
+  "description": "Usa paquetes fijos con facturación anual. Consulta las reglas exactas sin deducir beneficios a partir del nombre.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

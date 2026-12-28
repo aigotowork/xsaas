@@ -1,0 +1,20 @@
+{
+  "id": "pro-monthly",
+  "revision": 1,
+  "name": "Pro",
+  "kind": "subscription",
+  "price": {
+    "amountMinor": 2000,
+    "currency": "usd",
+    "interval": "month"
+  },
+  "packages": [
+    {
+      "id": "pro-entitlements",
+      "revision": 1
+    }
+  ],
+  "meters": [],
+  "maximumQuantity": 1,
+  "trialDays": 7
+}

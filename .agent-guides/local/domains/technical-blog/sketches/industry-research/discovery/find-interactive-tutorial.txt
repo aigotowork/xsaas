@@ -1,0 +1,303 @@
+
+Install with npx skills add <owner/repo@skill>
+
+quantumquirkxyz/skills-quirk@interactive-tutorial-builder 2 installs
+└ https://skills.sh/quantumquirkxyz/skills-quirk/interactive-tutorial-builder
+
+medusajs/medusa-agent-skills@learning-medusa 3.5K installs
+└ https://skills.sh/medusajs/medusa-agent-skills/learning-medusa
+
+vercel-labs/skill-geist-learning-labs@geist-learning-lab 140 installs
+└ https://skills.sh/vercel-labs/skill-geist-learning-labs/geist-learning-lab
+
+bitwize-music-studio/claude-ai-music-skills@tutorial 237 installs
+└ https://skills.sh/bitwize-music-studio/claude-ai-music-skills/tutorial
+
+q00/ouroboros@tutorial 61 installs
+└ https://skills.sh/q00/ouroboros/tutorial
+
+ancoleman/ai-design-components@guiding-users 107 installs
+└ https://skills.sh/ancoleman/ai-design-components/guiding-users
+
+devenkhatri/all-agent-skills-repo@codebase-to-course 106 installs
+└ https://skills.sh/devenkhatri/all-agent-skills-repo/codebase-to-course
+
+agenticnotetaking/arscontexta@tutorial 48 installs
+└ https://skills.sh/agenticnotetaking/arscontexta/tutorial
+
+faviovazquez/showtime@showtime 83 installs
+└ https://skills.sh/faviovazquez/showtime/showtime
+
+rodydavis/skills@2d-or-3d-force-graph-with-lit 64 installs
+└ https://skills.sh/rodydavis/skills/2d-or-3d-force-graph-with-lit
+
+facebook/buck2@buck2-rule-basics 11 installs
+└ https://skills.sh/facebook/buck2/buck2-rule-basics
+
+oliver-kriska/claude-elixir-phoenix@phx:intro 31 installs
+└ https://skills.sh/oliver-kriska/claude-elixir-phoenix/phxintro
+
+snowflake-labs/sfguides@dynamic-tables-tutorial 26 installs
+└ https://skills.sh/snowflake-labs/sfguides/dynamic-tables-tutorial
+
+snowflake-labs/sfguides@cortex-classify-tutorial 22 installs
+└ https://skills.sh/snowflake-labs/sfguides/cortex-classify-tutorial
+
+oliver-kriska/claude-elixir-phoenix@intro 22 installs
+└ https://skills.sh/oliver-kriska/claude-elixir-phoenix/intro
+
+practicalswan/agent-skills@codebase-to-course 20 installs
+└ https://skills.sh/practicalswan/agent-skills/codebase-to-course
+
+microsoft/learn-ai-native-dev@diagram-scaffolder 1 install
+└ https://skills.sh/microsoft/learn-ai-native-dev/diagram-scaffolder
+
+mordor-forge/study-skill@study 17 installs
+└ https://skills.sh/mordor-forge/study-skill/study
+
+qf-studio/navigator@nav-onboard 15 installs
+└ https://skills.sh/qf-studio/navigator/nav-onboard
+
+yazhueth/cc-learn-skill@learn-claude-code 14 installs
+└ https://skills.sh/yazhueth/cc-learn-skill/learn-claude-code
+
+snowflake-labs/sfguides@cortex-search-tutorial 13 installs
+└ https://skills.sh/snowflake-labs/sfguides/cortex-search-tutorial
+
+modelscope.cn@html-visualization 13 installs
+└ https://skills.sh/modelscope.cn/html-visualization
+
+danielmiessler/lifeos@Teach 12 installs
+└ https://skills.sh/danielmiessler/lifeos/teach
+
+zarazhangrui/codebase-to-course@codebase-to-course 11 installs
+└ https://skills.sh/zarazhangrui/codebase-to-course/codebase-to-course
+
+gravitypersists/didactician@didactician 10 installs
+└ https://skills.sh/gravitypersists/didactician/didactician
+
+snowflake-labs/sfguides@cortex-agents-tutorial 9 installs
+└ https://skills.sh/snowflake-labs/sfguides/cortex-agents-tutorial
+
+sebastianhaba/book-to-course-skill@book-to-course 9 installs
+└ https://skills.sh/sebastianhaba/book-to-course-skill/book-to-course
+
+dbosk/claude-skills@try-first-tell-later 9 installs
+└ https://skills.sh/dbosk/claude-skills/try-first-tell-later
+
+microck/ordinary-claude-skills@buck2-rule-basics 8 installs
+└ https://skills.sh/microck/ordinary-claude-skills/buck2-rule-basics
+
+snowflake-labs/sfguides@cortex-code-tutorial 8 installs
+└ https://skills.sh/snowflake-labs/sfguides/cortex-code-tutorial
+
+jakerains/agentskills@nextstep-tours 8 installs
+└ https://skills.sh/jakerains/agentskills/nextstep-tours
+
+nmhjklnm/frontend-skills@guiding-users 8 installs
+└ https://skills.sh/nmhjklnm/frontend-skills/guiding-users
+
+ericmjl/skills@awesome-marimo-notebook 8 installs
+└ https://skills.sh/ericmjl/skills/awesome-marimo-notebook
+
+hari31416/interactive-article-skill@interactive-article-skill 4 installs
+└ https://skills.sh/hari31416/interactive-article-skill/interactive-article-skill
+
+herbertjulio/specialist-agent@tutorial 3 installs
+└ https://skills.sh/herbertjulio/specialist-agent/tutorial
+
+skt27182/skills@interactive-article-skill 1 install
+└ https://skills.sh/skt27182/skills/interactive-article-skill
+
+avsm/ocaml-claude-marketplace@tutorials 1 install
+└ https://skills.sh/avsm/ocaml-claude-marketplace/tutorials
+
+artempyanykh/ocaml-codex@tutorials 1 install
+└ https://skills.sh/artempyanykh/ocaml-codex/tutorials
+
+smithery.ai@tutorial-6 1 install
+└ https://skills.sh/smithery.ai/tutorial-6
+
+korchasa/flowai@interactive-teaching-materials 1 install
+└ https://skills.sh/korchasa/flowai/interactive-teaching-materials
+
+ssuixinsuoyu/zede-skills@interactive-explainer 1 install
+└ https://skills.sh/ssuixinsuoyu/zede-skills/interactive-explainer
+
+kochetkov-ma/claude-brewcode@brewdoc:guide 7 installs
+└ https://skills.sh/kochetkov-ma/claude-brewcode/brewdocguide
+
+rexleimo/rex-skills@anthropic-1p-prompt-optimizer 7 installs
+└ https://skills.sh/rexleimo/rex-skills/anthropic-1p-prompt-optimizer
+
+learn.ninja@learn 6 installs
+└ https://skills.sh/learn.ninja/learn
+
+sevos/claude-code-marketplace@html-visualization 6 installs
+└ https://skills.sh/sevos/claude-code-marketplace/html-visualization
+
+neo-hack/supermario@codemermaid 6 installs
+└ https://skills.sh/neo-hack/supermario/codemermaid
+
+0x0f0f0f/research-engineering-skills@marimo-notebook-tests 6 installs
+└ https://skills.sh/0x0f0f0f/research-engineering-skills/marimo-notebook-tests
+
+agentparadise/agentic-skills@html-guide 6 installs
+└ https://skills.sh/agentparadise/agentic-skills/html-guide
+
+mommocmoc/quantbot-camp-pure@quantbot-camp-pure 5 installs
+└ https://skills.sh/mommocmoc/quantbot-camp-pure/quantbot-camp-pure
+
+babyworm/rtl-agent-team@rat-tutorial 5 installs
+└ https://skills.sh/babyworm/rtl-agent-team/rat-tutorial
+
+ernesgonzalez33/claude-skill-diagram-generator@doc-flow-diagram-generator 5 installs
+└ https://skills.sh/ernesgonzalez33/claude-skill-diagram-generator/doc-flow-diagram-generator
+
+witqq/agentic-report@agentic-report 4 installs
+└ https://skills.sh/witqq/agentic-report/agentic-report
+
+jackjin1997/clawforge@codebase-to-course 4 installs
+└ https://skills.sh/jackjin1997/clawforge/codebase-to-course
+
+skills.volces.com@learn-cog 4 installs
+└ https://skills.sh/skills.volces.com/learn-cog
+
+cedricmatalog/codebase-to-course@codebase-to-course 3 installs
+└ https://skills.sh/cedricmatalog/codebase-to-course/codebase-to-course
+
+zeroxzhang/zerox-skills@zerox-paper-to-course 3 installs
+└ https://skills.sh/zeroxzhang/zerox-skills/zerox-paper-to-course
+
+zeroxzhang/paper-to-course@paper-to-course 3 installs
+└ https://skills.sh/zeroxzhang/paper-to-course/paper-to-course
+
+warrenzhu050413/warren-claude-code-plugin-marketplace@documentation-tutorial 3 installs
+└ https://skills.sh/warrenzhu050413/warren-claude-code-plugin-marketplace/documentation-tutorial
+
+smithery.ai@html-visualization 3 installs
+└ https://skills.sh/smithery.ai/html-visualization
+
+dworzycp/ai-adventure-book-skill@adventure-book 3 installs
+└ https://skills.sh/dworzycp/ai-adventure-book-skill/adventure-book
+
+personwiseai/skills@personwise-developer-quickstart 3 installs
+└ https://skills.sh/personwiseai/skills/personwise-developer-quickstart
+
+peterfriese/swift-docc-skills@swift-docc-tutorials 2 installs
+└ https://skills.sh/peterfriese/swift-docc-skills/swift-docc-tutorials
+
+quantumquirkxyz/skills-quirk@skill-tutor 2 installs
+└ https://skills.sh/quantumquirkxyz/skills-quirk/skill-tutor
+
+smithery.ai@guiding-users 2 installs
+└ https://skills.sh/smithery.ai/guiding-users
+
+gerfalcon/codelab-publisher-skill@codelab-publisher 2 installs
+└ https://skills.sh/gerfalcon/codelab-publisher-skill/codelab-publisher
+
+alistairvu/dotfiles@codebase-to-course 2 installs
+└ https://skills.sh/alistairvu/dotfiles/codebase-to-course
+
+webreactiva/make-it-learnable-skill@make-it-learnable 2 installs
+└ https://skills.sh/webreactiva/make-it-learnable-skill/make-it-learnable
+
+pengqianhan/open-paper-skills@explain-paper-html 2 installs
+└ https://skills.sh/pengqianhan/open-paper-skills/explain-paper-html
+
+dvdksn/learn-docker@learning-docker 2 installs
+└ https://skills.sh/dvdksn/learn-docker/learning-docker
+
+smithery.ai@learning-medusa 2 installs
+└ https://skills.sh/smithery.ai/learning-medusa
+
+caocuong2404/medusa-agent-skills@learning-medusa 2 installs
+└ https://skills.sh/caocuong2404/medusa-agent-skills/learning-medusa
+
+manutej/ceti-lookbook@shadcn-motion 2 installs
+└ https://skills.sh/manutej/ceti-lookbook/shadcn-motion
+
+sgobet/ai-powered-youtube-workflow-to-share-@video-presentation-skill 2 installs
+└ https://skills.sh/sgobet/ai-powered-youtube-workflow-to-share-/video-presentation-skill
+
+lorilu-studio/threejs-skill-tutorials@threejs-interaction 2 installs
+└ https://skills.sh/lorilu-studio/threejs-skill-tutorials/threejs-interaction
+
+dkyazzentwatwa/supernavigator@nav-onboard 2 installs
+└ https://skills.sh/dkyazzentwatwa/supernavigator/nav-onboard
+
+cellcog/skills@tutoring-education-cellcog 2 installs
+└ https://skills.sh/cellcog/skills/tutoring-education-cellcog
+
+smithery.ai@buck2-rule-basics 1 install
+└ https://skills.sh/smithery.ai/buck2-rule-basics
+
+googleads/google-ads-api-developer-assistant@assistant-tutorial 1 install
+└ https://skills.sh/googleads/google-ads-api-developer-assistant/assistant-tutorial
+
+nityeshaga/claude-home-base@explorable-explanation 1 install
+└ https://skills.sh/nityeshaga/claude-home-base/explorable-explanation
+
+cursor-js/skills@cursor-js 1 install
+└ https://skills.sh/cursor-js/skills/cursor-js
+
+liascript/liaskill@liascript-course 1 install
+└ https://skills.sh/liascript/liaskill/liascript-course
+
+noricetoday/skills@learn-by-reading 1 install
+└ https://skills.sh/noricetoday/skills/learn-by-reading
+
+tsukhani/jclaw@codebase-to-course 1 install
+└ https://skills.sh/tsukhani/jclaw/codebase-to-course
+
+josix/agent-flow@explainer-design-system 1 install
+└ https://skills.sh/josix/agent-flow/explainer-design-system
+
+unlimitedxiq/consulting-pro-skills-pack@codebase-to-course 1 install
+└ https://skills.sh/unlimitedxiq/consulting-pro-skills-pack/codebase-to-course
+
+sufficientdaikon/archon@codebase-to-course 1 install
+└ https://skills.sh/sufficientdaikon/archon/codebase-to-course
+
+rshelekhov/dotfiles@codebase-to-course 1 install
+└ https://skills.sh/rshelekhov/dotfiles/codebase-to-course
+
+oil-oil/codebase-to-course@codebase-to-course 1 install
+└ https://skills.sh/oil-oil/codebase-to-course/codebase-to-course
+
+nexuslinkproductions/yuri-os@codebase-to-course 1 install
+└ https://skills.sh/nexuslinkproductions/yuri-os/codebase-to-course
+
+feahter/openclaw-tools@codebase-to-course 1 install
+└ https://skills.sh/feahter/openclaw-tools/codebase-to-course
+
+boboegg/ai-resources@codebase-to-course 1 install
+└ https://skills.sh/boboegg/ai-resources/codebase-to-course
+
+skills.volces.com@codebase-to-course 1 install
+└ https://skills.sh/skills.volces.com/codebase-to-course-generator
+
+ship-with-ai/n8n-to-course@n8n-to-course 1 install
+└ https://skills.sh/ship-with-ai/n8n-to-course/n8n-to-course
+
+cz-33-ai/docs-to-course@docs-to-course 1 install
+└ https://skills.sh/cz-33-ai/docs-to-course/docs-to-course
+
+mounchons/agentmarketplace@brain-howto 1 install
+└ https://skills.sh/mounchons/agentmarketplace/brain-howto
+
+curiosity-ai/neko@lesson 1 install
+└ https://skills.sh/curiosity-ai/neko/lesson
+
+spacecabbage/elixir-phoenix-tutorial@begin 1 install
+└ https://skills.sh/spacecabbage/elixir-phoenix-tutorial/begin
+
+smithery.ai@jupyter-educational-notebook 1 install
+└ https://skills.sh/smithery.ai/jupyter-educational-notebook
+
+ddttom/webcomponents-with-eds@jupyter-educational-notebook 1 install
+└ https://skills.sh/ddttom/webcomponents-with-eds/jupyter-educational-notebook
+
+pantani/tdmcp@td-trend-scout 1 install
+└ https://skills.sh/pantani/tdmcp/td-trend-scout
+

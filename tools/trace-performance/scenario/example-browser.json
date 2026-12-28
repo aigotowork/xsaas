@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "kind": "scenario-browser-private",
+  "scenarioId": "teams-workflow",
+  "environment": "fixture",
+  "release": "synthetic-v1",
+  "startedAtMs": 1000,
+  "durationMs": 1500,
+  "status": "completed",
+  "issues": [],
+  "droppedRequests": 0,
+  "limitations": [
+    "page_only_worker_network_unobserved",
+    "decoded_size_unavailable_from_request_events"
+  ],
+  "interactions": [
+    {
+      "id": "step-1",
+      "label": "Open teams",
+      "kind": "click",
+      "startMs": 0,
+      "endMs": 700,
+      "status": "completed"
+    },
+    {
+      "id": "step-2",
+      "label": "Refresh session",
+      "kind": "operation",
+      "startMs": 1000,
+      "endMs": 1400,
+      "status": "completed"
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "category": "document",
+      "responseMs": 100,
+      "endMs": 150,
+      "status": "completed",
+      "statusCode": 200,
+      "encodedBytes": 1200,
+      "decodedBytes": null,
+      "transferBytes": 1500,
+      "cacheSource": "service-worker",
+      "edgeCache": "DYNAMIC",
+      "id": "request-1",
+      "interactionId": "step-1",
+      "pathname": "/en/dashboard/teams",
+      "cfRay": "1111111111111111-NRT",
+      "startMs": 1
+    },
+    {
+      "method": "GET",
+      "category": "asset",
+      "responseMs": null,
+      "endMs": null,
+      "status": "unfinished",
+      "statusCode": null,
+      "encodedBytes": null,
+      "decodedBytes": null,
+      "transferBytes": null,
+      "cacheSource": "unknown",
+      "edgeCache": "DYNAMIC",
+      "id": "request-2",
+      "interactionId": "step-1",
+      "pathname": "/files/PRIVATE-PATH-SENTINEL",
+      "cfRay": null,
+      "startMs": 3
+    },
+    {
+      "method": "GET",
+      "category": "api",
+      "responseMs": 1100,
+      "endMs": 1150,
+      "status": "completed",
+      "statusCode": 200,
+      "encodedBytes": 1200,
+      "decodedBytes": null,
+      "transferBytes": 1500,
+      "cacheSource": "unknown",
+      "edgeCache": "DYNAMIC",
+      "id": "request-3",
+      "interactionId": "step-2",
+      "pathname": "/api/get-session",
+      "cfRay": "2222222222222222-NRT",
+      "startMs": 1005
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+@use "./color-highlight-button.tokens";
+
+.tiptap-button-highlight {
+  position: relative;
+  width: var(--tt-highlight-swatch-size);
+  height: var(--tt-highlight-swatch-size);
+  margin: 0 var(--tt-highlight-swatch-overlap);
+  border-radius: var(--tt-radius-xl);
+  background-color: var(--highlight-color);
+  transition: transform var(--tt-transition-duration-default) ease;
+
+  &::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    border-radius: inherit;
+    box-sizing: border-box;
+    border: var(--border-width) solid var(--highlight-color);
+    filter: brightness(var(--tt-highlight-edge-brightness));
+    mix-blend-mode: multiply;
+
+    .dark & {
+      filter: brightness(var(--tt-highlight-edge-brightness));
+      mix-blend-mode: lighten;
+    }
+  }
+}
+
+.simple-editor-wrapper .ant-btn,
+.ant-popover .ant-btn {
+  &[data-active-state="on"] {
+    .tiptap-button-highlight {
+      &::after {
+        filter: brightness(var(--tt-highlight-edge-active-brightness));
+      }
+    }
+  }
+
+  .dark & {
+    &[data-active-state="on"] {
+      .tiptap-button-highlight {
+        &::after {
+          // Andere Eigenschaft für .dark Kontext
+          filter: brightness(var(--tt-highlight-edge-active-brightness));
+        }
+      }
+    }
+  }
+}

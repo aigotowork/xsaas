@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "pro-entitlements",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "工作区容量权益包",
+  "description": "组织工作区容量效果。基础与叠加效果依照各权益定义中的合并规则计算。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

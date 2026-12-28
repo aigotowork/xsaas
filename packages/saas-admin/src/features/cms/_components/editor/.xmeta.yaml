@@ -1,0 +1,4 @@
+schema: package
+description: "CMS editor composition and product adapters; this is a business component boundary, not a foundation primitive."
+content: |
+  Requires the admin Ant Design provider, locale messages and generated browser HTTP operations. Use SimpleEditor for CMS forms. Reusable editor controls and schemas live in packages/ui/src/editor; never import this directory from the foundation.

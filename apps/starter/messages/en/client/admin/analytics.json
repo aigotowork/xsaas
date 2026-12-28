@@ -1,0 +1,300 @@
+{
+  "Client": {
+    "Admin": {
+      "Analytics": {
+        "inspectEvent": "Inspect {event} contract",
+        "deliverySnapshot": "Local rows available",
+        "deliveryNotAvailable": "Local status unavailable",
+        "deliverySummary": "Pending {pending, number} · retry {retry, number} · unknown {unknown, number}",
+        "title": "Analytics",
+        "description": "Choose a business question, inspect its measurement rules and copy a GA query.",
+        "configuration": "Collection configuration",
+        "openConfiguration": "Open configuration",
+        "missingConfiguration": "Missing or invalid configuration",
+        "observationLimit": "GA observes consented browser identities only; blocking, processing delay, thresholds and missing attribution affect results. A valid consent context does not prove a fresh GA session; delayed server facts may lack session-channel attribution.",
+        "localDelivery": "Local delivery snapshot",
+        "browserConfigured": "Browser ready to attempt",
+        "serverConfigured": "Server ready to attempt",
+        "yes": "Yes",
+        "no": "No",
+        "deliveryUnavailable": "Local delivery data is unavailable. No zero counts or delivery outcome can be inferred.",
+        "deliveryLimit": "Counts describe retained local outbox rows at page load, not a selected GA date range. HTTP accepted does not prove ingestion or appearance in GA reports. Refresh the page for a new snapshot.",
+        "openJobs": "Open scheduled jobs",
+        "category": "Business area",
+        "allCategories": "All business areas",
+        "filters": "Filters",
+        "search": "Search questions, events or fields",
+        "reset": "Reset filters",
+        "scenarioDirectory": "Analysis scenarios",
+        "scenarioCount": "{count, number} scenarios",
+        "chooseScenario": "Choose a scenario",
+        "emptyScenarios": "No scenarios match these filters.",
+        "unknownScenario": "The requested scenario is unavailable in this selection.",
+        "denominator": "Population and denominator",
+        "dateWindow": "Report window",
+        "windowValue": "Previous {days, number} complete days through yesterday, in Property timezone",
+        "conversionWindow": "Per-step Within interval",
+        "conversionValue": "Within {days, number} days after the previous step (not a total entry deadline)",
+        "notSpecified": "No ordered conversion window",
+        "unit": "Counting unit",
+        "technique": "GA technique",
+        "dimensions": "Dimensions",
+        "metrics": "Metrics",
+        "exploreSteps": "GA UI steps",
+        "limitations": "Limits and interpretation",
+        "fallback": "Authoritative business source",
+        "copySteps": "Copy GA steps",
+        "copyJson": "Copy request JSON",
+        "copyEndpoint": "Copy endpoint",
+        "events": "Events / funnel steps",
+        "optionalEvents": "Optional product steps",
+        "noGaEvents": "No GA events; use the owning operational source.",
+        "prerequisites": "Required product capabilities",
+        "noCapabilities": "No additional capability required",
+        "wiringUnverified": "Wiring describes the producers present in source, within their documented scope. Deployment switches, consent, configuration and observed GA data remain separate checks.",
+        "querySetup": "Data API setup",
+        "queryRequirements": "Replace the Property ID placeholder in the endpoint with a numeric Property ID. Supply your own OAuth credentials with Property read access in your API client. Register the listed event-scoped custom dimensions in GA Admin → Custom definitions; changes are not retroactive. The JSON is a request body; it contains no credentials.",
+        "queryLimits": "GA observes consented browser identities only; blocking, processing delay, thresholds and missing attribution affect results. A valid consent context does not prove a fresh GA session; delayed server facts may lack session-channel attribution.\nCheck dimensions/metrics with Data API checkCompatibility and metadata; inspect thresholding, sampling and rowCount, then paginate if needed. runReport counts do not prove event order.\nProperty ID is not Measurement ID. Requires OAuth and Property read access; no token or API secret belongs in this recipe. Custom definitions are event-scoped and not retroactive.",
+        "requestBody": "Data API request body",
+        "customDefinitions": "Required custom dimensions",
+        "none": "None",
+        "eventName": "Event name / source",
+        "meaning": "Durable fact / meaning",
+        "requiredFields": "Required parameters",
+        "optionalFields": "Optional parameters",
+        "keyEvent": "Suggested key event",
+        "eventDeclarations": "Event contract directory",
+        "emptyEvents": "No events match these filters.",
+        "fieldValues": "Allowed field values and GA setup",
+        "customDefinitionSetup": "Register these event-scoped parameters in GA Admin → Custom definitions before using their customEvent: dimensions. Suggested key events require a separate GA Admin setting.",
+        "privacyFields": "Only registered safe values are allowed. Item identifiers and names come from the published catalog; no personal IDs, raw search queries, tenant text or queue payloads are displayed.",
+        "states": {
+          "off": "Feature off",
+          "incomplete": "Configuration incomplete",
+          "configured-to-attempt": "Ready to attempt collection"
+        },
+        "deliveryStates": {
+          "pending": "Pending",
+          "retry": "Retry scheduled",
+          "accepted": "HTTP accepted (ingestion unverified)",
+          "unknown": "Transport outcome unknown",
+          "skipped": "Skipped",
+          "expired": "Expired"
+        },
+        "views": {
+          "analysis": "Scenario analysis",
+          "queries": "Data API queries",
+          "events": "Event contracts"
+        },
+        "categories": {
+          "acquisition": "Acquisition",
+          "account": "Accounts and identity",
+          "collaboration": "Workspace collaboration",
+          "commerce": "Catalog and commerce",
+          "content": "Pages, actions and search",
+          "operations": "Machine operations"
+        },
+        "units": {
+          "users": "Observed users",
+          "events": "Events",
+          "transactions": "Transactions",
+          "items": "Item units"
+        },
+        "techniques": {
+          "funnel": "Closed funnel exploration",
+          "free_form": "Free form exploration",
+          "none": "Operational source only"
+        },
+        "capabilities": {
+          "accounts": "Accounts",
+          "email_verification": "Email verification",
+          "workspaces": "Workspaces",
+          "invitations": "Invitations",
+          "catalog": "Published catalog",
+          "checkout": "Checkout",
+          "payments": "Confirmed payments",
+          "refunds": "Confirmed refunds",
+          "search": "Submitted search"
+        },
+        "sources": {
+          "browser": "Browser",
+          "auth": "Authentication",
+          "workspace": "Workspace",
+          "commerce": "Commerce"
+        },
+        "scenarios": {
+          "acquisition": {
+            "title": "Acquisition to explicit workspace adoption",
+            "question": "Which session channels bring signups, verification and explicit workspace adoption?",
+            "denominator": "Consented browser users entering session_start in the same closed funnel and observation window; not all account rows.",
+            "steps": "Explore → Funnel exploration; closed user funnel, selected report dates are the last 30 complete days.\nAdd session_start → sign_up → email_verified → workspace_created; allow intervening events and set Within 30 days after the previous step on each transition.\nWithin is per step, not a total 30-day activation deadline from entry. Selected dates truncate visible follow-up; use D1 for an exact entry-cohort deadline.\nBreak down by session channel or sessionSourceMedium, not first-user acquisition scope.\nAppend a product-owned first-value event only after its durable success contract exists.",
+            "limits": "The query is a signup breakdown, not ordered activation conversion. Workspace creation is adoption, not a generic first-value event. Automatic personal-workspace bootstrap is excluded; personal-only products must replace that step with their own durable first-value event.\nExplore Within applies after the previous step; report dates truncate follow-up rather than give an entry cohort equal observation time. Exact 30-day activation cohorts and P50/P95 timing require D1.",
+            "fallback": "Full signup cohort joined to verification, explicit workspace creation and the product's first-value fact within the same 30-day window.",
+            "queryQuestions": "Which session channels produced observed signup events and users?"
+          },
+          "authentication": {
+            "title": "Registration and login methods",
+            "question": "Which enabled authentication methods do users choose?",
+            "denominator": "Each event's observed users separately; repeated login events are not new accounts.",
+            "steps": "Explore → Free form; use method rows and separate exact sign_up and login filters.\nCompare event counts with users; use the acquisition funnel for subsequent activation.",
+            "limits": "A user's repeated logins can exceed user counts. Existing OAuth accounts and linking do not count as sign_up.",
+            "fallback": "Authoritative new accounts and durable authentication facts, where retained; never infer login from session hydration.",
+            "queryQuestions": "Which methods create new accounts?\nWhich methods authenticate returning users?"
+          },
+          "collaboration": {
+            "title": "Workspace and invitation adoption",
+            "question": "Are people explicitly creating workspaces, inviting collaborators and accepting invitations?",
+            "denominator": "Observed event counts and distinct browser users per event; invite_accepted / invite_sent is not a linked invitation acceptance rate.",
+            "steps": "Explore → Free form; rows eventName with exact workspace_created, invite_sent and invite_accepted filters.\nBreak down by workspace_type; member_role exists only on invitation events.\nDo not build a same-user sent → accepted funnel: sender and recipient are different people.",
+            "limits": "No workspace/invitation IDs enter GA. It cannot join sender and recipient or calculate tenant adoption or exact acceptance.",
+            "fallback": "Invitations created in a fixed cohort window joined by invitation identity to memberships accepted within 7 days; denominator includes pending/expired invitations.",
+            "queryQuestions": "How much observed collaboration activity occurred?"
+          },
+          "catalog_browsing": {
+            "title": "Plan and item browsing",
+            "question": "Which purchasable plans and add-ons are seen, selected and inspected?",
+            "denominator": "Item-list exposures for list selection; detail item views are a separate population. Repeated exposure is not a unique shopper.",
+            "steps": "Explore → Free form; compare list views and list selections using the same list/item and date filters.\nUse a separate itemId report for detail views; do not call a price-grid exposure view_item.\nIf detail follows selection, configure a funnel in that actual order; some products have no detail or selection step.",
+            "limits": "Divide selections by list exposures only after matching window/list/item filters; this is an exposure ratio, not user conversion.\nCatalog must use stable public IDs and names; no Stripe Price IDs or private product descriptions.",
+            "fallback": "Released sale selections and verified provider prices define availability; neither system records browsing unless a separate consented source exists.",
+            "queryQuestions": "Which lists and items were actually shown?\nWhich listed items were actively selected?\nWhich item details were viewed?"
+          },
+          "checkout_funnel": {
+            "title": "Item detail to confirmed payment",
+            "question": "Where do observed shoppers drop between detail, usable checkout and confirmed payment?",
+            "denominator": "Consented browser users entering view_item in a closed ordered funnel; purchase users divided by entrants, not purchases divided by checkout events.",
+            "steps": "Explore → Funnel exploration; closed view_item → begin_checkout → purchase, selected dates last 28 complete days, intervening events allowed.\nSet Within 7 days after the previous step on each transition. This permits up to 14 days across two transitions; it is not a total 7-day conversion deadline.\nAdd select_item only where real product navigation places it; each added transition has its own Within interval.\nUse supported event/user breakdowns. Item-scoped metrics belong in the separate item report; check compatibility before item conditions.\nbegin_checkout means provider session created; purchase requires confirmed positive payment with the same consented attribution context.",
+            "limits": "runReport cannot enforce order, elapsed time, closed-funnel membership or same-item joins. Event-count ratios are not funnel conversion.\nExplore Within limits each transition. Selected dates truncate follow-up; an exact total 7-day entry-to-purchase cohort requires D1 or a separately verified API query.\nMissing consent/client identity, expired attribution or payment after the window creates gaps. runFunnelReport uses a separate v1alpha contract and is not generated here.",
+            "fallback": "Durable checkout attempts joined to canonical confirmed economic transactions within 7 days; reconcile all provider payments, including those unobservable in GA.",
+            "queryQuestions": "Which funnel steps have observed activity? (not conversion)"
+          },
+          "purchase_trend": {
+            "title": "Confirmed purchase trend",
+            "question": "How do observed transaction counts and gross merchandise revenue change over time?",
+            "denominator": "Confirmed positive economic transactions, once per canonical transaction_id; one invoice with several items is one purchase.",
+            "steps": "Explore → Free form; rows date (or yearWeek/yearMonth), exact eventName = purchase.\nUse ecommercePurchases for transactions and grossPurchaseRevenue for gross observed revenue; avoid item dimensions in this transaction report.\nCompare equal complete periods in Property timezone, request an explicit reporting currency when operating across currencies.",
+            "limits": "Missing reliable value is omitted, never replaced by list price. Report currency conversion is GA's reporting policy, not provider settlement.\nDo not sum transaction counts across item rows or treat gross revenue as MRR/net revenue. Renewals outside consent context remain only in billing.",
+            "fallback": "All canonical confirmed payments grouped by original occurrence date and currency; aggregate invoice lines once and reconcile provider settlement.",
+            "queryQuestions": "What is the daily observed confirmed purchase trend?"
+          },
+          "item_purchase_mix": {
+            "title": "Purchased item mix",
+            "question": "Which catalog items and quantities contribute observed sales?",
+            "denominator": "Purchased item units in the same window, not invoice count or distinct customers.",
+            "steps": "Reports → Monetization → Ecommerce purchases, or Explore → Free form.\nRows itemId/itemName; exact purchase filter; metrics itemsPurchased and itemRevenue.\nCompute mix as an item's units divided by all observed item units with the same filters; do not use user metrics as an item denominator.",
+            "limits": "Item revenue requires reliable discounted unit prices. Fractional minor-unit allocation may omit item price while transaction value remains reliable.\nNo arbitrary item ID filter is copied from tenant data; use only the published safe catalog.",
+            "fallback": "Canonical paid invoice lines joined to pinned catalog revisions, discounted net line amounts and actual quantities.",
+            "queryQuestions": "Which items make up observed purchases?"
+          },
+          "refund_trend": {
+            "title": "Confirmed refunds",
+            "question": "How do actual observed refund amounts and affected items change?",
+            "denominator": "Confirmed refund facts during the report window; several partial refunds may reference one original purchase.",
+            "steps": "Explore → Free form; exact eventName = refund, date rows and eventCount/refundAmount metrics.\nUse a separate itemId/itemRefundAmount report only when refund item allocation is reliable.\nA refund in this window may refer to a purchase in an earlier window; do not divide by this window's purchases to claim a cohort refund rate.",
+            "limits": "Refund transaction_id equals original purchase identity; deduplication uses each refund fact, not transaction_id alone.\nCancellation, chargeback/dispute and entitlement reversal are not refund. GA provides no general exactly-once refund guarantee.",
+            "fallback": "Confirmed refund facts joined to original canonical payments and purchase cohorts; calculate partial/full refund rates, currency-specific net revenue and reconciliation.",
+            "queryQuestions": "When were actual refunds observed?\nWhich reliably allocated items were refunded?"
+          },
+          "subscription_lifecycle": {
+            "title": "Subscription lifecycle signals",
+            "question": "Which actual subscription state transitions were observed?",
+            "denominator": "Observed effective state transitions, not active subscriptions or recurring revenue.",
+            "steps": "Explore → Free form; exact subscription_status_changed filter, rows subscription_status.\nInterpret canceled/ended only at their effective domain transition; a scheduled cancellation is not ended.",
+            "limits": "Snapshot reads are not transitions. Status does not imply payment, churn denominator or MRR; no subscription identity enters GA.",
+            "fallback": "Subscription lifecycle histories with effective timestamps and active-at-window-start population for actual churn/MRR.",
+            "queryQuestions": "What actual subscription transitions were observed?"
+          },
+          "content_actions": {
+            "title": "Content and product actions",
+            "question": "Which public content types and registered actions do observed visitors use?",
+            "denominator": "Observed page visits and CTA activations separately; without a CTA impression event, clicks/page views is not a button CTR.",
+            "steps": "Explore → Free form; separate page_view and cta_click exact-filter reports.\nUse page_type/app_locale for views, cta_id/placement for actions.\nFor content-to-signup sequence, create a closed page_view → cta_click → sign_up user funnel with an exact registered cta_id condition and fixed observation window.",
+            "limits": "Private pages use safe templates and fixed titles; no raw query, object identifier, DOM text or tenant title.\nCTA activation expresses intent, not successful signup/payment. Views and clicks have different exposure populations.",
+            "fallback": "Persisted signup or contact outcomes for all users; historical browsing and impressions cannot be reconstructed from business rows.",
+            "queryQuestions": "Which safe page types were visited?\nWhich registered actions and placements were activated?"
+          },
+          "site_search": {
+            "title": "Search use and result coverage",
+            "question": "How often does a submitted search produce no results?",
+            "denominator": "Completed submitted searches in the same search_scope and window; zero-result events divided by all such events.",
+            "steps": "Explore → Free form; exact site_search filter, search_scope and result_count_bucket rows.\nCompute bucket 0 eventCount / all bucket eventCount within the same scope/window; never sum distinct users across buckets.",
+            "limits": "No search_term, autocomplete, keystrokes or raw query. This custom event deliberately avoids GA's recommended search and automatic site-search collection.",
+            "fallback": "Approved aggregate search-service counts if retained; raw queries are not required and cannot be recovered from GA.",
+            "queryQuestions": "How many completed searches return results in each scope?"
+          },
+          "machine_operations": {
+            "title": "API, MCP and mail operations",
+            "question": "Which machine operations or mail delivery outcomes changed?",
+            "denominator": "API calls, tool operations and mail delivery facts in their own systems; never browser sessions.",
+            "steps": "Use API usage, audit/tracing and mail task/delivery state; this is not a GA report.",
+            "limits": "Machine clients and recipients do not share the GA consent/browser population. Mail opens do not prove deliberate interaction.",
+            "fallback": "Calls, operation outcomes, costs and confirmed mail delivery from the owning domain; account for tracing sampling.",
+            "queryQuestions": "No GA query applies. Use API usage, audit/tracing and mail delivery records from their owning systems."
+          }
+        },
+        "eventFacts": {
+          "page_view": "Consented current page or committed pathname navigation; exclude query/hash-only changes.",
+          "cta_click": "Activation of a registered enabled CTA; not the subsequent business result.",
+          "site_search": "A submitted search completed; no autocomplete, raw query or search_term.",
+          "sign_up": "First durable account insert through native signup or OAuth; subsequent mail/session failure does not undo it. Existing accounts, OAuth linking and Passkey enrollment excluded.",
+          "login": "Existing account's explicit authentication established a session; signup, session refresh and hydration excluded.",
+          "email_verified": "Valid token or trusted provider verified-email claim caused the first durable verified state.",
+          "workspace_created": "Explicit user-requested workspace creation committed; automatic bootstrap excluded.",
+          "invite_sent": "New invitation insert committed; pending resend, unique collision and blocklist refusal excluded. Mail delivery is separate.",
+          "invite_accepted": "Verified invitation caused new membership or inactive membership reactivation; existing active membership/replay excluded.",
+          "view_item_list": "A published purchasable list was actually displayed; prefetch excluded.",
+          "view_item": "Published purchasable item details were actually viewed; list-only exposure excluded.",
+          "select_item": "User actively selected an item from a registered list.",
+          "begin_checkout": "Provider created a usable checkout session; failed creation and replay excluded.",
+          "purchase": "Complete economic transaction has confirmed positive payment; aggregate invoice lines once.",
+          "refund": "Actual confirmed refund references original purchase transaction; cancellation and dispute excluded.",
+          "subscription_status_changed": "Actual subscription lifecycle transition; scheduled cancellation is not ended."
+        },
+        "sourceCoverage": "Source coverage",
+        "catalogSummary": "{visible, number} / {total, number} event types",
+        "coverageSummary": "{wired, number} / {total, number} declared event types wired",
+        "automaticEventDependency": "Automatic Google tag event; depends on a working consented tag and must be verified in the Property.",
+        "eventSource": "Event source",
+        "allSources": "All event sources",
+        "allWiring": "All wiring states",
+        "sourceLocations": "Producer source paths",
+        "noProducer": "No producer in the template; requires a product implementation.",
+        "gaRecommended": "GA recommended event",
+        "wiring": {
+          "wired": "Wired in source",
+          "product_extension": "Product extension"
+        },
+        "coverage": {
+          "wired": "Declared producers wired",
+          "partial": "Some producers missing",
+          "product_extension": "Product implementation required",
+          "operational": "Operational source only"
+        },
+        "wiringNotes": {
+          "approved_routes": "Only approved routes and safe page templates are covered. Dynamic content and unknown routes are excluded; source attribution is limited to approved referrer origins, without campaign or UTM text.",
+          "declared_ctas": "Only explicitly registered enabled CTAs are covered; arbitrary clicks and business outcomes are excluded.",
+          "search_completion_required": "The current docs search only provides debounced autocomplete and navigation. A product-owned submitted-and-completed search callback is required; no search terms are collected.",
+          "pricing_only": "Only published, purchasable native catalog entries on pricing and currencies accepted by the shared commerce policy are covered. Free or unavailable offers are excluded; collection requires current consent, a ready tag and a visible document on the matching pricing route and locale.",
+          "explicit_workspace_only": "Only explicit workspace creation is covered. Automatic personal-workspace bootstrap is excluded and is not account activation or first product value.",
+          "browser_attribution": "Requires a valid consented browser context. Missing or expired attribution is skipped; source wiring does not make business facts fully observable or recoverable in GA.",
+          "native_commerce_only": "Only supported native commerce facts with safe catalog and attribution context are covered. Legacy subscriptions and unrelated provider events are not inferred.",
+          "product_detail_required": "The template has no independent item-detail screen. A real product detail view must be implemented before this event can be produced.",
+          "viewport_per_card": "An item-list event is queued locally when a card is actually visible in the viewport, once while that mounted card's event payload stays unchanged. A payload change or remount can count again; compare item-scoped exposures, not whole-grid visits or unique shoppers.",
+          "billing_link_only": "Only trusted primary or keyboard activation of the card billing-review link counts as selection. It does not preselect an item in billing, create checkout or imply payment."
+        },
+        "setupGuide": "Collection setup and GA tasks",
+        "openResources": "Open resource directory",
+        "setupProperty": "Use a dedicated GA4 Property for each product and environment. Create or select one Web stream; its Measurement ID and Measurement Protocol secret must belong to the same stream. These tasks are manual; Admin does not create Google resources.",
+        "setupSwitch": "Deployment switch, false by default. Enable only after the target and consent flow are prepared; it does not replace explicit consent or prove collection.",
+        "setupMeasurement": "Public G- identifier from GA Admin → Data streams → Web. Required for browser collection; allowed in the safe browser configuration.",
+        "setupPropertyId": "Numeric Property ID from GA Admin → Property details. Used only for resource/report links; it does not enable collection and cannot be derived from the Measurement ID.",
+        "setupSecret": "Measurement Protocol secret from the same Web stream. Set it only as a Worker secret for server delivery; browser collection does not require it. Never put its value in this page, public configuration, logs or the repository.",
+        "setupEnhancedMeasurement": "In the Web stream Enhanced measurement settings, disable automatic history page changes, forms, site search, outbound clicks, downloads, scroll and video collection. Remove duplicate GA/GTM installations; this template owns manual page views.",
+        "setupKeyEvents": "Review and mark only appropriate suggested key events in GA Admin → Events:",
+        "setupProductScope": "Choose scenarios that match the actual product. Personal-only products need their own durable first-value step instead of explicit workspace creation. Missing producer extensions:",
+        "setupObservation": "In a dedicated test Property, verify consent and withdrawal, committed navigation, browser-to-business attribution and actual report appearance. Check Data API metadata and dimension/metric compatibility; save useful reports in GA. Local readiness, script load and HTTP acceptance do not prove collection. No GA queries are executed here.",
+        "producerScope": "Producer scope and limits"
+      }
+    }
+  }
+}

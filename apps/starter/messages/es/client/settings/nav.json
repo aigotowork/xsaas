@@ -1,0 +1,17 @@
+{
+  "Client": {
+    "Settings": {
+      "Nav": {
+        "settings": "Ajustes",
+        "overview": "Resumen",
+        "profile": "Perfil",
+        "security": "Seguridad",
+        "sessions": "Sesiones",
+        "apiMcp": "API y MCP",
+        "changePassword": "Cambiar contraseña",
+        "toastSigningOut": "Cerrando sesión...",
+        "toastSignOutError": "No se pudo cerrar la sesión"
+      }
+    }
+  }
+}

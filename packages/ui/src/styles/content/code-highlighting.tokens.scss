@@ -1,0 +1,34 @@
+$hljs-light: (
+  keyword: var(--tt-codeblock-keyword),
+  title: #6f42c1,
+  attr: #005cc5,
+  string: #032f62,
+  built-in: #e36209,
+  comment: #6a737d,
+  name: #22863a,
+  subst: #24292e,
+  section: #005cc5,
+  bullet: #735c0f,
+  addition: #22863a,
+  addition-bg: #f0fff4,
+  deletion: #b31d28,
+  deletion-bg: #ffeef0,
+);
+
+$hljs-dark: (
+  keyword: var(--tt-codeblock-keyword),
+  title: #d2a8ff,
+  attr: #79c0ff,
+  string: #a5d6ff,
+  built-in: #ffa657,
+  comment: #8b949e,
+  name: #7ee787,
+  subst: #e6edf3,
+  section: #1f6feb,
+  bullet: #f2cc60,
+  addition: #aff5b4,
+  addition-bg: #033a16,
+  deletion: #ffdcd7,
+  deletion-bg: #67060c,
+);
+

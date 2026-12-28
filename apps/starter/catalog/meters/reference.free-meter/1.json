@@ -1,0 +1,20 @@
+{
+  "id": "reference.free-meter",
+  "revision": 1,
+  "name": "reference.free-meter",
+  "kind": "meter",
+  "scope": {
+    "kind": "workspace"
+  },
+  "usageUnit": {
+    "id": "operation",
+    "maximum": 1000000
+  },
+  "debits": [],
+  "requiredFeatures": [
+    {
+      "id": "reference.operation-access",
+      "revision": 1
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "Client": {
+    "Admin": {
+      "Resources": {
+        "title": "Recursos externos",
+        "admin": "Administración",
+        "description": "Encuentra los servicios de este despliegue y abre sus consolas de administración.",
+        "sourceTitle": "Despliegue actual",
+        "sourceDescription": "Las ubicaciones proceden de la configuración del despliegue y los metadatos de compilación. Stripe también consulta la cuenta con las credenciales actuales, en modo de solo lectura y con tiempo limitado; si falla, se conservan los enlaces configurados o de plataforma. La consulta no verifica la disponibilidad de facturación ni el acceso al panel. Los enlaces externos se abren en otra pestaña.",
+        "directory": "Recursos del despliegue",
+        "unidentified": "Instancia sin identificar",
+        "account": "Cuenta",
+        "missingKeys": "Datos de ubicación que faltan",
+        "technicalDetails": "Identificadores y configuración",
+        "resourceId": "Identificador del recurso",
+        "bindings": "Vinculaciones",
+        "configurationKeys": "Claves de configuración",
+        "none": "Ninguno",
+        "openConfiguration": "Ver configuración del despliegue",
+        "empty": "Ningún recurso coincide con estos filtros.",
+        "resultCount": "{count, plural, one {# recurso coincidente} other {# recursos coincidentes}}",
+        "openAction": "{resource}: {action} (se abre en otra pestaña)",
+        "filters": {
+          "label": "Filtrar recursos",
+          "search": "Buscar recursos",
+          "placeholder": "Nombre, uso, vinculación o clave de configuración",
+          "provider": "Plataforma",
+          "category": "Uso",
+          "allProviders": "Todas las plataformas",
+          "allCategories": "Todos los usos",
+          "reset": "Borrar filtros"
+        },
+        "providers": {
+          "cloudflare": "Cloudflare",
+          "stripe": "Stripe",
+          "google": "Google",
+          "github": "GitHub"
+        },
+        "categories": {
+          "infrastructure": "Infraestructura",
+          "billing": "Facturación",
+          "analytics": "Analítica",
+          "identity": "Identidad",
+          "deployment": "Despliegue"
+        },
+        "scopes": {
+          "resource": "Entrada del recurso",
+          "service": "Entrada de plataforma"
+        },
+        "modes": {
+          "test": "Modo de prueba",
+          "live": "Modo real"
+        },
+        "actions": {
+          "overview": "Resumen",
+          "logs": "Registros",
+          "settings": "Configuración",
+          "prices": "Precios",
+          "webhooks": "Webhooks",
+          "reports": "Informes",
+          "performance": "Rendimiento",
+          "credentials": "Credenciales",
+          "actions": "Flujos de trabajo"
+        },
+        "kinds": {
+          "worker": {
+            "name": "Worker",
+            "purpose": "Ejecuta la aplicación y atiende solicitudes en el perímetro de la red."
+          },
+          "dns": {
+            "name": "DNS",
+            "purpose": "Administra el dominio del despliegue y sus registros DNS."
+          },
+          "d1": {
+            "name": "Base de datos D1",
+            "purpose": "Almacena los registros de la aplicación en la base de datos relacional configurada."
+          },
+          "kv": {
+            "name": "Espacio de nombres KV",
+            "purpose": "Almacena datos en caché y otros espacios de claves de la aplicación. Varias vinculaciones pueden compartir un espacio."
+          },
+          "r2": {
+            "name": "Bucket R2",
+            "purpose": "Almacena los archivos y medios utilizados por la aplicación."
+          },
+          "queue": {
+            "name": "Cola",
+            "purpose": "Transporta tareas en segundo plano para su procesamiento asíncrono."
+          },
+          "images": {
+            "name": "Imágenes",
+            "purpose": "Transforma y sirve las imágenes de la aplicación."
+          },
+          "emailSending": {
+            "name": "Envío de correo",
+            "purpose": "Envía correos de la aplicación mediante Cloudflare Email Sending."
+          },
+          "emailRouting": {
+            "name": "Enrutamiento de correo",
+            "purpose": "Dirige el correo entrante del dominio a los destinos configurados."
+          },
+          "turnstile": {
+            "name": "Turnstile",
+            "purpose": "Protege los formularios públicos con verificaciones contra bots."
+          },
+          "stripe": {
+            "name": "Cuenta de Stripe",
+            "purpose": "Administra pagos, precios, suscripciones y eventos de facturación en la cuenta y el modo indicados."
+          },
+          "analytics": {
+            "name": "Google Analytics",
+            "purpose": "Abre informes de una propiedad GA configurada explícitamente. La ubicación del informe no confirma que la recopilación esté activada."
+          },
+          "searchConsole": {
+            "name": "Search Console",
+            "purpose": "Revisa el rendimiento de búsqueda y la indexación de la propiedad de dominio o prefijo de URL configurada explícitamente."
+          },
+          "googleOAuth": {
+            "name": "Proyecto de Google OAuth",
+            "purpose": "Administra las credenciales de inicio de sesión con Google en el proyecto de Google Cloud configurado."
+          },
+          "github": {
+            "name": "Repositorio de GitHub",
+            "purpose": "Abre el repositorio de código y los flujos de automatización configurados para este despliegue."
+          }
+        },
+        "objects": {
+          "product": "Abrir producto en Stripe",
+          "price": "Abrir precio en Stripe",
+          "customer": "Abrir cliente en Stripe",
+          "subscription": "Abrir suscripción en Stripe",
+          "checkoutSession": "Buscar sesión de pago en Stripe",
+          "invoice": "Abrir factura en Stripe",
+          "paymentIntent": "Abrir pago en Stripe"
+        },
+        "identity": {
+          "credentials": "Cuenta identificada con las credenciales actuales de Stripe. El modo procede de la clave del servidor.",
+          "configuration": "La cuenta de las credenciales no se ha verificado. Los enlaces usan la cuenta configurada, si existe; de lo contrario, abren la plataforma.",
+          "conflict": "Configuración incompatible",
+          "conflictDescription": "Los enlaces usan la cuenta de las credenciales cuando se identifica y el modo derivado de la clave del servidor. La configuración esperada difiere; las operaciones de facturación conservan sus comprobaciones de admisión.",
+          "configuredAccount": "Cuenta esperada (STRIPE_ACCOUNT_ID)",
+          "expectedMode": "Modo esperado (STRIPE_MODE)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "extra-seats-yearly",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "按年增加席位容量",
+  "description": "按年度条款叠加席位容量。已有购买保留原商品与权益包的固定版本。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

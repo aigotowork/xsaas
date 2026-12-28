@@ -1,0 +1,300 @@
+{
+  "Client": {
+    "Admin": {
+      "Analytics": {
+        "inspectEvent": "查看 {event} 契约",
+        "deliverySnapshot": "本地记录可读",
+        "deliveryNotAvailable": "本地状态不可用",
+        "deliverySummary": "待投递 {pending, number} · 重试 {retry, number} · 结果未知 {unknown, number}",
+        "title": "分析",
+        "description": "选择业务问题，核对统计口径并复制 GA 查询。",
+        "configuration": "采集配置",
+        "openConfiguration": "打开配置",
+        "missingConfiguration": "缺失或无效的配置",
+        "observationLimit": "GA 仅观察已同意的浏览器身份；拦截、处理延迟、阈值和归因缺失都会影响结果。有效同意上下文不证明 GA 会话仍然新鲜，延迟的服务端事实可能没有会话渠道归因。",
+        "localDelivery": "本地投递快照",
+        "browserConfigured": "浏览器具备尝试条件",
+        "serverConfigured": "服务端具备尝试条件",
+        "yes": "是",
+        "no": "否",
+        "deliveryUnavailable": "无法读取本地投递数据，不能据此认定计数为零或推断投递结果。",
+        "deliveryLimit": "计数来自页面加载时保留的本地 outbox 记录，与 GA 查询日期范围不同。HTTP 已受理不代表事件已进入 GA 报告。刷新页面可读取新快照。",
+        "openJobs": "打开调度任务",
+        "category": "业务领域",
+        "allCategories": "全部业务领域",
+        "filters": "筛选",
+        "search": "搜索问题、事件或字段",
+        "reset": "重置筛选",
+        "scenarioDirectory": "分析场景",
+        "scenarioCount": "{count, number} 个场景",
+        "chooseScenario": "选择场景",
+        "emptyScenarios": "没有符合筛选条件的场景。",
+        "unknownScenario": "当前选择范围内没有请求的场景。",
+        "denominator": "统计对象与分母",
+        "dateWindow": "报告窗口",
+        "windowValue": "截至昨日的前 {days, number} 个完整自然日，按 Property 时区",
+        "conversionWindow": "相邻步骤 Within 间隔",
+        "conversionValue": "上一步后 {days, number} 天内（不是从进入起的总期限）",
+        "notSpecified": "不使用有序转化窗口",
+        "unit": "统计单位",
+        "technique": "GA 分析方式",
+        "dimensions": "维度",
+        "metrics": "指标",
+        "exploreSteps": "GA 界面操作步骤",
+        "limitations": "限制与解读",
+        "fallback": "权威业务数据源",
+        "copySteps": "复制 GA 步骤",
+        "copyJson": "复制请求 JSON",
+        "copyEndpoint": "复制端点",
+        "events": "事件／漏斗步骤",
+        "optionalEvents": "可选产品步骤",
+        "noGaEvents": "不使用 GA 事件，请查询所属运维数据源。",
+        "prerequisites": "依赖的产品能力",
+        "noCapabilities": "不依赖额外能力",
+        "wiringUnverified": "接线状态仅表示源码中已有的 producer 及其覆盖范围。部署开关、同意、配置和实际 GA 收数需分别核验。",
+        "querySetup": "Data API 准备",
+        "queryRequirements": "将端点的 Property ID 占位符替换为数字 Property ID，在自己的 API 客户端提供拥有 Property 读取权限的 OAuth 凭据。先在 GA 管理 → 自定义定义中注册列出的事件级维度；不追溯历史数据。JSON 是请求正文，不含凭据。",
+        "queryLimits": "GA 仅观察已同意的浏览器身份；拦截、处理延迟、阈值和归因缺失都会影响结果。有效同意上下文不证明 GA 会话仍然新鲜，延迟的服务端事实可能没有会话渠道归因。\n使用 Data API metadata 和 checkCompatibility 检查维度与指标兼容性，核对抽样、阈值及 rowCount，必要时用 offset 分页。runReport 计数不能证明事件顺序。\nProperty ID 与 Measurement ID 不同，需要 OAuth 及 Property 读取权限。自定义定义为事件级且不追溯历史数据。令牌和 API Secret 应留在配方之外。",
+        "requestBody": "Data API 请求正文",
+        "customDefinitions": "需要注册的自定义维度",
+        "none": "无",
+        "eventName": "事件名称／来源",
+        "meaning": "持久事实／含义",
+        "requiredFields": "必填参数",
+        "optionalFields": "可选参数",
+        "keyEvent": "建议标记为关键事件",
+        "eventDeclarations": "事件契约目录",
+        "emptyEvents": "没有符合这些筛选条件的事件。",
+        "fieldValues": "允许字段值与 GA 设置",
+        "customDefinitionSetup": "在 GA 管理 → 自定义定义中注册这些事件级参数后，才能使用对应 customEvent: 维度。建议的关键事件需另行在 GA 管理中设置。",
+        "privacyFields": "仅允许注册的安全值。商品标识和名称来自公开目录；此处不显示个人 ID、原始搜索词、租户文本或队列内容。",
+        "states": {
+          "off": "功能已关闭",
+          "incomplete": "配置不完整",
+          "configured-to-attempt": "具备尝试采集条件"
+        },
+        "deliveryStates": {
+          "pending": "待投递",
+          "retry": "等待重试",
+          "accepted": "HTTP 已受理（收数未核验）",
+          "unknown": "传输结果未知",
+          "skipped": "已跳过",
+          "expired": "已过期"
+        },
+        "views": {
+          "analysis": "场景分析",
+          "queries": "Data API 查询",
+          "events": "事件契约"
+        },
+        "categories": {
+          "acquisition": "获客",
+          "account": "账号与身份",
+          "collaboration": "工作区协作",
+          "commerce": "商品与交易",
+          "content": "页面、操作与搜索",
+          "operations": "机器运维"
+        },
+        "units": {
+          "users": "已观测用户",
+          "events": "事件",
+          "transactions": "交易",
+          "items": "商品件数"
+        },
+        "techniques": {
+          "funnel": "封闭漏斗探索",
+          "free_form": "自由形式探索",
+          "none": "仅查询运维数据源"
+        },
+        "capabilities": {
+          "accounts": "账号",
+          "email_verification": "邮箱验证",
+          "workspaces": "工作区",
+          "invitations": "邀请",
+          "catalog": "公开商品目录",
+          "checkout": "结账",
+          "payments": "已确认付款",
+          "refunds": "已确认退款",
+          "search": "提交搜索"
+        },
+        "sources": {
+          "browser": "浏览器",
+          "auth": "身份认证",
+          "workspace": "工作区",
+          "commerce": "商业交易"
+        },
+        "scenarios": {
+          "acquisition": {
+            "title": "获客到显式工作区采用",
+            "question": "哪些会话渠道带来注册、验证和主动创建工作区？",
+            "denominator": "同一封闭漏斗与观察窗口中进入 session_start 的已同意浏览器用户，不是全部账号。",
+            "steps": "探索 → 漏斗探索，选择封闭用户漏斗，报告日期为最近 30 个完整自然日。\n添加 session_start → sign_up → email_verified → workspace_created；允许中间事件，每次转换设置上一步后 Within 30 天。\nWithin 限制相邻步骤，不等于从进入起总共 30 天内激活。报告日期会截断后续观察，精确进入队列期限需查询 D1。\n按会话渠道或 sessionSourceMedium 拆分，不使用首次用户获客范围。\n只有产品已定义持久成功事实后，才能追加首次价值事件。",
+            "limits": "查询仅按来源拆分注册，不能证明有序激活转化。创建工作区属于采用行为，不代表产品的首次价值。自动初始化个人工作区不计入；仅有个人工作区的产品必须以自己的持久化首次价值事件替换此步骤。\nExplore 的 Within 时限从上一步开始计算；报告日期会截断后续观察，不会让同批进入用户获得相同的观察时长。精确分析同批进入用户在 30 天内的激活情况及 P50/P95 耗时，需查询 D1。",
+            "fallback": "同一 30 天窗口内，将完整注册队列与验证、主动创建工作区及产品首次价值事实关联。",
+            "queryQuestions": "哪些会话渠道产生已观测注册事件与用户？"
+          },
+          "authentication": {
+            "title": "注册与登录方式",
+            "question": "用户选择哪些已启用的认证方式？",
+            "denominator": "分别统计每类事件的已观测用户；重复登录不是新增账号。",
+            "steps": "探索 → 自由形式；按 method 分行，分别对 sign_up 和 login 使用精确过滤。\n比较事件次数和用户数；后续激活使用获客漏斗。",
+            "limits": "同一用户的多次登录可能超过用户数。已有 OAuth 账号与账号关联不计 sign_up。",
+            "fallback": "查询全量新账号及已保留的持久认证事实，不能从会话加载推断登录。",
+            "queryQuestions": "哪些方式创建新账号？\n哪些方式认证回访用户？"
+          },
+          "collaboration": {
+            "title": "工作区与邀请采用",
+            "question": "用户是否主动创建工作区、邀请协作者并接受邀请？",
+            "denominator": "每类事件的已观测次数与不同浏览器用户；invite_accepted / invite_sent 不是按邀请关联的接受率。",
+            "steps": "探索 → 自由形式；行使用 eventName，精确过滤 workspace_created、invite_sent 和 invite_accepted。\n按 workspace_type 拆分；member_role 只适用于邀请事件。\n不能建立同用户 sent → accepted 漏斗：发送者与接受者是不同的人。",
+            "limits": "GA 不接收工作区／邀请 ID，无法关联发送者与接受者，也不能计算租户采用率或精确邀请接受率。",
+            "fallback": "固定创建窗口的邀请，按邀请身份关联 7 天内建立的成员关系；分母包含待处理与过期邀请。",
+            "queryQuestions": "观察到多少协作活动？"
+          },
+          "catalog_browsing": {
+            "title": "套餐与商品浏览",
+            "question": "哪些可购套餐和附加项被展示、选择和查看详情？",
+            "denominator": "列表选择以同一列表曝光为分母；详情浏览属于另一人群，重复曝光不代表不同买家。",
+            "steps": "探索 → 自由形式；用相同列表、商品及日期过滤比较列表展示与选择。\n另建 itemId 详情报告；价格表曝光不能当作 view_item。\n如果选择后才有详情，则按实际顺序设漏斗；有些产品不存在详情或选择步骤。",
+            "limits": "按同一窗口、列表和商品过滤后才能用选择次数除以曝光；这是曝光比例，不是用户转化。\n目录只使用稳定公开标识与名称，不使用 Stripe Price ID 或私有商品描述。",
+            "fallback": "已发布销售选项与核验的供应商价格决定可售范围；没有独立且获同意的数据源时，两者均不记录浏览历史。",
+            "queryQuestions": "哪些列表与商品被实际展示？\n用户主动选择哪些列表商品？\n哪些商品详情被查看？"
+          },
+          "checkout_funnel": {
+            "title": "商品详情到确认付款",
+            "question": "已观测买家在哪一步从详情、可用结账到确认付款间流失？",
+            "denominator": "封闭有序漏斗中进入 view_item 的已同意浏览器用户；以付款用户除以进入用户，不以购买次数除以结账次数。",
+            "steps": "探索 → 漏斗探索；封闭 view_item → begin_checkout → purchase，日期选最近 28 个完整自然日，允许中间事件。\n每次转换设置上一步后 Within 7 天；两次转换合计可达 14 天，不等于进入后总共 7 天的期限。\n仅在真实路径包含 select_item 时追加；每个新增转换均有自己的 Within 间隔。\n使用支持的事件／用户维度拆分；商品指标另建报告，商品条件需先验证兼容性。\nbegin_checkout 代表供应商已创建可用会话；purchase 需已确认正向付款和相同且获同意的归因上下文。",
+            "limits": "runReport 不能保证顺序、耗时、封闭漏斗归属或同商品关联；事件次数比不是漏斗转化率。\nExplore Within 限制每次转换；报告日期截断后续观察。精确从进入到付款总计 7 天的队列需查询 D1 或使用另行验证的 API。\n缺少同意／浏览器身份、归因过期或超窗付款会造成缺口。runFunnelReport 属于独立 v1alpha 合同，此处不生成。",
+            "fallback": "将持久结账尝试与 7 天内规范确认交易关联，对账所有供应商付款，包括 GA 不可观测部分。",
+            "queryQuestions": "漏斗各步是否有观测活动？（不是转化率）"
+          },
+          "purchase_trend": {
+            "title": "确认购买趋势",
+            "question": "已观测交易数与商品毛收入如何随时间变化？",
+            "denominator": "已确认的正向经济交易，按规范 transaction_id 只计一次；多商品发票仍是一笔购买。",
+            "steps": "探索 → 自由形式；行使用 date（或 yearWeek／yearMonth），精确过滤 eventName = purchase。\n用 ecommercePurchases 统计交易、grossPurchaseRevenue 统计观测毛收入；此交易报告不使用商品维度。\n在 Property 时区比较等长完整周期；跨币种时显式选择报告币种。",
+            "limits": "无法确认 value 时省略，不能用标价替代。GA 报告汇率规则不等于供应商结算。\n不能跨商品行汇总交易数，也不能把毛收入视为 MRR／净收入；缺少同意上下文的续费仅留在账单系统。",
+            "fallback": "按原始发生日期与币种分组所有规范确认付款；发票各行聚合一次并与供应商结算对账。",
+            "queryQuestions": "每日已观测确认购买趋势如何？"
+          },
+          "item_purchase_mix": {
+            "title": "购买商品构成",
+            "question": "哪些目录商品与数量贡献已观测销售？",
+            "denominator": "同窗口内购买商品件数，不是发票数或不同客户数。",
+            "steps": "报告 → 创收 → 电子商务购买，或探索 → 自由形式。\n行使用 itemId／itemName，精确过滤 purchase；指标 itemsPurchased 与 itemRevenue。\n商品占比以相同过滤的全部观测件数为分母，不能使用用户数。",
+            "limits": "商品收入需要可靠折后单价。最小货币单位无法均摊时，可省略商品价格，同时保留可靠交易总值。\n不从租户数据复制任意商品 ID 过滤，仅使用已发布安全目录。",
+            "fallback": "规范已付款发票明细关联固定目录版本、折后行金额和实际数量。",
+            "queryQuestions": "哪些商品构成已观测购买？"
+          },
+          "refund_trend": {
+            "title": "确认退款",
+            "question": "实际已观测退款金额与涉及商品如何变化？",
+            "denominator": "报告窗口内已确认的退款事实；多次部分退款可指向同一原始购买。",
+            "steps": "探索 → 自由形式；精确过滤 eventName = refund，按 date 分行，指标 eventCount／refundAmount。\n仅在商品分摊可靠时另建 itemId／itemRefundAmount 报告。\n本期退款可能属于之前的购买，不能除以本期购买声称队列退款率。",
+            "limits": "退款 transaction_id 必须等于原始购买身份；去重基于每条退款事实，不能仅靠 transaction_id。\n取消、争议／拒付或权益回滚不是退款；GA 不提供通用退款恰好一次保证。",
+            "fallback": "已确认退款关联原始规范付款与购买队列，计算部分／全额退款率、分币种净收入并对账。",
+            "queryQuestions": "何时观察到实际退款？\n哪些可靠分摊的商品被退款？"
+          },
+          "subscription_lifecycle": {
+            "title": "订阅生命周期信号",
+            "question": "观察到哪些实际订阅状态变化？",
+            "denominator": "已观测生效状态转换，不是活跃订阅总量或经常性收入。",
+            "steps": "探索 → 自由形式；精确过滤 subscription_status_changed，行使用 subscription_status。\n仅按领域实际生效时间解释 canceled／ended；计划取消不代表已结束。",
+            "limits": "读取快照不是状态转换。状态不代表付款、流失分母或 MRR；订阅身份不进入 GA。",
+            "fallback": "使用带生效时间戳的订阅历史，以及窗口开始时活跃订阅人群计算实际流失与 MRR。",
+            "queryQuestions": "观察到哪些实际订阅转换？"
+          },
+          "content_actions": {
+            "title": "内容与产品操作",
+            "question": "观测访客使用哪些公开内容类型与注册操作？",
+            "denominator": "分别统计页面访问与 CTA 激活；没有 CTA 曝光事件时，点击／页面访问不是按钮点击率。",
+            "steps": "探索 → 自由形式；分别建立精确过滤 page_view 和 cta_click 的报告。\n访问按 page_type／app_locale，操作按 cta_id／placement 拆分。\n分析内容到注册时，建立封闭 page_view → cta_click → sign_up 用户漏斗，精确限定注册的 cta_id 并固定观察窗口。",
+            "limits": "私有页面使用安全模板与固定标题，不发送原始查询、对象标识、DOM 文本或租户标题。\nCTA 激活只代表意图，不代表注册／付款成功；访问与点击的人群不同。",
+            "fallback": "使用覆盖全部用户的持久注册或联系结果；不能从业务记录重建历史浏览和曝光。",
+            "queryQuestions": "哪些安全页面类型被访问？\n哪些注册操作与位置被激活？"
+          },
+          "site_search": {
+            "title": "搜索使用与结果覆盖",
+            "question": "提交搜索后有多大比例没有结果？",
+            "denominator": "同一 search_scope 和窗口内已完成的提交搜索；零结果事件除以全部此类事件。",
+            "steps": "探索 → 自由形式；精确过滤 site_search，按 search_scope 与 result_count_bucket 分行。\n同范围／窗口内用桶 0 的 eventCount 除以全部桶 eventCount；不同桶的去重用户数不能相加。",
+            "limits": "不发送 search_term、自动补全、按键或原始查询。此自定义事件有意避免推荐 search 事件及自动站内搜索采集。",
+            "fallback": "若有保留，使用获准的搜索服务聚合计数；不需要原始查询，也不能从 GA 恢复。",
+            "queryQuestions": "各搜索范围内有多少已完成搜索返回结果？"
+          },
+          "machine_operations": {
+            "title": "API、MCP 与邮件运维",
+            "question": "哪些机器操作或邮件投递结果发生变化？",
+            "denominator": "各自系统中的 API 调用、工具操作与邮件投递事实，不使用浏览器会话。",
+            "steps": "使用 API 用量、审计／tracing 及邮件任务／投递状态，此项不是 GA 报告。",
+            "limits": "机器客户端与收件人不属于 GA 的同意／浏览器人群；邮件打开不证明主动交互。",
+            "fallback": "从所属领域查询调用、操作结果、成本及确认邮件投递，并考虑 tracing 抽样。",
+            "queryQuestions": "此场景不适用 GA 查询。请从所属系统查询 API 用量、审计／tracing 与邮件投递记录。"
+          }
+        },
+        "eventFacts": {
+          "page_view": "已同意的当前页面或已提交路径导航，不包含仅查询串／锚点变化。",
+          "cta_click": "已启用且注册的 CTA 被激活，不代表后续业务成功。",
+          "site_search": "提交搜索已完成，不包含自动补全、原始查询或 search_term。",
+          "sign_up": "原生注册或 OAuth 首次持久插入新账号；后续邮件／会话失败不会撤销此事实。不包含已有账号、OAuth 关联或 Passkey 凭据录入。",
+          "login": "已有账号通过显式认证建立会话，不包含注册、会话刷新和加载。",
+          "email_verified": "有效令牌或可信供应商的已验证邮箱声明触发首次持久已验证状态。",
+          "workspace_created": "用户主动请求的工作区创建已提交，不包含自动初始化。",
+          "invite_sent": "新邀请已持久插入，不包含待处理邀请重发、唯一键冲突或黑名单拒绝。邮件投递是另一事实。",
+          "invite_accepted": "已验证邀请触发新成员创建或停用成员重新激活，不包含已有活跃成员和重放。",
+          "view_item_list": "已发布可购列表被实际展示，不包含预取。",
+          "view_item": "已发布可购商品详情被实际查看，不包含仅列表曝光。",
+          "select_item": "用户从注册列表主动选择商品。",
+          "begin_checkout": "供应商已创建可用结账会话，不包含创建失败与重放。",
+          "purchase": "完整经济交易已确认正向付款，发票各行聚合一次。",
+          "refund": "已确认的实际退款指向原始购买交易，不包含取消与争议。",
+          "subscription_status_changed": "实际订阅生命周期转换，计划取消不代表已结束。"
+        },
+        "sourceCoverage": "源码覆盖",
+        "catalogSummary": "{visible, number} / {total, number} 个事件类型",
+        "coverageSummary": "{wired, number} / {total, number} 个声明事件类型已接线",
+        "automaticEventDependency": "Google tag 自动事件；依赖已同意且正常工作的标签，仍需在 Property 核验。",
+        "eventSource": "事件来源",
+        "allSources": "全部事件来源",
+        "allWiring": "全部接线状态",
+        "sourceLocations": "Producer 源码路径",
+        "noProducer": "模板尚无 producer，需要产品实现。",
+        "gaRecommended": "GA 推荐事件",
+        "wiring": {
+          "wired": "源码已接线",
+          "product_extension": "产品扩展"
+        },
+        "coverage": {
+          "wired": "声明的 producer 已接线",
+          "partial": "部分 producer 缺失",
+          "product_extension": "需要产品实现",
+          "operational": "仅使用运营事实源"
+        },
+        "wiringNotes": {
+          "approved_routes": "仅覆盖已批准路由和安全页面模板，不含动态内容与未知路由；来源归因仅保留已批准的 referrer origin，不采集 campaign 或 UTM 文本。",
+          "declared_ctas": "仅覆盖显式登记且启用的 CTA，不采集任意点击，也不把点击当作业务结果。",
+          "search_completion_required": "当前文档搜索只有防抖自动补全和结果导航。需要产品提供“用户提交且已完成”的搜索回调，不采集搜索词。",
+          "pricing_only": "仅覆盖定价页已发布、可购买且币种符合共享 commerce policy 的 native catalog 商品，不含免费或不可售商品。采集要求当前有效同意、tag 就绪，并处于匹配语言的定价路由和可见文档。",
+          "explicit_workspace_only": "仅覆盖显式创建工作区。自动初始化个人工作区不计入，也不代表账号激活或产品首次价值。",
+          "browser_attribution": "需要有效且已同意的浏览器上下文；缺少或过期归因会跳过。源码接线不表示所有业务事实都能在 GA 观察或恢复。",
+          "native_commerce_only": "仅覆盖受支持且具有安全商品与归因上下文的 native commerce 事实，不从 legacy subscription 或无关供应商事件推断。",
+          "product_detail_required": "模板没有独立商品详情界面，需要先实现真实详情浏览才能产生此事件。",
+          "viewport_per_card": "商品卡片实际进入视口时，在本地队列中加入商品列表事件；同一挂载卡片的事件数据保持不变时仅计一次，事件数据变化或重新挂载可能再次计数。应比较商品级曝光，不应解释为整个价格表访问或独立购买者。",
+          "billing_link_only": "仅用户通过鼠标主按钮或键盘真实激活卡片上的账单查看链接才算选择；不会在账单中预选商品、创建结账，也不代表已付款。"
+        },
+        "setupGuide": "采集配置与 GA 待办",
+        "openResources": "打开资源目录",
+        "setupProperty": "每个产品和环境使用独立 GA4 Property。创建或选择一个 Web 数据流，Measurement ID 与 Measurement Protocol secret 必须来自同一数据流。这些操作需手动完成，后台不会创建 Google 资源。",
+        "setupSwitch": "部署开关，默认 false。目标和同意流程准备好后再启用；它不能代替明确同意，也不证明实际收数。",
+        "setupMeasurement": "来自 GA Admin → Data streams → Web 的公开 G- 标识。浏览器采集必需，可进入安全的浏览器配置。",
+        "setupPropertyId": "来自 GA Admin → Property details 的数字 Property ID，仅用于资源／报表链接；不启用采集，也不能由 Measurement ID 推导。",
+        "setupSecret": "来自同一 Web 数据流的 Measurement Protocol secret，仅作为 Worker secret 配置以支持服务端投递；浏览器采集无需此项。值不得进入此页面、公开配置、日志或仓库。",
+        "setupEnhancedMeasurement": "在 Web 数据流的增强衡量中关闭自动 History 页面变更、表单、站内搜索、外链、下载、滚动与视频采集；移除重复 GA/GTM 安装，由模板统一发送手动页面访问。",
+        "setupKeyEvents": "在 GA Admin → Events 审核并按产品需要标记以下建议关键事件：",
+        "setupProductScope": "按真实产品选择场景。仅个人工作区的产品需以自己的持久化首次价值事实替换显式创建工作区步骤。尚缺 producer 的扩展：",
+        "setupObservation": "在独立测试 Property 核验同意与撤回、路由导航完成后的页面访问、浏览器到业务事实的归因和真实报表结果；核对 Data API 元数据与维度／指标兼容性，并在 GA 保存所需报表。本地就绪、脚本加载与 HTTP 接受均不证明实际收数，此处不会执行 GA 查询。",
+        "producerScope": "Producer 覆盖范围与限制"
+      }
+    }
+  }
+}

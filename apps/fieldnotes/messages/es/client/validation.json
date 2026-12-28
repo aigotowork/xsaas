@@ -1,0 +1,15 @@
+{
+  "Client": {
+    "Validation": {
+      "required": "Este campo es obligatorio",
+      "invalidString": "Introduce un texto",
+      "invalidNumber": "Introduce un número",
+      "maxLength": "Debe tener {max, number} caracteres o menos",
+      "minLength": "Debe tener al menos {min, number} caracteres",
+      "invalidEmail": "Introduce una dirección de correo electrónico válida",
+      "emailMaxLength": "El correo electrónico debe tener {max, number} caracteres o menos",
+      "passwordMinLength": "La contraseña debe tener al menos {min, number} caracteres",
+      "passwordMaxLength": "La contraseña debe tener {max, number} caracteres o menos"
+    }
+  }
+}

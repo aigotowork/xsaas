@@ -1,0 +1,4 @@
+schema: package
+description: "CMS upload node, media-library search and safe insertion after upload."
+content: |
+  Uses authenticated CMS actions and media routes. Keep cancellation, retry and removal behavior at this owner; it is not a generic design-system uploader.

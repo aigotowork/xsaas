@@ -1,0 +1,2 @@
+schema: package
+description: "Insert a table through the registered TipTap table commands."

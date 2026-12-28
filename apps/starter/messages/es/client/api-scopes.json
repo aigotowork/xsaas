@@ -1,0 +1,19 @@
+{
+  "Client": {
+    "ApiScopes": {
+      "profile:read": "Leer el perfil, las sesiones y las preferencias de tu cuenta.",
+      "profile:write": "Actualizar el perfil de tu cuenta y revocar tus sesiones.",
+      "teams:read": "Listar los equipos a los que perteneces y leer sus detalles.",
+      "teams:write": "Crear equipos y cambiar los detalles de los equipos.",
+      "members:read": "Listar los miembros de tus equipos.",
+      "members:write": "Cambiar y eliminar miembros de tus equipos.",
+      "invites:write": "Enviar y revocar invitaciones a tus equipos.",
+      "billing:read": "Consultar suscripciones, derechos, saldos e historial de uso de los espacios.",
+      "billing:write": "Iniciar compras para tus espacios de trabajo.",
+      "promotion:read": "Consultar tus referencias personales, participaciones en promociones y recompensas.",
+      "promotion:write": "Reclamar tus recompensas de registro periódico y canjear códigos de derechos.",
+      "api-keys:read": "Ver las claves de API de tu cuenta y cuándo se usaron por última vez.",
+      "api-keys:write": "Crear y revocar claves de API en tu cuenta."
+    }
+  }
+}

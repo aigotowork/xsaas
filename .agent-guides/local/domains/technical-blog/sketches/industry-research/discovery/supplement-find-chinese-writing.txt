@@ -1,0 +1,303 @@
+
+Install with npx skills add <owner/repo@skill>
+
+miantiao-me/aigc-weekly@chinese-writing 1.3K installs
+└ https://skills.sh/miantiao-me/aigc-weekly/chinese-writing
+
+jim60105/copilot-prompt@chinese-content-writing-guideline 834 installs
+└ https://skills.sh/jim60105/copilot-prompt/chinese-content-writing-guideline
+
+sugarforever/01coder-agent-skills@personal-chinese-writing-style 395 installs
+└ https://skills.sh/sugarforever/01coder-agent-skills/personal-chinese-writing-style
+
+smithery.ai@chinese-writing 90 installs
+└ https://skills.sh/smithery.ai/chinese-writing
+
+openakita/openakita@openakita/skills@chinese-writing 79 installs
+└ https://skills.sh/openakita/openakita/openakitaskillschinese-writing
+
+quan0715/open-press@chinese-ai-writing-polish 66 installs
+└ https://skills.sh/quan0715/open-press/chinese-ai-writing-polish
+
+gongyu0918-debug/chinese-official-writing-skill@chinese-official-writing 33 installs
+└ https://skills.sh/gongyu0918-debug/chinese-official-writing-skill/chinese-official-writing
+
+fy-agent/humanize-chinese-writing@humanize-chinese-writing 13 installs
+└ https://skills.sh/fy-agent/humanize-chinese-writing/humanize-chinese-writing
+
+skills.volces.com@chinese-writing-polish 18 installs
+└ https://skills.sh/skills.volces.com/chinese-writing-polish
+
+ou-liu-red-sugar/chinese-writing@chinese-writing 5 installs
+└ https://skills.sh/ou-liu-red-sugar/chinese-writing/chinese-writing
+
+bosens-china/my-skills@chinese-article-writing 28 installs
+└ https://skills.sh/bosens-china/my-skills/chinese-article-writing
+
+findddx/codex-cn-paper-skills@chinese-academic-writing-cn 28 installs
+└ https://skills.sh/findddx/codex-cn-paper-skills/chinese-academic-writing-cn
+
+skills.volces.com@writing-assistant 12 installs
+└ https://skills.sh/skills.volces.com/chinese-writing-assistant
+
+fwqaaq/chinese-tech-writing@chinese-tech-writing 14 installs
+└ https://skills.sh/fwqaaq/chinese-tech-writing/chinese-tech-writing
+
+jeckchen666/easypower@ep-chinese-writing 8 installs
+└ https://skills.sh/jeckchen666/easypower/ep-chinese-writing
+
+clawhub.ai@chinese-official-writing 15 installs
+└ https://skills.sh/clawhub.ai/chinese-official-writing
+
+xwebt/chinese-erotic-fiction-writing@chinese-erotic-fiction-writing 10 installs
+└ https://skills.sh/xwebt/chinese-erotic-fiction-writing/chinese-erotic-fiction-writing
+
+hezkvectory/hermes-edu-skills@primary-chinese-writing 7 installs
+└ https://skills.sh/hezkvectory/hermes-edu-skills/primary-chinese-writing
+
+buhuikongpan/chinese-academic-paper-writing@chinese-academic-paper-writing 7 installs
+└ https://skills.sh/buhuikongpan/chinese-academic-paper-writing/chinese-academic-paper-writing
+
+stellaqiu27/claude-skill-patent-writing-chinese@patent-writing-chinese 5 installs
+└ https://skills.sh/stellaqiu27/claude-skill-patent-writing-chinese/patent-writing-chinese
+
+nicander93/chinese-tech-writing-skill@reader-centered-chinese-tech-writing 5 installs
+└ https://skills.sh/nicander93/chinese-tech-writing-skill/reader-centered-chinese-tech-writing
+
+skills.volces.com@chinese-copywriting-guidelines-full 5 installs
+└ https://skills.sh/skills.volces.com/chinese-copywriting-guidelines-full-clawhub
+
+yuan1z0825/nature-skills@nature-polishing 18.2K installs
+└ https://skills.sh/yuan1z0825/nature-skills/nature-polishing
+
+yuan1z0825/nature-skills@nature-writing 16.4K installs
+└ https://skills.sh/yuan1z0825/nature-skills/nature-writing
+
+yuan1z0825/nature-skills@nature-paper-to-patent 13.1K installs
+└ https://skills.sh/yuan1z0825/nature-skills/nature-paper-to-patent
+
+bahayonghang/academic-writing-skills@latex-paper-en 6K installs
+└ https://skills.sh/bahayonghang/academic-writing-skills/latex-paper-en
+
+zc277584121/marketing-skills@remove-ai-style 4.2K installs
+└ https://skills.sh/zc277584121/marketing-skills/remove-ai-style
+
+bahayonghang/academic-writing-skills@typst-paper 1.6K installs
+└ https://skills.sh/bahayonghang/academic-writing-skills/typst-paper
+
+galaxy-dawn/claude-scholar@writing-anti-ai 769 installs
+└ https://skills.sh/galaxy-dawn/claude-scholar/writing-anti-ai
+
+ai-zixun/humanizer-zh@humanizer-zh 1.4K installs
+└ https://skills.sh/ai-zixun/humanizer-zh/humanizer-zh
+
+zlanqing/codex-claude-academic-skills@research-writing-skill 923 installs
+└ https://skills.sh/zlanqing/codex-claude-academic-skills/research-writing-skill
+
+bahayonghang/academic-writing-skills@cover-letter 896 installs
+└ https://skills.sh/bahayonghang/academic-writing-skills/cover-letter
+
+larashero3-dotcom/writing-dna-skill@writing-dna-skill 306 installs
+└ https://skills.sh/larashero3-dotcom/writing-dna-skill/writing-dna-skill
+
+devswha/patina@patina 386 installs
+└ https://skills.sh/devswha/patina/patina
+
+tomsawyerhu/chinese-webnovel-skill@webnovel-writing 379 installs
+└ https://skills.sh/tomsawyerhu/chinese-webnovel-skill/webnovel-writing
+
+galaxy-dawn/claude-scholar@nature-polishing 334 installs
+└ https://skills.sh/galaxy-dawn/claude-scholar/nature-polishing
+
+shining319/claude-code-single-person-workflow@academic-writing-style 323 installs
+└ https://skills.sh/shining319/claude-code-single-person-workflow/academic-writing-style
+
+galaxy-dawn/claude-scholar@nature-writing 302 installs
+└ https://skills.sh/galaxy-dawn/claude-scholar/nature-writing
+
+jtydhr88/screenwriting-skills@sw-dialogue 292 installs
+└ https://skills.sh/jtydhr88/screenwriting-skills/sw-dialogue
+
+sugarforever/01coder-agent-skills@personal-writing-style 280 installs
+└ https://skills.sh/sugarforever/01coder-agent-skills/personal-writing-style
+
+luoling8192/technical-writing@technical-writing 242 installs
+└ https://skills.sh/luoling8192/technical-writing/technical-writing
+
+shino369/claude-code-personal-workspace@document-writing 241 installs
+└ https://skills.sh/shino369/claude-code-personal-workspace/document-writing
+
+jtydhr88/screenwriting-skills@sw-format-adaptation 234 installs
+└ https://skills.sh/jtydhr88/screenwriting-skills/sw-format-adaptation
+
+liuxiangjian-ai/official-document-skill@official-document-skill 176 installs
+└ https://skills.sh/liuxiangjian-ai/official-document-skill/official-document-skill
+
+jtydhr88/screenwriting-skills@sw-chinese-series-practice 144 installs
+└ https://skills.sh/jtydhr88/screenwriting-skills/sw-chinese-series-practice
+
+jtydhr88/screenwriting-skills@sw-chinese-opera-banqiang 134 installs
+└ https://skills.sh/jtydhr88/screenwriting-skills/sw-chinese-opera-banqiang
+
+jtydhr88/screenwriting-skills@sw-chinese-opera-qupai 132 installs
+└ https://skills.sh/jtydhr88/screenwriting-skills/sw-chinese-opera-qupai
+
+jtydhr88/screenwriting-skills@sw-chinese-opera-banqiang-cases 132 installs
+└ https://skills.sh/jtydhr88/screenwriting-skills/sw-chinese-opera-banqiang-cases
+
+bahayonghang/academic-writing-skills@latex-defense-zh 116 installs
+└ https://skills.sh/bahayonghang/academic-writing-skills/latex-defense-zh
+
+taxueseek/plainspoken-writing@chinese-write-checker 54 installs
+└ https://skills.sh/taxueseek/plainspoken-writing/chinese-write-checker
+
+skills.volces.com@xhs-content-creator 103 installs
+└ https://skills.sh/skills.volces.com/xhs-content-creator
+
+jingtai123/novel-control-station-skill@novel-control-station 99 installs
+└ https://skills.sh/jingtai123/novel-control-station-skill/novel-control-station
+
+pluviobyte/rnskill@rn-renhua 94 installs
+└ https://skills.sh/pluviobyte/rnskill/rn-renhua
+
+zengrong233/awesome-ai-research-writing-skill@awesome-ai-research-writing 89 installs
+└ https://skills.sh/zengrong233/awesome-ai-research-writing-skill/awesome-ai-research-writing
+
+1-skill/shuorenhua@shuorenhua 86 installs
+└ https://skills.sh/1-skill/shuorenhua/shuorenhua
+
+mnhkahn/cyeam-cli@git-cmsg 86 installs
+└ https://skills.sh/mnhkahn/cyeam-cli/git-cmsg
+
+b1lli/remove-ai-flavor-writing-skill@remove-ai-flavor 84 installs
+└ https://skills.sh/b1lli/remove-ai-flavor-writing-skill/remove-ai-flavor
+
+openakita/openakita@openakita/skills@chinese-novelist 72 installs
+└ https://skills.sh/openakita/openakita/openakitaskillschinese-novelist
+
+alterlab-ieu/alterlab-academic-skills@alterlab-paper-writer 69 installs
+└ https://skills.sh/alterlab-ieu/alterlab-academic-skills/alterlab-paper-writer
+
+benmix/skills@writing-maestro 30 installs
+└ https://skills.sh/benmix/skills/writing-maestro
+
+modelscope.cn@nature-writing 57 installs
+└ https://skills.sh/modelscope.cn/nature-writing
+
+weijt606/anti-vibe-writing@anti-vibe-writing 55 installs
+└ https://skills.sh/weijt606/anti-vibe-writing/anti-vibe-writing
+
+brilliantrough/agent-skills@readable-docs 50 installs
+└ https://skills.sh/brilliantrough/agent-skills/readable-docs
+
+jobo16/ielts-buddy@ielts-writing-review 47 installs
+└ https://skills.sh/jobo16/ielts-buddy/ielts-writing-review
+
+1-skill/jiaoben@jiaoben 47 installs
+└ https://skills.sh/1-skill/jiaoben/jiaoben
+
+jobo16/ielts-buddy@ielts-study-plan 43 installs
+└ https://skills.sh/jobo16/ielts-buddy/ielts-study-plan
+
+idaibin/skills@human-writing 36 installs
+└ https://skills.sh/idaibin/skills/human-writing
+
+danyuchn/iso-24495-skill@iso-24495 36 installs
+└ https://skills.sh/danyuchn/iso-24495-skill/iso-24495
+
+modelscope.cn@nature-polishing 36 installs
+└ https://skills.sh/modelscope.cn/nature-polishing
+
+yyx20202020/natural-writing-skill@natural-writing 34 installs
+└ https://skills.sh/yyx20202020/natural-writing-skill/natural-writing
+
+deedeekong07-alt/fiction-humanizer-zh@fiction-humanizer-zh 34 installs
+└ https://skills.sh/deedeekong07-alt/fiction-humanizer-zh/fiction-humanizer-zh
+
+leoluyi/skills@rfp-writing 33 installs
+└ https://skills.sh/leoluyi/skills/rfp-writing
+
+henrylau7/gongwen-writing@gongwen-writing 32 installs
+└ https://skills.sh/henrylau7/gongwen-writing/gongwen-writing
+
+norman-bury/research-writing-skill@writing-core 16 installs
+└ https://skills.sh/norman-bury/research-writing-skill/writing-core
+
+shyuan/writing-humanizer@writing-humanizer 16 installs
+└ https://skills.sh/shyuan/writing-humanizer/writing-humanizer
+
+guanyme/skills@profile 30 installs
+└ https://skills.sh/guanyme/skills/profile
+
+zimoliao/scholaraio@writing-polish 15 installs
+└ https://skills.sh/zimoliao/scholaraio/writing-polish
+
+wdkang123/stop-slop-zh@stop-slop-zh 29 installs
+└ https://skills.sh/wdkang123/stop-slop-zh/stop-slop-zh
+
+jtydhr88/music-composition-skills@mc-style-chinese-pop 29 installs
+└ https://skills.sh/jtydhr88/music-composition-skills/mc-style-chinese-pop
+
+skills.volces.com@translator 29 installs
+└ https://skills.sh/skills.volces.com/translator
+
+leoluyi/skills@formal-doc-structure 28 installs
+└ https://skills.sh/leoluyi/skills/formal-doc-structure
+
+guanyme/skills@convention 27 installs
+└ https://skills.sh/guanyme/skills/convention
+
+crabin/paper-humanizer-skill@paper-humanizer 25 installs
+└ https://skills.sh/crabin/paper-humanizer-skill/paper-humanizer
+
+yuanyuanma03/academic-research-skills@nature-writing 25 installs
+└ https://skills.sh/yuanyuanma03/academic-research-skills/nature-writing
+
+yuanyuanma03/academic-research-skills@nature-polishing 25 installs
+└ https://skills.sh/yuanyuanma03/academic-research-skills/nature-polishing
+
+spark-to-paper-skills/paperjury-codex@paperjury 25 installs
+└ https://skills.sh/spark-to-paper-skills/paperjury-codex/paperjury
+
+notnotype/llmlint@llmlint 24 installs
+└ https://skills.sh/notnotype/llmlint/llmlint
+
+imerzzhu/ai-novel-writing-skills@webnovel-hot-memes 23 installs
+└ https://skills.sh/imerzzhu/ai-novel-writing-skills/webnovel-hot-memes
+
+imerzzhu/ai-novel-writing-skills@webnovel-female-radar 21 installs
+└ https://skills.sh/imerzzhu/ai-novel-writing-skills/webnovel-female-radar
+
+henmuc/codex-academic-humanizer@codex-academic-humanizer 21 installs
+└ https://skills.sh/henmuc/codex-academic-humanizer/codex-academic-humanizer
+
+deedeekong07-alt/humanizer-zh@humanizer-zh 21 installs
+└ https://skills.sh/deedeekong07-alt/humanizer-zh/humanizer-zh
+
+yanhaoluo0/technical-proposal-expert-writing-skill@technical-proposal-expert 20 installs
+└ https://skills.sh/yanhaoluo0/technical-proposal-expert-writing-skill/technical-proposal-expert
+
+tianyidatascience/humanize@humanize 20 installs
+└ https://skills.sh/tianyidatascience/humanize/humanize
+
+aturan/skills@writing-clearly-and-concisely 10 installs
+└ https://skills.sh/aturan/skills/writing-clearly-and-concisely
+
+cloudwave818/ieee-skills@ieee-polishing 19 installs
+└ https://skills.sh/cloudwave818/ieee-skills/ieee-polishing
+
+cloudwave818/ieee-skills@ieee-writing 19 installs
+└ https://skills.sh/cloudwave818/ieee-skills/ieee-writing
+
+juliaerror/econ-topjournal-writing-skill@cn-top-econ-writing 19 installs
+└ https://skills.sh/juliaerror/econ-topjournal-writing-skill/cn-top-econ-writing
+
+ekkojiang/zelda-screenshot-transfer@zelda-screenshot-transfer 19 installs
+└ https://skills.sh/ekkojiang/zelda-screenshot-transfer/zelda-screenshot-transfer
+
+bzdmathclub/bzd-math-modeling-skills@bzd-abstract-checker 18 installs
+└ https://skills.sh/bzdmathclub/bzd-math-modeling-skills/bzd-abstract-checker
+
+zeno-common/soil-coding-skills@java-coding-guidelines 18 installs
+└ https://skills.sh/zeno-common/soil-coding-skills/java-coding-guidelines
+

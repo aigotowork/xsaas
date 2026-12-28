@@ -1,0 +1,30 @@
+{
+  "id": "enterprise-entitlements",
+  "revision": 1,
+  "name": "Enterprise",
+  "kind": "package",
+  "effects": [
+    {
+      "id": "seats",
+      "kind": "capacity",
+      "entitlement": {
+        "id": "workspace.seats",
+        "revision": 1
+      },
+      "mode": "base",
+      "amount": 10,
+      "validity": "subscription_access"
+    },
+    {
+      "id": "projects",
+      "kind": "capacity",
+      "entitlement": {
+        "id": "workspace.projects",
+        "revision": 1
+      },
+      "mode": "base",
+      "amount": 500,
+      "validity": "subscription_access"
+    }
+  ]
+}

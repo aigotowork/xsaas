@@ -1,0 +1,10 @@
+{
+  "Client": {
+    "ThemeSwitch": {
+      "toggle": "Cambiar tema",
+      "system": "Predeterminado del sistema",
+      "light": "Claro",
+      "dark": "Oscuro"
+    }
+  }
+}

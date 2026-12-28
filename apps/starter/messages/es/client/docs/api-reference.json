@@ -1,0 +1,53 @@
+{
+  "Client": {
+    "Docs": {
+      "ApiReference": {
+        "title": "Referencia de la API",
+        "description": "Explora los endpoints REST públicos. Abre uno para consultar sus parámetros, ejemplos de solicitud y respuestas.",
+        "agentGuidance": "Agentes de IA: consulten el directorio Markdown en la misma ruta con el sufijo .md y sigan el enlace de un endpoint para ver su referencia completa. Cada página de endpoint también tiene una versión Markdown. Usen OpenAPI para generar clientes y herramientas o validar esquemas con precisión, y MCP en {mcpPath} para clientes compatibles.",
+        "oauthFlow": "OAuth 2.1 usa el flujo de código de autorización con PKCE. Envía a los usuarios a {authorizationPath}. Intercambia el código en {tokenPath}.",
+        "wireFormat": "Envía una clave de API o un token de acceso OAuth como Authorization: Bearer TOKEN. Los cuerpos de petición usan {jsonContentType}. Los errores usan {problemJsonContentType}. Decide según code y lee detail antes de la siguiente acción.",
+        "rateLimit": "Las peticiones autenticadas a la API están limitadas a {limit, number} peticiones por cada {windowInSeconds, number} segundos y credencial. Cada respuesta incluye RateLimit-Limit, RateLimit-Remaining y RateLimit-Reset (segundos hasta que se reinicia la ventana); una respuesta 429 incluye además retry-after.",
+        "markdownLink": "Abrir la referencia Markdown de la API",
+        "specLink": "Abrir el documento OpenAPI",
+        "authLink": "Cómo funciona la autenticación",
+        "errorsLink": "Códigos de error",
+        "mcpLink": "Conectar un agente de IA por MCP",
+        "baseUrlLabel": "URL base",
+        "copyBaseUrl": "Copiar la URL base",
+        "endpointsLabel": "Endpoints",
+        "searchPlaceholder": "Filtra endpoints, campos y permisos...",
+        "clearFilters": "Limpiar el filtro",
+        "allMethods": "Todos",
+        "resultCount": "{visible, number} de {total, number} endpoints",
+        "noResults": "Ningún endpoint coincide con ese filtro.",
+        "scopeLabel": "Permiso",
+        "anyScopeLabel": "Cualquier credencial",
+        "anyScopeDescription": "Este endpoint necesita una credencial, pero ningún permiso concreto.",
+        "mcpToolLabel": "Herramienta MCP",
+        "operationIdLabel": "Operación",
+        "parametersLabel": "Parámetros",
+        "requestBodyLabel": "Cuerpo de la petición",
+        "requestLabel": "Petición",
+        "responseLabel": "Respuesta",
+        "errorResponsesLabel": "Respuestas de error",
+        "errorResponsesHint": "Todo fallo es un documento problem de RFC 9457 cuyo <errors>code</errors> es estable y sin traducir.",
+        "expandLabel": "Ampliar",
+        "exampleLabel": "Ejemplo",
+        "copyExample": "Copiar el payload de ejemplo",
+        "copyRequest": "Copiar la petición",
+        "anchorLabel": "Enlace a {operation}",
+        "required": "Obligatorio",
+        "optional": "Opcional",
+        "nullable": "acepta null",
+        "meta": {
+          "title": "Referencia de la API",
+          "description": "Explora la API REST pública: endpoints, permisos, esquemas de peticiones y respuestas, y códigos de error."
+        },
+        "playgroundLink": "Abrir Swagger",
+        "protocolDetails": "Autenticación, formatos y límites",
+        "backToDirectory": "Volver al directorio de la API"
+      }
+    }
+  }
+}

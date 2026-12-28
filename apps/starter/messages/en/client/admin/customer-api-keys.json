@@ -1,0 +1,84 @@
+{
+  "Client": {
+    "Admin": {
+      "CustomerApiKeys": {
+        "revocationNotice": "Revocation blocks subsequent authentication. Already authorized requests may finish.",
+        "title": "Customer API keys",
+        "description": "Locate customer credentials, inspect changes and revoke access.",
+        "query": "Name, hint, ID or owner",
+        "userId": "Owner ID",
+        "teamId": "Workspace ID",
+        "status": "Status",
+        "filter": "Filter",
+        "reset": "Reset",
+        "refresh": "Refresh",
+        "configuration": "Feature configuration",
+        "internalKeys": "My internal credentials",
+        "currentKeys": "Current keys",
+        "history": "Revoked and expired history",
+        "name": "Name",
+        "hint": "Key hint",
+        "owner": "Owner",
+        "team": "Audience",
+        "account": "Account scope",
+        "scopes": "Scopes",
+        "createdAt": "Created",
+        "lastUsedAt": "Last used",
+        "expiresAt": "Expires",
+        "revokedAt": "Revoked",
+        "actions": "Actions",
+        "revoke": "Revoke",
+        "cancel": "Cancel",
+        "neverUsed": "Never used",
+        "noExpiry": "No expiry",
+        "notRevoked": "Not revoked",
+        "unknown": "Not recorded",
+        "total": "{count, plural, one {# record} other {# records}}",
+        "disabled": "API key use is paused. Browser inspection and revocation remain available. Re-enabling can resume keys that remain live.",
+        "featureUnavailable": "Feature state could not be read. Browser inspection and revocation remain available.",
+        "unavailable": "Customer key data could not be loaded. Refresh to retry.",
+        "invalidQuery": "These filters or pagination values are invalid. Reset the query.",
+        "empty": "No customer keys.",
+        "filteredEmpty": "No keys match these filters.",
+        "historyEmpty": "No revoked or expired key events.",
+        "auditTitle": "Credential changes",
+        "noAudit": "No recorded changes for this key.",
+        "eventTime": "Event time",
+        "actor": "Actor",
+        "reason": "Revocation reason",
+        "beforeScopes": "Scopes before",
+        "afterScopes": "Scopes after",
+        "noScopes": "None",
+        "noReason": "No reason recorded",
+        "revokeTitle": "Revoke customer key",
+        "revokeDescription": "Revoke {name}? This stops access for clients using this key and cannot be undone.",
+        "revokedSuccess": "Key revoked. Current data has been refreshed.",
+        "revokeError": "The revocation result could not be confirmed. Keep this reason and refresh the key and history before retrying.",
+        "notFound": "This customer key no longer exists or does not belong to the selected owner.",
+        "statuses": {
+          "all": "All",
+          "active": "Active",
+          "expired": "Expired",
+          "revoked": "Revoked"
+        },
+        "feature": {
+          "enabled": "API keys enabled",
+          "disabled": "API keys paused",
+          "unavailable": "API key state unavailable"
+        },
+        "events": {
+          "created": "Created",
+          "scopes-updated": "Scopes changed",
+          "revoked": "Revoked",
+          "expired": "Expired"
+        },
+        "actors": {
+          "user": "User",
+          "api-key": "API key",
+          "admin": "Platform administrator",
+          "system": "System"
+        }
+      }
+    }
+  }
+}

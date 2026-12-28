@@ -1,0 +1,82 @@
+{
+  "PublicSite": {
+    "Security": {
+      "meta": {
+        "title": "Seguridad",
+        "description": "Consulta las medidas de protección de cuentas, sesiones y API y cómo comunicar una posible vulnerabilidad."
+      },
+      "eyebrow": "Seguridad",
+      "title": "Conoce las medidas y cómo comunicar un problema.",
+      "description": "La seguridad empieza con controles que puedes revisar en el código. Esta página explica las protecciones implementadas en la plantilla y cómo comunicar una posible vulnerabilidad al operador.",
+      "reportAction": "Comunicar un problema de seguridad",
+      "authAction": "Leer la guía de autenticación",
+      "controlsTitle": "Protecciones de la aplicación.",
+      "controlsDescription": "Se describen mecanismos implementados, no una certificación ni una garantía sobre cada despliegue. Los proveedores y las protecciones opcionales dependen de la configuración.",
+      "controls": {
+        "passwords": {
+          "title": "Hash de contraseñas",
+          "description": "Las contraseñas se almacenan como hashes PBKDF2-SHA-256 con sal y 100 000 iteraciones."
+        },
+        "passkeys": {
+          "title": "Autenticación con passkeys",
+          "description": "WebAuthn permite registrar passkeys e iniciar sesión con ellas como alternativa a la contraseña en dispositivos compatibles."
+        },
+        "sessions": {
+          "title": "Sesiones gestionadas",
+          "description": "La cookie de autenticación usa HttpOnly y SameSite=Lax, con Secure en HTTPS. Los ajustes permiten consultar y revocar sesiones."
+        },
+        "authorization": {
+          "title": "Permisos en el servidor",
+          "description": "La pertenencia al equipo y los permisos controlan las operaciones del espacio. Las funciones administrativas tienen comprobaciones de autorización propias."
+        },
+        "credentials": {
+          "title": "Credenciales con permisos limitados",
+          "description": "Las claves de API se guardan como hashes y el secreto se muestra una sola vez. Los permisos, la revocación y el consentimiento OAuth limitan el acceso."
+        },
+        "validation": {
+          "title": "Validación y controles de abuso",
+          "description": "Los esquemas con límites y las cuotas de solicitudes protegen los puntos de entrada. Turnstile añade comprobaciones de bots si está configurado y habilitado."
+        }
+      },
+      "reportTitle": "Comunica una posible vulnerabilidad en privado.",
+      "reportDescription": "Demuestra el problema con cuentas y datos propios. Detente si las pruebas pudieran exponer información ajena o interrumpir el servicio.",
+      "steps": {
+        "prepare": {
+          "title": "Prepara un informe mínimo",
+          "description": "Incluye la página o el endpoint, los pasos para reproducirlo, el resultado esperado y el real, y el impacto probable. Elimina secretos y datos personales ajenos."
+        },
+        "send": {
+          "title": "Usa el canal de avisos",
+          "description": "Usa el botón de aviso de arriba. Si abre el formulario, indica que se trata de un informe de seguridad y añade un correo para el seguimiento."
+        },
+        "coordinate": {
+          "title": "Coordina antes de publicar",
+          "description": "Mantén privados los detalles de explotación mientras el operador revisa el informe. Esta página no publica compromisos de plazo de respuesta ni de recompensa."
+        }
+      },
+      "channelTitle": "Correo para avisos de seguridad",
+      "fallbackTitle": "Usa el formulario para el aviso inicial.",
+      "fallbackDescription": "No hay un correo específico de seguridad configurado. El formulario envía el mensaje al operador sin publicarlo. No es un canal de divulgación cifrado; empieza con un resumen mínimo y tus datos de contacto.",
+      "scopeTitle": "Alcance de estas afirmaciones.",
+      "scopeDescription": "El código describe los mecanismos de la plantilla. La configuración, el alojamiento, la retención de datos y las obligaciones de seguridad de un producto derivado son responsabilidad de su operador. Esta página no afirma auditorías, certificaciones, disponibilidad ni cumplimiento normativo.",
+      "resources": {
+        "source": {
+          "title": "Revisar el código",
+          "description": "Consulta la implementación y la configuración de las integraciones opcionales."
+        },
+        "auth": {
+          "title": "Autenticación de la API",
+          "description": "Conoce las credenciales, los permisos, la caducidad y la revocación."
+        },
+        "mcp": {
+          "title": "Acceso de agentes",
+          "description": "Conecta un cliente MCP con los permisos que necesite tu flujo."
+        },
+        "privacy": {
+          "title": "Política de privacidad",
+          "description": "Consulta la información publicada por el operador sobre el tratamiento de datos personales."
+        }
+      }
+    }
+  }
+}

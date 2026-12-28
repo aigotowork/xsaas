@@ -1,0 +1,27 @@
+/* Ant Design emits these --ant-* variables inside the existing App boundary.
+   Geometry consumes shared roles; the provider remains the color authority. */
+.admin-console .ant-layout-header:empty {
+  /* ProLayout's fixed-header spacer keeps its geometry without becoming a second banner. */
+  visibility: hidden;
+}
+
+.admin-console-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--admin-header-height);
+  padding-inline: var(--layout-gutter-compact);
+  gap: var(--control-gap);
+  background: var(--ant-color-bg-container);
+  border-bottom: var(--border-width) solid var(--ant-color-border-secondary);
+}
+
+.admin-console .ant-pro-layout-content {
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.admin-navigation-drawer .ant-drawer-body {
+  padding: 0;
+}

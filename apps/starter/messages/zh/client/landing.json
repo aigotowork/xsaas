@@ -1,0 +1,18 @@
+{
+  "Client": {
+    "Landing": {
+      "Cta": {
+        "titleLine1": "一条命令，即可克隆。",
+        "titleLine2": "你的产品，由你发布。",
+        "description": "免费开源，无需许可费，也无需署名。Fork 一份，换个名字，打造你自己的产品。",
+        "copy": "复制",
+        "copyAriaLabel": "复制克隆命令",
+        "starOnGithub": "在 GitHub 上加星标",
+        "exploreDemo": "体验演示"
+      },
+      "DeployTerminal": {
+        "windowTitle": "构建与发布流程（示意）"
+      }
+    }
+  }
+}

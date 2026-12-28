@@ -1,0 +1,16 @@
+{
+  "Client": {
+    "Dashboard": {
+      "Workspace": {
+        "personalName": "Espacio personal",
+        "personalRole": "Solo tú",
+        "personalDescription": "Tus proyectos y recursos, con una suscripción propia.",
+        "sharedDescription": "Colabora con tu equipo en este espacio compartido. Su suscripción y sus recursos son independientes de tu espacio personal.",
+        "billingDescription": "Gestiona tu suscripción y plan personales. Las suscripciones de los espacios compartidos se facturan por separado.",
+        "historicalDescription": "Abre y gestiona tus espacios compartidos existentes. Las nuevas colaboraciones están desactivadas.",
+        "switchWorkspace": "Cambiar de espacio",
+        "switcherLabel": "Espacios de trabajo"
+      }
+    }
+  }
+}

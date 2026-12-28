@@ -1,0 +1,19 @@
+{
+  "Client": {
+    "Settings": {
+      "Profile": {
+        "cardTitle": "Ajustes del perfil",
+        "cardDescription": "Actualiza tu información personal y tus datos de contacto.",
+        "firstNameLabel": "Nombre",
+        "lastNameLabel": "Apellidos",
+        "emailLabel": "Correo electrónico",
+        "emailDescription": "Este es el correo que usas para iniciar sesión.",
+        "saveButton": "Guardar cambios",
+        "toastUpdating": "Actualizando el perfil...",
+        "toastUpdateSuccess": "Perfil actualizado correctamente",
+        "toastUpdateError": "No se pudo actualizar el perfil",
+        "errorUpdateFailed": "No se pudo actualizar el perfil"
+      }
+    }
+  }
+}

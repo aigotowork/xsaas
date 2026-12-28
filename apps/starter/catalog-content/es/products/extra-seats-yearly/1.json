@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "extra-seats-yearly",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Capacidad adicional de puestos por año",
+  "description": "Añade capacidad con facturación anual. Las compras existentes conservan sus versiones exactas de producto y paquete.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

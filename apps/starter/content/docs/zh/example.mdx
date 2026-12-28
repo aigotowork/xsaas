@@ -1,0 +1,33 @@
+---
+id: example
+title: 文件内容示例
+description: 展示 MDX 组件、代码示例和发布方式的文档草稿。
+status: draft
+---
+## 文件内容示例
+
+可以把这份草稿作为产品指南的起点。页面标题来自 frontmatter，二级标题会进入文档目录。
+
+## 发布指南
+
+1. 在 `src/config/content-sources.ts` 中选择 `content/docs` 作为 MDX 来源。
+2. 用产品文档替换标题、说明和正文。
+3. 把 `status` 改为 `published`，然后运行 `pnpm dev`。
+
+<Callout>
+
+当来源的挂载路径是 `/docs/guides` 时，这份中文文档的地址是
+`/zh/docs/guides/example`。保留 `status: draft` 则不会发布。
+
+</Callout>
+
+## 代码示例
+
+```ts
+const contentSource = "mdx";
+```
+
+## 翻译
+
+同一指南在 `en`、`es`、`zh` 目录中使用相同的 `id`，分别翻译标题、说明和正文。
+每个语言版本独立发布。

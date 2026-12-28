@@ -1,0 +1,12 @@
+{
+  "Client": {
+    "Docs": {
+      "Search": {
+        "placeholder": "搜索文档…",
+        "searching": "正在搜索文档…",
+        "minChars": "请输入至少 {count, number} 个字符以搜索。",
+        "noResults": "未找到匹配的文档。"
+      }
+    }
+  }
+}

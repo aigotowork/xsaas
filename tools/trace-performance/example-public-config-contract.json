@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "scenarios": [
+    {
+      "id": "synthetic-public-config",
+      "population": "Artificial uncached public-config endpoint; one native getPublicConfig operation reads feature overrides once.",
+      "match": {
+        "method": "GET",
+        "pathname": "/api/public-config",
+        "operationId": "getPublicConfig"
+      },
+      "minimumSamples": 1,
+      "identity": {
+        "min": 0,
+        "max": 0
+      },
+      "d1Budgets": [
+        {
+          "scope": {
+            "operationId": "getPublicConfig"
+          },
+          "maxCalls": 1
+        },
+        {
+          "scope": "invocation",
+          "maxCalls": 1
+        }
+      ],
+      "featureReads": [
+        {
+          "selector": {
+            "operationId": "getPublicConfig"
+          },
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "requireStreamCompletion": false
+    }
+  ]
+}

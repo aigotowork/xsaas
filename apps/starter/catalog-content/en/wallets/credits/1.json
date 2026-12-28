@@ -1,0 +1,11 @@
+{
+  "collection": "wallets",
+  "id": "credits",
+  "revision": 1,
+  "locale": "en",
+  "summary": "A credit unit used by balance batches",
+  "description": "Defines how compatible credit batches are consumed. Credits are not cash, and a wallet definition is not a customer balance.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

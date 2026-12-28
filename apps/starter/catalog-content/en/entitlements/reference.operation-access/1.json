@@ -1,0 +1,11 @@
+{
+  "collection": "entitlements",
+  "id": "reference.operation-access",
+  "revision": 1,
+  "locale": "en",
+  "summary": "A reference operation feature gate",
+  "description": "Represents permission supplied by a benefit, separate from user roles. A real business operation must still authorize its caller.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

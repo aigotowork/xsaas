@@ -1,0 +1,13 @@
+{
+  "Client": {
+    "Common": {
+      "close": "Close",
+      "breadcrumb": "Breadcrumb",
+      "navigationLoading": "Loading page",
+      "cancel": "Cancel",
+      "copied": "Copied",
+      "copyFailed": "Could not copy to the clipboard",
+      "moreTags": "{count, plural, one {# more tag} other {# more tags}}"
+    }
+  }
+}

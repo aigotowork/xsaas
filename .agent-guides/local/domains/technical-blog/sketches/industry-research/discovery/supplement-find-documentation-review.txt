@@ -1,0 +1,303 @@
+
+Install with npx skills add <owner/repo@skill>
+
+vercel/eve@technical-writing 1.4K installs
+└ https://skills.sh/vercel/eve/technical-writing
+
+samber/cc-skills-golang@golang-code-style 45.5K installs
+└ https://skills.sh/samber/cc-skills-golang/golang-code-style
+
+samber/cc-skills-golang@golang-documentation 41.5K installs
+└ https://skills.sh/samber/cc-skills-golang/golang-documentation
+
+wshobson/agents@architecture-decision-records 23.7K installs
+└ https://skills.sh/wshobson/agents/architecture-decision-records
+
+wshobson/agents@python-code-style 16.9K installs
+└ https://skills.sh/wshobson/agents/python-code-style
+
+hashicorp/agent-skills@provider-docs 3.2K installs
+└ https://skills.sh/hashicorp/agent-skills/provider-docs
+
+vercel/eve@human-writing 146 installs
+└ https://skills.sh/vercel/eve/human-writing
+
+samber/developer-relations-skills@developer-relations-kickoff 13.5K installs
+└ https://skills.sh/samber/developer-relations-skills/developer-relations-kickoff
+
+nvidia/skills@nemo-rl-auto-research 1.9K installs
+└ https://skills.sh/nvidia/skills/nemo-rl-auto-research
+
+aws/agent-toolkit-for-aws@aws-well-architected-review 1.7K installs
+└ https://skills.sh/aws/agent-toolkit-for-aws/aws-well-architected-review
+
+cline/skills@review-team 3.7K installs
+└ https://skills.sh/cline/skills/review-team
+
+wondelai/skills@software-design-philosophy 6.3K installs
+└ https://skills.sh/wondelai/skills/software-design-philosophy
+
+trailofbits/skills@audit-prep-assistant 5.9K installs
+└ https://skills.sh/trailofbits/skills/audit-prep-assistant
+
+callstackincubator/agent-skills@writing-user-docs 1.2K installs
+└ https://skills.sh/callstackincubator/agent-skills/writing-user-docs
+
+trailofbits/skills@guidelines-advisor 5.7K installs
+└ https://skills.sh/trailofbits/skills/guidelines-advisor
+
+superwall/skills@superwall 4.6K installs
+└ https://skills.sh/superwall/skills/superwall
+
+grafana/skills@k6-docs 4.4K installs
+└ https://skills.sh/grafana/skills/k6-docs
+
+amelnagdy/guard-skills@docs-guard 4K installs
+└ https://skills.sh/amelnagdy/guard-skills/docs-guard
+
+tldraw/tldraw@review-docs 393 installs
+└ https://skills.sh/tldraw/tldraw/review-docs
+
+mcollina/skills@documentation 1.9K installs
+└ https://skills.sh/mcollina/skills/documentation
+
+phuryn/pm-skills@privacy-policy 3.6K installs
+└ https://skills.sh/phuryn/pm-skills/privacy-policy
+
+giuseppe-trisciuoglio/developer-kit@memory-md-management 3.6K installs
+└ https://skills.sh/giuseppe-trisciuoglio/developer-kit/memory-md-management
+
+dpearson2699/swift-ios-skills@swift-api-design-guidelines 2.9K installs
+└ https://skills.sh/dpearson2699/swift-ios-skills/swift-api-design-guidelines
+
+remotion-dev/remotion@deprecate-api 422 installs
+└ https://skills.sh/remotion-dev/remotion/deprecate-api
+
+metabase/metabase@docs-review 2K installs
+└ https://skills.sh/metabase/metabase/docs-review
+
+nuxt/ui@contributing 400 installs
+└ https://skills.sh/nuxt/ui/contributing
+
+equinor/fusion-skills@fusion-skill-authoring 2K installs
+└ https://skills.sh/equinor/fusion-skills/fusion-skill-authoring
+
+anthropics/healthcare@prior-auth-review-skill 347 installs
+└ https://skills.sh/anthropics/healthcare/prior-auth-review-skill
+
+dbt-labs/dbt-agent-skills@maintaining-dbt-documentation 346 installs
+└ https://skills.sh/dbt-labs/dbt-agent-skills/maintaining-dbt-documentation
+
+tldraw/tldraw@write-release-notes 329 installs
+└ https://skills.sh/tldraw/tldraw/write-release-notes
+
+botpress/skills@adk-docs 1.6K installs
+└ https://skills.sh/botpress/skills/adk-docs
+
+wondelai/skills@technical-documentation 1.6K installs
+└ https://skills.sh/wondelai/skills/technical-documentation
+
+addyosmani/clarity@clarity 1.5K installs
+└ https://skills.sh/addyosmani/clarity/clarity
+
+sentimony/skills@prose-crafting 1.4K installs
+└ https://skills.sh/sentimony/skills/prose-crafting
+
+cxuu/golang-skills@go-documentation 1.3K installs
+└ https://skills.sh/cxuu/golang-skills/go-documentation
+
+anthropics/knowledge-work-plugins@data-validation 256 installs
+└ https://skills.sh/anthropics/knowledge-work-plugins/data-validation
+
+zernie/vigiles@review-docs 626 installs
+└ https://skills.sh/zernie/vigiles/review-docs
+
+erikote04/swift-api-design-guidelines-agent-skill@swift-api-design-guidelines-skill 1.2K installs
+└ https://skills.sh/erikote04/swift-api-design-guidelines-agent-skill/swift-api-design-guidelines-skill
+
+onmax/nuxt-skills@writing-web-documentation 965 installs
+└ https://skills.sh/onmax/nuxt-skills/writing-web-documentation
+
+equinor/fusion-skills@fusion-package-scribe 956 installs
+└ https://skills.sh/equinor/fusion-skills/fusion-package-scribe
+
+mblode/agent-skills@docs-writing 949 installs
+└ https://skills.sh/mblode/agent-skills/docs-writing
+
+k-dense-ai/scientific-agent-skills@iso-13485-certification 915 installs
+└ https://skills.sh/k-dense-ai/scientific-agent-skills/iso-13485-certification
+
+angular/angular@adev-writing-guide 914 installs
+└ https://skills.sh/angular/angular/adev-writing-guide
+
+event-catalog/skills@code-to-catalog 826 installs
+└ https://skills.sh/event-catalog/skills/code-to-catalog
+
+mastra-ai/mastra@mastra-docs 162 installs
+└ https://skills.sh/mastra-ai/mastra/mastra-docs
+
+ruvnet/ruflo@sparc-refine 730 installs
+└ https://skills.sh/ruvnet/ruflo/sparc-refine
+
+zhaono1/agent-playbook@create-pr 673 installs
+└ https://skills.sh/zhaono1/agent-playbook/create-pr
+
+petekp/claude-code-setup@code-comments 620 installs
+└ https://skills.sh/petekp/claude-code-setup/code-comments
+
+sammcj/agentic-coding@writing-documentation-with-diataxis 618 installs
+└ https://skills.sh/sammcj/agentic-coding/writing-documentation-with-diataxis
+
+nvidia/skills@auto-research 114 installs
+└ https://skills.sh/nvidia/skills/auto-research
+
+forjd/better-writing@better-writing 568 installs
+└ https://skills.sh/forjd/better-writing/better-writing
+
+streamlit/streamlit@addressing-pr-review-comments 108 installs
+└ https://skills.sh/streamlit/streamlit/addressing-pr-review-comments
+
+chrisbanes/skills@grounded-writing 534 installs
+└ https://skills.sh/chrisbanes/skills/grounded-writing
+
+atlassian/forge-skills@forge-app-builder 530 installs
+└ https://skills.sh/atlassian/forge-skills/forge-app-builder
+
+pskoett/pskoett-ai-skills@simplify-and-harden 521 installs
+└ https://skills.sh/pskoett/pskoett-ai-skills/simplify-and-harden
+
+cloudflare/cloudflare-docs@docs-review 104 installs
+└ https://skills.sh/cloudflare/cloudflare-docs/docs-review
+
+sickn33/agentic-awesome-skills@skill-seekers 507 installs
+└ https://skills.sh/sickn33/agentic-awesome-skills/skill-seekers
+
+oracle/netsuite-suitecloud-sdk@netsuite-suitescript-learning 492 installs
+└ https://skills.sh/oracle/netsuite-suitecloud-sdk/netsuite-suitescript-learning
+
+bitwarden/ai-plugins@analyzing-git-sessions 96 installs
+└ https://skills.sh/bitwarden/ai-plugins/analyzing-git-sessions
+
+cloudflare/cloudflare-docs@changelog 96 installs
+└ https://skills.sh/cloudflare/cloudflare-docs/changelog
+
+miroapp/miro-ai@documentation-structure 225 installs
+└ https://skills.sh/miroapp/miro-ai/documentation-structure
+
+amirtaherkhani/nestjs-skills@nestjs-professional-software-engineering 439 installs
+└ https://skills.sh/amirtaherkhani/nestjs-skills/nestjs-professional-software-engineering
+
+louisblythe/sales-skills@deal-review-win-loss 437 installs
+└ https://skills.sh/louisblythe/sales-skills/deal-review-win-loss
+
+github/awesome-copilot@docs-sync-audit 85 installs
+└ https://skills.sh/github/awesome-copilot/docs-sync-audit
+
+pluggyai/agent-skills@pluggy-doctor 420 installs
+└ https://skills.sh/pluggyai/agent-skills/pluggy-doctor
+
+mims-harvard/tooluniverse@devtu-optimize-descriptions 385 installs
+└ https://skills.sh/mims-harvard/tooluniverse/devtu-optimize-descriptions
+
+streamlit/streamlit@updating-internal-docs 77 installs
+└ https://skills.sh/streamlit/streamlit/updating-internal-docs
+
+sanjay3290/ai-skills@jules 382 installs
+└ https://skills.sh/sanjay3290/ai-skills/jules
+
+pproenca/dot-skills@dockerfile-optimise 350 installs
+└ https://skills.sh/pproenca/dot-skills/dockerfile-optimise
+
+michaelshimeles/rstack@new-feature 344 installs
+└ https://skills.sh/michaelshimeles/rstack/new-feature
+
+mdsmithaustin/pstack@documentation-impact 169 installs
+└ https://skills.sh/mdsmithaustin/pstack/documentation-impact
+
+tech-leads-club/agent-skills@coding-guidelines 333 installs
+└ https://skills.sh/tech-leads-club/agent-skills/coding-guidelines
+
+gohypergiant/agent-skills@accelint-ts-best-practices 333 installs
+└ https://skills.sh/gohypergiant/agent-skills/accelint-ts-best-practices
+
+pproenca/dot-skills@vhs 330 installs
+└ https://skills.sh/pproenca/dot-skills/vhs
+
+leonardomso/33-js-concepts@concept-workflow 325 installs
+└ https://skills.sh/leonardomso/33-js-concepts/concept-workflow
+
+terrylica/cc-skills@documentation-standards 160 installs
+└ https://skills.sh/terrylica/cc-skills/documentation-standards
+
+jabrena/plinth@701-technologies-openapi 315 installs
+└ https://skills.sh/jabrena/plinth/701-technologies-openapi
+
+ohmiler/gridgeist@gridgeist 312 installs
+└ https://skills.sh/ohmiler/gridgeist/gridgeist
+
+leonardomso/33-js-concepts@write-concept 308 installs
+└ https://skills.sh/leonardomso/33-js-concepts/write-concept
+
+giuseppe-trisciuoglio/developer-kit@claude-md-management 301 installs
+└ https://skills.sh/giuseppe-trisciuoglio/developer-kit/claude-md-management
+
+thebeardedbearsas/claude-craft@documentation 144 installs
+└ https://skills.sh/thebeardedbearsas/claude-craft/documentation
+
+coroboros/agent-skills@code-ultrareview 283 installs
+└ https://skills.sh/coroboros/agent-skills/code-ultrareview
+
+tempoxyz/docs@tempo-docs 279 installs
+└ https://skills.sh/tempoxyz/docs/tempo-docs
+
+pedronauck/skills@rust-best-practices 278 installs
+└ https://skills.sh/pedronauck/skills/rust-best-practices
+
+cinience/alicloud-skills@alicloud-platform-docs-api-review 266 installs
+└ https://skills.sh/cinience/alicloud-skills/alicloud-platform-docs-api-review
+
+ssheleg/task-pipeline@evidence-docs 244 installs
+└ https://skills.sh/ssheleg/task-pipeline/evidence-docs
+
+tech-leads-club/agent-skills@aws-advisor 235 installs
+└ https://skills.sh/tech-leads-club/agent-skills/aws-advisor
+
+lvlup-sw/exarchos@dogfood 234 installs
+└ https://skills.sh/lvlup-sw/exarchos/dogfood
+
+jabrena/plinth@305-frameworks-spring-boot-modulith 229 installs
+└ https://skills.sh/jabrena/plinth/305-frameworks-spring-boot-modulith
+
+vincentkoc/dotskills@technical-documentation 228 installs
+└ https://skills.sh/vincentkoc/dotskills/technical-documentation
+
+trussary/vietnamese-language-skill@vietnamese-tech-writing 224 installs
+└ https://skills.sh/trussary/vietnamese-language-skill/vietnamese-tech-writing
+
+tamdogood/builder-essential-skills@orwell-writing 222 installs
+└ https://skills.sh/tamdogood/builder-essential-skills/orwell-writing
+
+wdm0006/python-skills@reviewing-python-libraries 110 installs
+└ https://skills.sh/wdm0006/python-skills/reviewing-python-libraries
+
+govtechsg/sgds-web-component@sgds-writing 214 installs
+└ https://skills.sh/govtechsg/sgds-web-component/sgds-writing
+
+andrewvaughan/agent-council@review-code 105 installs
+└ https://skills.sh/andrewvaughan/agent-council/review-code
+
+lunchpaillola/pipa-skills@pipa-audio-brief 203 installs
+└ https://skills.sh/lunchpaillola/pipa-skills/pipa-audio-brief
+
+uinaf/agent-skills@docs 202 installs
+└ https://skills.sh/uinaf/agent-skills/docs
+
+jabrena/plinth@805-regulations-eu-cyber-resilience-act 199 installs
+└ https://skills.sh/jabrena/plinth/805-regulations-eu-cyber-resilience-act
+
+uinaf/agent-skills@agent-readiness 198 installs
+└ https://skills.sh/uinaf/agent-skills/agent-readiness
+
+pproenca/dot-skills@human-copywrite 194 installs
+└ https://skills.sh/pproenca/dot-skills/human-copywrite
+

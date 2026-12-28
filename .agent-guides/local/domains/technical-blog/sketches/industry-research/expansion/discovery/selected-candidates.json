@@ -1,0 +1,1951 @@
+[
+  {
+    "id": "alirezarezvani/claude-skills@demo-video",
+    "repo": "alirezarezvani/claude-skills",
+    "skill": "demo-video",
+    "discoveredIn": [
+      "discovery/find-product-demo.txt"
+    ],
+    "catalogUrl": "https://skills.sh/alirezarezvani/claude-skills/demo-video",
+    "researchTopics": [
+      "产品演示与发布视频"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "shadcn-labs/snapcn@remotion-product-demo",
+    "repo": "shadcn-labs/snapcn",
+    "skill": "remotion-product-demo",
+    "discoveredIn": [
+      "discovery/find-product-demo.txt"
+    ],
+    "catalogUrl": "https://skills.sh/shadcn-labs/snapcn/remotion-product-demo",
+    "researchTopics": [
+      "产品演示与发布视频"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "rediumvex/ai-video-generator-claude@seedance-saas-launch",
+    "repo": "rediumvex/ai-video-generator-claude",
+    "skill": "seedance-saas-launch",
+    "discoveredIn": [
+      "discovery/find-product-demo.txt"
+    ],
+    "catalogUrl": "https://skills.sh/rediumvex/ai-video-generator-claude/seedance-saas-launch",
+    "researchTopics": [
+      "产品演示与发布视频",
+      "生成式视频、分镜到素材"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "mengto/skills@product-proof-saas",
+    "repo": "mengto/skills",
+    "skill": "product-proof-saas",
+    "discoveredIn": [
+      "discovery/find-product-demo.txt"
+    ],
+    "catalogUrl": "https://skills.sh/mengto/skills/product-proof-saas",
+    "researchTopics": [
+      "产品演示与发布视频"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "onewave-ai/claude-skills@hyperframes-sales-demo-builder",
+    "repo": "onewave-ai/claude-skills",
+    "skill": "hyperframes-sales-demo-builder",
+    "discoveredIn": [
+      "discovery/find-product-demo.txt"
+    ],
+    "catalogUrl": "https://skills.sh/onewave-ai/claude-skills/hyperframes-sales-demo-builder",
+    "researchTopics": [
+      "产品演示与发布视频",
+      "Hyperframes 与相关视频组合"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/generative-media-skills@brand-launch-film-production",
+    "repo": "calesthio/generative-media-skills",
+    "skill": "brand-launch-film-production",
+    "discoveredIn": [],
+    "inventoryDescription": "Provider-independent production workflow for AI agents creating brand launch films, product reveal videos, manifesto films, campaign hero films, website hero videos, investor/customer launch assets, and social cutdowns. Use when planning, scripting, generating, editing, reviewing, or delivering launch films that must align strategy, claims, brand voice, visual direction, product proof, accessibility, compliance, and multi-platform delivery.",
+    "listedIn": [
+      "discovery/proxy-list-calesthio-generative-media-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/generative-media-skills/brand-launch-film-production",
+    "researchTopics": [
+      "产品演示与发布视频"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "mengto/skills@browser-video-recording",
+    "repo": "mengto/skills",
+    "skill": "browser-video-recording",
+    "discoveredIn": [
+      "discovery/find-product-demo.txt",
+      "discovery/supplement-find-screen-recording.txt"
+    ],
+    "catalogUrl": "https://skills.sh/mengto/skills/browser-video-recording",
+    "researchTopics": [
+      "实录、浏览器采集与镜头处理"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "digitalsamba/claude-code-video-toolkit@playwright-recording",
+    "repo": "digitalsamba/claude-code-video-toolkit",
+    "skill": "playwright-recording",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt",
+      "discovery/supplement-find-screen-recording.txt"
+    ],
+    "catalogUrl": "https://skills.sh/digitalsamba/claude-code-video-toolkit/playwright-recording",
+    "researchTopics": [
+      "实录、浏览器采集与镜头处理"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "software-mansion/argent@argent-screen-recording",
+    "repo": "software-mansion/argent",
+    "skill": "argent-screen-recording",
+    "discoveredIn": [
+      "discovery/supplement-find-screen-recording.txt"
+    ],
+    "catalogUrl": "https://skills.sh/software-mansion/argent/argent-screen-recording",
+    "researchTopics": [
+      "实录、浏览器采集与镜头处理"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "github/awesome-copilot@screen-recording",
+    "repo": "github/awesome-copilot",
+    "skill": "screen-recording",
+    "discoveredIn": [
+      "discovery/supplement-find-screen-recording.txt"
+    ],
+    "catalogUrl": "https://skills.sh/github/awesome-copilot/screen-recording",
+    "researchTopics": [
+      "实录、浏览器采集与镜头处理"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "remotion-dev/remotion@product-recording",
+    "repo": "remotion-dev/remotion",
+    "skill": "product-recording",
+    "discoveredIn": [
+      "discovery/find-product-demo.txt"
+    ],
+    "catalogUrl": "https://skills.sh/remotion-dev/remotion/product-recording",
+    "researchTopics": [
+      "实录、浏览器采集与镜头处理"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "picsart/gen-ai-skills@screen-recording-zoom",
+    "repo": "picsart/gen-ai-skills",
+    "skill": "screen-recording-zoom",
+    "discoveredIn": [
+      "discovery/supplement-find-screen-recording.txt"
+    ],
+    "catalogUrl": "https://skills.sh/picsart/gen-ai-skills/screen-recording-zoom",
+    "researchTopics": [
+      "实录、浏览器采集与镜头处理"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "picsart/gen-ai-skills@screen-recording-layouts",
+    "repo": "picsart/gen-ai-skills",
+    "skill": "screen-recording-layouts",
+    "discoveredIn": [
+      "discovery/supplement-find-screen-recording.txt"
+    ],
+    "catalogUrl": "https://skills.sh/picsart/gen-ai-skills/screen-recording-layouts",
+    "researchTopics": [
+      "实录、浏览器采集与镜头处理"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "rauchg/skills@ui-recording-timeline",
+    "repo": "rauchg/skills",
+    "skill": "ui-recording-timeline",
+    "discoveredIn": [
+      "discovery/supplement-find-screen-recording.txt"
+    ],
+    "catalogUrl": "https://skills.sh/rauchg/skills/ui-recording-timeline",
+    "researchTopics": [
+      "实录、浏览器采集与镜头处理"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "tdimino/claude-code-minoan@recordly",
+    "repo": "tdimino/claude-code-minoan",
+    "skill": "recordly",
+    "discoveredIn": [
+      "discovery/supplement-find-screen-recording.txt"
+    ],
+    "catalogUrl": "https://skills.sh/tdimino/claude-code-minoan/recordly",
+    "researchTopics": [
+      "实录、浏览器采集与镜头处理"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "remotion-dev/skills@remotion-create",
+    "repo": "remotion-dev/skills",
+    "skill": "remotion-create",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "inventoryDescription": "Create a new Remotion video",
+    "listedIn": [
+      "discovery/proxy-list-remotion-dev-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/remotion-dev/skills/remotion-create",
+    "researchTopics": [
+      "Remotion 与代码视频的不同来源"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "remotion-dev/skills@remotion-studio",
+    "repo": "remotion-dev/skills",
+    "skill": "remotion-studio",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "inventoryDescription": "Preview a Remotion video",
+    "listedIn": [
+      "discovery/proxy-list-remotion-dev-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/remotion-dev/skills/remotion-studio",
+    "researchTopics": [
+      "Remotion 与代码视频的不同来源"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "remotion-dev/skills@remotion-render",
+    "repo": "remotion-dev/skills",
+    "skill": "remotion-render",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "inventoryDescription": "Export a Remotion video",
+    "listedIn": [
+      "discovery/proxy-list-remotion-dev-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/remotion-dev/skills/remotion-render",
+    "researchTopics": [
+      "Remotion 与代码视频的不同来源"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "vercel-labs/json-render@remotion",
+    "repo": "vercel-labs/json-render",
+    "skill": "remotion",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/vercel-labs/json-render/remotion",
+    "researchTopics": [
+      "Remotion 与代码视频的不同来源"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "google-labs-code/stitch-skills@remotion",
+    "repo": "google-labs-code/stitch-skills",
+    "skill": "remotion",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/google-labs-code/stitch-skills/remotion",
+    "researchTopics": [
+      "Remotion 与代码视频的不同来源"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "vercel-labs/skill-remotion-geist@create-remotion-geist",
+    "repo": "vercel-labs/skill-remotion-geist",
+    "skill": "create-remotion-geist",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/vercel-labs/skill-remotion-geist/create-remotion-geist",
+    "researchTopics": [
+      "Remotion 与代码视频的不同来源"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "wshuyi/remotion-video-skill@remotion-video",
+    "repo": "wshuyi/remotion-video-skill",
+    "skill": "remotion-video",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/wshuyi/remotion-video-skill/remotion-video",
+    "researchTopics": [
+      "Remotion 与代码视频的不同来源"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "digitalsamba/claude-code-video-toolkit@remotion",
+    "repo": "digitalsamba/claude-code-video-toolkit",
+    "skill": "remotion",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/digitalsamba/claude-code-video-toolkit/remotion",
+    "researchTopics": [
+      "Remotion 与代码视频的不同来源"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "shreefentsar/remotion-video-toolkit@remotion-video-toolkit",
+    "repo": "shreefentsar/remotion-video-toolkit",
+    "skill": "remotion-video-toolkit",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/shreefentsar/remotion-video-toolkit/remotion-video-toolkit",
+    "researchTopics": [
+      "Remotion 与代码视频的不同来源"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "iart-ai/motion-design-skills@remotion-video",
+    "repo": "iart-ai/motion-design-skills",
+    "skill": "remotion-video",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/iart-ai/motion-design-skills/remotion-video",
+    "researchTopics": [
+      "Remotion 与代码视频的不同来源"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "heygen-com/hyperframes@remotion-to-hyperframes",
+    "repo": "heygen-com/hyperframes",
+    "skill": "remotion-to-hyperframes",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/heygen-com/hyperframes/remotion-to-hyperframes",
+    "researchTopics": [
+      "Hyperframes 与相关视频组合"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "onewave-ai/claude-skills@hyperframes-ad-director",
+    "repo": "onewave-ai/claude-skills",
+    "skill": "hyperframes-ad-director",
+    "discoveredIn": [
+      "discovery/find-storyboard.txt"
+    ],
+    "catalogUrl": "https://skills.sh/onewave-ai/claude-skills/hyperframes-ad-director",
+    "researchTopics": [
+      "Hyperframes 与相关视频组合"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/openmontage@remotion-to-hyperframes",
+    "repo": "calesthio/openmontage",
+    "skill": "remotion-to-hyperframes",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/openmontage/remotion-to-hyperframes",
+    "researchTopics": [
+      "Hyperframes 与相关视频组合"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/openmontage@synthetic-screen-recording",
+    "repo": "calesthio/openmontage",
+    "skill": "synthetic-screen-recording",
+    "discoveredIn": [
+      "discovery/supplement-find-screen-recording.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/openmontage/synthetic-screen-recording",
+    "researchTopics": [
+      "Hyperframes 与相关视频组合"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "maxazure/video-editing-skill@video-editing",
+    "repo": "maxazure/video-editing-skill",
+    "skill": "video-editing",
+    "discoveredIn": [
+      "discovery/find-storyboard.txt",
+      "discovery/supplement-find-screen-recording.txt"
+    ],
+    "catalogUrl": "https://skills.sh/maxazure/video-editing-skill/video-editing",
+    "researchTopics": [
+      "视频剪辑、后期与交付"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "affaan-m/ecc@video-editing",
+    "repo": "affaan-m/ecc",
+    "skill": "video-editing",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/affaan-m/ecc/video-editing",
+    "researchTopics": [
+      "视频剪辑、后期与交付"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "gitethanwoo/video-editing@video-editing",
+    "repo": "gitethanwoo/video-editing",
+    "skill": "video-editing",
+    "discoveredIn": [
+      "discovery/supplement-find-screen-recording.txt"
+    ],
+    "catalogUrl": "https://skills.sh/gitethanwoo/video-editing/video-editing",
+    "researchTopics": [
+      "视频剪辑、后期与交付"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "digitalsamba/claude-code-video-toolkit@ffmpeg",
+    "repo": "digitalsamba/claude-code-video-toolkit",
+    "skill": "ffmpeg",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/digitalsamba/claude-code-video-toolkit/ffmpeg",
+    "researchTopics": [
+      "视频剪辑、后期与交付"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "chaiwithjai/davinci-resolve-claude-skills@davinci-resolve-cut-screen-recording",
+    "repo": "chaiwithjai/davinci-resolve-claude-skills",
+    "skill": "davinci-resolve-cut-screen-recording",
+    "discoveredIn": [
+      "discovery/supplement-find-screen-recording.txt"
+    ],
+    "catalogUrl": "https://skills.sh/chaiwithjai/davinci-resolve-claude-skills/davinci-resolve-cut-screen-recording",
+    "researchTopics": [
+      "视频剪辑、后期与交付"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "iart-ai/motion-design-skills@beat-sync-editing",
+    "repo": "iart-ai/motion-design-skills",
+    "skill": "beat-sync-editing",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/iart-ai/motion-design-skills/beat-sync-editing",
+    "researchTopics": [
+      "视频剪辑、后期与交付"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/generative-media-skills@editing-montage",
+    "repo": "calesthio/generative-media-skills",
+    "skill": "editing-montage",
+    "discoveredIn": [],
+    "inventoryDescription": "Provider-independent editing and montage direction for AI agents producing generated videos, ads, trailers, social clips, explainers, product videos, documentary-style pieces, and music- or beat-driven cuts. Use when planning, revising, QAing, or handing off an edit: story structure, shot selection, continuity, montage theory, rhythm and pacing, J/L cuts, match cuts, cutaways, transitions, beat sync, platform timing, source/generated asset management, revision workflow, and composition handoff.",
+    "listedIn": [
+      "discovery/proxy-list-calesthio-generative-media-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/generative-media-skills/editing-montage",
+    "researchTopics": [
+      "视频剪辑、后期与交付"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/generative-media-skills@ffmpeg-media-finishing",
+    "repo": "calesthio/generative-media-skills",
+    "skill": "ffmpeg-media-finishing",
+    "discoveredIn": [],
+    "inventoryDescription": "Provider-independent FFmpeg finishing workflow for AI agents preparing generated or edited media deliverables. Use when finalizing images, image sequences, video, audio, captions, overlays, social/export variants, checksums, manifests, delivery specs, and QA with ffmpeg/ffprobe, including transcode versus stream-copy decisions, scaling, frame-rate handling, color metadata caution, loudness normalization, subtitle burn-in or sidecars, concat/trim, GIFs, batch variants, and reproducible command reporting.",
+    "listedIn": [
+      "discovery/proxy-list-calesthio-generative-media-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/generative-media-skills/ffmpeg-media-finishing",
+    "researchTopics": [
+      "视频剪辑、后期与交付"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "inference-sh/skills@ai-video-generation",
+    "repo": "inference-sh/skills",
+    "skill": "ai-video-generation",
+    "discoveredIn": [
+      "discovery/find-product-demo.txt",
+      "discovery/supplement-find-image-editing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/inference-sh/skills/ai-video-generation",
+    "researchTopics": [
+      "生成式视频、分镜到素材"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "scenario-labs/skills@scenario-seedance-storyboard",
+    "repo": "scenario-labs/skills",
+    "skill": "scenario-seedance-storyboard",
+    "discoveredIn": [
+      "discovery/find-storyboard.txt"
+    ],
+    "catalogUrl": "https://skills.sh/scenario-labs/skills/scenario-seedance-storyboard",
+    "researchTopics": [
+      "生成式视频、分镜到素材"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "liangdabiao/seedance2-storyboard-generator@seedance-storyboard-generator",
+    "repo": "liangdabiao/seedance2-storyboard-generator",
+    "skill": "seedance-storyboard-generator",
+    "discoveredIn": [
+      "discovery/find-storyboard.txt"
+    ],
+    "catalogUrl": "https://skills.sh/liangdabiao/seedance2-storyboard-generator/seedance-storyboard-generator",
+    "researchTopics": [
+      "生成式视频、分镜到素材"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "learnprompt/awesome-seedance@seedance-storyboard-grid-to-video",
+    "repo": "learnprompt/awesome-seedance",
+    "skill": "seedance-storyboard-grid-to-video",
+    "discoveredIn": [
+      "discovery/find-storyboard.txt"
+    ],
+    "catalogUrl": "https://skills.sh/learnprompt/awesome-seedance/seedance-storyboard-grid-to-video",
+    "researchTopics": [
+      "生成式视频、分镜到素材"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "hexiaochun/seedance2-api@seedance2-api",
+    "repo": "hexiaochun/seedance2-api",
+    "skill": "seedance2-api",
+    "discoveredIn": [
+      "discovery/find-storyboard.txt",
+      "discovery/supplement-find-image-editing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/hexiaochun/seedance2-api/seedance2-api",
+    "researchTopics": [
+      "生成式视频、分镜到素材"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/generative-media-skills@runway-video",
+    "repo": "calesthio/generative-media-skills",
+    "skill": "runway-video",
+    "discoveredIn": [],
+    "inventoryDescription": "Build and operate production-safe Runway API video generation, video editing, and character-performance workflows with native Runway models, explicit paid-call approval, duplicate-create protection, asynchronous task handling, secure media transfer, and evidence-aware governance.",
+    "listedIn": [
+      "discovery/proxy-list-calesthio-generative-media-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/generative-media-skills/runway-video",
+    "researchTopics": [
+      "生成式视频、分镜到素材"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/generative-media-skills@kling-video",
+    "repo": "calesthio/generative-media-skills",
+    "skill": "kling-video",
+    "discoveredIn": [],
+    "inventoryDescription": "Plan, prompt, generate, reference, edit, motion-control, and quality-review videos with Kuaishou's direct Kling AI video platform and API, especially Kling VIDEO 3.0, 3.0 Omni, 3.0 Turbo, native audio, multi-shot, elements, start/end frames, and image/video references. Use for first-party Kling video production or API integration, not Kolors image generation, avatars, standalone audio, consumer-only membership advice, or third-party Kling gateways.",
+    "listedIn": [
+      "discovery/proxy-list-calesthio-generative-media-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/generative-media-skills/kling-video",
+    "researchTopics": [
+      "生成式视频、分镜到素材"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "iart-ai/explainer-video-skills@explainer-video",
+    "repo": "iart-ai/explainer-video-skills",
+    "skill": "explainer-video",
+    "discoveredIn": [
+      "discovery/find-storyboard.txt"
+    ],
+    "catalogUrl": "https://skills.sh/iart-ai/explainer-video-skills/explainer-video",
+    "researchTopics": [
+      "解释动画、动效与完整成片"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "iart-ai/explainer-video-skills@diagram-animation",
+    "repo": "iart-ai/explainer-video-skills",
+    "skill": "diagram-animation",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/iart-ai/explainer-video-skills/diagram-animation",
+    "researchTopics": [
+      "解释动画、动效与完整成片"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "liamrjohnston/remotion-motion-graphics-skill@motion-graphics",
+    "repo": "liamrjohnston/remotion-motion-graphics-skill",
+    "skill": "motion-graphics",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/liamrjohnston/remotion-motion-graphics-skill/motion-graphics",
+    "researchTopics": [
+      "解释动画、动效与完整成片"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "browser-use/video-use@manim-video",
+    "repo": "browser-use/video-use",
+    "skill": "manim-video",
+    "discoveredIn": [
+      "discovery/find-data-visualization.txt",
+      "discovery/find-manim.txt"
+    ],
+    "catalogUrl": "https://skills.sh/browser-use/video-use/manim-video",
+    "researchTopics": [
+      "解释动画、动效与完整成片"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "skheiller/manim-community-deep-skill@manim-idea-to-export",
+    "repo": "skheiller/manim-community-deep-skill",
+    "skill": "manim-idea-to-export",
+    "discoveredIn": [
+      "discovery/find-manim.txt"
+    ],
+    "catalogUrl": "https://skills.sh/skheiller/manim-community-deep-skill/manim-idea-to-export",
+    "researchTopics": [
+      "解释动画、动效与完整成片"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "y-ymmt/cc-manim-video-creator-plugin@manim-video-creator",
+    "repo": "y-ymmt/cc-manim-video-creator-plugin",
+    "skill": "manim-video-creator",
+    "discoveredIn": [
+      "discovery/find-manim.txt"
+    ],
+    "catalogUrl": "https://skills.sh/y-ymmt/cc-manim-video-creator-plugin/manim-video-creator",
+    "researchTopics": [
+      "解释动画、动效与完整成片"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/generative-media-skills@explainer-video-production",
+    "repo": "calesthio/generative-media-skills",
+    "skill": "explainer-video-production",
+    "discoveredIn": [
+      "discovery/find-storyboard.txt"
+    ],
+    "inventoryDescription": "Provider-independent explainer video production for AI agents creating educational, product, concept, nonprofit/public-service, onboarding, training, animated, mixed-media, and short social explainers. Use when an agent must turn a topic, brief, research corpus, product, process, policy, dataset, or complex idea into a factual, accessible, narrated, captioned, storyboarded, generated-media-ready explainer video with claim review, localization, pacing, variants, and QA.",
+    "listedIn": [
+      "discovery/proxy-list-calesthio-generative-media-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/generative-media-skills/explainer-video-production",
+    "researchTopics": [
+      "解释动画、动效与完整成片"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/generative-media-skills@educational-animation-production",
+    "repo": "calesthio/generative-media-skills",
+    "skill": "educational-animation-production",
+    "discoveredIn": [
+      "discovery/find-storyboard.txt"
+    ],
+    "inventoryDescription": "Provider-independent production workflow for AI agents creating educational animated lessons, classroom explainers, STEM visualizations, history/social-science animations, training modules, microlearning clips, whiteboard-style explainers, diagram-driven videos, and generated or assembled instructional animation assets. Use when planning, scripting, storyboarding, generating, reviewing, localizing, or QAing animation whose primary purpose is learning.",
+    "listedIn": [
+      "discovery/proxy-list-calesthio-generative-media-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/generative-media-skills/educational-animation-production",
+    "researchTopics": [
+      "解释动画、动效与完整成片"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "maartenlouis/elevenlabs-remotion-skill@elevenlabs-remotion",
+    "repo": "maartenlouis/elevenlabs-remotion-skill",
+    "skill": "elevenlabs-remotion",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "catalogUrl": "https://skills.sh/maartenlouis/elevenlabs-remotion-skill/elevenlabs-remotion",
+    "researchTopics": [
+      "配音、声音、字幕与版本"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "guia-matthieu/clawfu-skills@voiceover-direction",
+    "repo": "guia-matthieu/clawfu-skills",
+    "skill": "voiceover-direction",
+    "discoveredIn": [
+      "discovery/supplement-find-art-direction.txt"
+    ],
+    "catalogUrl": "https://skills.sh/guia-matthieu/clawfu-skills/voiceover-direction",
+    "researchTopics": [
+      "配音、声音、字幕与版本"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "video-db/skills@video-subtitles",
+    "repo": "video-db/skills",
+    "skill": "video-subtitles",
+    "discoveredIn": [
+      "discovery/supplement-find-plain-language.txt"
+    ],
+    "catalogUrl": "https://skills.sh/video-db/skills/video-subtitles",
+    "researchTopics": [
+      "配音、声音、字幕与版本"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "remotion-dev/skills@remotion-captions",
+    "repo": "remotion-dev/skills",
+    "skill": "remotion-captions",
+    "discoveredIn": [
+      "discovery/retry-find-remotion.txt"
+    ],
+    "inventoryDescription": "Transcribing, displaying and animating captions",
+    "listedIn": [
+      "discovery/proxy-list-remotion-dev-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/remotion-dev/skills/remotion-captions",
+    "researchTopics": [
+      "配音、声音、字幕与版本"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/generative-media-skills@audio-mixing-mastering",
+    "repo": "calesthio/generative-media-skills",
+    "skill": "audio-mixing-mastering",
+    "discoveredIn": [],
+    "inventoryDescription": "Provider-independent audio mixing and mastering direction for AI agents finishing generated videos, ads, trailers, explainers, podcasts, recuts, avatar clips, music videos, documentaries, and social content. Use when planning, mixing, repairing, mastering, QCing, or delivering dialogue, music, ambience, and sound effects, including loudness/true-peak targets, intelligibility, accessibility, stems, stereo/immersive decisions, platform/client specs, and final audio QA.",
+    "listedIn": [
+      "discovery/proxy-list-calesthio-generative-media-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/generative-media-skills/audio-mixing-mastering",
+    "researchTopics": [
+      "配音、声音、字幕与版本"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/generative-media-skills@captions-media-accessibility",
+    "repo": "calesthio/generative-media-skills",
+    "skill": "captions-media-accessibility",
+    "discoveredIn": [],
+    "inventoryDescription": "Provider-independent captions and media accessibility direction for AI agents producing or finishing generated videos, ads, social clips, explainers, avatar videos, documentaries, podcasts/video recuts, training media, and localized content. Use when planning, authoring, reviewing, localizing, burning in, exporting, or QAing captions, subtitles, SDH, transcripts, audio description, flashing/motion safety, caption readability, or accessible media handoff files.",
+    "listedIn": [
+      "discovery/proxy-list-calesthio-generative-media-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/generative-media-skills/captions-media-accessibility",
+    "researchTopics": [
+      "配音、声音、字幕与版本"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/generative-media-skills@sound-design-foley",
+    "repo": "calesthio/generative-media-skills",
+    "skill": "sound-design-foley",
+    "discoveredIn": [],
+    "inventoryDescription": "Provider-independent sound design and Foley direction for generated media. Use when an agent must plan, prompt, source, generate, edit, mix, hand off, repair, or QA sound effects, Foley, ambience, impacts, transitions, UI/product audio, emotional sound design, or accessibility-safe captions for videos, ads, trailers, animation, avatar clips, explainers, games/trailers, product films, and social edits.",
+    "listedIn": [
+      "discovery/proxy-list-calesthio-generative-media-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/generative-media-skills/sound-design-foley",
+    "researchTopics": [
+      "配音、声音、字幕与版本"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/generative-media-skills@localization-dubbing-production",
+    "repo": "calesthio/generative-media-skills",
+    "skill": "localization-dubbing-production",
+    "discoveredIn": [],
+    "inventoryDescription": "Provider-independent localization and dubbing production direction for AI agents producing translated videos, dubbed ads, social clips, explainers, avatar videos, documentaries, training media, and multi-market campaigns. Use when planning or reviewing subtitle-versus-dub strategy, translation adaptation, glossary/style-guide setup, casting or voice matching, lip-sync or phrase-sync direction, synthetic dubbing boundaries, captions/subtitles handoff, accessibility, platform delivery, client review, or localization QA.",
+    "listedIn": [
+      "discovery/proxy-list-calesthio-generative-media-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/generative-media-skills/localization-dubbing-production",
+    "researchTopics": [
+      "配音、声音、字幕与版本"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "github/awesome-copilot@documentation-writer",
+    "repo": "github/awesome-copilot",
+    "skill": "documentation-writer",
+    "discoveredIn": [
+      "discovery/supplement-find-diataxis.txt"
+    ],
+    "catalogUrl": "https://skills.sh/github/awesome-copilot/documentation-writer",
+    "researchTopics": [
+      "文档设计、审阅与维护"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "cloudflare/cloudflare-docs@docs-review",
+    "repo": "cloudflare/cloudflare-docs",
+    "skill": "docs-review",
+    "discoveredIn": [
+      "discovery/supplement-find-documentation-review.txt"
+    ],
+    "catalogUrl": "https://skills.sh/cloudflare/cloudflare-docs/docs-review",
+    "researchTopics": [
+      "文档设计、审阅与维护"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "elastic/elastic-docs-skills@docs-flag-jargon-skill",
+    "repo": "elastic/elastic-docs-skills",
+    "skill": "docs-flag-jargon-skill",
+    "discoveredIn": [
+      "discovery/supplement-find-plain-language.txt"
+    ],
+    "catalogUrl": "https://skills.sh/elastic/elastic-docs-skills/docs-flag-jargon-skill",
+    "researchTopics": [
+      "文档设计、审阅与维护"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "posthog/ai-plugin@writing-simplified-technical-english",
+    "repo": "posthog/ai-plugin",
+    "skill": "writing-simplified-technical-english",
+    "discoveredIn": [
+      "discovery/retry-find-technical-writing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/posthog/ai-plugin/writing-simplified-technical-english",
+    "researchTopics": [
+      "文档设计、审阅与维护"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "samber/developer-relations-skills@developer-docs-structure-audit",
+    "repo": "samber/developer-relations-skills",
+    "skill": "developer-docs-structure-audit",
+    "discoveredIn": [
+      "discovery/supplement-find-diataxis.txt"
+    ],
+    "catalogUrl": "https://skills.sh/samber/developer-relations-skills/developer-docs-structure-audit",
+    "researchTopics": [
+      "文档设计、审阅与维护"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "github/awesome-copilot@docs-sync-audit",
+    "repo": "github/awesome-copilot",
+    "skill": "docs-sync-audit",
+    "discoveredIn": [
+      "discovery/supplement-find-documentation-review.txt"
+    ],
+    "catalogUrl": "https://skills.sh/github/awesome-copilot/docs-sync-audit",
+    "researchTopics": [
+      "文档设计、审阅与维护"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "composiohq/composio@good-docs-writing",
+    "repo": "composiohq/composio",
+    "skill": "good-docs-writing",
+    "discoveredIn": [
+      "discovery/retry-find-technical-writing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/composiohq/composio/good-docs-writing",
+    "researchTopics": [
+      "文档设计、审阅与维护"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "callstackincubator/agent-skills@writing-user-docs",
+    "repo": "callstackincubator/agent-skills",
+    "skill": "writing-user-docs",
+    "discoveredIn": [
+      "discovery/supplement-find-documentation-review.txt"
+    ],
+    "catalogUrl": "https://skills.sh/callstackincubator/agent-skills/writing-user-docs",
+    "researchTopics": [
+      "文档设计、审阅与维护"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "tldraw/tldraw@review-docs",
+    "repo": "tldraw/tldraw",
+    "skill": "review-docs",
+    "discoveredIn": [
+      "discovery/supplement-find-documentation-review.txt"
+    ],
+    "catalogUrl": "https://skills.sh/tldraw/tldraw/review-docs",
+    "researchTopics": [
+      "文档设计、审阅与维护"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "metabase/metabase@docs-review",
+    "repo": "metabase/metabase",
+    "skill": "docs-review",
+    "discoveredIn": [
+      "discovery/supplement-find-documentation-review.txt"
+    ],
+    "catalogUrl": "https://skills.sh/metabase/metabase/docs-review",
+    "researchTopics": [
+      "文档设计、审阅与维护"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "scibly-dev/skills@content-editing",
+    "repo": "scibly-dev/skills",
+    "skill": "content-editing",
+    "discoveredIn": [
+      "discovery/find-instructional-design.txt"
+    ],
+    "catalogUrl": "https://skills.sh/scibly-dev/skills/content-editing",
+    "researchTopics": [
+      "自然表达、中文与局部编辑"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "mgifford/accessibility-skills@plain-language",
+    "repo": "mgifford/accessibility-skills",
+    "skill": "plain-language",
+    "discoveredIn": [
+      "discovery/supplement-find-plain-language.txt"
+    ],
+    "catalogUrl": "https://skills.sh/mgifford/accessibility-skills/plain-language",
+    "researchTopics": [
+      "自然表达、中文与局部编辑"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "nikdumroese/plain-language-skill@plain-language-iso-24495",
+    "repo": "nikdumroese/plain-language-skill",
+    "skill": "plain-language-iso-24495",
+    "discoveredIn": [
+      "discovery/supplement-find-plain-language.txt"
+    ],
+    "catalogUrl": "https://skills.sh/nikdumroese/plain-language-skill/plain-language-iso-24495",
+    "researchTopics": [
+      "自然表达、中文与局部编辑"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "marketingskills/plain-language-editor@plain-language-editor",
+    "repo": "marketingskills/plain-language-editor",
+    "skill": "plain-language-editor",
+    "discoveredIn": [
+      "discovery/supplement-find-plain-language.txt"
+    ],
+    "catalogUrl": "https://skills.sh/marketingskills/plain-language-editor/plain-language-editor",
+    "researchTopics": [
+      "自然表达、中文与局部编辑"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "samber/cc-skills@humanizer-en-asd-ste100",
+    "repo": "samber/cc-skills",
+    "skill": "humanizer-en-asd-ste100",
+    "discoveredIn": [
+      "discovery/retry-find-technical-writing.txt",
+      "discovery/supplement-find-humanizer.txt"
+    ],
+    "catalogUrl": "https://skills.sh/samber/cc-skills/humanizer-en-asd-ste100",
+    "researchTopics": [
+      "自然表达、中文与局部编辑"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "fy-agent/humanize-chinese-writing@humanize-chinese-writing",
+    "repo": "fy-agent/humanize-chinese-writing",
+    "skill": "humanize-chinese-writing",
+    "discoveredIn": [
+      "discovery/supplement-find-chinese-writing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/fy-agent/humanize-chinese-writing/humanize-chinese-writing",
+    "researchTopics": [
+      "自然表达、中文与局部编辑"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "jim60105/copilot-prompt@chinese-content-writing-guideline",
+    "repo": "jim60105/copilot-prompt",
+    "skill": "chinese-content-writing-guideline",
+    "discoveredIn": [
+      "discovery/supplement-find-chinese-writing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/jim60105/copilot-prompt/chinese-content-writing-guideline",
+    "researchTopics": [
+      "自然表达、中文与局部编辑"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "alirezarezvani/claude-skills@content-humanizer",
+    "repo": "alirezarezvani/claude-skills",
+    "skill": "content-humanizer",
+    "discoveredIn": [
+      "discovery/supplement-find-humanizer.txt"
+    ],
+    "catalogUrl": "https://skills.sh/alirezarezvani/claude-skills/content-humanizer",
+    "researchTopics": [
+      "自然表达、中文与局部编辑"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "sentimony/skills@prose-crafting",
+    "repo": "sentimony/skills",
+    "skill": "prose-crafting",
+    "discoveredIn": [
+      "discovery/supplement-find-documentation-review.txt"
+    ],
+    "catalogUrl": "https://skills.sh/sentimony/skills/prose-crafting",
+    "researchTopics": [
+      "自然表达、中文与局部编辑"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "surendranb/writing-skills@plain-language",
+    "repo": "surendranb/writing-skills",
+    "skill": "plain-language",
+    "discoveredIn": [
+      "discovery/supplement-find-plain-language.txt"
+    ],
+    "catalogUrl": "https://skills.sh/surendranb/writing-skills/plain-language",
+    "researchTopics": [
+      "自然表达、中文与局部编辑"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "anthropics/knowledge-work-plugins@content-strategy",
+    "repo": "anthropics/knowledge-work-plugins",
+    "skill": "content-strategy",
+    "discoveredIn": [],
+    "inventoryDescription": "Analyzes sales data from PayPal and QuickBooks to find top performers and slow movers, layers in seasonality, and produces a prioritized 30-day content brief: what to push, what offers to run, what to hold. Strategic output only — no calendars or assets. Use when the user asks what to post, wants a content plan, asks what's selling, or what to promote this month.",
+    "listedIn": [
+      "discovery/proxy-list-anthropics-knowledge-work-plugins.txt"
+    ],
+    "catalogUrl": "https://skills.sh/anthropics/knowledge-work-plugins/content-strategy",
+    "researchTopics": [
+      "内容策略、教学设计与反馈"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "lower-priority",
+    "triageReason": "目录描述实际针对销售数据和促销 brief，降低技术博客主线研究的优先级。"
+  },
+  {
+    "id": "jonathimer/devmarketing-skills@devrel-content",
+    "repo": "jonathimer/devmarketing-skills",
+    "skill": "devrel-content",
+    "discoveredIn": [
+      "discovery/retry-find-technical-writing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/jonathimer/devmarketing-skills/devrel-content",
+    "researchTopics": [
+      "内容策略、教学设计与反馈"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "inference-sh/skills@technical-blog-writing",
+    "repo": "inference-sh/skills",
+    "skill": "technical-blog-writing",
+    "discoveredIn": [
+      "discovery/retry-find-technical-writing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/inference-sh/skills/technical-blog-writing",
+    "researchTopics": [
+      "内容策略、教学设计与反馈"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "webreactiva/make-it-learnable-skill@make-it-learnable",
+    "repo": "webreactiva/make-it-learnable-skill",
+    "skill": "make-it-learnable",
+    "discoveredIn": [
+      "discovery/find-interactive-tutorial.txt"
+    ],
+    "catalogUrl": "https://skills.sh/webreactiva/make-it-learnable-skill/make-it-learnable",
+    "researchTopics": [
+      "内容策略、教学设计与反馈"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "garethmanning/education-agent-skills@formative-assessment-loop-designer",
+    "repo": "garethmanning/education-agent-skills",
+    "skill": "formative-assessment-loop-designer",
+    "discoveredIn": [
+      "discovery/find-instructional-design.txt"
+    ],
+    "catalogUrl": "https://skills.sh/garethmanning/education-agent-skills/formative-assessment-loop-designer",
+    "researchTopics": [
+      "内容策略、教学设计与反馈"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "vishalsachdev/claude-skills@learning-design-review",
+    "repo": "vishalsachdev/claude-skills",
+    "skill": "learning-design-review",
+    "discoveredIn": [
+      "discovery/find-instructional-design.txt"
+    ],
+    "catalogUrl": "https://skills.sh/vishalsachdev/claude-skills/learning-design-review",
+    "researchTopics": [
+      "内容策略、教学设计与反馈"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "scibly-dev/skills@assessment-design",
+    "repo": "scibly-dev/skills",
+    "skill": "assessment-design",
+    "discoveredIn": [
+      "discovery/find-instructional-design.txt"
+    ],
+    "catalogUrl": "https://skills.sh/scibly-dev/skills/assessment-design",
+    "researchTopics": [
+      "内容策略、教学设计与反馈"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "pauljbernard/content@learning-pedagogy",
+    "repo": "pauljbernard/content",
+    "skill": "learning-pedagogy",
+    "discoveredIn": [
+      "discovery/find-instructional-design.txt"
+    ],
+    "catalogUrl": "https://skills.sh/pauljbernard/content/learning-pedagogy",
+    "researchTopics": [
+      "内容策略、教学设计与反馈"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "quantumquirkxyz/skills-quirk@interactive-tutorial-builder",
+    "repo": "quantumquirkxyz/skills-quirk",
+    "skill": "interactive-tutorial-builder",
+    "discoveredIn": [
+      "discovery/find-interactive-tutorial.txt"
+    ],
+    "catalogUrl": "https://skills.sh/quantumquirkxyz/skills-quirk/interactive-tutorial-builder",
+    "researchTopics": [
+      "可运行解释、图表与交互作品"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "pengqianhan/open-paper-skills@explain-paper-html",
+    "repo": "pengqianhan/open-paper-skills",
+    "skill": "explain-paper-html",
+    "discoveredIn": [
+      "discovery/find-interactive-tutorial.txt"
+    ],
+    "catalogUrl": "https://skills.sh/pengqianhan/open-paper-skills/explain-paper-html",
+    "researchTopics": [
+      "可运行解释、图表与交互作品"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "antvis/chart-visualization-skills@narrative-text-visualization",
+    "repo": "antvis/chart-visualization-skills",
+    "skill": "narrative-text-visualization",
+    "discoveredIn": [
+      "discovery/find-data-visualization.txt"
+    ],
+    "catalogUrl": "https://skills.sh/antvis/chart-visualization-skills/narrative-text-visualization",
+    "researchTopics": [
+      "可运行解释、图表与交互作品"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "bytedance/deer-flow@chart-visualization",
+    "repo": "bytedance/deer-flow",
+    "skill": "chart-visualization",
+    "discoveredIn": [
+      "discovery/find-data-visualization.txt"
+    ],
+    "catalogUrl": "https://skills.sh/bytedance/deer-flow/chart-visualization",
+    "researchTopics": [
+      "可运行解释、图表与交互作品"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "owainlewis/agent-skills@explain-visually",
+    "repo": "owainlewis/agent-skills",
+    "skill": "explain-visually",
+    "discoveredIn": [
+      "discovery/retry-find-technical-writing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/owainlewis/agent-skills/explain-visually",
+    "researchTopics": [
+      "可运行解释、图表与交互作品"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "2ykwang/agent-skills@html-visual",
+    "repo": "2ykwang/agent-skills",
+    "skill": "html-visual",
+    "discoveredIn": [
+      "discovery/find-data-visualization.txt"
+    ],
+    "catalogUrl": "https://skills.sh/2ykwang/agent-skills/html-visual",
+    "researchTopics": [
+      "可运行解释、图表与交互作品"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "jimliu/baoyu-skills@baoyu-diagram",
+    "repo": "jimliu/baoyu-skills",
+    "skill": "baoyu-diagram",
+    "discoveredIn": [
+      "discovery/find-data-visualization.txt"
+    ],
+    "catalogUrl": "https://skills.sh/jimliu/baoyu-skills/baoyu-diagram",
+    "researchTopics": [
+      "可运行解释、图表与交互作品"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "k-dense-ai/scientific-agent-skills@scientific-visualization",
+    "repo": "k-dense-ai/scientific-agent-skills",
+    "skill": "scientific-visualization",
+    "discoveredIn": [
+      "discovery/find-data-visualization.txt"
+    ],
+    "catalogUrl": "https://skills.sh/k-dense-ai/scientific-agent-skills/scientific-visualization",
+    "researchTopics": [
+      "可运行解释、图表与交互作品"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "openai/skills@imagegen",
+    "repo": "openai/skills",
+    "skill": "imagegen",
+    "discoveredIn": [
+      "discovery/supplement-find-image-editing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/openai/skills/imagegen",
+    "researchTopics": [
+      "视觉素材与图像工具"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "everyinc/compound-engineering-plugin@ce-gemini-imagegen",
+    "repo": "everyinc/compound-engineering-plugin",
+    "skill": "ce-gemini-imagegen",
+    "discoveredIn": [
+      "discovery/supplement-find-image-editing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/everyinc/compound-engineering-plugin/ce-gemini-imagegen",
+    "researchTopics": [
+      "视觉素材与图像工具"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "layerai/skills@layer-image-editing",
+    "repo": "layerai/skills",
+    "skill": "layer-image-editing",
+    "discoveredIn": [
+      "discovery/supplement-find-image-editing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/layerai/skills/layer-image-editing",
+    "researchTopics": [
+      "视觉素材与图像工具"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "layerai/skills@layer-art-direction",
+    "repo": "layerai/skills",
+    "skill": "layer-art-direction",
+    "discoveredIn": [
+      "discovery/find-storyboard.txt",
+      "discovery/supplement-find-art-direction.txt"
+    ],
+    "catalogUrl": "https://skills.sh/layerai/skills/layer-art-direction",
+    "researchTopics": [
+      "视觉素材与图像工具"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "k-dense-ai/scientific-agent-skills@generate-image",
+    "repo": "k-dense-ai/scientific-agent-skills",
+    "skill": "generate-image",
+    "discoveredIn": [
+      "discovery/supplement-find-image-editing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/k-dense-ai/scientific-agent-skills/generate-image",
+    "researchTopics": [
+      "视觉素材与图像工具"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "jezweb/claude-skills@ai-image-generator",
+    "repo": "jezweb/claude-skills",
+    "skill": "ai-image-generator",
+    "discoveredIn": [
+      "discovery/supplement-find-image-editing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/jezweb/claude-skills/ai-image-generator",
+    "researchTopics": [
+      "视觉素材与图像工具"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "pilioai/skills@gpt-image-2",
+    "repo": "pilioai/skills",
+    "skill": "gpt-image-2",
+    "discoveredIn": [
+      "discovery/supplement-find-image-editing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/pilioai/skills/gpt-image-2",
+    "researchTopics": [
+      "视觉素材与图像工具"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "inference-sh/skills@ai-image-generation",
+    "repo": "inference-sh/skills",
+    "skill": "ai-image-generation",
+    "discoveredIn": [
+      "discovery/supplement-find-image-editing.txt"
+    ],
+    "catalogUrl": "https://skills.sh/inference-sh/skills/ai-image-generation",
+    "researchTopics": [
+      "视觉素材与图像工具"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "community-access/accessibility-agents@data-visualization-accessibility",
+    "repo": "community-access/accessibility-agents",
+    "skill": "data-visualization-accessibility",
+    "discoveredIn": [
+      "discovery/find-data-visualization.txt"
+    ],
+    "catalogUrl": "https://skills.sh/community-access/accessibility-agents/data-visualization-accessibility",
+    "researchTopics": [
+      "评价、认知可访问性与素材关系"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "community-access/accessibility-agents@cognitive-accessibility",
+    "repo": "community-access/accessibility-agents",
+    "skill": "cognitive-accessibility",
+    "discoveredIn": [
+      "discovery/supplement-find-plain-language.txt"
+    ],
+    "catalogUrl": "https://skills.sh/community-access/accessibility-agents/cognitive-accessibility",
+    "researchTopics": [
+      "评价、认知可访问性与素材关系"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "anthropics/knowledge-work-plugins@accessibility-review",
+    "repo": "anthropics/knowledge-work-plugins",
+    "skill": "accessibility-review",
+    "discoveredIn": [],
+    "inventoryDescription": "Run a WCAG 2.1 AA accessibility audit on a design or page. Trigger with \"audit accessibility\", \"check a11y\", \"is this accessible?\", or when reviewing a design for color contrast, keyboard navigation, touch target size, or screen reader behavior before handoff.",
+    "listedIn": [
+      "discovery/proxy-list-anthropics-knowledge-work-plugins.txt"
+    ],
+    "catalogUrl": "https://skills.sh/anthropics/knowledge-work-plugins/accessibility-review",
+    "researchTopics": [
+      "评价、认知可访问性与素材关系"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "lower-priority",
+    "triageReason": "目录描述针对界面 WCAG 检查，不能替代媒体专门审阅；作为相邻方法保留。"
+  },
+  {
+    "id": "rainlib/ai-storyboard@storyboard-review-skill",
+    "repo": "rainlib/ai-storyboard",
+    "skill": "storyboard-review-skill",
+    "discoveredIn": [
+      "discovery/find-storyboard.txt"
+    ],
+    "catalogUrl": "https://skills.sh/rainlib/ai-storyboard/storyboard-review-skill",
+    "researchTopics": [
+      "评价、认知可访问性与素材关系"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "archive-dot-com/creator-marketing-skills@content-approval-feedback-formatter",
+    "repo": "archive-dot-com/creator-marketing-skills",
+    "skill": "content-approval-feedback-formatter",
+    "discoveredIn": [
+      "discovery/supplement-find-plain-language.txt"
+    ],
+    "catalogUrl": "https://skills.sh/archive-dot-com/creator-marketing-skills/content-approval-feedback-formatter",
+    "researchTopics": [
+      "评价、认知可访问性与素材关系"
+    ],
+    "readingStatus": "search-result-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/generative-media-skills@media-provenance-rights",
+    "repo": "calesthio/generative-media-skills",
+    "skill": "media-provenance-rights",
+    "discoveredIn": [],
+    "inventoryDescription": "Provider-independent provenance, rights, consent, disclosure, and release governance for AI-generated media. Use when producing or reviewing generated images, video, audio, ads, avatars, product content, social clips, documentaries, localization, music, sound, or campaign assets that need source-rights checks, model/provider term checks, likeness or voice consent, trademark/logo review, copyrighted-character/style risk triage, music licensing, C2PA/content credentials, provenance ledgers, release notes, platform disclosures, jurisdiction/client caveats, or rights QA.",
+    "listedIn": [
+      "discovery/proxy-list-calesthio-generative-media-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/generative-media-skills/media-provenance-rights",
+    "researchTopics": [
+      "评价、认知可访问性与素材关系"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  },
+  {
+    "id": "calesthio/generative-media-skills@asset-continuity-management",
+    "repo": "calesthio/generative-media-skills",
+    "skill": "asset-continuity-management",
+    "discoveredIn": [],
+    "inventoryDescription": "Provider-independent asset continuity and version management for generated-media production. Use when an agent must track generated or reference assets, prompts, seeds, model/tool versions, manifests, approvals, edit decisions, derivatives, localization variants, metadata/provenance, and continuity QA across image, video, audio, avatar, product-ad, social, explainer, or film-style pipelines.",
+    "listedIn": [
+      "discovery/proxy-list-calesthio-generative-media-skills.txt"
+    ],
+    "catalogUrl": "https://skills.sh/calesthio/generative-media-skills/asset-continuity-management",
+    "researchTopics": [
+      "评价、认知可访问性与素材关系"
+    ],
+    "readingStatus": "inventory-description-only",
+    "fullSkillRead": false,
+    "downloadedInExpansion": false,
+    "executed": false,
+    "triage": "await-full-source-review"
+  }
+]

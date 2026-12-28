@@ -1,0 +1,53 @@
+{
+  "Client": {
+    "Docs": {
+      "ApiReference": {
+        "title": "API reference",
+        "description": "Browse public REST endpoints. Open an endpoint for its parameters, request examples and responses.",
+        "agentGuidance": "AI agents: use the Markdown directory at the same path with a .md suffix, then follow an endpoint link for its full reference. Every endpoint page also has a Markdown version. Use OpenAPI for client and tool generation or exact schema validation, and MCP at {mcpPath} for compatible clients.",
+        "oauthFlow": "OAuth 2.1 uses the authorization code flow with PKCE. Send users to {authorizationPath}. Exchange the code at {tokenPath}.",
+        "wireFormat": "Send an API key or OAuth access token as Authorization: Bearer TOKEN. Request bodies use {jsonContentType}. Errors use {problemJsonContentType}. Branch on code and read detail before the next action.",
+        "rateLimit": "Authenticated API requests are limited to {limit, number} requests per {windowInSeconds, number} seconds per credential. Every response carries RateLimit-Limit, RateLimit-Remaining, and RateLimit-Reset (seconds until the window resets); a 429 also includes retry-after.",
+        "markdownLink": "Open the Markdown API reference",
+        "specLink": "Open the OpenAPI document",
+        "authLink": "How authentication works",
+        "errorsLink": "Error codes",
+        "mcpLink": "Connect an AI agent over MCP",
+        "baseUrlLabel": "Base URL",
+        "copyBaseUrl": "Copy the base URL",
+        "endpointsLabel": "Endpoints",
+        "searchPlaceholder": "Filter endpoints, fields, and scopes...",
+        "clearFilters": "Clear the filter",
+        "allMethods": "All",
+        "resultCount": "{visible, number} of {total, number} endpoints",
+        "noResults": "No endpoint matches that filter.",
+        "scopeLabel": "Scope",
+        "anyScopeLabel": "Any credential",
+        "anyScopeDescription": "This endpoint needs a credential, but no particular scope.",
+        "mcpToolLabel": "MCP tool",
+        "operationIdLabel": "Operation",
+        "parametersLabel": "Parameters",
+        "requestBodyLabel": "Request body",
+        "requestLabel": "Request",
+        "responseLabel": "Response",
+        "errorResponsesLabel": "Error responses",
+        "errorResponsesHint": "Every failure is an RFC 9457 problem document whose <errors>code</errors> is stable and untranslated.",
+        "expandLabel": "Expand",
+        "exampleLabel": "Example",
+        "copyExample": "Copy the example payload",
+        "copyRequest": "Copy the request",
+        "anchorLabel": "Link to {operation}",
+        "required": "Required",
+        "optional": "Optional",
+        "nullable": "nullable",
+        "meta": {
+          "title": "API reference",
+          "description": "Browse the public REST API: endpoints, scopes, request and response schemas, and error codes."
+        },
+        "playgroundLink": "Open Swagger",
+        "protocolDetails": "Authentication, formats and limits",
+        "backToDirectory": "Back to API directory"
+      }
+    }
+  }
+}

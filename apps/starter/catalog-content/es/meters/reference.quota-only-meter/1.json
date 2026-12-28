@@ -1,0 +1,11 @@
+{
+  "collection": "meters",
+  "id": "reference.quota-only-meter",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Un medidor de referencia que descuenta cuota",
+  "description": "Aplica solo el cargo periódico declarado tras comprobar la función requerida. La definición por sí sola no conecta una operación real.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

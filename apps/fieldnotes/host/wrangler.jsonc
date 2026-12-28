@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../node_modules/wrangler/config-schema.json",
+  "name": "fieldnotes-local",
+  "main": "./worker-entrypoint.ts",
+  "compatibility_date": "2026-08-03",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": false,
+  "routes": [],
+  "assets": {
+    "directory": "../.build/host/client",
+    "binding": "ASSETS",
+    "not_found_handling": "none"
+  },
+  "vars": {
+    "APP_TEST_MODE": "true",
+    "FEATURE_CMS_ENABLED": "false",
+    "FEATURE_SEO_INDEXING_ENABLED": "false",
+    "FEATURE_TURNSTILE_ENABLED": "false",
+    "EMAIL_FROM": "no-reply@fieldnotes.test"
+  },
+  "d1_databases": [
+    {
+      "binding": "D1_DB",
+      "database_name": "fieldnotes-local-db",
+      "database_id": "125129fc-044d-57f8-b06f-d9e9dd9d230c",
+      "remote": false,
+      "migrations_dir": "../db/migrations",
+      "migrations_pattern": "../db/migrations/*/migration.sql"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "KV_STORE",
+      "id": "059ba2b7590458789ccf3f7dd65e9a40",
+      "remote": false
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "R2_BUCKET",
+      "bucket_name": "fieldnotes-local-mail",
+      "remote": false
+    }
+  ]
+}

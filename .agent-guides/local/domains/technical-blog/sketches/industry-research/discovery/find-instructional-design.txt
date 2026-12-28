@@ -1,0 +1,201 @@
+
+Install with npx skills add <owner/repo@skill>
+
+narosemena/master-instructional-design@master-instructional-design 8 installs
+└ https://skills.sh/narosemena/master-instructional-design/master-instructional-design
+
+tanghua-git/skill-instructional-design@instructional-design 3 installs
+└ https://skills.sh/tanghua-git/skill-instructional-design/instructional-design
+
+joelrkohlman/instructional-design@instructional-design 1 install
+└ https://skills.sh/joelrkohlman/instructional-design/instructional-design
+
+skills.volces.com@instructional-design-cn 8 installs
+└ https://skills.sh/skills.volces.com/instructional-design-cn
+
+eng-manager-xyz/auteur-rs@instructional-design-writing 1 install
+└ https://skills.sh/eng-manager-xyz/auteur-rs/instructional-design-writing
+
+c2allende/docencia_4.0@instructional-design-strategist 1 install
+└ https://skills.sh/c2allende/docencia_4.0/instructional-design-strategist
+
+profmikegreene/gotei@instructional-material-design 2 installs
+└ https://skills.sh/profmikegreene/gotei/instructional-material-design
+
+garethmanning/education-agent-skills@formative-assessment-loop-designer 154 installs
+└ https://skills.sh/garethmanning/education-agent-skills/formative-assessment-loop-designer
+
+microsoft/cat-agent-skills@mct-excellence-iq 9 installs
+└ https://skills.sh/microsoft/cat-agent-skills/mct-excellence-iq
+
+asgard-ai-platform/skills@grad-cognitive-load 44 installs
+└ https://skills.sh/asgard-ai-platform/skills/grad-cognitive-load
+
+asgard-ai-platform/skills@grad-blooms 36 installs
+└ https://skills.sh/asgard-ai-platform/skills/grad-blooms
+
+pauljbernard/content@curriculum-develop-content 28 installs
+└ https://skills.sh/pauljbernard/content/curriculum-develop-content
+
+olpex/perfect-presentation-skill@perfect-presentation 21 installs
+└ https://skills.sh/olpex/perfect-presentation-skill/perfect-presentation
+
+pauljbernard/content@learning-pedagogy 19 installs
+└ https://skills.sh/pauljbernard/content/learning-pedagogy
+
+krishagel/geoffrey@psd-instructional-vision 17 installs
+└ https://skills.sh/krishagel/geoffrey/psd-instructional-vision
+
+pauljbernard/content@curriculum-review-pedagogy 16 installs
+└ https://skills.sh/pauljbernard/content/curriculum-review-pedagogy
+
+vishalsachdev/claude-skills@learning-design-review 16 installs
+└ https://skills.sh/vishalsachdev/claude-skills/learning-design-review
+
+arrayawongsaita/skills@technical-teaching-storytelling 16 installs
+└ https://skills.sh/arrayawongsaita/skills/technical-teaching-storytelling
+
+scibly-dev/skills@assessment-design 15 installs
+└ https://skills.sh/scibly-dev/skills/assessment-design
+
+scibly-dev/skills@learning-objectives 15 installs
+└ https://skills.sh/scibly-dev/skills/learning-objectives
+
+scibly-dev/skills@microlearning-design 14 installs
+└ https://skills.sh/scibly-dev/skills/microlearning-design
+
+scibly-dev/skills@didactic-reduction 14 installs
+└ https://skills.sh/scibly-dev/skills/didactic-reduction
+
+scibly-dev/skills@instructional-prompt-engineering 6 installs
+└ https://skills.sh/scibly-dev/skills/instructional-prompt-engineering
+
+scibly-dev/skills@scenario-generation 11 installs
+└ https://skills.sh/scibly-dev/skills/scenario-generation
+
+scibly-dev/skills@needs-analysis 10 installs
+└ https://skills.sh/scibly-dev/skills/needs-analysis
+
+scibly-dev/skills@content-editing 10 installs
+└ https://skills.sh/scibly-dev/skills/content-editing
+
+pauljbernard/content@learning-pedagogical-traditions 9 installs
+└ https://skills.sh/pauljbernard/content/learning-pedagogical-traditions
+
+nguyenphp/antigravity-marketing@tutorial-video-expert 8 installs
+└ https://skills.sh/nguyenphp/antigravity-marketing/tutorial-video-expert
+
+johnkmcleod9/antigravity-skills-workflows@design-document 4 installs
+└ https://skills.sh/johnkmcleod9/antigravity-skills-workflows/design-document
+
+smithery.ai@design-document 1 install
+└ https://skills.sh/smithery.ai/design-document
+
+weihaoqu/gemini-curriculum-designer@curriculum-designer 6 installs
+└ https://skills.sh/weihaoqu/gemini-curriculum-designer/curriculum-designer
+
+dojocodinglabs/instructional-design-toolkit@workbook-generate 2 installs
+└ https://skills.sh/dojocodinglabs/instructional-design-toolkit/workbook-generate
+
+revfactory/harness-100@learning-design 5 installs
+└ https://skills.sh/revfactory/harness-100/learning-design
+
+modelscope.cn@curriculum-designer 4 installs
+└ https://skills.sh/modelscope.cn/curriculum-designer
+
+53able/agency-agents@Corporate Training Designer 4 installs
+└ https://skills.sh/53able/agency-agents/corporate-training-designer
+
+ivcota/skills@addie 3 installs
+└ https://skills.sh/ivcota/skills/addie
+
+itzfaisal/agency-agents@corporate-training-designer 3 installs
+└ https://skills.sh/itzfaisal/agency-agents/corporate-training-designer
+
+sharadchaturveda-coder/agency-agents-codex@agency-corporate-training-designer 3 installs
+└ https://skills.sh/sharadchaturveda-coder/agency-agents-codex/agency-corporate-training-designer
+
+modelscope.cn@curriculum-develop-content 3 installs
+└ https://skills.sh/modelscope.cn/curriculum-develop-content
+
+alexclowe/awesome-claude-cowork-plugins@curriculum-design 3 installs
+└ https://skills.sh/alexclowe/awesome-claude-cowork-plugins/curriculum-design
+
+dragoon0x/everything-design-taste@microcopy 3 installs
+└ https://skills.sh/dragoon0x/everything-design-taste/microcopy
+
+caraya/agent-skills@delivery-self-paced 2 installs
+└ https://skills.sh/caraya/agent-skills/delivery-self-paced
+
+reactive-resume/reactive-resume@educator-resume 2 installs
+└ https://skills.sh/reactive-resume/reactive-resume/educator-resume
+
+dalepike-vt/pai-packs@learning-science-expert 2 installs
+└ https://skills.sh/dalepike-vt/pai-packs/learning-science-expert
+
+malacon/skills@teaching-grill-with-docs 2 installs
+└ https://skills.sh/malacon/skills/teaching-grill-with-docs
+
+malacon/skills@teaching-wayfinder 2 installs
+└ https://skills.sh/malacon/skills/teaching-wayfinder
+
+ndpvt-web/arxiv-claude-skills@isd-agent-bench-comprehensive-benchmark-evaluating 1 install
+└ https://skills.sh/ndpvt-web/arxiv-claude-skills/isd-agent-bench-comprehensive-benchmark-evaluating
+
+caraya/agent-skills@delivery-workshop 1 install
+└ https://skills.sh/caraya/agent-skills/delivery-workshop
+
+caraya/agent-skills@delivery-classroom 1 install
+└ https://skills.sh/caraya/agent-skills/delivery-classroom
+
+caraya/agent-skills@devrel-integration 1 install
+└ https://skills.sh/caraya/agent-skills/devrel-integration
+
+skills.volces.com@desirable-difficulty-classifier 1 install
+└ https://skills.sh/skills.volces.com/bookforge-desirable-difficulty-classifier
+
+linuxsunil/elearning-id-caveman@elearning-id-caveman 1 install
+└ https://skills.sh/linuxsunil/elearning-id-caveman/elearning-id-caveman
+
+smithery.ai@developing-elearning-curriculum 1 install
+└ https://skills.sh/smithery.ai/developing-elearning-curriculum
+
+webmasterarbez/course-gethiredfaster-saintpaul-college@developing-elearning-curriculum 1 install
+└ https://skills.sh/webmasterarbez/course-gethiredfaster-saintpaul-college/developing-elearning-curriculum
+
+jay6697117/agency-agents-antigravity@agency-corporate-training-designer 1 install
+└ https://skills.sh/jay6697117/agency-agents-antigravity/agency-corporate-training-designer
+
+haigou123/skills@agency-corporate-training-designer 1 install
+└ https://skills.sh/haigou123/skills/agency-corporate-training-designer
+
+heymoezy/porter@edtech-designer 1 install
+└ https://skills.sh/heymoezy/porter/edtech-designer
+
+tunneleven/learning-pipeline@learning-pipeline 1 install
+└ https://skills.sh/tunneleven/learning-pipeline/learning-pipeline
+
+jeffreytse/grimoire-core@apply-retrieval-practice 1 install
+└ https://skills.sh/jeffreytse/grimoire-core/apply-retrieval-practice
+
+colchuck-ai/agent-skill-review@agent-skill-review 1 install
+└ https://skills.sh/colchuck-ai/agent-skill-review/agent-skill-review
+
+smithery.ai@psd-instructional-vision 1 install
+└ https://skills.sh/smithery.ai/psd-instructional-vision
+
+jg236/claude-education-skills@formative-assessment-loop-designer 1 install
+└ https://skills.sh/jg236/claude-education-skills/formative-assessment-loop-designer
+
+jpoindexter/tufte-skills@tufte-narrative-and-sequence 1 install
+└ https://skills.sh/jpoindexter/tufte-skills/tufte-narrative-and-sequence
+
+smithery.ai@quality-assurance-review 1 install
+└ https://skills.sh/smithery.ai/quality-assurance-review
+
+bailejl/ai-enablement-resources@training-reviewer 1 install
+└ https://skills.sh/bailejl/ai-enablement-resources/training-reviewer
+
+tinh2/skills-hub-registry@curriculum-optimizer 1 install
+└ https://skills.sh/tinh2/skills-hub-registry/curriculum-optimizer
+

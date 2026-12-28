@@ -1,0 +1,17 @@
+{
+  "Client": {
+    "Admin": {
+      "CmsLabels": {
+        "blogSingular": "Artículo",
+        "blogPlural": "Artículos",
+        "docSingular": "Documento",
+        "docPlural": "Documentos",
+        "docsNavigation": "Navegación de documentación",
+        "blogDescription": "Artículos y novedades del equipo: noticias del producto, notas de ingeniería y guías publicadas en el sitio.",
+        "docsDescription": "Documentación del producto: cómo funciona, cómo ejecutarlo y desplegarlo y cómo usar sus funciones.",
+        "docsNavigationDescription": "Gestiona la estructura de la barra lateral de documentación y las URL públicas canónicas",
+        "excerpt": "Extracto"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "pro-yearly",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Una suscripción anual para el espacio de trabajo",
+  "description": "Ofrece acceso recurrente con facturación anual. El ciclo de pago y la frecuencia de las concesiones son reglas distintas.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

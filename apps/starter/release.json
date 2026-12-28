@@ -1,0 +1,5 @@
+{
+  "automatic": true,
+  "githubVariablePrefix": "",
+  "migrationStrategy": "expand-before-deploy"
+}

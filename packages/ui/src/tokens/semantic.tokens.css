@@ -1,0 +1,12 @@
+/* Shared roles. Feature-only geometry belongs to a local *.tokens.css/scss. */
+:root {
+  --layout-gutter-compact: var(--ds-space-3);
+  --admin-header-height: calc(var(--ds-space-unit) * 14);
+  --layout-detail-max: var(--ds-content-detail);
+  --layout-editor-max: var(--ds-content-editor);
+  --control-gap: var(--ds-space-2);
+  --surface-padding: var(--ds-space-6);
+  --border-width: var(--ds-border-thin);
+  --grid-line-width: var(--ds-border-thin);
+  --grid-cell-size: var(--ds-grid-cell);
+}

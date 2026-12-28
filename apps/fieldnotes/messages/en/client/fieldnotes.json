@@ -1,0 +1,38 @@
+{
+  "Client": {
+    "Fieldnotes": {
+      "name": "Fieldnotes",
+      "description": "Notes for your personal workspace.",
+      "notes": "My notes",
+      "newNote": "New note",
+      "title": "Title",
+      "body": "Content",
+      "save": "Save",
+      "empty": "No notes yet.",
+      "saved": "Note saved",
+      "conflict": "This note has changed. Reload it before saving.",
+      "signIn": "Sign in",
+      "signOut": "Sign out",
+      "unsavedChanges": "You have unsaved changes. Discard them?",
+      "discard": "Discard changes",
+      "reload": "Reload",
+      "notFound": "This note was not found.",
+      "email": "Email",
+      "password": "Password",
+      "admin": "Staff access",
+      "loading": "Loading…",
+      "signingIn": "Signing in…",
+      "failed": "The request failed. Try again.",
+      "cancel": "Cancel",
+      "signUp": "Create an account",
+      "verifyEmail": "Verify email",
+      "checkEmail": "Check your email for the verification link.",
+      "confirmPassword": "Confirm password",
+      "previousPage": "Previous page",
+      "nextPage": "Next page",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "invalidVerification": "The verification link is invalid or expired."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head>
+<title>Real &amp; complete</title>
+<meta name="description" content="Actual description">
+<meta name="robots" content="index, follow">
+<meta name="googlebot" content="noindex">
+<link rel="canonical" href="https://fixture.example/article">
+<link rel="alternate" hreflang="en" href="https://fixture.example/article">
+<link rel="alternate" hreflang="zh-CN" href="https://fixture.example/zh/article">
+<link rel="alternate" type="text/markdown; charset=utf-8" href="/article.md">
+<meta property="og:title" content="Shared title">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"#article","@type":"Article","headline":"Real & complete","author":{"@id":"#author"}},{"@id":"#author","@type":"Person","name":"A writer"}]}</script>
+<script>self.__next_f.push([1, '<title>Fake title</title><link rel="canonical" href="https://evil.example"><meta name="robots" content="noindex">']);</script>
+</head><body>
+<nav>Navigation should not replace main content</nav>
+<main><h1>Real article</h1><p>Visi<strong>ble</strong> &amp; useful.</p>
+<p hidden>Hidden attribute</p><div aria-hidden="true">Hidden ARIA</div><p style="display: none !important">Hidden style</p>
+<template><title>Template title</title><a href="/template">Template link</a></template>
+<script>"invisible script text"</script><style>.fake {color:red}</style><noscript>Fallback with scripts off</noscript>
+<a href="/inside#part">Inside</a><a href="/inside#part">Duplicate</a><a href="https://elsewhere.example/outside">Outside</a>
+<a href="mailto:user@fixture.example">Email</a><img src="/share.png" alt="Actual image">
+</main>
+<meta name="description" content="Streamed later description">
+<link rel="canonical" href="https://fixture.example/later">
+<meta name="twitter:title" content="Streamed later title">
+<script type="application/ld+json">{"broken":</script>
+</body></html>

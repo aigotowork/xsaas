@@ -1,0 +1,59 @@
+{
+  "PublicSite": {
+    "Status": {
+      "meta": {
+        "title": "Estado y resolución de problemas",
+        "description": "Consulta la información de estado disponible, los límites de la prueba de actividad del Worker y los pasos para resolver problemas."
+      },
+      "eyebrow": "Información del servicio",
+      "title": "Una visión clara de lo que se conoce.",
+      "description": "Encuentra la información de estado de este despliegue y los siguientes pasos si algo falla. Que una página responda no demuestra por sí solo la salud del servicio.",
+      "externalAction": "Abrir el servicio de estado",
+      "reportAction": "Comunicar un problema",
+      "externalTitle": "El estado se publica por separado.",
+      "externalDescription": "Consulta el servicio enlazado para ver su información de supervisión e incidencias. Esta página no obtiene ni verifica esos datos de forma independiente.",
+      "unmonitoredTitle": "Aquí no hay estado del servicio en tiempo real.",
+      "unmonitoredDescription": "No se ha configurado un servicio de estado externo. Esta página no puede confirmar disponibilidad, salud de dependencias ni tiempo de actividad, y no mantiene un historial de incidencias.",
+      "probeTitle": "Qué indica la prueba del Worker.",
+      "probeDescription": "La aplicación ofrece un endpoint sencillo de actividad. Puedes abrir su respuesta sin procesar como una pista al investigar un problema de conexión.",
+      "probeScopeTitle": "Una respuesta del Worker, con alcance limitado",
+      "probeScopeDescription": "Una respuesta correcta indica que el Worker puede atender esa solicitud. No comprueba la base de datos, KV, almacenamiento, acceso, correo, pagos ni proveedores externos. No es una comprobación de salud de extremo a extremo.",
+      "probeAction": "Ver la respuesta de actividad",
+      "helpTitle": "Cuando algo falla.",
+      "helpDescription": "Usa la información que ya muestra la aplicación. Evita repetir acciones que puedan generar un pago u otro cambio persistente.",
+      "steps": {
+        "retry": {
+          "title": "Comprueba el resultado actual",
+          "description": "Si una página no carga, comprueba la conexión y recarga una vez. Si no sabes si un pago o envío terminó, consulta el resultado registrado antes de repetirlo."
+        },
+        "access": {
+          "title": "Comprueba el acceso y las credenciales",
+          "description": "Ante errores de acceso, confirma la cuenta y el espacio activos. Para llamadas de API, revisa la caducidad y los permisos en la guía de autenticación."
+        },
+        "report": {
+          "title": "Envía un informe concreto",
+          "description": "Incluye la hora y zona horaria, la página, el error visible y los pasos para reproducirlo. Añade el identificador de solicitud si aparece, sin credenciales ni datos personales."
+        }
+      },
+      "resourcesTitle": "Continúa investigando.",
+      "resources": {
+        "auth": {
+          "title": "Guía de autenticación",
+          "description": "Revisa cómo afectan al acceso las credenciales, los permisos y la revocación."
+        },
+        "api": {
+          "title": "Referencia de la API",
+          "description": "Compara la solicitud enviada con la operación documentada."
+        },
+        "contact": {
+          "title": "Contacto y comentarios",
+          "description": "Encuentra el formulario y las indicaciones para enviar una consulta útil."
+        },
+        "security": {
+          "title": "Avisos de seguridad",
+          "description": "Sigue los pasos de aviso si el problema puede ser una vulnerabilidad."
+        }
+      }
+    }
+  }
+}

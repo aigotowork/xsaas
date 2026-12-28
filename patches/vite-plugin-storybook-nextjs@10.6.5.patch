@@ -1,0 +1,12 @@
+diff --git a/dist/index.js b/dist/index.js
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -422,7 +422,7 @@ function getBaseSWCOptions({
+       parser: parserConfig,
+       experimental: {
+         keepImportAttributes: !0,
+-        emitAssertForImportAttributes: !0,
++        emitAssertForImportAttributes: !1,
+         plugins,
+         cacheRoot: swcCacheDir
+       },

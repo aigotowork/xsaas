@@ -1,0 +1,23 @@
+{
+  "Client": {
+    "Admin": {
+      "IconErrors": {
+        "serviceUnreachable": "No se pudo conectar con el servicio de iconos.",
+        "serviceError": "El servicio de iconos devolvió un error.",
+        "iconsUnavailable": "No se pueden usar estos iconos: {icons}.",
+        "markupTooLong": "SVG del icono rechazado: supera los {max, number} caracteres",
+        "unsupportedContent": "SVG del icono rechazado: contiene un comentario, una instrucción de procesamiento o CDATA",
+        "unreadableMarkup": "SVG del icono rechazado: contiene código que el analizador no pudo leer",
+        "elementNotAllowed": "SVG del icono rechazado: <{element}> no es un elemento permitido",
+        "eventHandler": "SVG del icono rechazado: \"{attribute}\" es un controlador de eventos",
+        "unsafeAttributeValue": "SVG del icono rechazado: \"{attribute}\" contiene un valor que no se puede incrustar",
+        "referenceNotDefined": "SVG del icono rechazado: \"{attribute}\" hace referencia a \"{reference}\", que no está definido dentro del icono",
+        "unreadableReference": "SVG del icono rechazado: \"{attribute}\" contiene una referencia que no se pudo leer",
+        "uploadTooLarge": "Ese SVG supera los {max, number} caracteres.",
+        "notSvgDocument": "Ese archivo no es un documento SVG.",
+        "invalidIconKey": "\"{key}\" no es un icono que se pueda usar.",
+        "uploadDetached": "El icono subido \"{key}\" ya no está adjunto. Vuelve a subirlo en esa fila."
+      }
+    }
+  }
+}

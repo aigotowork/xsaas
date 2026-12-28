@@ -1,0 +1,25 @@
+// Keep the directory's existing Tailwind sm/lg layout boundaries local.
+$paired-filters-min: 40rem;
+$full-filters-min: 64rem;
+
+.resources-workspace {
+  --resources-filter-paired-columns: repeat(2, minmax(0, 1fr));
+  --resources-filter-full-columns: minmax(12rem, 2fr) minmax(10rem, 1fr) minmax(10rem, 1fr) auto;
+  --resources-technical-columns: auto minmax(0, 1fr);
+}
+
+@media (min-width: $paired-filters-min) {
+  .resources-filters {
+    grid-template-columns: var(--resources-filter-paired-columns);
+  }
+
+  .resources-technical-details {
+    grid-template-columns: var(--resources-technical-columns);
+  }
+}
+
+@media (min-width: $full-filters-min) {
+  .resources-filters {
+    grid-template-columns: var(--resources-filter-full-columns);
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "Client": {
+    "AnalyticsConsent": {
+      "preferences": "Analytics preferences",
+      "title": "Usage analytics",
+      "description": "Allow this browser to send site usage and related activity to Google Analytics. You can change your choice here at any time.",
+      "status": {
+        "unknown": "No choice saved. Analytics stays off.",
+        "denied": "Analytics declined.",
+        "granted": "Analytics allowed."
+      },
+      "allow": "Allow analytics",
+      "reject": "Decline analytics",
+      "withdraw": "Withdraw consent",
+      "unavailable": "Analytics is currently unavailable for this deployment."
+    }
+  }
+}

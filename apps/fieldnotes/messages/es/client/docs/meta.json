@@ -1,0 +1,10 @@
+{
+  "Client": {
+    "Docs": {
+      "meta": {
+        "title": "Documentación",
+        "description": "Guías y referencia para configurar, desarrollar y desplegar la aplicación."
+      }
+    }
+  }
+}

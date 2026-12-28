@@ -1,0 +1,29 @@
+{
+  "product": "xsaas",
+  "version": "0.1.0",
+  "command": "xsaas",
+  "envPrefix": "XSAAS",
+  "configDirectory": "xsaas",
+  "endpoint": "http://localhost:4310",
+  "oauth": {
+    "authorizationPath": "/oauth/authorize",
+    "tokenPath": "/oauth/token",
+    "clientId": null,
+    "scopes": [
+      "api-keys:read",
+      "api-keys:write",
+      "billing:read",
+      "billing:write",
+      "invites:write",
+      "members:read",
+      "members:write",
+      "profile:read",
+      "profile:write",
+      "promotion:read",
+      "promotion:write",
+      "teams:read",
+      "teams:write"
+    ]
+  },
+  "allowOAuth": true
+}

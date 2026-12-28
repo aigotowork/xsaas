@@ -1,0 +1,10 @@
+{
+  "Client": {
+    "Settings": {
+      "Language": {
+        "cardTitle": "语言",
+        "cardDescription": "选择控制台和账号页面的显示语言。"
+      }
+    }
+  }
+}

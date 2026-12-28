@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "schema": 2,
+    "cssBlocks": 4,
+    "contexts": [
+      {
+        "style": "default",
+        "mode": "light",
+        "error": ""
+      },
+      {
+        "style": "default",
+        "mode": "dark",
+        "error": ""
+      },
+      {
+        "style": "ocean",
+        "mode": "light",
+        "error": ""
+      },
+      {
+        "style": "ocean",
+        "mode": "dark",
+        "error": ""
+      }
+    ]
+  },
+  "errors": [],
+  "failedResponses": []
+}

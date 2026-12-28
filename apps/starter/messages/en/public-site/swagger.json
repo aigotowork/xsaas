@@ -1,0 +1,32 @@
+{
+  "PublicSite": {
+    "Swagger": {
+      "meta": {
+        "title": "API playground",
+        "description": "Explore the public API in Swagger UI and explicitly try GET and HEAD requests using the same OpenAPI document as the API reference."
+      },
+      "title": "Explore the API, then try a request",
+      "description": "Browse endpoints, parameters and response schemas in Swagger UI. This playground uses the same public OpenAPI document as the API reference.",
+      "reference": "Read the API reference",
+      "download": "Download OpenAPI JSON",
+      "requestTitle": "Before you send a request",
+      "requestBody": "Only GET and HEAD operations can be tried here. Open an operation, select Try it out, review its parameters, then select Execute. Requests go to this site and use the API's normal permissions and rate limits.",
+      "credentialsBody": "For protected endpoints, enter a scoped API key or an existing access token in the bearer field under Authorize. Nothing is prefilled or saved. Cookies are not sent; closing the browser panel clears its credentials.",
+      "authentication": "Read the authentication guide",
+      "browserTitle": "Public API browser",
+      "browserBody": "Open Swagger when you are ready. Its interface and API descriptions use upstream English; this page's guidance follows your language.",
+      "fallback": "The API reference and OpenAPI download remain available if the interactive browser cannot load.",
+      "frame": {
+        "open": "Open Swagger",
+        "close": "Close browser and clear credentials",
+        "idle": "The interactive browser has not been loaded.",
+        "loading": "Loading the browser and public API document…",
+        "ready": "Ready. Requests run only when you select Execute.",
+        "failed": "The interactive browser could not load",
+        "failureBody": "A browser asset or the API document may be unavailable. Retry, read the API reference, or download the OpenAPI JSON using the links above.",
+        "retry": "Retry loading Swagger",
+        "title": "Swagger UI public API browser"
+      }
+    }
+  }
+}

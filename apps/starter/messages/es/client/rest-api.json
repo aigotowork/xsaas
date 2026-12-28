@@ -1,0 +1,14 @@
+{
+  "Client": {
+    "RestApi": {
+      "title": "Llama a la API REST",
+      "description": "La clave también es un token bearer para la API HTTP. Cada operación que puede llamar un agente es un endpoint REST normal, limitado a los mismos permisos.",
+      "baseUrlLabel": "URL base de la API",
+      "snippetHint": "Pruébalo. Identifica la credencial y sus permisos e incluye tu nueva clave.",
+      "placeholderNote": "Sustituye {placeholder} por una clave creada arriba.",
+      "copySnippet": "Copiar",
+      "referenceLink": "Ver la referencia de la API",
+      "specLink": "Documento OpenAPI"
+    }
+  }
+}

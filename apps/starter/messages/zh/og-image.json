@@ -1,0 +1,11 @@
+{
+  "OgImage": {
+    "blog": "博客",
+    "docs": "文档",
+    "apiReference": "API 参考",
+    "legal": "法律信息",
+    "account": "账户",
+    "tags": "主题",
+    "authors": "作者"
+  }
+}

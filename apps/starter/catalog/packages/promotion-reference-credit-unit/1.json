@@ -1,0 +1,17 @@
+{
+  "id": "promotion-reference-credit-unit",
+  "revision": 1,
+  "name": "Promotion reference expiring credit unit",
+  "kind": "package",
+  "effects": [
+    {
+      "id": "expiring-credit",
+      "kind": "credit_grant",
+      "wallet": { "id": "credits", "revision": 1 },
+      "amount": 1,
+      "schedule": { "kind": "payment_once" },
+      "eligibility": "explicit_grant",
+      "expiry": { "kind": "after_days", "days": 2 }
+    }
+  ]
+}

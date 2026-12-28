@@ -1,0 +1,33 @@
+{
+  "Client": {
+    "Settings": {
+      "Security": {
+        "passkeysHeading": "Claves de acceso",
+        "passkeysSubheading": "Gestiona tus claves de acceso para la autenticación sin contraseña.",
+        "registerButton": "Registrar clave de acceso",
+        "registering": "Registrando...",
+        "unknownAuthenticator": "Clave de acceso",
+        "deletePasskey": "Eliminar clave de acceso",
+        "deletingPasskey": "Eliminando…",
+        "deletePasskeyConfirmTitle": "¿Eliminar la clave de acceso?",
+        "deletePasskeyConfirmDescription": "Esto eliminará esta clave de acceso de tu cuenta. Esta acción no se puede deshacer.",
+        "emptyState": "No se encontraron claves de acceso. Añade una para habilitar la autenticación sin contraseña.",
+        "toastRegisterSuccess": "Clave de acceso registrada correctamente",
+        "toastRegisterError": "No se pudo registrar la clave de acceso",
+        "toastDeleteSuccess": "Clave de acceso eliminada",
+        "toastDeleteError": "No se pudo eliminar la clave de acceso",
+        "errorPasskeyLimit": "Has alcanzado el límite de claves de acceso de tu cuenta.",
+        "errorDeleteLastPasskey": "Añade una contraseña o vincula otro método de inicio de sesión antes de eliminar tu última clave de acceso.",
+        "loadingPasskeys": "Cargando claves de acceso…",
+        "errorLoadPasskeys": "No se pudieron cargar tus claves de acceso. Inténtalo de nuevo.",
+        "retry": "Reintentar",
+        "errorFreshSessionRequired": "Vuelve a iniciar sesión antes de añadir una clave de acceso.",
+        "errorEmailNotVerified": "Verifica tu correo antes de añadir una clave de acceso.",
+        "errorAlreadyRegistered": "Esta clave de acceso ya está registrada. Elige otro autenticador.",
+        "errorRegistrationCancelled": "Se canceló el registro de la clave de acceso. Inténtalo de nuevo cuando quieras.",
+        "connectedAccountsHeading": "Cuentas conectadas",
+        "connectedAccountsDescription": "Vincula otra cuenta para usarla al iniciar sesión."
+      }
+    }
+  }
+}

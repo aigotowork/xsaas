@@ -1,0 +1,77 @@
+{
+  "Client": {
+    "Docs": {
+      "ApiErrors": {
+        "title": "API 错误码",
+        "description": "公开 API 的所有失败响应均为 RFC 9457 问题文档。其中的 code 字段保持稳定且不翻译，因此应根据 code 决定处理分支，而不是根据供人阅读的 detail。",
+        "apiReferenceLink": "返回 API 参考",
+        "shapeTitle": "问题文档",
+        "shapeBody": "响应使用 application/problem+json 内容类型，并包含 type、title、status、code 和 detail。type 字段链接到本页对应错误码的锚点。detail 字段说明调用被拒绝的具体原因，例如套餐席位已满或角色 ID 不存在，因此决定下一步操作时应阅读此字段，而处理分支仍以 code 为准。如果边缘节点提供了 Ray ID，响应会将其作为 requestId 返回；联系支持时请提供此值。验证失败时还会附带 errors 数组，其中每个被拒绝的值各占一项。",
+        "codesTitle": "错误码",
+        "codesBody": "HTTP 状态码由错误码决定，客户端可以依据其中任一项进行处理。遇到无法识别的错误码时，请按服务器错误处理。",
+        "columnCode": "错误码",
+        "columnStatus": "HTTP 状态码",
+        "columnMeaning": "含义",
+        "codes": {
+          "INPUT_PARSE_ERROR": "请求正文、查询参数或路径参数未通过模式验证。errors 数组会指出每个被拒绝的值的位置及其违反的约束。",
+          "BAD_REQUEST": "请求可以被理解，但在当前上下文中无效。",
+          "NOT_AUTHORIZED": "未提供凭据，或凭据格式错误、已过期、已撤销，或在 API 密钥功能关闭期间使用 API 密钥。WWW-Authenticate 响应头指向 OAuth 客户端启动连接流程所需的资源元数据。",
+          "FORBIDDEN": "凭据有效，但可能存在以下情况：缺少所需的授权范围；团队密钥被用于其他团队或账户级操作；密钥所有者缺少此操作所需的团队权限；或受到团队席位数等套餐限制。具体原因见 detail。",
+          "NOT_FOUND": "所请求的资源不存在，或此凭据无权查看该资源。",
+          "CONFLICT": "请求与资源的当前状态冲突。",
+          "PRECONDITION_FAILED": "未满足操作规则，例如达到有效 API 密钥数量上限，或已认证的调用者在 API 密钥功能关闭期间尝试创建密钥或修改权限。具体原因见 detail。现有密钥会保留，已获授权的 OAuth 调用者仍可查看或撤销密钥。功能关闭期间的 API 密钥认证返回 401。",
+          "RATE_LIMITED": "此凭据或 IP 地址的请求过于频繁。已通过身份验证的凭据每 {windowInSeconds, number} 秒最多允许 {limit, number} 次请求；身份验证失败的尝试另按 IP 地址限流。请等待 retry-after 指定的秒数后再试。",
+          "INTERNAL_SERVER_ERROR": "服务器发生错误。具体细节不会披露；请重试，如果问题持续出现，请在求助时提供 requestId。",
+          "SERVICE_UNAVAILABLE": "依赖服务或 API 密钥权威状态暂时不可用。无法读取 API 密钥功能状态时，认证、创建和权限修改均会被拒绝。服务恢复后，请使用相同请求键和参数重试。",
+          "PAYLOAD_TOO_LARGE": "请求正文超过大小限制，请缩短后重试。",
+          "UNSUPPORTED_MEDIA_TYPE": "请使用该接口接受的内容类型提交。",
+          "notification_invalid_input": "请检查通知内容、接收人和时间。",
+          "notification_target_not_allowed": "请选择允许的业务页面，或不填写链接。",
+          "notification_recipient_unavailable": "该用户无法接收通知，请选择符合条件的用户。",
+          "notification_team_unavailable": "该团队不可用，请选择现有团队。",
+          "notification_not_found": "通知不存在，或你无权查看。",
+          "notification_idempotency_conflict": "该请求键已用于不同的内容或接收人，请恢复原请求。",
+          "notification_request_expired": "该请求已过期，请通过原请求键查询是否已发布。",
+          "notification_snapshot_capacity_exceeded": "接收人数超过发布上限，请缩小接收范围。",
+          "notification_temporarily_unavailable": "通知服务暂时不可用，请使用相同请求键和内容重试。",
+          "EMAIL_INVALID_INPUT": "请检查邮箱输入和分页参数。",
+          "EMAIL_INPUT_INVALID": "请检查邮件收件人、内容和时间。",
+          "EMAIL_CURSOR_INVALID": "请保留游标对应的原筛选条件，或移除游标重新查询。",
+          "EMAIL_REPLY_ADDRESS_INVALID": "已保存的回复地址无效，请选择其他联系渠道。",
+          "EMAIL_NOT_FOUND": "该标识对应的邮件记录不存在。",
+          "EMAIL_RECIPIENT_NOT_FOUND": "所选用户没有符合条件的已验证邮箱。",
+          "EMAIL_REQUEST_CONFLICT": "该请求键已用于另一封邮件，请恢复原请求。",
+          "EMAIL_RETRY_UNSAFE": "该邮件无法安全重试，请先检查原发送尝试和受理记录。",
+          "EMAIL_REPLY_UNAVAILABLE": "该邮件在当前状态下无法回复。",
+          "EMAIL_CONTENT_EXPIRED": "邮件私有内容已过期，元数据可能仍可查看。",
+          "EMAIL_REQUEST_EXPIRED": "首次提交窗口已过期，请通过原请求键查询受理结果。",
+          "EMAIL_CONTENT_TOO_LARGE": "邮件内容超过大小限制，请缩短后重试。",
+          "EMAIL_PARSE_LIMIT": "邮件超过支持的 MIME 或附件限制。",
+          "EMAIL_FORBIDDEN": "当前调用方无权访问该邮件内容或事件。",
+          "EMAIL_CONTENT_UNAVAILABLE": "私有内容暂时不可用，重试时请保留原请求键。",
+          "EMAIL_STORAGE_UNAVAILABLE": "私有存储暂时不可用，重试时请保留原请求键。",
+          "EMAIL_FROM_MISSING": "未配置发件地址，请检查邮件诊断。",
+          "EMAIL_SUPPORT_NOT_READY": "客服邮箱尚未就绪，请检查邮件诊断。"
+        },
+        "fieldsTitle": "字段错误",
+        "fieldsBody": "INPUT_PARSE_ERROR 包含 errors 数组，其中每个被拒绝的值各占一项。每一项都指出值的位置及错误原因：in 表示它来自请求的哪个部分，取值与 OpenAPI 参数的位置名称一致（body、query、path、header、cookie）；pointer 是 RFC 6901 JSON Pointer，因此 /scopes/1 指向第二个元素，空字符串指向整个请求数据；code 是下表中稳定且不翻译的标识符；如果该错误码对应某项约束，params 会携带被违反的约束，例如 '{\"min\": 2}'。这些错误码描述的是错误类型，不是面向用户的提示文案，因此可以放心用来决定处理分支。",
+        "fieldCodes": {
+          "required": "缺少此值。请提交该字段；如果暂时无法提供，请先不要发送请求。",
+          "invalid_type": "值的类型不正确。params.expected 表示此操作在文档中声明的 JSON Schema 类型。",
+          "invalid_value": "值的类型正确，但此操作不接受该值，例如值不在枚举范围内，或未通过此操作特有的规则。OpenAPI 文档列出了允许的值。",
+          "invalid_format": "值不符合字段要求的格式。params.format 表示所需格式，例如 email。",
+          "min_length": "字符串或数组的长度低于下限。params.min 为最小长度。",
+          "max_length": "字符串或数组的长度超过上限。params.max 为最大长度。",
+          "min_value": "数值低于允许范围。params.min 为最小值。",
+          "max_value": "数值超过允许范围。params.max 为最大值。"
+        },
+        "retryTitle": "安全重试",
+        "retryBody": "对于 429 和 5xx 响应，可以采用退避策略重试；如果响应包含 retry-after，请遵守其等待时间。更好的做法是根据每个响应携带的 RateLimit-Remaining 和 RateLimit-Reset 调整请求节奏，在达到上限前主动降速。其他 4xx 错误在请求不变的情况下仍会失败，需要修改请求、更换凭据，或为凭据授予尚未拥有的授权范围。",
+        "meta": {
+          "title": "API 错误码",
+          "description": "公开 REST API 和 MCP 服务器返回的稳定错误码、对应的 HTTP 状态码及各错误码的含义。"
+        }
+      }
+    }
+  }
+}

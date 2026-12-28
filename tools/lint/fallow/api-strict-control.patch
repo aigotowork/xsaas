@@ -1,0 +1,80 @@
+--- a/crates/api/src/runtime/audit.rs
++++ b/crates/api/src/runtime/audit.rs
+@@ -1087,7 +1087,7 @@
+         let root = project.path();
+         std::fs::write(
+             root.join("tsconfig.json"),
+-            r#"{"compilerOptions":{"baseUrl":".","paths":{"@selected/value":["src/value.ts"]}}}"#,
++            r#"{"compilerOptions":{"paths":{"@selected/value":["./src/value.ts"]}},"include":["src/**/*.ts"]}"#,
+         )
+         .unwrap();
+         std::fs::write(root.join("src/value.ts"), "export const value = 1;\n").unwrap();
+@@ -1150,6 +1150,68 @@
+                 .any(|finding| finding["export_name"] == "introducedUnused"
+                     && finding["introduced"] == true)
+         );
++        if std::env::var_os("FALLOW_TYPE_AWARE_BIN").is_some() {
++            let output = run_audit(&AuditOptions {
++                analysis: AnalysisOptions {
++                    root: Some(root.to_path_buf()),
++                    no_cache: true,
++                    threads: Some(1),
++                    type_aware: crate::TypeAwareOptions {
++                        enabled: Some(true),
++                        projects: vec!["apps/selected/tsconfig.json".into()],
++                        require: fallow_config::TypeAwareRequire::Complete,
++                    },
++                    ..AnalysisOptions::default()
++                },
++                base: Some("HEAD".to_owned()),
++                dead_code: Some(true),
++                health: Some(false),
++                duplication: Some(false),
++                ..AuditOptions::default()
++            })
++            .expect("explicit valid historical/current semantic programs");
++            let type_aware = output
++                .dead_code
++                .as_ref()
++                .and_then(|dead_code| dead_code.output.meta.as_ref())
++                .and_then(|meta| meta.type_aware.as_ref())
++                .expect("typed API audit result retains semantic metadata");
++            let identity = type_aware.identity.as_ref().expect("semantic identity");
++            assert_eq!(
++                identity.completeness,
++                fallow_types::semantic::SemanticCompleteness::Complete
++            );
++            let json = crate::serialize_audit_programmatic_json(output).unwrap();
++            assert_eq!(json["verdict"], "fail");
++            assert!(
++                json["dead_code"]["unused_exports"]
++                    .as_array()
++                    .unwrap()
++                    .iter()
++                    .any(|finding| finding["export_name"] == "introducedUnused"
++                        && finding["introduced"] == true)
++            );
++            let error = run_audit(&AuditOptions {
++                analysis: AnalysisOptions {
++                    root: Some(root.to_path_buf()),
++                    no_cache: true,
++                    threads: Some(1),
++                    type_aware: crate::TypeAwareOptions {
++                        enabled: Some(true),
++                        projects: vec!["missing-semantic.json".into()],
++                        require: fallow_config::TypeAwareRequire::Complete,
++                    },
++                    ..AnalysisOptions::default()
++                },
++                base: Some("HEAD".to_owned()),
++                dead_code: Some(true),
++                health: Some(false),
++                duplication: Some(false),
++                ..AuditOptions::default()
++            })
++            .unwrap_err();
++            assert!(error.message.contains("completeness is required"));
++        }
+         std::fs::write(root.join(".fallowrc.json"), r#"{"resolve":{"tsconfig":"apps/selected/tsconfig.json"},"audit":{"baseTsconfig":"missing.json"}}"#).unwrap();
+         let error = run_audit(&AuditOptions {
+             analysis: AnalysisOptions {

@@ -1,0 +1,18 @@
+{
+  "Client": {
+    "AnalyticsConsent": {
+      "preferences": "分析偏好",
+      "title": "使用情况分析",
+      "description": "允许此浏览器向 Google Analytics 发送网站使用情况及相关活动。你可以随时在此更改选择。",
+      "status": {
+        "unknown": "尚未保存选择，分析保持关闭。",
+        "denied": "已拒绝分析。",
+        "granted": "已允许分析。"
+      },
+      "allow": "允许分析",
+      "reject": "拒绝分析",
+      "withdraw": "撤回同意",
+      "unavailable": "此部署的分析目前不可用。"
+    }
+  }
+}

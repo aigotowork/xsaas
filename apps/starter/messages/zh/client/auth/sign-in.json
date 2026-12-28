@@ -1,0 +1,27 @@
+{
+  "Client": {
+    "Auth": {
+      "SignIn": {
+        "meta": {
+          "title": "登录",
+          "description": "登录你的账号"
+        },
+        "heading": "登录你的账号",
+        "noAccountPrompt": "或",
+        "createAccountLink": "创建新账号",
+        "signInWithPasskey": "使用通行密钥登录",
+        "authenticatingPasskey": "正在验证身份…",
+        "signInWithPassword": "使用密码登录",
+        "signingIn": "正在登录…",
+        "forgotPassword": "忘记密码？",
+        "toastPasskeyAuthError": "身份验证失败",
+        "toastAuthSuccess": "身份验证成功",
+        "toastSigningIn": "正在登录…",
+        "toastSignInSuccess": "登录成功",
+        "errorInvalidCredentials": "邮箱或密码不正确",
+        "errorAccountSuspended": "此账号已被停用，请联系支持团队寻求帮助。",
+        "errorEmailNotVerified": "请先验证邮箱，再登录。"
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "Blog": {
+    "Common": {
+      "postCount": "{count, plural, =1 {1 entrada} other {# entradas}}"
+    },
+    "ListPage": {
+      "meta": {
+        "title": "Blog",
+        "titleWithPage": "Blog - Página {page, number}",
+        "description": "Lee nuestros últimos artículos y novedades"
+      },
+      "title": "Blog",
+      "description": "Lee nuestros últimos artículos y novedades",
+      "browseByTags": "Explorar por etiquetas",
+      "browseByAuthors": "Explorar por autores",
+      "empty": "Todavía no se ha publicado ninguna entrada del blog."
+    },
+    "Post": {
+      "backToBlog": "← Volver al blog",
+      "updated": "Actualizado: {date}",
+      "onThisPage": "En esta página"
+    },
+    "Authors": {
+      "meta": {
+        "title": "Autores del blog",
+        "description": "Explora las entradas del blog por autor"
+      },
+      "title": "Autores del blog",
+      "description": "Conoce a las personas detrás de nuestro contenido",
+      "backToBlog": "← Volver al blog",
+      "empty": "No se encontraron autores."
+    },
+    "AuthorDetail": {
+      "meta": {
+        "title": "{name} - Autores del blog",
+        "description": "Explora las entradas del blog de {name}",
+        "notFound": "Autor no encontrado"
+      },
+      "unknownAuthor": "Autor desconocido",
+      "backToAuthors": "← Volver a todos los autores"
+    },
+    "Tags": {
+      "meta": {
+        "title": "Etiquetas del blog",
+        "description": "Explora las entradas del blog por etiqueta"
+      },
+      "title": "Etiquetas del blog",
+      "description": "Explora los artículos por tema",
+      "backToBlog": "← Volver al blog",
+      "empty": "No se encontraron etiquetas."
+    },
+    "TagDetail": {
+      "meta": {
+        "title": "{name} - Etiquetas del blog",
+        "description": "Explora las entradas del blog etiquetadas con {name}",
+        "notFound": "Etiqueta no encontrada"
+      },
+      "backToTags": "← Volver a todas las etiquetas",
+      "empty": "No se encontraron entradas del blog con esta etiqueta."
+    }
+  }
+}

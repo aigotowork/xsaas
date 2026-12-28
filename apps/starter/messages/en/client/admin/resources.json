@@ -1,0 +1,147 @@
+{
+  "Client": {
+    "Admin": {
+      "Resources": {
+        "title": "External resources",
+        "admin": "Administration",
+        "description": "Find the services used by this deployment and open their management consoles.",
+        "sourceTitle": "Current deployment",
+        "sourceDescription": "Resource locations come from deployment configuration and build metadata. Stripe also uses a bounded, read-only account lookup with the current credentials; if it fails, configured or platform links remain available. Account lookup does not verify billing readiness or dashboard access. External links open in a new tab.",
+        "directory": "Deployment resources",
+        "unidentified": "Instance not identified",
+        "account": "Account",
+        "missingKeys": "Missing location details",
+        "technicalDetails": "Identifiers and configuration",
+        "resourceId": "Resource identifier",
+        "bindings": "Bindings",
+        "configurationKeys": "Configuration keys",
+        "none": "None",
+        "openConfiguration": "View deployment configuration",
+        "empty": "No resources match these filters.",
+        "resultCount": "{count, plural, one {# matching resource} other {# matching resources}}",
+        "openAction": "{resource}: {action} (opens in a new tab)",
+        "filters": {
+          "label": "Filter resources",
+          "search": "Search resources",
+          "placeholder": "Name, purpose, binding or configuration key",
+          "provider": "Platform",
+          "category": "Purpose",
+          "allProviders": "All platforms",
+          "allCategories": "All purposes",
+          "reset": "Clear filters"
+        },
+        "providers": {
+          "cloudflare": "Cloudflare",
+          "stripe": "Stripe",
+          "google": "Google",
+          "github": "GitHub"
+        },
+        "categories": {
+          "infrastructure": "Infrastructure",
+          "billing": "Billing",
+          "analytics": "Analytics",
+          "identity": "Identity",
+          "deployment": "Deployment"
+        },
+        "scopes": {
+          "resource": "Resource entry",
+          "service": "Platform entry"
+        },
+        "modes": {
+          "test": "Test mode",
+          "live": "Live mode"
+        },
+        "actions": {
+          "overview": "Overview",
+          "logs": "Logs",
+          "settings": "Settings",
+          "prices": "Prices",
+          "webhooks": "Webhooks",
+          "reports": "Reports",
+          "performance": "Performance",
+          "credentials": "Credentials",
+          "actions": "Workflows"
+        },
+        "kinds": {
+          "worker": {
+            "name": "Worker",
+            "purpose": "Runs the application and handles requests at the edge."
+          },
+          "dns": {
+            "name": "DNS",
+            "purpose": "Manages the deployment domain and its DNS records."
+          },
+          "d1": {
+            "name": "D1 database",
+            "purpose": "Stores application records in the configured relational database."
+          },
+          "kv": {
+            "name": "KV namespace",
+            "purpose": "Stores cached data and other application key spaces. Multiple bindings may share one namespace."
+          },
+          "r2": {
+            "name": "R2 bucket",
+            "purpose": "Stores files and media referenced by the application."
+          },
+          "queue": {
+            "name": "Queue",
+            "purpose": "Carries background work for asynchronous processing."
+          },
+          "images": {
+            "name": "Images",
+            "purpose": "Transforms and serves application images."
+          },
+          "emailSending": {
+            "name": "Email sending",
+            "purpose": "Sends application email through Cloudflare Email Sending."
+          },
+          "emailRouting": {
+            "name": "Email routing",
+            "purpose": "Routes incoming domain email to the configured destinations."
+          },
+          "turnstile": {
+            "name": "Turnstile",
+            "purpose": "Protects public forms with bot challenges."
+          },
+          "stripe": {
+            "name": "Stripe account",
+            "purpose": "Manages payments, prices, subscriptions and billing events in the indicated account and mode."
+          },
+          "analytics": {
+            "name": "Google Analytics",
+            "purpose": "Opens reports for an explicitly configured GA property. A report location does not establish that collection is enabled."
+          },
+          "searchConsole": {
+            "name": "Search Console",
+            "purpose": "Reviews search performance and indexing for the explicitly configured domain or URL-prefix property."
+          },
+          "googleOAuth": {
+            "name": "Google OAuth project",
+            "purpose": "Manages Google sign-in credentials in the configured Google Cloud project."
+          },
+          "github": {
+            "name": "GitHub repository",
+            "purpose": "Opens this deployment’s configured source repository and automation workflows."
+          }
+        },
+        "objects": {
+          "product": "Open Stripe product",
+          "price": "Open Stripe price",
+          "customer": "Open Stripe customer",
+          "subscription": "Open Stripe subscription",
+          "checkoutSession": "Find Stripe checkout session",
+          "invoice": "Open Stripe invoice",
+          "paymentIntent": "Open Stripe payment"
+        },
+        "identity": {
+          "credentials": "Account identified by the current Stripe credentials. Mode comes from the server key.",
+          "configuration": "The credential account is unverified. Links use a configured account when available, otherwise the platform entry.",
+          "conflict": "Configuration mismatch",
+          "conflictDescription": "Links use the credential account when identified and the mode derived from the server key. The expected configuration differs; billing operations retain their existing admission checks.",
+          "configuredAccount": "Expected account (STRIPE_ACCOUNT_ID)",
+          "expectedMode": "Expected mode (STRIPE_MODE)"
+        }
+      }
+    }
+  }
+}

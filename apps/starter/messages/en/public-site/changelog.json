@@ -1,0 +1,54 @@
+{
+  "PublicSite": {
+    "Changelog": {
+      "meta": {
+        "title": "Changelog",
+        "description": "Explore the template's existing capabilities and follow published blog posts through RSS."
+      },
+      "eyebrow": "Product updates",
+      "title": "A clear starting point. Room to build.",
+      "description": "See what the template already provides, then follow the public blog for articles and updates published by this site's maintainers.",
+      "docsLink": "Explore the docs",
+      "timelineTitle": "The template baseline",
+      "timelineDescription": "This is a record of capabilities included in the codebase, not a history of dated product releases. Feature availability depends on the configuration of each deployment.",
+      "baseline": {
+        "badge": "Included in the template",
+        "title": "The foundation for a working SaaS",
+        "description": "Authentication, workspaces, billing, content and developer access share one application. Start with these capabilities and publish your own release notes as your product evolves.",
+        "identity": {
+          "title": "Accounts and authentication",
+          "description": "Better Auth provides email and password flows, passkeys and sessions, with Google and GitHub OAuth and optional OpenID Connect available when configured. API keys and OAuth support delegated access.",
+          "link": "Read the authentication guide"
+        },
+        "workspaces": {
+          "title": "Workspaces and billing",
+          "description": "Personal and shared workspaces connect permissions with billing. A common catalog describes products and entitlements, with checkout controlled by the site's configuration.",
+          "link": "Explore pricing and capabilities"
+        },
+        "developers": {
+          "title": "A public API and MCP",
+          "description": "REST operations, their reference documentation and MCP tools share operation declarations and authorization scopes. Use the guides to connect a client with the permissions it needs.",
+          "link": "Read the MCP guide"
+        },
+        "content": {
+          "title": "Content and administration",
+          "description": "Blog and documentation pages use a shared public content provider with CMS and repository MDX sources. Localized pages and administration tools support ongoing maintenance.",
+          "link": "Browse the documentation"
+        }
+      },
+      "subscribe": {
+        "title": "Follow the public blog",
+        "description": "The RSS feed contains up to {limit, number} of the latest published blog posts in this page's language. It is separate from the template baseline above.",
+        "feedLink": "Open RSS feed",
+        "instructions": "Copy the feed URL into your RSS reader. No email address or account is required.",
+        "blogLink": "Read the blog",
+        "disabledTitle": "Blog subscription unavailable",
+        "disabledDescription": "The blog collection is disabled for this deployment, so its RSS feed is unavailable. You can still explore the template's capabilities in the documentation."
+      },
+      "feed": {
+        "title": "Public blog",
+        "description": "The latest published articles from the public blog."
+      }
+    }
+  }
+}

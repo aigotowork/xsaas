@@ -1,0 +1,215 @@
+{
+  "Client": {
+    "Admin": {
+      "Operations": {
+        "admin": "Admin",
+        "Api": {
+          "metaTitle": "Internal API",
+          "metaDescription": "The internal admin REST API and MCP server, and the keys that reach them.",
+          "siteTitle": "{siteName} internal admin API",
+          "description": "The internal REST API and MCP server. Both authenticate with an internal API key or an OAuth access token that carries an <scope>admin:*</scope> scope, and both re-check the admin role on every request.",
+          "discovery": "Neither endpoint is advertised anywhere a client can discover it. Point an agent at the MCP URL with an internal key as its bearer token.",
+          "documentTitle": "OpenAPI document for AI agents",
+          "documentDescription": "The operations of this surface are described once, in the machine-readable document. Hand that document to an agent instead of reading it here.",
+          "documentAccess": "The URL returns the internal OpenAPI 3.1 document. It works while you are logged in as an admin, so you can open it in the browser and save it.",
+          "documentUsage": "For an agent, create an internal API key above. Then either point an MCP client at the MCP URL with the key as its bearer token — the tools come from this same document — or give the agent the document and the REST base URL, and have it send <authorization>Authorization: Bearer</authorization> on every call. For example:",
+          "keyWarning": "The endpoint is not advertised anywhere. Do not paste the key into a shared prompt.",
+          "scopeRead": "Read internal administrative data across every account on this deployment.",
+          "scopeWrite": "Perform internal administrative operations across every account on this deployment.",
+          "keysTitle": "Internal keys",
+          "keysDescription": "Keys on your own account that carry an internal scope. They are deliberately absent from your account settings and from the public API's key listing, so this is the only place you can see or revoke them. Demoting a user revokes theirs automatically. An agent signed in through OAuth is a grant, not a key — those are in the card below.",
+          "noKeys": "No internal keys yet.",
+          "revokeError": "Could not revoke the key.",
+          "revoked": "Key revoked.",
+          "created": "Created {date}",
+          "lastUsed": "Last used {date}",
+          "neverUsed": "Never used",
+          "expires": "Expires {date}",
+          "noExpiry": "No expiry",
+          "revoke": "Revoke",
+          "revoking": "Revoking…",
+          "revokeTitle": "Revoke this internal key?",
+          "revokeDescription": "Any agent using it stops working immediately. This cannot be undone.",
+          "grantsTitle": "Agent apps with internal access",
+          "grantsDescription": "Apps you signed in through the consent screen that hold an <scope>admin:*</scope> scope. They also appear under Settings → API & MCP with your ordinary connections; this card is the one that shows only the administrative ones. To see another user's, open them from the Users page.",
+          "noGrants": "No agent app holds an internal scope. Signing one in through the consent screen puts it here.",
+          "grantRevokeError": "Could not revoke this app.",
+          "grantRevoked": "Access revoked.",
+          "verified": "Verified",
+          "unverified": "Unverified",
+          "approved": "Approved {date}",
+          "approvalUnknown": "Approval date unknown",
+          "grantRevokeTitle": "Revoke this app's access?",
+          "grantRevokeDescription": "Its tokens stop working immediately and it will have to sign in again. This cannot be undone.",
+          "createTrigger": "Create internal key",
+          "createError": "Could not create the key.",
+          "createdToast": "Internal key created.",
+          "createTitle": "Create an internal key",
+          "createDescription": "The only way to put an <scope>admin:*</scope> scope on an API key. Account settings never offer these scopes, and this key will not appear there either. The OAuth consent screen offers them only to a live admin approving a verified client — that path makes a grant, not a key. Every request also re-checks that you still hold the admin role.",
+          "name": "Name",
+          "namePlaceholder": "Ops runbook agent",
+          "internalScopes": "Internal scopes",
+          "expiry": "Expiry",
+          "neverExpires": "Never expires",
+          "days": "{days, number} days",
+          "cancel": "Cancel",
+          "createKey": "Create key",
+          "secretTitle": "Copy this key now",
+          "secretDescription": "It is shown once and is never recoverable. It reaches the internal endpoints below and nothing else.",
+          "secretUsage": "Send it as <authorization>Authorization: Bearer</authorization>. Neither endpoint is advertised in the OpenAPI document, the API catalog, or llms.txt.",
+          "endpointsTitle": "Internal endpoints",
+          "createdAt": "Created",
+          "lastUsedAt": "Last used",
+          "expiresAt": "Expires",
+          "approvedAt": "Approved",
+          "clientId": "Client ID",
+          "copyKey": "Copy key",
+          "done": "Done"
+        },
+        "Debug": {
+          "metaTitle": "Environment Debug | Admin",
+          "metaDescription": "Dump runtime environment variables",
+          "title": "Environment Debug",
+          "breadcrumb": "Debug",
+          "description": "Runtime Worker env bindings and process environment variables. Cache purge tools live under System.",
+          "hideValue": "Hide value for {label}",
+          "revealValue": "Reveal value for {label}"
+        },
+        "Jobs": {
+          "metaTitle": "Scheduled Jobs | Admin",
+          "metaDescription": "Inspect scheduled jobs stored in D1 and Cloudflare Queues",
+          "title": "Scheduled Jobs",
+          "description": "Inspect deferred scheduler payloads in D1 and messages waiting in the Cloudflare scheduler queue.",
+          "type": "Type",
+          "dedupeKey": "Dedupe Key",
+          "runAt": "Run At",
+          "status": "Status",
+          "due": "Due",
+          "scheduled": "Scheduled",
+          "payload": "Payload",
+          "message": "Message",
+          "published": "Published",
+          "attempts": "Attempts",
+          "metadata": "Metadata",
+          "previewNotConfigured": "Cloudflare Queue preview is not configured",
+          "configHelp": "Add <names></names> to the Worker environment. The API token needs Queues read access.",
+          "previewUnavailable": "Cloudflare Queue preview unavailable",
+          "queueNotFound": "No Cloudflare Queue named \"{queueName}\" was found for this account.",
+          "previewError": "Unable to preview Cloudflare Queue messages.",
+          "metricsUnavailable": "Cloudflare Queue metrics unavailable",
+          "missingBinding": "SCHEDULER_QUEUE is not available in the Worker environment.",
+          "metricsError": "Unable to load scheduler queue metrics.",
+          "backlogMessages": "Backlog messages",
+          "backlogSize": "Backlog size",
+          "oldestMessage": "Oldest message",
+          "none": "None",
+          "d1Title": "D1 pending delivery records",
+          "d1Description": "Jobs persisted because they are outside the Cloudflare Queue delay window.",
+          "jobSingular": "job",
+          "jobPlural": "jobs",
+          "queueTitle": "Cloudflare Queue",
+          "queueDescription": "Previewed messages from {queueName}. Preview does not lease or acknowledge messages.",
+          "messageSingular": "message",
+          "messagePlural": "messages",
+          "d1Scope": "Read {count, number} records, ordered by scheduled time, up to {limit, number}. This is a bounded pending-delivery view, not execution history or the full Queue backlog.",
+          "previewScope": "Sample contains {count, number} messages, up to {limit, number} per preview. Pagination covers only this sample; backlog metrics are a separate source.",
+          "noPendingJobs": "No pending D1 records in this read.",
+          "noPreviewMessages": "No messages returned in this Queue preview."
+        },
+        "System": {
+          "metaTitle": "System | Admin",
+          "metaDescription": "Run system maintenance tasks for search indexes and caches",
+          "title": "System",
+          "description": "Maintenance tasks for CMS search indexes, data cache, and the CDN caches.",
+          "apiHelp": "The same tasks are available on the internal admin API and MCP server under the \"System\" tag. The operations are listed in the OpenAPI document linked on the <api>Internal API</api> page.",
+          "actionsTitle": "System Actions",
+          "actionsDescription": "Maintenance tasks for CMS search indexes, data cache, stored edge HTML, and the Workers and Cloudflare CDN caches.",
+          "completed": "System maintenance task completed",
+          "failed": "System maintenance task failed",
+          "running": "Running…",
+          "run": "Run",
+          "cancel": "Cancel",
+          "confirm": "Confirm",
+          "Actions": {
+            "rebuildAll": {
+              "title": "Rebuild All Search Indexes",
+              "description": "Rebuilds search indexes for all searchable collections. Run this after bulk content changes.",
+              "confirmTitle": "Rebuild all search indexes?",
+              "confirmDescription": "This rebuilds search indexes for every searchable collection. It can take a moment after large content updates."
+            },
+            "clearSearch": {
+              "title": "Clear Search Cache",
+              "description": "Removes cached search results for all collections. New queries will re-run against the index.",
+              "confirmTitle": "Clear search cache for all collections?",
+              "confirmDescription": "Cached search results will be removed. The next searches will read fresh data from the indexes."
+            },
+            "clearCms": {
+              "title": "Clear CMS Cache",
+              "description": "Revalidates cached CMS content. Pages will re-fetch from the database on the next request.",
+              "confirmTitle": "Clear all CMS cache?",
+              "confirmDescription": "Cached CMS content will be revalidated. Traffic may briefly hit the database until caches warm again."
+            },
+            "purgeVinext": {
+              "title": "Purge Vinext KV Cache",
+              "description": "Deletes every Vinext data-cache and Markdown page-cache key in KV. Cache entries rebuild on demand.",
+              "confirmTitle": "Purge the Vinext and Markdown KV caches?",
+              "confirmDescription": "This permanently deletes every KV key matching {vinextPrefix}* or {markdownPrefix}*. Cached pages and data will be rebuilt as they are requested."
+            },
+            "purgeWorkers": {
+              "title": "Purge Workers CDN Cache",
+              "description": "Purges Workers Caching only: sitemap, robots, llms.txt, OpenGraph cards, /markdown/*, docs search, and the OpenAPI document. Never the stored HTML pages, never KV.",
+              "confirmTitle": "Purge the entire Workers CDN cache?",
+              "confirmDescription": "This invalidates every machine response Workers Caching holds for this zone — the sitemap, robots.txt, llms.txt, the OpenGraph cards, /markdown/* and the .md twins, the docs search responses, and the OpenAPI document. Those responses miss until they warm again. It does not clear the stored anonymous HTML pages, and it deletes no KV key."
+            },
+            "purgeHtml": {
+              "title": "Purge Edge HTML Cache",
+              "description": "Deletes the stored anonymous HTML pages from the Cache API. With the zone purge, every data center; without it, this one, and copies elsewhere expire within {minutes, number} minutes. Never KV, never Workers Caching.",
+              "confirmTitle": "Purge the stored edge HTML pages?",
+              "confirmDescription": "This deletes every stored anonymous page from the Cache API in the data center that runs the purge — with Smart Placement, the one that holds them. With the zone purge configured, it also deletes every stored page in every other location. Without it, a copy in any other location expires within {minutes, number} minutes. Use it after you change a var or a secret. It does not touch KV and it does not touch Workers Caching."
+            },
+            "purgeCloudflare": {
+              "title": "Purge Cloudflare CDN Cache",
+              "description": "Purges the whole zone cache at Cloudflare: every URL the Worker serves, and the Cache API page copies in every data center. Workers Static Assets (/_next/static/*) keep their own cache and stay cached. Global, the same purge the deploy step runs.",
+              "confirmTitle": "Purge the whole Cloudflare zone cache?",
+              "confirmDescription": "This purges the zone cache at every location: every URL the Worker serves, and the stored HTML page copies in every data center. It does not reach the files that Workers Static Assets serves, such as /_next/static/*: those keep their own cache. It is the same purge the deploy workflow runs after a release. Every location refetches from the Worker afterwards, so expect a traffic spike and slower first responses. This action is unavailable until CLOUDFLARE_API_TOKEN with the Cache Purge permission, and the account id, are configured."
+            }
+          },
+          "lastResult": "Latest maintenance result",
+          "Groups": {
+            "search": {
+              "title": "Search indexes and results",
+              "description": "Rebuild searchable collection indexes or invalidate cached search results."
+            },
+            "data": {
+              "title": "CMS and application data caches",
+              "description": "Refresh cached content or remove application and Markdown cache entries from KV."
+            },
+            "edge": {
+              "title": "Edge HTML and CDN caches",
+              "description": "Check each cache layer and geographic scope before purging. These actions can cause fresh reads and slower first responses."
+            }
+          }
+        },
+        "KeyLedger": {
+          "created": "Created <date></date>",
+          "lastUsed": "Last used <date></date>",
+          "expires": "Expires <date></date>",
+          "never": "never",
+          "neverExpires": "never",
+          "revoke": "Revoke",
+          "revokeTitle": "Revoke API key",
+          "description": "{name} stops working and cannot be restored. Anything using it has to be issued a new key.",
+          "revoking": "Revoking…",
+          "name": "Name / key hint",
+          "subject": "Subject",
+          "createdAt": "Created",
+          "lastUsedAt": "Last used",
+          "expiresAt": "Expires",
+          "scopes": "Scopes",
+          "cancel": "Cancel",
+          "revokeError": "Could not revoke the key."
+        }
+      }
+    }
+  }
+}

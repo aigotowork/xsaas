@@ -1,0 +1,12 @@
+{
+  "Client": {
+    "Dashboard": {
+      "Teams": {
+        "errorTeamNotFoundOrNotMember": "Equipo no encontrado o no eres miembro",
+        "errorUpdateSelectedTeam": "No se pudo actualizar el equipo seleccionado",
+        "errorNoAccountEmail": "Tu cuenta necesita una dirección de correo verificada para aceptar invitaciones",
+        "errorInvitationEmailNotAllowed": "Esta dirección de correo electrónico no se puede usar para registrarse."
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "Client": {
+    "Admin": {
+      "SystemFeedback": {
+        "searchRebuiltAll": "Índices de búsqueda reconstruidos para todas las colecciones con búsqueda",
+        "searchRebuiltCollection": "Índice de búsqueda reconstruido para {collection}",
+        "searchClearedAll": "Caché de búsqueda borrada para todas las colecciones",
+        "searchClearedCollection": "Caché de búsqueda borrada para {collection}",
+        "cmsCleared": "Caché del CMS borrada",
+        "kvPurged": "{count, plural, one {Se eliminó # clave de caché de Vinext y Markdown} other {Se eliminaron # claves de caché de Vinext y Markdown}}",
+        "edgePurged": "{count, plural, one {Se eliminó # página almacenada} other {Se eliminaron # páginas almacenadas}} de la caché HTML del edge de este centro de datos",
+        "edgeZoneOk": "{message}, y se purgaron las páginas almacenadas en todos los demás centros de datos",
+        "edgeZoneFailed": "{message}, pero la purga de zona falló: los demás centros de datos conservan las copias antiguas hasta que caduquen, en un plazo de {minutes, number} minutos",
+        "edgeZoneUnconfigured": "{message}. La purga de zona no está configurada, por lo que los demás centros de datos conservan sus copias hasta que caduquen, en un plazo de {minutes, number} minutos",
+        "workersPurged": "Caché CDN de Workers purgada",
+        "cloudflarePurged": "Se purgó toda la caché de zona de Cloudflare",
+        "cloudflarePurgedWithId": "Se purgó toda la caché de zona de Cloudflare (purga {purgeId})",
+        "cmsPartial": "{message}. {notes} {retry}",
+        "cmsZoneFailed": "La purga de zona falló: los demás centros de datos conservan las páginas antiguas hasta que caduquen, en un plazo de {minutes, number} minutos.",
+        "cmsWorkersFailed": "La purga de Workers Caching falló: las copias del edge de las páginas Markdown, el mapa del sitio y las demás respuestas para máquinas se conservan hasta que caduquen.",
+        "retry": "Vuelve a ejecutar la acción para reintentar.",
+        "Errors": {
+          "kvUnavailable": "El enlace KV de caché de Vinext no está disponible",
+          "workersUnavailable": "La purga CDN de Workers no está disponible: el entorno no ofrece cache.purge",
+          "workersFailed": "No se pudo purgar la caché CDN de Workers: {details}",
+          "cloudflareUnconfigured": "La purga CDN de Cloudflare no está configurada. Proporciona al Worker un CLOUDFLARE_API_TOKEN con el permiso Cache Purge y un CLOUDFLARE_ACCOUNT_ID, o configura CLOUDFLARE_ZONE_ID para indicar la zona directamente.",
+          "cloudflareFailed": "No se pudo purgar la caché CDN de Cloudflare: {details}",
+          "unknownPurge": "Error de purga desconocido",
+          "noSearchableCollections": "No hay colecciones con búsqueda habilitada",
+          "searchDisabled": "La búsqueda no está habilitada para esta colección"
+        }
+      }
+    }
+  }
+}

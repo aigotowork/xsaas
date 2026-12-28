@@ -1,0 +1,44 @@
+{
+  "Client": {
+    "Admin": {
+      "MailOperations": {
+        "maintenance": "Stored message actions",
+        "title": "Mail operations",
+        "description": "Inspect readiness and recover stored email work.",
+        "messageId": "Message ID",
+        "retryParse": "Retry parsing",
+        "retrySend": "Retry known failed send",
+        "remove": "Remove message content",
+        "deletion": "Removes retained bytes while preserving acceptance facts. Unresolved support sends are protected.",
+        "scheduled": "Recovery scheduled",
+        "refused": "This operation is unsafe or no longer available. No send was started.",
+        "expired": "Content removed; the original request cannot create another email.",
+        "error": "Unable to complete the operation",
+        "present": "Present",
+        "missing": "Missing",
+        "invalid": "Invalid",
+        "unverified": "Not verified remotely",
+        "verified": "Verified",
+        "failed": "Failed",
+        "local-simulation": "Local simulation",
+        "remote-capable": "Remote sending possible",
+        "from": "Sending address",
+        "support-reply-address": "Support reply address",
+        "email-binding": "Email binding",
+        "r2-binding": "Private content storage",
+        "queue-binding": "Work queue",
+        "sending-domain": "Sending domain",
+        "routing-rule": "Inbound routing",
+        "subaddressing": "Reply token routing",
+        "event-subscription": "Delivery event subscription",
+        "parse": "Parsing failures",
+        "notAccepted": "Not accepted",
+        "unknown": "Unknown send results",
+        "provider": "Open Cloudflare email",
+        "remoteNotice": "These local checks do not verify remote DNS, routing or delivery. The support reply address must route to this Worker and accept plus-addressed replies.",
+        "confirm": "Remove retained content?",
+        "cancel": "Cancel"
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+schema: package
+description: "Render sanitized CMS icons and shared navigation fallbacks without owning content data or product workflows."
+content: |
+  CmsIcon receives canonical server-sanitized SVG markup and isolates its document IDs with the shared icon-id-namespace utility. CmsNavigationNodeIcon selects the pinned icon or page/group fallback. Keep currentColor support, color-control catalog keys and fallback tints here so public navigation and management previews use the same rules. Callers supply only safe markup, optional color and sizing.

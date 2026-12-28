@@ -1,0 +1,14 @@
+.motion-lab {
+  --motion-gap: 0.75rem;
+  --motion-inset: 1rem;
+  --motion-control-size: 2rem;
+  --motion-text: 0.75rem;
+  --motion-curve-width: 5rem;
+  --motion-curve-height: 7rem;
+  --motion-block-size: 3rem;
+  --motion-radius: 0.375rem;
+  --motion-border: 1px solid var(--border);
+  --motion-curve-stroke: 2;
+  --motion-curve-axis-stroke: 1;
+  --motion-columns: minmax(0, 1fr) minmax(10rem, 14rem);
+}

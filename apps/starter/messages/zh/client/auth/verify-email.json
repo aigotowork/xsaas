@@ -1,0 +1,28 @@
+{
+  "Client": {
+    "Auth": {
+      "VerifyEmail": {
+        "meta": {
+          "title": "验证邮箱",
+          "description": "验证你的邮箱地址"
+        },
+        "verifyingTitle": "正在验证邮箱",
+        "verifyingDescription": "正在验证你的邮箱地址，请稍候…",
+        "failedTitle": "验证失败",
+        "failedDescription": "验证邮箱失败",
+        "notFoundTitle": "验证链接无效",
+        "notFoundDescription": "你点击的验证链接无效或已过期，可能的原因包括：",
+        "notFoundReasonExpired": "链接已过期（验证链接的有效期为 24 小时）",
+        "notFoundReasonAlreadyVerified": "你已完成邮箱验证",
+        "notFoundReasonModified": "链接被修改或不完整",
+        "goToHome": "返回首页",
+        "toastVerifying": "正在验证你的邮箱…",
+        "toastVerifySuccess": "邮箱验证成功",
+        "toastVerifyFailed": "验证邮箱失败",
+        "toastInvalidToken": "验证令牌无效",
+        "errorTokenNotFound": "验证令牌不存在或已过期",
+        "requestDescription": "输入你的邮箱地址以获取验证链接。"
+      }
+    }
+  }
+}

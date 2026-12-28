@@ -1,0 +1,4 @@
+schema: package
+description: "Shared rich-text image presentation for editing and published reading."
+content: |
+  Import the image stylesheet explicitly. CMS responsive URL semantics remain in src/lib/cms/rendering/cms-image-extension.ts.

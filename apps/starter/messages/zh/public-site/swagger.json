@@ -1,0 +1,32 @@
+{
+  "PublicSite": {
+    "Swagger": {
+      "meta": {
+        "title": "API 交互浏览器",
+        "description": "在 Swagger UI 中浏览公共 API，使用与 API 参考相同的 OpenAPI 文档，手动试用 GET 和 HEAD 请求。"
+      },
+      "title": "浏览 API，手动试用请求",
+      "description": "通过 Swagger UI 查看接口、参数和响应结构。交互浏览器与 API 参考使用同一份公共 OpenAPI 文档。",
+      "reference": "阅读 API 参考",
+      "download": "下载 OpenAPI JSON",
+      "requestTitle": "发送请求前",
+      "requestBody": "此处仅支持试用 GET 和 HEAD 操作。展开接口，点击 Try it out，检查参数后再点击 Execute。请求发送到本站，仍受 API 的权限和速率限制约束。",
+      "credentialsBody": "访问受保护的接口时，请在 Authorize 的 bearer 字段中输入具有所需权限的 API 密钥或已有的访问令牌。浏览器不会预填或保存凭证，也不会发送 Cookie；关闭面板即可清除其中的凭证。",
+      "authentication": "阅读身份验证指南",
+      "browserTitle": "公共 API 浏览器",
+      "browserBody": "准备好后再打开 Swagger。其原生界面和 API 描述保留英文，本页操作说明使用您选择的语言。",
+      "fallback": "如果交互浏览器无法加载，您仍可阅读 API 参考或下载 OpenAPI 文档。",
+      "frame": {
+        "open": "打开 Swagger",
+        "close": "关闭浏览器并清除凭证",
+        "idle": "尚未加载交互浏览器。",
+        "loading": "正在加载浏览器和公共 API 文档…",
+        "ready": "已就绪。只有点击 Execute 才会发送请求。",
+        "failed": "无法加载交互浏览器",
+        "failureBody": "浏览器资源或 API 文档可能暂时不可用。您可以重试，也可通过上方链接阅读 API 参考或下载 OpenAPI JSON。",
+        "retry": "重新加载 Swagger",
+        "title": "Swagger UI 公共 API 浏览器"
+      }
+    }
+  }
+}

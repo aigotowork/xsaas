@@ -1,0 +1,429 @@
+{
+  "version": 1,
+  "collection": {
+    "queryStatus": "COMPLETED",
+    "truncated": false,
+    "headSamplingRate": 0.1,
+    "eventLimit": 100
+  },
+  "samples": [
+    {
+      "traceId": "fixture-trace",
+      "requestId": "fixture-request",
+      "scenarioId": "teams-navigation",
+      "complete": true,
+      "expectedSpanCount": 9,
+      "streamCompleteMs": 150
+    },
+    {
+      "traceId": "fixture-second-trace",
+      "requestId": "fixture-second-request",
+      "scenarioId": "browser-session",
+      "complete": false,
+      "expectedSpanCount": 9
+    }
+  ],
+  "telemetry": {
+    "success": true,
+    "result": {
+      "run": {
+        "status": "COMPLETED"
+      },
+      "events": {
+        "count": 20,
+        "events": [
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "root",
+              "spanName": "GET",
+              "startTime": 1000,
+              "endTime": 1150,
+              "requestId": "fixture-request"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cpu_time_ms": 8,
+              "wall_time_ms": 220
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "handler",
+              "spanName": "app.request",
+              "startTime": 1000,
+              "endTime": 1100,
+              "parentSpanId": "root"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "http.request.method": "GET",
+              "url.path": "/en/dashboard/teams",
+              "cloudflare.ray_id": "1111111111111111-NRT"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "auth",
+              "spanName": "app.auth.session.validate",
+              "startTime": 1005,
+              "endTime": 1085,
+              "parentSpanId": "handler"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              }
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "d1-0",
+              "spanName": "d1_batch",
+              "startTime": 1010,
+              "endTime": 1050,
+              "parentSpanId": "auth"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "D1",
+              "db.system.name": "cloudflare-d1",
+              "cloudflare.d1.response.sql_duration_ms": 1,
+              "cloudflare.d1.response.served_by_colo": "SJC",
+              "db.operation.batch.size": 2,
+              "cloudflare.d1.response.rows_read": 1,
+              "cloudflare.d1.response.rows_written": 0
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "d1-1",
+              "spanName": "d1_all",
+              "startTime": 1030,
+              "endTime": 1070,
+              "parentSpanId": "auth"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "D1",
+              "db.system.name": "cloudflare-d1",
+              "cloudflare.d1.response.sql_duration_ms": 1,
+              "cloudflare.d1.response.served_by_colo": "SJC",
+              "cloudflare.d1.response.rows_read": 1,
+              "cloudflare.d1.response.rows_written": 0
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "d1-2",
+              "spanName": "d1_all",
+              "startTime": 1070,
+              "endTime": 1080,
+              "parentSpanId": "auth"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "D1",
+              "db.system.name": "cloudflare-d1",
+              "cloudflare.d1.response.sql_duration_ms": 1,
+              "cloudflare.d1.response.served_by_colo": "SJC",
+              "cloudflare.d1.response.rows_read": 1,
+              "cloudflare.d1.response.rows_written": 0
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "feature",
+              "spanName": "app.operation",
+              "startTime": 1085,
+              "endTime": 1090,
+              "parentSpanId": "handler"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "app.operation.id": "listTeams"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "kv",
+              "spanName": "kv_get",
+              "startTime": 1086,
+              "endTime": 1089,
+              "parentSpanId": "feature"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "KV"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-trace",
+              "spanId": "deferred",
+              "spanName": "kv_put",
+              "startTime": 1160,
+              "endTime": 1200,
+              "parentSpanId": "root"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "KV"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "cf-worker-event",
+              "traceId": "fixture-trace",
+              "requestId": "fixture-request"
+            },
+            "$workers": {
+              "eventType": "fetch",
+              "cpuTimeMs": 8,
+              "wallTimeMs": 220,
+              "truncated": false,
+              "event": {
+                "request": {
+                  "url": "https://fixture.invalid/en/dashboard/teams",
+                  "method": "GET",
+                  "cf": {
+                    "colo": "HKG"
+                  },
+                  "headers": {
+                    "cf-ray": "1111111111111111-NRT"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-second-trace",
+              "spanId": "root-second",
+              "spanName": "GET",
+              "startTime": 2000,
+              "endTime": 2150,
+              "requestId": "fixture-second-request"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cpu_time_ms": 8,
+              "wall_time_ms": 220
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-second-trace",
+              "spanId": "handler-second",
+              "spanName": "app.request",
+              "startTime": 2000,
+              "endTime": 2100,
+              "parentSpanId": "root-second"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "http.request.method": "GET",
+              "url.path": "/api/get-session",
+              "cloudflare.ray_id": "2222222222222222-NRT"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-second-trace",
+              "spanId": "auth-second",
+              "spanName": "app.auth.session.validate",
+              "startTime": 2005,
+              "endTime": 2085,
+              "parentSpanId": "handler-second"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              }
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-second-trace",
+              "spanId": "d1-0-second",
+              "spanName": "d1_batch",
+              "startTime": 2010,
+              "endTime": 2050,
+              "parentSpanId": "auth-second"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "D1",
+              "db.system.name": "cloudflare-d1",
+              "cloudflare.d1.response.served_by_colo": "SJC",
+              "db.operation.batch.size": 2,
+              "cloudflare.d1.response.rows_read": 1,
+              "cloudflare.d1.response.rows_written": 0
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-second-trace",
+              "spanId": "d1-1-second",
+              "spanName": "d1_all",
+              "startTime": 2030,
+              "parentSpanId": "auth-second"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "D1",
+              "db.system.name": "cloudflare-d1",
+              "cloudflare.d1.response.sql_duration_ms": 1,
+              "cloudflare.d1.response.served_by_colo": "SJC",
+              "cloudflare.d1.response.rows_read": 1,
+              "cloudflare.d1.response.rows_written": 0
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-second-trace",
+              "spanId": "d1-2-second",
+              "spanName": "d1_all",
+              "startTime": 2070,
+              "endTime": 2080,
+              "parentSpanId": "auth-second"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "D1",
+              "db.system.name": "cloudflare-d1",
+              "cloudflare.d1.response.sql_duration_ms": 1,
+              "cloudflare.d1.response.served_by_colo": "SJC",
+              "cloudflare.d1.response.rows_read": 1,
+              "cloudflare.d1.response.rows_written": 0
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-second-trace",
+              "spanId": "feature-second",
+              "spanName": "app.operation",
+              "startTime": 2085,
+              "endTime": 2090,
+              "parentSpanId": "handler-second"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "app.operation.id": "getBrowserSession"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-second-trace",
+              "spanId": "kv-second",
+              "spanName": "kv_get",
+              "startTime": 2086,
+              "endTime": 2089,
+              "parentSpanId": "feature-second"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "KV"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "span",
+              "traceId": "fixture-second-trace",
+              "spanId": "deferred-second",
+              "spanName": "kv_put",
+              "startTime": 2160,
+              "endTime": 2200,
+              "parentSpanId": "root-second"
+            },
+            "source": {
+              "cloudflare": {
+                "colo": "NRT"
+              },
+              "cloudflare.binding.type": "KV"
+            }
+          },
+          {
+            "$metadata": {
+              "type": "cf-worker-event",
+              "traceId": "fixture-second-trace",
+              "requestId": "fixture-second-request"
+            },
+            "$workers": {
+              "eventType": "fetch",
+              "cpuTimeMs": 8,
+              "wallTimeMs": 220,
+              "truncated": false,
+              "event": {
+                "request": {
+                  "url": "https://fixture.invalid/api/get-session",
+                  "method": "GET",
+                  "cf": {
+                    "colo": "HKG"
+                  },
+                  "headers": {
+                    "cf-ray": "2222222222222222-NRT"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

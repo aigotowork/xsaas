@@ -1,0 +1,59 @@
+{
+  "PublicSite": {
+    "Status": {
+      "meta": {
+        "title": "状态与故障排查",
+        "description": "了解可用的状态信息、Worker 存活探针的边界，以及实际可用的故障排查步骤。"
+      },
+      "eyebrow": "服务信息",
+      "title": "明确区分已知状态与未知情况。",
+      "description": "查看当前部署可用的状态信息，以及遇到问题时的下一步。页面能够响应，并不能单独证明服务健康。",
+      "externalAction": "打开外部状态服务",
+      "reportAction": "报告问题",
+      "externalTitle": "状态信息由外部服务发布。",
+      "externalDescription": "请通过链接查看外部状态服务发布的监控和事件信息。本页不会获取或独立验证这些信息。",
+      "unmonitoredTitle": "此处暂无实时服务状态。",
+      "unmonitoredDescription": "当前未配置外部状态服务。本页无法确认可用性、依赖服务健康或在线率，也不维护事件历史。",
+      "probeTitle": "Worker 探针能够说明什么。",
+      "probeDescription": "应用提供一个简单的存活端点。排查连接问题时，可以打开其原始响应作为参考线索。",
+      "probeScopeTitle": "仅确认 Worker 响应，范围有限",
+      "probeScopeDescription": "成功响应仅表示 Worker 能处理该请求。它不会检查数据库、KV、存储、登录、邮件、支付或外部服务，也不是端到端健康检查。",
+      "probeAction": "查看存活探针响应",
+      "helpTitle": "遇到问题时。",
+      "helpDescription": "先利用应用中已经显示的信息。对于可能产生支付或其他持久变更的操作，请避免直接重复提交。",
+      "steps": {
+        "retry": {
+          "title": "确认当前结果",
+          "description": "如果页面未能加载，检查网络后刷新一次。如果支付或提交结果不明确，先查看已记录结果，再决定是否重试。"
+        },
+        "access": {
+          "title": "检查访问权限与凭证",
+          "description": "遇到访问错误时，确认登录的是预期账户与工作空间。调用 API 时，可按鉴权指南检查凭证有效期和所需权限。"
+        },
+        "report": {
+          "title": "提交具体报告",
+          "description": "提供发生时间和时区、相关页面、可见错误及复现步骤。如显示请求标识，也请一并提供，并删除凭证和个人数据。"
+        }
+      },
+      "resourcesTitle": "继续排查。",
+      "resources": {
+        "auth": {
+          "title": "鉴权指南",
+          "description": "查看凭证、权限和撤销机制如何影响访问。"
+        },
+        "api": {
+          "title": "API 参考",
+          "description": "将实际请求与文档中的操作定义进行对照。"
+        },
+        "contact": {
+          "title": "联系与反馈",
+          "description": "找到现有表单，以及便于处理的反馈说明。"
+        },
+        "security": {
+          "title": "安全报告",
+          "description": "如果问题可能涉及漏洞，请遵循安全报告步骤。"
+        }
+      }
+    }
+  }
+}

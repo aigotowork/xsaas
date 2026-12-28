@@ -1,0 +1,19 @@
+{
+  "Client": {
+    "PublicSite": {
+      "Discovery": {
+        "notFoundLabel": "404 · Página no encontrada",
+        "notFoundTitle": "No encontramos esta página",
+        "notFoundDescription": "El enlace puede estar desactualizado o la página puede haber cambiado de ubicación. Comprueba la dirección o vuelve al inicio.",
+        "errorLabel": "Página no disponible",
+        "errorTitle": "Algo salió mal",
+        "errorDescription": "No pudimos cargar esta página. Inténtalo de nuevo o vuelve al inicio para continuar.",
+        "retry": "Volver a intentar",
+        "retrying": "Intentando de nuevo…",
+        "home": "Ir al inicio",
+        "helpDescription": "Si el problema persiste, cuéntanos qué intentabas hacer.",
+        "feedback": "Informar de un problema"
+      }
+    }
+  }
+}

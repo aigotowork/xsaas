@@ -1,0 +1,20 @@
+{
+  "Client": {
+    "Docs": {
+      "Navigation": {
+        "heading": "Documentación",
+        "navAriaLabel": "Navegación de documentación",
+        "searchButton": "Buscar docs",
+        "browseDocs": "Explorar documentación",
+        "apiSection": "API y agentes",
+        "machineSection": "Para máquinas",
+        "llmsTxt": "llms.txt",
+        "openApiDocument": "Documento OpenAPI",
+        "apiReference": "Referencia de la API",
+        "apiErrors": "Códigos de error",
+        "mcpGuide": "MCP para agentes de IA",
+        "authGuide": "Autenticación de la API"
+      }
+    }
+  }
+}

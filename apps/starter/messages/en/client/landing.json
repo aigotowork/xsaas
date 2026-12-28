@@ -1,0 +1,18 @@
+{
+  "Client": {
+    "Landing": {
+      "Cta": {
+        "titleLine1": "One command to clone.",
+        "titleLine2": "Yours to ship.",
+        "description": "Free and open source. No license fees, no attribution required. Fork it, rename it, and make it your own.",
+        "copy": "Copy",
+        "copyAriaLabel": "Copy clone command",
+        "starOnGithub": "Star on GitHub",
+        "exploreDemo": "Explore the demo"
+      },
+      "DeployTerminal": {
+        "windowTitle": "Build & release workflow (illustration)"
+      }
+    }
+  }
+}

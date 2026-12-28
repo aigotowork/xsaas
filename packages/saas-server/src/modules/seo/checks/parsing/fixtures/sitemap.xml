@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sm:urlset xmlns:sm="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:x="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <sm:url><sm:loc>https://fixture.example/article?a=1&amp;b=2</sm:loc><sm:lastmod>2026-10-31T12:00:00Z</sm:lastmod>
+    <x:link rel="alternate" hreflang="en" href="https://fixture.example/article"/>
+    <x:link rel="alternate" hreflang="zh-CN" href="https://fixture.example/zh/article"/>
+    <image:image><image:loc>https://fixture.example/image.png</image:loc></image:image>
+  </sm:url>
+  <sm:url><sm:loc><![CDATA[https://fixture.example/article?a=1&b=2]]></sm:loc></sm:url>
+  <sm:url><sm:loc>https://fixture.example/last</sm:loc></sm:url>
+</sm:urlset>

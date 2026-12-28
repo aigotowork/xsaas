@@ -1,0 +1,50 @@
+{
+  "Client": {
+    "Admin": {
+      "Shell": {
+        "entryLoadError": "管理视图暂时不可用。",
+        "entryNotFound": "未找到该管理视图。",
+        "retry": "重试",
+        "cancel": "返回",
+        "analytics": "分析",
+        "config": "配置",
+        "admin": "管理后台",
+        "panel": "管理后台",
+        "navigation": "后台导航",
+        "users": "用户",
+        "teams": "团队",
+        "blockedEmails": "邮箱黑名单",
+        "debug": "调试",
+        "jobs": "定时任务",
+        "system": "系统",
+        "oauthApps": "OAuth 应用",
+        "internalApi": "内部 API",
+        "cms": "内容管理",
+        "overview": "概览",
+        "media": "媒体库",
+        "tags": "标签",
+        "openMenu": "打开菜单",
+        "actions": "操作",
+        "zonePurgeTitle": "尚未配置 Cloudflare 区域缓存清除",
+        "zonePurgeSetup": "请设置拥有 Zone Cache Purge 权限的 CLOUDFLARE_API_TOKEN。Worker 还需要区域信息：设置 CLOUDFLARE_ZONE_ID，或设置 CLOUDFLARE_ACCOUNT_ID 并为令牌授予 Workers Scripts Read 权限，以便查找区域。",
+        "zonePurgeEffect": "配置完成前，修改 CMS 和“清除边缘 HTML 缓存”只会清除执行操作的数据中心内的 HTML 页面。其他数据中心仍会提供旧页面，直至其缓存在 {minutes, number} 分钟内过期。其他清除操作仍可正常使用。",
+        "cannotBanSelf": "不能停用你自己的账号。",
+        "billing": "计费管理",
+        "database": "数据库",
+        "mail": "邮件",
+        "feedback": "反馈",
+        "notifications": "通知",
+        "seo": "SEO",
+        "customersAndAccess": "客户与访问",
+        "commercialOperations": "商业运营",
+        "contentAndDiscovery": "内容与发现",
+        "communicationsAndSupport": "沟通与支持",
+        "platformAndDevelopment": "平台与开发",
+        "workspaces": "工作区",
+        "externalResources": "外部资源",
+        "expandMenu": "展开导航",
+        "collapseMenu": "收起导航"
+      }
+    }
+  }
+}

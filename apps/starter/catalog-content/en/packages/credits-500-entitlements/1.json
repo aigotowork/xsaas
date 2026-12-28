@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "credits-500-entitlements",
+  "revision": 1,
+  "locale": "en",
+  "summary": "A paid-coverage credit grant recipe",
+  "description": "Defines a credit grant with explicit payment eligibility, schedule and expiry. The recipe is not a current wallet balance.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

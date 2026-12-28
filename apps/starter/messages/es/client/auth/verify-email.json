@@ -1,0 +1,28 @@
+{
+  "Client": {
+    "Auth": {
+      "VerifyEmail": {
+        "meta": {
+          "title": "Verificar correo",
+          "description": "Verifica tu dirección de correo electrónico"
+        },
+        "verifyingTitle": "Verificando correo",
+        "verifyingDescription": "Espera mientras verificamos tu dirección de correo electrónico...",
+        "failedTitle": "Error de verificación",
+        "failedDescription": "No se pudo verificar el correo electrónico",
+        "notFoundTitle": "Enlace de verificación no válido",
+        "notFoundDescription": "El enlace de verificación en el que hiciste clic no es válido o ha caducado. Esto puede suceder si:",
+        "notFoundReasonExpired": "El enlace ha caducado (los enlaces de verificación son válidos durante 24 horas)",
+        "notFoundReasonAlreadyVerified": "Ya has verificado tu correo electrónico",
+        "notFoundReasonModified": "El enlace se modificó o está incompleto",
+        "goToHome": "Ir al inicio",
+        "toastVerifying": "Verificando tu correo electrónico...",
+        "toastVerifySuccess": "Correo electrónico verificado correctamente",
+        "toastVerifyFailed": "No se pudo verificar el correo electrónico",
+        "toastInvalidToken": "Token de verificación no válido",
+        "errorTokenNotFound": "Token de verificación no encontrado o expirado",
+        "requestDescription": "Introduce tu dirección de correo electrónico para solicitar un enlace de verificación."
+      }
+    }
+  }
+}

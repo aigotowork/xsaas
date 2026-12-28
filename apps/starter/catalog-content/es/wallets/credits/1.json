@@ -1,0 +1,11 @@
+{
+  "collection": "wallets",
+  "id": "credits",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Una unidad de crédito para lotes de saldo",
+  "description": "Define cómo se consumen lotes compatibles. Los créditos no son dinero y una definición de cartera no es el saldo de un cliente.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

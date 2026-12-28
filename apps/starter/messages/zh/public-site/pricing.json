@@ -1,0 +1,83 @@
+{
+  "PublicSite": {
+    "Pricing": {
+      "meta": {
+        "title": "定价",
+        "description": "比较当前套餐、计费周期与工作区权益。查看可购买的产品，或联系我们了解具体方案。"
+      },
+      "eyebrow": "套餐与定价",
+      "title": "选择适合你的容量。",
+      "description": "比较当前方案及其包含的权益，再前往工作区查看计费与购买选项。",
+      "signIn": "登录查看账单",
+      "contactAction": "联系我们",
+      "plans": "订阅套餐",
+      "categories": {
+        "free": "免费套餐",
+        "subscription": "订阅",
+        "addon": "附加产品",
+        "one_time": "一次性购买"
+      },
+      "included": "已包含",
+      "capacity": "包含 {amount, number}",
+      "additional": "每单位增加 {amount, number}",
+      "quota": "每{interval, select, day {天} month {月} year {年} other {周期}} {amount, number}",
+      "credits": "{interval, select, once {一次性} month {每月} year {每年} other {每次}}发放 {amount, number} 积分",
+      "creditExpiry": "{expiry, select, never {这些积分不会过期。} grant_period_end {未使用的积分在所属发放周期结束时过期。} after_days {未使用的积分在 {days, number} 天后过期。} other {购买前请查看发放条款。}}",
+      "addonsEyebrow": "按需扩展",
+      "addonsTitle": "需要时，再增加容量。",
+      "addonsDescription": "附加产品增加特定权益，单独列出，不作为基础套餐。适用条件和数量请在工作区账单中确认。",
+      "offerDescription": "查看下方包含的权益与计费条款。",
+      "freePeriod": "无需订阅费用",
+      "once": "一次性付费",
+      "pricePeriod": "/ {interval, select, month {月} year {年} other {周期}}",
+      "perUnit": "价格对应一单位附加产品。",
+      "billedYearly": "所示金额为全年费用，每年一次支付。",
+      "quantityLimit": "每次最多购买 {maximum, number} 单位。",
+      "reviewBilling": "查看计费选项",
+      "startFree": "创建免费账户",
+      "freeNote": "从已包含的基础权益开始。",
+      "checkoutNote": "登录后，先确认工作区与条款，再进行支付。",
+      "unavailableNote": "此方案目前无法在线购买，请联系我们了解可用情况。",
+      "comparisonTitle": "对比所含权益。",
+      "comparisonDescription": "在此并排比较各套餐的相同权益。附加产品与一次性购买单独列出。",
+      "benefit": "权益",
+      "notIncluded": "未包含",
+      "scopeNote": "此处为一单位产品所含的权益。工作区还可能拥有生效中的附加产品或单独授予的权益。容量上限描述的是权益，可用应用功能取决于当前站点。",
+      "oneTimeTitle": "一次性购买",
+      "oneTimeDescription": "此类购买不会创建循环订阅。请查看各方案的积分有效期及所含权益。",
+      "billingDisabledTitle": "本站暂不支持在线计费。",
+      "billingDisabledDescription": "你仍可比较已发布的方案，但本站目前不接受在线购买。",
+      "checkoutPausedTitle": "目前暂停新增购买。",
+      "checkoutPausedDescription": "你仍可比较方案。现有客户可以登录查看账单并管理订阅。",
+      "emptyTitle": "目前没有公开销售的方案。",
+      "emptyDescription": "请联系我们了解可用套餐及购买方式。",
+      "faqEyebrow": "选择之前",
+      "faqTitle": "了解计费方式。",
+      "faqDescription": "了解这些细节，帮助你选择合适的方案并继续下一步。",
+      "faq": {
+        "billing": {
+          "question": "如何购买套餐？",
+          "answer": "支持在线购买时，可前往账单页面并登录。在确认前查看工作区、方案及支付条款。若暂不支持购买，可通过联系入口咨询可用情况。"
+        },
+        "workspace": {
+          "question": "一个套餐会覆盖所有工作区吗？",
+          "answer": "计费归属于具体工作区。个人工作区与各共享工作区的订阅和权益相互独立。账单页面会打开当前选择的工作区，购买前请确认目标正确。"
+        },
+        "addons": {
+          "question": "附加产品与一次性购买有什么区别？",
+          "answer": "附加产品在基础套餐之外提供额外权益，循环费用与购买数量单独显示。一次性购买没有循环订阅费用，但所含权益可能有有效期。本页只展示当前公开销售的产品。"
+        },
+        "trial": {
+          "question": "一定可以免费试用吗？",
+          "answer": "不一定。展示的试用天数属于对应方案，实际是否可用需要登录账单流程后根据账户资格确认。开始前请在该流程中查看条款。"
+        },
+        "access": {
+          "question": "付费权益什么时候生效？",
+          "answer": "付费访问以计费服务记录的支付及订阅状态为准。仅从支付页面返回不会直接激活权益。请在工作区账单中查看状态，如需处理访问问题可联系我们。"
+        }
+      },
+      "trial": "符合资格的账户可试用 {days, number} 天",
+      "additionalQuota": "每单位每{interval, select, day {天} month {月} year {年} other {周期}}增加 {amount, number}"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "extends": "../../packages/tooling/tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@xsaas/app/*": [
+        "./*"
+      ],
+      "@xsaas/saas-server/*": [
+        "../../packages/saas-server/src/*"
+      ],
+      "@xsaas/saas-client/*": [
+        "../../packages/saas-client/src/*"
+      ],
+      "@xsaas/saas-admin/*": [
+        "../../packages/saas-admin/src/*"
+      ],
+      "@xsaas/ui/*": [
+        "../../packages/ui/src/*"
+      ],
+      "@xsaas/i18n/*": [
+        "../../packages/i18n/src/*"
+      ],
+      "@xsaas/saas-vinext/*": [
+        "../../packages/saas-vinext/src/*"
+      ],
+      "@xsaas/saas-cloudflare/*": [
+        "../../packages/saas-cloudflare/src/*"
+      ],
+      "@xsaas/tooling/*": [
+        "../../packages/tooling/src/*"
+      ]
+    },
+    "types": [
+      "node"
+    ],
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": [
+    "config/**/*.ts",
+    "db/**/*.ts",
+    "server/**/*.ts",
+    "client/**/*.ts",
+    "client/**/*.tsx",
+    "admin/**/*.ts",
+    "admin/**/*.tsx",
+    "host/**/*.ts",
+    "host/**/*.tsx",
+    "generated/**/*.ts",
+    "tests/**/*.ts",
+    "../../packages/i18n/src/use-intl.d.ts",
+    "../../packages/ui/src/assets/families/editor/lucide-icons.d.ts",
+    "../../packages/saas-server/src/modules/content/mdx/virtual-modules.d.ts"
+  ],
+  "exclude": [
+    "../../**/node_modules/**",
+    "../../**/dist/**",
+    "../../**/.build/**",
+    "../../**/.cache/**",
+    "../../tmp/**",
+    "../../apps/*/clients/**"
+  ]
+}

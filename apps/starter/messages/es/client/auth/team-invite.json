@@ -1,0 +1,33 @@
+{
+  "Client": {
+    "Auth": {
+      "TeamInvite": {
+        "meta": {
+          "title": "Aceptar invitación al equipo",
+          "description": "Acepta una invitación para unirte a un equipo"
+        },
+        "acceptingTitle": "Aceptando invitación",
+        "acceptingDescription": "Espera mientras procesamos tu invitación al equipo...",
+        "errorTitle": "Error en la invitación",
+        "errorDescriptionFallback": "No se pudo procesar la invitación",
+        "errorAlreadyMember": "Ya eres miembro de este equipo.",
+        "errorTeamLimitReached": "Has alcanzado el número máximo de equipos a los que puedes unirte.",
+        "errorExpiredOrRevoked": "Es posible que la invitación haya caducado o haya sido revocada.",
+        "invalidLinkTitle": "Enlace de invitación no válido",
+        "invalidLinkDescription": "El enlace de invitación no es válido o ha caducado.",
+        "goToDashboard": "Ir al panel",
+        "notFoundTitle": "Invitación no encontrada",
+        "notFoundDescription": "La invitación de equipo que buscas no existe o ha caducado.",
+        "notFoundReasonsIntro": "Esto podría deberse a que:",
+        "notFoundReasonIncorrectUrl": "La URL de la invitación es incorrecta",
+        "notFoundReasonRevoked": "La invitación ha sido revocada por el administrador del equipo",
+        "notFoundReasonExpired": "La invitación ha caducado",
+        "toastProcessing": "Procesando tu invitación...",
+        "toastAcceptError": "No se pudo aceptar la invitación al equipo",
+        "toastAcceptSuccess": "¡Te has unido al equipo correctamente!",
+        "toastInvalidToken": "Token de invitación no válido",
+        "errorUnexpected": "Ocurrió un error inesperado al aceptar la invitación"
+      }
+    }
+  }
+}

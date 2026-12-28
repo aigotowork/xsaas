@@ -1,0 +1,19 @@
+{
+  "Client": {
+    "Errors": {
+      "cmsDisabled": "CMS is disabled in this deployment. Change FEATURE_CMS_ENABLED and rebuild to enable it.",
+      "unexpected": "An unexpected error occurred",
+      "notAuthenticated": "Not authenticated",
+      "notAuthorized": "Not authorized",
+      "requiresBrowserSession": "This action is only available while signed in to the app in a browser",
+      "emailVerificationRequired": "Please verify your email first",
+      "userNotFound": "User not found",
+      "invalidInput": "Invalid input",
+      "tooManyRequests": "Too many requests. Please try again later.",
+      "rateLimitExceeded": "Rate limit exceeded. Try again in {minutes, plural, =1 {1 minute} other {# minutes}}.",
+      "pageErrorTitle": "This section could not be loaded",
+      "retry": "Try again",
+      "retrying": "Retrying…"
+    }
+  }
+}

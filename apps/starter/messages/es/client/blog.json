@@ -1,0 +1,11 @@
+{
+  "Client": {
+    "Blog": {
+      "PostNotFound": {
+        "title": "Entrada no encontrada",
+        "description": "La entrada del blog que buscas no existe o ha sido eliminada.",
+        "backToBlog": "Volver al blog"
+      }
+    }
+  }
+}

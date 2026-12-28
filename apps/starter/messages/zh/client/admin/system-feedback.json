@@ -1,0 +1,35 @@
+{
+  "Client": {
+    "Admin": {
+      "SystemFeedback": {
+        "searchRebuiltAll": "已重建所有可搜索集合的搜索索引",
+        "searchRebuiltCollection": "已重建 {collection} 的搜索索引",
+        "searchClearedAll": "已清除所有集合的搜索缓存",
+        "searchClearedCollection": "已清除 {collection} 的搜索缓存",
+        "cmsCleared": "已清除 CMS 缓存",
+        "kvPurged": "已删除 {count, number} 个 Vinext 和 Markdown 缓存键",
+        "edgePurged": "已从当前数据中心的边缘 HTML 缓存中删除 {count, number} 个已存储页面",
+        "edgeZoneOk": "{message}，并已清理所有其他数据中心存储的页面",
+        "edgeZoneFailed": "{message}，但区域清理失败：其他数据中心仍会保留旧副本，直到它们在 {minutes, number} 分钟内过期",
+        "edgeZoneUnconfigured": "{message}。未配置区域清理，因此其他数据中心仍会保留副本，直到它们在 {minutes, number} 分钟内过期",
+        "workersPurged": "已清理 Workers CDN 缓存",
+        "cloudflarePurged": "已清理整个 Cloudflare 区域缓存",
+        "cloudflarePurgedWithId": "已清理整个 Cloudflare 区域缓存（清理 ID：{purgeId}）",
+        "cmsPartial": "{message}。{notes}{retry}",
+        "cmsZoneFailed": "区域清理失败：其他数据中心仍会保留旧页面，直到它们在 {minutes, number} 分钟内过期。",
+        "cmsWorkersFailed": "Workers Caching 清理失败：Markdown 页面、站点地图及其他机器响应的边缘副本将保留至过期。",
+        "retry": "请再次运行此操作以重试。",
+        "Errors": {
+          "kvUnavailable": "Vinext 缓存 KV 绑定不可用",
+          "workersUnavailable": "Workers CDN 清理不可用：当前运行时未提供 cache.purge",
+          "workersFailed": "清理 Workers CDN 缓存失败：{details}",
+          "cloudflareUnconfigured": "未配置 Cloudflare CDN 清理。请为 Worker 提供具有 Cache Purge 权限的 CLOUDFLARE_API_TOKEN 和 CLOUDFLARE_ACCOUNT_ID，或设置 CLOUDFLARE_ZONE_ID 直接指定区域。",
+          "cloudflareFailed": "清理 Cloudflare CDN 缓存失败：{details}",
+          "unknownPurge": "未知清理错误",
+          "noSearchableCollections": "未启用任何可搜索集合",
+          "searchDisabled": "此集合未启用搜索"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "extends": "./packages/tooling/tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "allowJs": true,
+    "paths": {}
+  },
+  "include": [
+    "scripts/checks/**/*.mjs",
+    "tools/lint/**/*.js",
+    "tools/lint/**/*.mjs",
+    "tools/lint/**/*.ts",
+    "tools/lint/**/*.tsx",
+    "tools/design-system/components/migrate.mjs",
+    "tools/trace-performance/viewer/**/*.mjs",
+    "tools/trace-performance/viewer/**/*.mts",
+    "tools/trace-performance/viewer/**/*.ts",
+    "tools/trace-performance/viewer/**/*.tsx",
+    "stylelint.config.mjs"
+  ]
+}

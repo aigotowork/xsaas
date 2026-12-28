@@ -1,0 +1,23 @@
+{
+  "Client": {
+    "Admin": {
+      "IconErrors": {
+        "serviceUnreachable": "无法连接图标服务。",
+        "serviceError": "图标服务返回了错误。",
+        "iconsUnavailable": "无法使用以下图标：{icons}。",
+        "markupTooLong": "图标 SVG 被拒绝：超过 {max, number} 个字符",
+        "unsupportedContent": "图标 SVG 被拒绝：包含注释、处理指令或 CDATA",
+        "unreadableMarkup": "图标 SVG 被拒绝：包含解析器无法读取的标记",
+        "elementNotAllowed": "图标 SVG 被拒绝：不允许使用 <{element}> 元素",
+        "eventHandler": "图标 SVG 被拒绝：“{attribute}”是事件处理属性",
+        "unsafeAttributeValue": "图标 SVG 被拒绝：“{attribute}”包含不允许内联的值",
+        "referenceNotDefined": "图标 SVG 被拒绝：“{attribute}”引用的“{reference}”未在图标内部定义",
+        "unreadableReference": "图标 SVG 被拒绝：“{attribute}”包含无法读取的引用",
+        "uploadTooLarge": "此 SVG 超过 {max, number} 个字符。",
+        "notSvgDocument": "此文件不是 SVG 文档。",
+        "invalidIconKey": "无法使用图标“{key}”。",
+        "uploadDetached": "已上传的图标“{key}”不再附加于此行。请在该行重新上传。"
+      }
+    }
+  }
+}

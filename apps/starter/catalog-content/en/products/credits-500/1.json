@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "credits-500",
+  "revision": 1,
+  "locale": "en",
+  "summary": "A one-time credit top-up definition",
+  "description": "Defines a one-time credit package. It becomes purchasable only through an explicit sales selection and verified payment binding.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

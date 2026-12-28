@@ -1,0 +1,17 @@
+{
+  "Client": {
+    "Admin": {
+      "Billing": {
+        "ConsoleCommon": {
+          "navigation": "Billing management",
+          "workbench": "Workbench",
+          "catalog": "Products & entitlements",
+          "purchases": "Purchases & subscriptions",
+          "workspaces": "Customer assets",
+          "operations": "Usage records",
+          "audit": "Audit records"
+        }
+      }
+    }
+  }
+}

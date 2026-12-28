@@ -1,0 +1,215 @@
+{
+  "Client": {
+    "Admin": {
+      "Operations": {
+        "admin": "Administración",
+        "Api": {
+          "metaTitle": "API interna",
+          "metaDescription": "La API REST interna de administración, el servidor MCP y las claves de acceso.",
+          "siteTitle": "API interna de administración de {siteName}",
+          "description": "La API REST interna y el servidor MCP se autentican con una clave interna o un token OAuth con el permiso <scope>admin:*</scope>, y comprueban el rol de administrador en cada petición.",
+          "discovery": "Ningún endpoint se anuncia en lugares donde un cliente pueda descubrirlo. Configura un agente con la URL de MCP y una clave interna como token bearer.",
+          "documentTitle": "Documento OpenAPI para agentes de IA",
+          "documentDescription": "Las operaciones de esta interfaz se describen en un único documento legible por máquinas. Entrégalo a un agente para que lo consulte.",
+          "documentAccess": "La URL devuelve el documento interno OpenAPI 3.1. Funciona con una sesión de administrador, por lo que puedes abrirlo en el navegador y guardarlo.",
+          "documentUsage": "Para un agente, crea una clave de API interna arriba. Configura un cliente MCP con la URL de MCP y la clave como token bearer —las herramientas proceden de este documento— o entrega al agente el documento y la URL base REST para que envíe <authorization>Authorization: Bearer</authorization> en cada llamada. Por ejemplo:",
+          "keyWarning": "El endpoint no se anuncia en ningún lugar. No pegues la clave en un prompt compartido.",
+          "scopeRead": "Leer datos administrativos internos de todas las cuentas de esta instalación.",
+          "scopeWrite": "Realizar operaciones administrativas internas en todas las cuentas de esta instalación.",
+          "keysTitle": "Claves internas",
+          "keysDescription": "Claves de tu cuenta con permisos internos. No aparecen en los ajustes de cuenta ni en la lista de claves de la API pública; este es el único lugar donde puedes verlas o revocarlas. Al quitar el rol de administrador de un usuario, sus claves se revocan automáticamente. Los agentes que acceden mediante OAuth tienen autorizaciones, que se muestran en la tarjeta inferior.",
+          "noKeys": "Aún no hay claves internas.",
+          "revokeError": "No se pudo revocar la clave.",
+          "revoked": "Clave revocada.",
+          "created": "Creada {date}",
+          "lastUsed": "Último uso {date}",
+          "neverUsed": "Nunca utilizada",
+          "expires": "Caduca {date}",
+          "noExpiry": "Sin caducidad",
+          "revoke": "Revocar",
+          "revoking": "Revocando…",
+          "revokeTitle": "¿Revocar esta clave interna?",
+          "revokeDescription": "Los agentes que la usen dejarán de funcionar de inmediato. Esta acción no se puede deshacer.",
+          "grantsTitle": "Aplicaciones de agentes con acceso interno",
+          "grantsDescription": "Aplicaciones autorizadas en la pantalla de consentimiento con un permiso <scope>admin:*</scope>. También aparecen en Ajustes → API y MCP junto con tus conexiones normales; esta tarjeta muestra solo las administrativas. Para ver las de otro usuario, ábrelo desde la página Usuarios.",
+          "noGrants": "Ninguna aplicación de agente tiene permisos internos. Aparecerá aquí al iniciar sesión desde la pantalla de consentimiento.",
+          "grantRevokeError": "No se pudo revocar esta aplicación.",
+          "grantRevoked": "Acceso revocado.",
+          "verified": "Verificada",
+          "unverified": "Sin verificar",
+          "approved": "Aprobada {date}",
+          "approvalUnknown": "Fecha de aprobación desconocida",
+          "grantRevokeTitle": "¿Revocar el acceso de esta aplicación?",
+          "grantRevokeDescription": "Sus tokens dejarán de funcionar de inmediato y tendrá que iniciar sesión de nuevo. Esta acción no se puede deshacer.",
+          "createTrigger": "Crear clave interna",
+          "createError": "No se pudo crear la clave.",
+          "createdToast": "Clave interna creada.",
+          "createTitle": "Crear una clave interna",
+          "createDescription": "Es la única forma de añadir un permiso <scope>admin:*</scope> a una clave de API. Los ajustes de cuenta no ofrecen estos permisos ni muestran esta clave. La pantalla de consentimiento OAuth solo los ofrece a un administrador activo que aprueba un cliente verificado; esa vía crea una autorización. Cada petición también comprueba que conservas el rol de administrador.",
+          "name": "Nombre",
+          "namePlaceholder": "Agente de operaciones",
+          "internalScopes": "Permisos internos",
+          "expiry": "Caducidad",
+          "neverExpires": "Nunca caduca",
+          "days": "{days, number} días",
+          "cancel": "Cancelar",
+          "createKey": "Crear clave",
+          "secretTitle": "Copia esta clave ahora",
+          "secretDescription": "Se muestra una sola vez y no se puede recuperar. Solo permite acceder a los endpoints internos siguientes.",
+          "secretUsage": "Envíala como <authorization>Authorization: Bearer</authorization>. Ningún endpoint se anuncia en el documento OpenAPI, el catálogo de API ni llms.txt.",
+          "endpointsTitle": "Endpoints internos",
+          "createdAt": "Creada",
+          "lastUsedAt": "Último uso",
+          "expiresAt": "Caduca",
+          "approvedAt": "Aprobada",
+          "clientId": "ID de cliente",
+          "copyKey": "Copiar clave",
+          "done": "Listo"
+        },
+        "Debug": {
+          "metaTitle": "Depuración del entorno | Administración",
+          "metaDescription": "Mostrar las variables de entorno en tiempo de ejecución",
+          "title": "Depuración del entorno",
+          "breadcrumb": "Depuración",
+          "description": "Variables de entorno y enlaces del Worker en ejecución. Las herramientas para purgar cachés están en Sistema.",
+          "hideValue": "Ocultar el valor de {label}",
+          "revealValue": "Mostrar el valor de {label}"
+        },
+        "Jobs": {
+          "metaTitle": "Tareas programadas | Administración",
+          "metaDescription": "Inspeccionar las tareas programadas almacenadas en D1 y Cloudflare Queues",
+          "title": "Tareas programadas",
+          "description": "Inspecciona las cargas diferidas del planificador en D1 y los mensajes pendientes en la cola de Cloudflare.",
+          "type": "Tipo",
+          "dedupeKey": "Clave de deduplicación",
+          "runAt": "Ejecución",
+          "status": "Estado",
+          "due": "Pendiente de ejecución",
+          "scheduled": "Programada",
+          "payload": "Carga útil",
+          "message": "Mensaje",
+          "published": "Publicado",
+          "attempts": "Intentos",
+          "metadata": "Metadatos",
+          "previewNotConfigured": "La vista previa de Cloudflare Queue no está configurada",
+          "configHelp": "Añade <names></names> al entorno del Worker. El token de API necesita acceso de lectura a Queues.",
+          "previewUnavailable": "Vista previa de Cloudflare Queue no disponible",
+          "queueNotFound": "No se encontró ninguna Cloudflare Queue llamada \"{queueName}\" en esta cuenta.",
+          "previewError": "No se pudo obtener una vista previa de los mensajes de Cloudflare Queue.",
+          "metricsUnavailable": "Métricas de Cloudflare Queue no disponibles",
+          "missingBinding": "SCHEDULER_QUEUE no está disponible en el entorno del Worker.",
+          "metricsError": "No se pudieron cargar las métricas de la cola del planificador.",
+          "backlogMessages": "Mensajes pendientes",
+          "backlogSize": "Tamaño pendiente",
+          "oldestMessage": "Mensaje más antiguo",
+          "none": "Ninguno",
+          "d1Title": "Registros D1 pendientes de envío",
+          "d1Description": "Tareas guardadas porque quedan fuera del intervalo de retraso de Cloudflare Queue.",
+          "jobSingular": "tarea",
+          "jobPlural": "tareas",
+          "queueTitle": "Cloudflare Queue",
+          "queueDescription": "Vista previa de mensajes de {queueName}. La vista previa no reserva ni confirma mensajes.",
+          "messageSingular": "mensaje",
+          "messagePlural": "mensajes",
+          "d1Scope": "Se leyeron {count, number} registros, ordenados por fecha programada, hasta {limit, number}. Esta vista limitada muestra envíos pendientes, no un historial de ejecución ni toda la cola.",
+          "previewScope": "La muestra contiene {count, number} mensajes, hasta {limit, number} por vista previa. La paginación solo cubre esta muestra; las métricas de pendientes son otra fuente.",
+          "noPendingJobs": "No hay registros D1 pendientes en esta lectura.",
+          "noPreviewMessages": "Esta vista previa no devolvió mensajes."
+        },
+        "System": {
+          "metaTitle": "Sistema | Administración",
+          "metaDescription": "Ejecutar tareas de mantenimiento de índices de búsqueda y cachés",
+          "title": "Sistema",
+          "description": "Tareas de mantenimiento de índices de búsqueda del CMS, caché de datos y cachés CDN.",
+          "apiHelp": "Estas tareas también están disponibles en la API interna de administración y en el servidor MCP, bajo la etiqueta \"System\". Las operaciones figuran en el documento OpenAPI enlazado en la página <api>API interna</api>.",
+          "actionsTitle": "Acciones del sistema",
+          "actionsDescription": "Tareas de mantenimiento de índices de búsqueda del CMS, caché de datos, HTML almacenado en el edge y cachés CDN de Workers y Cloudflare.",
+          "completed": "Tarea de mantenimiento del sistema completada",
+          "failed": "La tarea de mantenimiento del sistema falló",
+          "running": "Ejecutando…",
+          "run": "Ejecutar",
+          "cancel": "Cancelar",
+          "confirm": "Confirmar",
+          "Actions": {
+            "rebuildAll": {
+              "title": "Reconstruir todos los índices de búsqueda",
+              "description": "Reconstruye los índices de búsqueda de todas las colecciones que permiten búsquedas. Ejecútalo después de cambios masivos de contenido.",
+              "confirmTitle": "¿Reconstruir todos los índices de búsqueda?",
+              "confirmDescription": "Se reconstruirán los índices de búsqueda de todas las colecciones que permiten búsquedas. Puede tardar un momento después de grandes actualizaciones de contenido."
+            },
+            "clearSearch": {
+              "title": "Borrar caché de búsqueda",
+              "description": "Elimina los resultados de búsqueda guardados en caché de todas las colecciones. Las consultas nuevas volverán a consultar el índice.",
+              "confirmTitle": "¿Borrar la caché de búsqueda de todas las colecciones?",
+              "confirmDescription": "Se eliminarán los resultados de búsqueda guardados en caché. Las siguientes búsquedas leerán datos actualizados de los índices."
+            },
+            "clearCms": {
+              "title": "Borrar caché del CMS",
+              "description": "Revalida el contenido del CMS guardado en caché. Las páginas volverán a consultar la base de datos en la siguiente petición.",
+              "confirmTitle": "¿Borrar toda la caché del CMS?",
+              "confirmDescription": "Se revalidará el contenido del CMS guardado en caché. El tráfico puede llegar brevemente a la base de datos hasta que las cachés se vuelvan a llenar."
+            },
+            "purgeVinext": {
+              "title": "Purgar caché KV de Vinext",
+              "description": "Elimina todas las claves de caché de datos de Vinext y de páginas Markdown en KV. Las entradas se reconstruyen según se solicitan.",
+              "confirmTitle": "¿Purgar las cachés KV de Vinext y Markdown?",
+              "confirmDescription": "Se eliminarán permanentemente todas las claves KV que coincidan con {vinextPrefix}* o {markdownPrefix}*. Las páginas y datos en caché se reconstruirán según se soliciten."
+            },
+            "purgeWorkers": {
+              "title": "Purgar caché CDN de Workers",
+              "description": "Purga solo Workers Caching: sitemap, robots, llms.txt, tarjetas OpenGraph, /markdown/*, búsqueda de documentación y el documento OpenAPI. No afecta a las páginas HTML almacenadas ni a KV.",
+              "confirmTitle": "¿Purgar toda la caché CDN de Workers?",
+              "confirmDescription": "Invalida todas las respuestas para máquinas guardadas por Workers Caching en esta zona: sitemap, robots.txt, llms.txt, tarjetas OpenGraph, /markdown/* y sus versiones .md, respuestas de búsqueda de documentación y el documento OpenAPI. No habrá aciertos de caché hasta que se vuelvan a llenar. No borra las páginas HTML anónimas almacenadas ni ninguna clave KV."
+            },
+            "purgeHtml": {
+              "title": "Purgar caché HTML del edge",
+              "description": "Elimina las páginas HTML anónimas almacenadas en la Cache API. Con la purga de zona, en todos los centros de datos; sin ella, solo en este, y las copias de otros lugares caducan en {minutes, number} minutos. No afecta a KV ni a Workers Caching.",
+              "confirmTitle": "¿Purgar las páginas HTML almacenadas en el edge?",
+              "confirmDescription": "Elimina todas las páginas anónimas almacenadas en la Cache API del centro de datos que ejecuta la purga; con Smart Placement, el que las almacena. Si la purga de zona está configurada, también elimina las páginas de las demás ubicaciones. Si no, las copias de otras ubicaciones caducan en {minutes, number} minutos. Úsalo tras cambiar una variable o un secreto. No afecta a KV ni a Workers Caching."
+            },
+            "purgeCloudflare": {
+              "title": "Purgar caché CDN de Cloudflare",
+              "description": "Purga toda la caché de zona de Cloudflare: cada URL servida por el Worker y las copias de páginas de la Cache API en todos los centros de datos. Workers Static Assets (/_next/static/*) conserva su propia caché. Es la misma purga global que ejecuta el despliegue.",
+              "confirmTitle": "¿Purgar toda la caché de zona de Cloudflare?",
+              "confirmDescription": "Purga la caché de zona en todas las ubicaciones: cada URL servida por el Worker y las copias de páginas HTML almacenadas en todos los centros de datos. No alcanza a los archivos servidos por Workers Static Assets, como /_next/static/*, que conservan su propia caché. Es la misma purga que ejecuta el despliegue tras una publicación. Después, todas las ubicaciones vuelven a consultar al Worker, por lo que cabe esperar un pico de tráfico y primeras respuestas más lentas. Requiere configurar CLOUDFLARE_API_TOKEN con el permiso Cache Purge y el ID de cuenta."
+            }
+          },
+          "lastResult": "Último resultado de mantenimiento",
+          "Groups": {
+            "search": {
+              "title": "Índices y resultados de búsqueda",
+              "description": "Reconstruye los índices de colecciones o invalida los resultados de búsqueda almacenados."
+            },
+            "data": {
+              "title": "Cachés de CMS y datos de aplicación",
+              "description": "Actualiza el contenido almacenado o elimina de KV las entradas de aplicación y Markdown."
+            },
+            "edge": {
+              "title": "Cachés de HTML en el borde y CDN",
+              "description": "Comprueba la capa de caché y su alcance geográfico antes de purgar. Estas acciones pueden provocar nuevas lecturas y respuestas iniciales más lentas."
+            }
+          }
+        },
+        "KeyLedger": {
+          "created": "Creada <date></date>",
+          "lastUsed": "Último uso <date></date>",
+          "expires": "Caduca <date></date>",
+          "never": "nunca",
+          "neverExpires": "nunca",
+          "revoke": "Revocar",
+          "revokeTitle": "Revocar clave de API",
+          "description": "{name} dejará de funcionar y no se podrá restaurar. Será necesario emitir una clave nueva para todo lo que la use.",
+          "revoking": "Revocando…",
+          "name": "Nombre / pista de clave",
+          "subject": "Titular",
+          "createdAt": "Creada",
+          "lastUsedAt": "Último uso",
+          "expiresAt": "Caduca",
+          "scopes": "Permisos",
+          "cancel": "Cancelar",
+          "revokeError": "No se pudo revocar la clave."
+        }
+      }
+    }
+  }
+}

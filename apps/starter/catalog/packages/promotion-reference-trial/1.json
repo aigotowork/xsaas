@@ -1,0 +1,14 @@
+{
+  "id": "promotion-reference-trial",
+  "revision": 1,
+  "name": "Promotion reference operation trial",
+  "kind": "package",
+  "effects": [
+    {
+      "id": "operation-trial",
+      "kind": "feature",
+      "entitlement": { "id": "reference.operation-access", "revision": 1 },
+      "validity": "grant_window"
+    }
+  ]
+}

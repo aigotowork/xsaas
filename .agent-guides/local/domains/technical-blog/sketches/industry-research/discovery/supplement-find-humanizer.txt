@@ -1,0 +1,303 @@
+
+Install with npx skills add <owner/repo@skill>
+
+op7418/humanizer-zh@humanizer-zh 56.7K installs
+└ https://skills.sh/op7418/humanizer-zh/humanizer-zh
+
+github/awesome-copilot@finnish-humanizer 9.2K installs
+└ https://skills.sh/github/awesome-copilot/finnish-humanizer
+
+blader/humanizer@humanizer 11.9K installs
+└ https://skills.sh/blader/humanizer/humanizer
+
+nomadamas/k-skill@korean-humanizer 7.8K installs
+└ https://skills.sh/nomadamas/k-skill/korean-humanizer
+
+daleseo/korean-skills@humanizer 3.6K installs
+└ https://skills.sh/daleseo/korean-skills/humanizer
+
+aboudjem/humanizer-skill@humanizer 1.2K installs
+└ https://skills.sh/aboudjem/humanizer-skill/humanizer
+
+samber/cc-skills@humanizer-en-asd-ste100 3.4K installs
+└ https://skills.sh/samber/cc-skills/humanizer-en-asd-ste100
+
+zed-industries/zed@humanizer 1.3K installs
+└ https://skills.sh/zed-industries/zed/humanizer
+
+kevintsai1202/humanizer-zh-tw@humanizer-zh-tw 1.6K installs
+└ https://skills.sh/kevintsai1202/humanizer-zh-tw/humanizer-zh-tw
+
+ai-zixun/humanizer-zh@humanizer-zh 1.4K installs
+└ https://skills.sh/ai-zixun/humanizer-zh/humanizer-zh
+
+humanizerai/agent-skills@humanize 4.1K installs
+└ https://skills.sh/humanizerai/agent-skills/humanize
+
+ilyautov/humanizer-ru@humanizer-ru 1.2K installs
+└ https://skills.sh/ilyautov/humanizer-ru/humanizer-ru
+
+petrkindlmann/qa-skills@qa-report-humanizer 1.4K installs
+└ https://skills.sh/petrkindlmann/qa-skills/qa-report-humanizer
+
+bencium/bencium-marketplace@hungarian-humanizer 1.4K installs
+└ https://skills.sh/bencium/bencium-marketplace/hungarian-humanizer
+
+vladimir-human/humanizer-ru@humanizer-ru 842 installs
+└ https://skills.sh/vladimir-human/humanizer-ru/humanizer-ru
+
+brandonwise/humanizer@humanizer 412 installs
+└ https://skills.sh/brandonwise/humanizer/humanizer
+
+aiscientists-dev/academic-humanizer@academic-humanizer 638 installs
+└ https://skills.sh/aiscientists-dev/academic-humanizer/academic-humanizer
+
+alirezarezvani/claude-skills@content-humanizer 895 installs
+└ https://skills.sh/alirezarezvani/claude-skills/content-humanizer
+
+z0gsh1u/oh-my-writing-skill@humanizer-cn 800 installs
+└ https://skills.sh/z0gsh1u/oh-my-writing-skill/humanizer-cn
+
+mackswendhell/humanizer-pt-br@humanizer-pt-br 446 installs
+└ https://skills.sh/mackswendhell/humanizer-pt-br/humanizer-pt-br
+
+hairyf/skills@writing-humanizer-zh 627 installs
+└ https://skills.sh/hairyf/skills/writing-humanizer-zh
+
+smithery.ai@humanizer 310 installs
+└ https://skills.sh/smithery.ai/humanizer
+
+skills.volces.com@humanizer 306 installs
+└ https://skills.sh/skills.volces.com/humanizer
+
+smixs/humanizer-ru@humanizer-ru 400 installs
+└ https://skills.sh/smixs/humanizer-ru/humanizer-ru
+
+redbaronyyyyy-eng/humanizer-zh-academic@humanizer-zh-academic 378 installs
+└ https://skills.sh/redbaronyyyyy-eng/humanizer-zh-academic/humanizer-zh-academic
+
+humanizerai/agent-skills@detect-ai 993 installs
+└ https://skills.sh/humanizerai/agent-skills/detect-ai
+
+cangtianhuang/humanizer-academic-zh@humanizer-academic-zh 312 installs
+└ https://skills.sh/cangtianhuang/humanizer-academic-zh/humanizer-academic-zh
+
+trailofbits/skills-curated@humanizer 211 installs
+└ https://skills.sh/trailofbits/skills-curated/humanizer
+
+clawhub.ai@humanizer 162 installs
+└ https://skills.sh/clawhub.ai/humanizer
+
+marmbiz/humanizer-de@humanizer-de 210 installs
+└ https://skills.sh/marmbiz/humanizer-de/humanizer-de
+
+leonardnju/code-humanizer@code-humanizer 202 installs
+└ https://skills.sh/leonardnju/code-humanizer/code-humanizer
+
+gonta223/humanizer-ja@humanizer-ja 198 installs
+└ https://skills.sh/gonta223/humanizer-ja/humanizer-ja
+
+matsuikentaro1/humanizer_academic@humanizer_academic 198 installs
+└ https://skills.sh/matsuikentaro1/humanizer_academic/humanizer-academic
+
+humanizerai/agent-skills@readability 586 installs
+└ https://skills.sh/humanizerai/agent-skills/readability
+
+hyacehila/humanizer-zh-next@humanizer-zh-next 194 installs
+└ https://skills.sh/hyacehila/humanizer-zh-next/humanizer-zh-next
+
+humanizerai/agent-skills@cold-email 513 installs
+└ https://skills.sh/humanizerai/agent-skills/cold-email
+
+humanizerai/agent-skills@follow-up 512 installs
+└ https://skills.sh/humanizerai/agent-skills/follow-up
+
+steveclarke/dotfiles@humanizer 128 installs
+└ https://skills.sh/steveclarke/dotfiles/humanizer
+
+humanizerai/agent-skills@word-stats 508 installs
+└ https://skills.sh/humanizerai/agent-skills/word-stats
+
+oakoss/agent-skills@content-humanizer 218 installs
+└ https://skills.sh/oakoss/agent-skills/content-humanizer
+
+kambleakash0/agent-skills@english-humanizer 204 installs
+└ https://skills.sh/kambleakash0/agent-skills/english-humanizer
+
+hannsxpeter/humanizer@humanizer 63 installs
+└ https://skills.sh/hannsxpeter/humanizer/humanizer
+
+hainrixz/claude-webkit@humanizer 91 installs
+└ https://skills.sh/hainrixz/claude-webkit/humanizer
+
+hairyf/skills@writing-humanizer 174 installs
+└ https://skills.sh/hairyf/skills/writing-humanizer
+
+nulightjens/humanizer-stack@humanizer 55 installs
+└ https://skills.sh/nulightjens/humanizer-stack/humanizer
+
+ofershap/ai-humanizer@ai-humanizer 107 installs
+└ https://skills.sh/ofershap/ai-humanizer/ai-humanizer
+
+dongshuyan/compass-skills@academic-humanizer 154 installs
+└ https://skills.sh/dongshuyan/compass-skills/academic-humanizer
+
+wannalead.co@humanizer 77 installs
+└ https://skills.sh/wannalead.co/humanizer
+
+longhang2004/vietnamese-humanizer@humanizer-vi 100 installs
+└ https://skills.sh/longhang2004/vietnamese-humanizer/humanizer-vi
+
+holygeek00/humanizer-zh-cn@humanizer-zh 98 installs
+└ https://skills.sh/holygeek00/humanizer-zh-cn/humanizer-zh
+
+sergebulaev/linkedin-skills@linkedin-humanizer 140 installs
+└ https://skills.sh/sergebulaev/linkedin-skills/linkedin-humanizer
+
+christopher-buss/skills@humanizer 64 installs
+└ https://skills.sh/christopher-buss/skills/humanizer
+
+skills.volces.com@humanizer-enhanced 124 installs
+└ https://skills.sh/skills.volces.com/humanizer-enhanced
+
+skills.volces.com@humanizer-zh 115 installs
+└ https://skills.sh/skills.volces.com/humanizer-zh
+
+jd-solanki/ai@humanizer 55 installs
+└ https://skills.sh/jd-solanki/ai/humanizer
+
+phuryn/work-humanizer@work-humanizer 73 installs
+└ https://skills.sh/phuryn/work-humanizer/work-humanizer
+
+jiji262/humanizer-chinese@humanizer-chinese 69 installs
+└ https://skills.sh/jiji262/humanizer-chinese/humanizer-chinese
+
+gabrielgreco1/skills@ui-humanizer 103 installs
+└ https://skills.sh/gabrielgreco1/skills/ui-humanizer
+
+idao-cube/humanizer-zh@humanizer-zh 65 installs
+└ https://skills.sh/idao-cube/humanizer-zh/humanizer-zh
+
+kevintsai1202/law-powers@legal-writing-humanizer 93 installs
+└ https://skills.sh/kevintsai1202/law-powers/legal-writing-humanizer
+
+comol/humanizer_ru@humanizer-ru 62 installs
+└ https://skills.sh/comol/humanizer_ru/humanizer-ru
+
+nulightjens/humanizer-stack@structural-humanizer 61 installs
+└ https://skills.sh/nulightjens/humanizer-stack/structural-humanizer
+
+othmanadi/humanizer-semitic@humanizer-ar-msa 60 installs
+└ https://skills.sh/othmanadi/humanizer-semitic/humanizer-ar-msa
+
+show-chan97/humanizer-zh@Humanizer-zh 59 installs
+└ https://skills.sh/show-chan97/humanizer-zh/humanizer-zh
+
+acedergren/agentic-tools@humanizer 42 installs
+└ https://skills.sh/acedergren/agentic-tools/humanizer
+
+milistu/agent-skills@humanizer 41 installs
+└ https://skills.sh/milistu/agent-skills/humanizer
+
+sergebulaev/tiktok-skills@tt-humanizer 81 installs
+└ https://skills.sh/sergebulaev/tiktok-skills/tt-humanizer
+
+itscloud0/ai-text-humanizer@ai-text-humanizer 54 installs
+└ https://skills.sh/itscloud0/ai-text-humanizer/ai-text-humanizer
+
+modelscope.cn@humanizer 40 installs
+└ https://skills.sh/modelscope.cn/humanizer
+
+thevseprod/humanizer-ru@humanizer-ru 53 installs
+└ https://skills.sh/thevseprod/humanizer-ru/humanizer-ru
+
+hjewkes/agent-skills@humanizer 39 installs
+└ https://skills.sh/hjewkes/agent-skills/humanizer
+
+tjboudreaux/humanizer@humanizer 25 installs
+└ https://skills.sh/tjboudreaux/humanizer/humanizer
+
+cycleuser/skills@humanizer 36 installs
+└ https://skills.sh/cycleuser/skills/humanizer
+
+allinherog-star/ai-skills@ai-humanizer-zh 71 installs
+└ https://skills.sh/allinherog-star/ai-skills/ai-humanizer-zh
+
+numen-tech/slopornot@agentic-humanizer 71 installs
+└ https://skills.sh/numen-tech/slopornot/agentic-humanizer
+
+yelban/humanizer.tw@humanizer-tw 45 installs
+└ https://skills.sh/yelban/humanizer.tw/humanizer-tw
+
+mattc95/humanizer-es@humanizer-es 44 installs
+└ https://skills.sh/mattc95/humanizer-es/humanizer-es
+
+yelban/orz99-skills@humanizer-tw 62 installs
+└ https://skills.sh/yelban/orz99-skills/humanizer-tw
+
+opengovsg/formsg-ai@humanizer 31 installs
+└ https://skills.sh/opengovsg/formsg-ai/humanizer
+
+neuromechanist/research-skills@humanizer 31 installs
+└ https://skills.sh/neuromechanist/research-skills/humanizer
+
+yila-ai/awesome-research-skills@academic-humanizer 58 installs
+└ https://skills.sh/yila-ai/awesome-research-skills/academic-humanizer
+
+sergebulaev/instagram-skills@ig-humanizer 57 installs
+└ https://skills.sh/sergebulaev/instagram-skills/ig-humanizer
+
+dotoricode/korean-humanizer@korean-humanizer 38 installs
+└ https://skills.sh/dotoricode/korean-humanizer/korean-humanizer
+
+brycewang-stanford/auto-empirical-research-skills@humanizer_academic 53 installs
+└ https://skills.sh/brycewang-stanford/auto-empirical-research-skills/humanizer-academic
+
+deedeekong07-alt/fiction-humanizer-zh@fiction-humanizer-zh 34 installs
+└ https://skills.sh/deedeekong07-alt/fiction-humanizer-zh/fiction-humanizer-zh
+
+thecloudexplorers/skills@humanizer 25 installs
+└ https://skills.sh/thecloudexplorers/skills/humanizer
+
+openclaw/skills@humanizer 25 installs
+└ https://skills.sh/openclaw/skills/humanizer
+
+daniel-bogale/anti-ai-writing-humanizer@anti-ai-writing-humanizer 33 installs
+└ https://skills.sh/daniel-bogale/anti-ai-writing-humanizer/anti-ai-writing-humanizer
+
+skills.volces.com@ai-humanizer 49 installs
+└ https://skills.sh/skills.volces.com/ai-humanizer
+
+sundial-org/awesome-openclaw-skills@humanizer 24 installs
+└ https://skills.sh/sundial-org/awesome-openclaw-skills/humanizer
+
+light-cheng/skills@humanizer 24 installs
+└ https://skills.sh/light-cheng/skills/humanizer
+
+realjaymes/marketingagentskills@ai-humanizer 46 installs
+└ https://skills.sh/realjaymes/marketingagentskills/ai-humanizer
+
+countbot-ai/countbot@humanizer 23 installs
+└ https://skills.sh/countbot-ai/countbot/humanizer
+
+alexdcd/mafia-claude-skills@humanizer 23 installs
+└ https://skills.sh/alexdcd/mafia-claude-skills/humanizer
+
+petekp/claude-code-setup@humanizer 22 installs
+└ https://skills.sh/petekp/claude-code-setup/humanizer
+
+onesoira/humanizer-bahasa-indonesia@humanizer-id 28 installs
+└ https://skills.sh/onesoira/humanizer-bahasa-indonesia/humanizer-id
+
+daleseo/humanizer-ko@humanizer-ko 27 installs
+└ https://skills.sh/daleseo/humanizer-ko/humanizer-ko
+
+othmanadi/humanizer-semitic@humanizer-ar-egt 26 installs
+└ https://skills.sh/othmanadi/humanizer-semitic/humanizer-ar-egt
+
+evergreentree97/k-humanizer@k-humanizer 26 installs
+└ https://skills.sh/evergreentree97/k-humanizer/k-humanizer
+
+joydai2026-del/skills@humanizer 19 installs
+└ https://skills.sh/joydai2026-del/skills/humanizer
+

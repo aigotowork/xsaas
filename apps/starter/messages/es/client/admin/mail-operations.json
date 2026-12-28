@@ -1,0 +1,44 @@
+{
+  "Client": {
+    "Admin": {
+      "MailOperations": {
+        "maintenance": "Acciones sobre correos guardados",
+        "title": "Operaciones de correo",
+        "description": "Revisa la configuración y recupera tareas de correo guardadas.",
+        "messageId": "ID del mensaje",
+        "retryParse": "Reintentar análisis",
+        "retrySend": "Reintentar envío no aceptado",
+        "remove": "Eliminar contenido",
+        "deletion": "Elimina los datos conservando la aceptación. Los envíos de soporte sin resolver están protegidos.",
+        "scheduled": "Recuperación programada",
+        "refused": "Esta operación no es segura o ya no está disponible. No se inició ningún envío.",
+        "expired": "Contenido eliminado; la solicitud original no puede crear otro correo.",
+        "error": "No se pudo completar la operación",
+        "present": "Presente",
+        "missing": "Falta",
+        "invalid": "No válido",
+        "unverified": "Sin verificar remotamente",
+        "verified": "Verificado",
+        "failed": "Fallido",
+        "local-simulation": "Simulación local",
+        "remote-capable": "Envío remoto posible",
+        "from": "Dirección remitente",
+        "support-reply-address": "Dirección de soporte",
+        "email-binding": "Binding de correo",
+        "r2-binding": "Almacenamiento privado",
+        "queue-binding": "Cola de tareas",
+        "sending-domain": "Dominio de envío",
+        "routing-rule": "Enrutamiento entrante",
+        "subaddressing": "Enrutamiento de respuestas",
+        "event-subscription": "Suscripción de eventos",
+        "parse": "Errores de análisis",
+        "notAccepted": "No aceptados",
+        "unknown": "Resultados desconocidos",
+        "provider": "Abrir correo en Cloudflare",
+        "remoteNotice": "Estas comprobaciones locales no verifican DNS, enrutamiento ni entrega remotos. La dirección de soporte debe dirigir las respuestas con sufijo + a este Worker.",
+        "confirm": "¿Eliminar el contenido conservado?",
+        "cancel": "Cancelar"
+      }
+    }
+  }
+}

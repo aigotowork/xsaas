@@ -1,0 +1,14 @@
+{
+  "id": "workspace.seats",
+  "revision": 1,
+  "name": "Seats",
+  "scope": {
+    "kind": "workspace"
+  },
+  "kind": "capacity",
+  "unit": {
+    "id": "seats",
+    "maximum": 1000000
+  },
+  "combination": "max_base_plus_sum"
+}

@@ -1,0 +1,12 @@
+{
+  "Client": {
+    "Docs": {
+      "Search": {
+        "placeholder": "Search docs...",
+        "searching": "Searching docs...",
+        "minChars": "Type at least {count, number} characters to search.",
+        "noResults": "No matching docs found."
+      }
+    }
+  }
+}

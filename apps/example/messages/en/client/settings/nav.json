@@ -1,0 +1,10 @@
+{
+  "Client": {
+    "Settings": {
+      "Nav": {
+        "toastSigningOut": "Signing out…",
+        "toastSignOutError": "Sign out could not be confirmed."
+      }
+    }
+  }
+}

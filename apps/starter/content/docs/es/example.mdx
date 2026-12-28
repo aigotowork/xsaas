@@ -1,0 +1,34 @@
+---
+id: example
+title: Ejemplo de contenido
+description: Una guía de ejemplo con componentes MDX, código e instrucciones de publicación.
+status: draft
+---
+## Ejemplo de contenido
+
+Usa este borrador como punto de partida para una guía del producto. El título de
+la página procede del frontmatter y los encabezados de nivel dos forman el índice.
+
+## Publicar esta guía
+
+1. Selecciona `content/docs` como fuente MDX en `src/config/content-sources.ts`.
+2. Sustituye el título, la descripción y el cuerpo por la documentación del producto.
+3. Cambia `status` a `published` y ejecuta `pnpm dev`.
+
+<Callout>
+
+Con el montaje `/docs/guides`, este archivo se sirve en
+`/es/docs/guides/example`. Si mantienes `status: draft`, no se publica.
+
+</Callout>
+
+## Ejemplos de código
+
+```ts
+const contentSource = "mdx";
+```
+
+## Traducciones
+
+Mantén el mismo `id` en los archivos `en`, `es` y `zh` de esta guía. Traduce el
+título, la descripción y el cuerpo en cada archivo. Cada traducción se publica por separado.

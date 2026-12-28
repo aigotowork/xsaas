@@ -1,0 +1,7 @@
+// Ant Design xs ends at 575px. Media conditions are build-time values:
+// CSS var() is not supported in @media conditions.
+$compact-max: 575px;
+
+// Match the shared Tailwind md/xl viewport policy without converting rem to pixels.
+$medium-min: 48rem;
+$wide-min: 80rem;

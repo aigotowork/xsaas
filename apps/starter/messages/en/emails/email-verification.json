@@ -1,0 +1,12 @@
+{
+  "Emails": {
+    "EmailVerification": {
+      "subject": "Verify your email for {siteDomain}",
+      "title": "Verify your {siteDomain} email",
+      "intro": "Thanks for signing up for {siteDomain}! We need to verify your email address to complete your registration. Please click the button below to verify your email address.",
+      "buttonLabel": "Verify Email Address",
+      "secondaryText": "This verification link will expire in {expirationHours, plural, =1 {1 hour} other {# hours}}. After that, you'll need to request a new verification email.",
+      "fallbackText": "If you didn't create an account on {siteDomain}, you can safely ignore this email."
+    }
+  }
+}

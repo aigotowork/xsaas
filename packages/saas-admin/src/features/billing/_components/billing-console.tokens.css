@@ -1,0 +1,37 @@
+/* Keep technical evidence bounded while retaining the modal's title and actions. */
+.billing-evidence {
+  --billing-evidence-height: 24rem;
+}
+
+.billing-dialog {
+  --billing-dialog-height: 70dvh;
+}
+
+.billing-record-id {
+  --billing-record-id-width: 14rem;
+}
+
+.billing-purchase-table {
+  --billing-purchase-id-width: 18%;
+  --billing-purchase-target-width: 14%;
+  --billing-purchase-actor-width: 23%;
+  --billing-purchase-product-width: 12%;
+  --billing-purchase-status-width: 16%;
+  --billing-purchase-date-width: 17%;
+}
+
+.billing-subscription-table {
+  --billing-subscription-summary-width: 32%;
+  --billing-subscription-target-width: 24%;
+  --billing-subscription-purchase-width: 24%;
+  --billing-subscription-expiry-width: 20%;
+}
+
+.billing-exception-table {
+  --billing-exception-object-width: 20%;
+  --billing-exception-scope-width: 18%;
+  --billing-exception-status-width: 16%;
+  --billing-exception-age-width: 10%;
+  --billing-exception-clock-width: 12%;
+  --billing-exception-action-width: 12%;
+}

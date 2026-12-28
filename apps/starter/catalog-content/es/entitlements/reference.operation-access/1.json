@@ -1,0 +1,11 @@
+{
+  "collection": "entitlements",
+  "id": "reference.operation-access",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Una función de acceso a operaciones de referencia",
+  "description": "Representa acceso por beneficio, separado de los roles. La operación real también debe autorizar a quien la invoca.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

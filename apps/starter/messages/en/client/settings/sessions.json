@@ -1,0 +1,23 @@
+{
+  "Client": {
+    "Settings": {
+      "Sessions": {
+        "metaTitle": "Sessions",
+        "metaDescription": "Manage your active sessions",
+        "unknownLocation": "Unknown location",
+        "currentSessionBadge": "Current Session",
+        "authenticatedWith": "Authenticated with {method}",
+        "authMethodPassword": "Password",
+        "authMethodPasskey": "Passkey",
+        "authMethodGoogleOauth": "Google",
+        "deleteSession": "Delete session",
+        "deletingSession": "Deleting…",
+        "deleteSessionConfirmTitle": "Delete session?",
+        "deleteSessionConfirmDescription": "This will sign out this device. This action cannot be undone.",
+        "toastDeleteSuccess": "Session deleted",
+        "toastDeleteError": "Failed to delete session",
+        "errorUnauthorized": "Unauthorized"
+      }
+    }
+  }
+}

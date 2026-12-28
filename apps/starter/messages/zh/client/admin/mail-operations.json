@@ -1,0 +1,44 @@
+{
+  "Client": {
+    "Admin": {
+      "MailOperations": {
+        "maintenance": "已存邮件操作",
+        "title": "邮件运维",
+        "description": "检查收发准备状态，恢复持久邮件任务。",
+        "messageId": "邮件 ID",
+        "retryParse": "重试解析",
+        "retrySend": "重试明确未受理的发送",
+        "remove": "清除邮件内容",
+        "deletion": "清除已保存的邮件内容并保留受理事实；发送结果未明的客服邮件受到保护。",
+        "scheduled": "已安排恢复",
+        "refused": "此操作无法安全执行或已不可用，未启动发送。",
+        "expired": "内容已清除，原请求不会创建另一封邮件。",
+        "error": "无法完成操作",
+        "present": "已提供",
+        "missing": "缺失",
+        "invalid": "无效",
+        "unverified": "远端未核验",
+        "verified": "已核验",
+        "failed": "失败",
+        "local-simulation": "本地模拟",
+        "remote-capable": "可调用远端发送",
+        "from": "发件地址",
+        "support-reply-address": "客服回复地址",
+        "email-binding": "邮件绑定",
+        "r2-binding": "私有内容存储",
+        "queue-binding": "任务队列",
+        "sending-domain": "发信域名",
+        "routing-rule": "入站路由",
+        "subaddressing": "回复标识路由",
+        "event-subscription": "投递事件订阅",
+        "parse": "解析失败",
+        "notAccepted": "平台未受理",
+        "unknown": "发送结果未知",
+        "provider": "打开 Cloudflare 邮件控制台",
+        "remoteNotice": "本地检查不能证明远端 DNS、路由或送达。客服回复地址必须路由到本 Worker，并接收带 + 标识的回复。",
+        "confirm": "清除已保存的邮件内容？",
+        "cancel": "取消"
+      }
+    }
+  }
+}

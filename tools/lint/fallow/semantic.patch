@@ -1,0 +1,327 @@
+diff --git a/src/semantic-identity.mjs b/src/semantic-identity.mjs
+--- a/src/semantic-identity.mjs
++++ b/src/semantic-identity.mjs
+@@ -6,12 +6,14 @@
+ 
+ const { SymbolFlags } = sync;
+ const {
++  isBindingElement,
+   isClassDeclaration,
+   isClassExpression,
+   isEnumDeclaration,
+   isExportSpecifier,
+   isFunctionDeclaration,
+   isGetAccessorDeclaration,
++  isIdentifier,
+   isInterfaceDeclaration,
+   isMethodDeclaration,
+   isMethodSignatureDeclaration,
+@@ -25,6 +27,15 @@
+   isVariableDeclaration,
+ } = ast;
+ 
++const isVariableBindingElement = (node) => {
++  if (!isBindingElement(node) || !isIdentifier(node.name)) return false;
++  let declaration = node.parent?.parent;
++  while (declaration && isBindingElement(declaration)) {
++    declaration = declaration.parent?.parent;
++  }
++  return Boolean(declaration && isVariableDeclaration(declaration));
++};
++
+ const DECLARATION_KIND_RULES = [
+   [[isClassDeclaration, isClassExpression], "class"],
+   [[isInterfaceDeclaration], "interface"],
+@@ -32,7 +43,7 @@
+   [[isEnumDeclaration], "enum"],
+   [[isFunctionDeclaration], "function"],
+   [[isModuleDeclaration], "namespace"],
+-  [[isVariableDeclaration], "variable"],
++  [[isVariableDeclaration, isVariableBindingElement], "variable"],
+   [
+     [
+       isMethodDeclaration,
+diff --git a/src/semantic.mjs b/src/semantic.mjs
+--- a/src/semantic.mjs
++++ b/src/semantic.mjs
+@@ -57,6 +57,7 @@
+ 
+ const { SignatureKind, SymbolFlags } = sync;
+ const {
++  isBindingElement,
+   isCallExpression,
+   isClassDeclaration,
+   isClassExpression,
+@@ -79,7 +80,6 @@
+ } = ast;
+ 
+ const ATTACHED_COMMENT_PATTERN = /\/\/|\/\*/u;
+-const MAX_SYMBOL_USE_EVIDENCE = 1;
+ const DECLARATION_KINDS = new Set([
+   "export",
+   "class",
+@@ -584,7 +584,9 @@
+ 
+ const recordSymbolUse = (root, state, project, entry, node, namespace) => {
+   if (isDeclarationReference(root, state, entry, node)) return;
+-  if (isDeclaration(node.parent) && node.parent.name === node) return;
++  // Binding names can also read namespace properties; the exact target's
++  // own declaration was already excluded above.
++  if (isDeclaration(node.parent) && node.parent.name === node && !isBindingElement(node.parent)) return;
+   const moduleEdge = moduleEdgeDeclaration(node);
+   if (moduleEdge) return;
+   if (!isExactExportReference(project, entry, node)) return;
+@@ -598,9 +600,7 @@
+       state.aliasHopTotalByQuery.get(entry.query.id) + use.via.length,
+     );
+   }
+-  const limit =
+-    entry.query.operation === "symbol-use" ? MAX_SYMBOL_USE_EVIDENCE : state.evidenceLimit;
+-  if (evidence.length < limit) {
++  if (evidence.length < state.evidenceLimit) {
+     evidence.push(use);
+   }
+ };
+diff --git a/test/sidecar.test.mjs b/test/sidecar.test.mjs
+--- a/test/sidecar.test.mjs
++++ b/test/sidecar.test.mjs
+@@ -1,5 +1,6 @@
+ import assert from "node:assert/strict";
+ import { execFileSync, spawnSync } from "node:child_process";
++import { createHash } from "node:crypto";
+ import {
+   mkdtempSync,
+   mkdirSync,
+@@ -612,7 +613,9 @@
+       response.results.map((result) => result.assertion),
+       ["confirmed-used", "confirmed-used", "references-found"],
+     );
+-    assert.ok(response.results[0].evidence.length <= 1);
++    assert.equal(response.results[0].evidence.length, response.results[0].total_evidence_count);
++    assert.ok(response.results[0].evidence.length <= 40);
++    assert.equal(response.results[0].status, "complete");
+     assert.ok(response.results[0].total_evidence_count >= response.results[0].evidence.length);
+     assert.equal(response.results[0].data.symbol.namespace, "type");
+     assert.ok(response.results[2].evidence.some((entry) => entry.role === "declaration"));
+@@ -626,6 +629,221 @@
+       ),
+     );
+     assert.equal(directAnalysis.sourceScanCount, 2);
++  } finally {
++    rmSync(root, { recursive: true, force: true });
++  }
++});
++
++test("protocol v7 resolves exact exported variable binding elements and aliases", () => {
++  const root = makeProject();
++  try {
++    const source = [
++      "export const { shorty, original: renamed, group: { deep }, unused } = { shorty: 1, original: 2, group: { deep: 3 }, unused: 4 };",
++      "export const [first] = [5];",
++      "const { internal } = { internal: 6 };",
++      "export { internal as alias };",
++      "",
++    ].join("\n");
++    write(root, "tsconfig.json", JSON.stringify({ compilerOptions: { strict: true }, include: ["src/**/*.ts"] }));
++    write(root, "src/values.ts", source);
++    write(root, "src/consumer.ts", [
++      'import { shorty, renamed, deep, unused, first, alias } from "./values";',
++      'import * as values from "./values";',
++      "export const read = [shorty, renamed, deep, first, alias];",
++      "export function readNamespace() { const { shorty, renamed } = values; return [shorty, renamed]; }",
++      "",
++    ].join("\n"));
++    const identities = [
++      { marker: "shorty,", exportedName: "shorty" },
++      { marker: "original: renamed", exportedName: "renamed" },
++      { marker: "renamed,", exportedName: "renamed" },
++      { marker: "deep }", exportedName: "deep" },
++      { marker: "unused }", exportedName: "unused" },
++      { marker: "first]", exportedName: "first" },
++      { marker: "internal as alias", exportedName: "alias", localName: "internal" },
++      { marker: "renamed,", exportedName: "renamed", declarationKind: "variable" },
++    ].map((identity) => symbolIdentity({
++      source, file: "src/values.ts", namespace: "value", declarationKind: "export", ...identity,
++    }));
++    const response = runSidecar(semanticRequest(root, identities.map((symbol, id) => ({ id, operation: "symbol-use", symbol }))));
++    assert.deepEqual(response.results.map(({ assertion }) => assertion), [
++      "confirmed-used", "confirmed-used", "confirmed-used", "confirmed-used",
++      "confirmed-no-static-references", "confirmed-used", "confirmed-used", "confirmed-used",
++    ]);
++    assert.ok(response.results.every(({ status }) => status === "complete"));
++    assert.equal(response.results[1].data.symbol.local_name, "renamed");
++    assert.equal(response.results[6].data.symbol.exported_name, "alias");
++    assert.equal(response.results[7].data.symbol.declaration_kind, "variable");
++    assert.equal(response.results[4].evidence.length, 0);
++    assert.ok(response.results[0].evidence.some(({ path: file, line }) => file === "src/consumer.ts" && line === 4));
++    assert.ok(response.results.filter(({ assertion }) => assertion === "confirmed-used").every(({ evidence }) => evidence.some(({ path: file }) => file === "src/consumer.ts")));
++  } finally {
++    rmSync(root, { recursive: true, force: true });
++  }
++});
++
++test("protocol v7 does not credit shadowed bindings or same-named object properties", () => {
++  const root = makeProject();
++  try {
++    const source = "export const { used, idle } = { used: 1, idle: 2 };\n";
++    write(root, "tsconfig.json", JSON.stringify({ compilerOptions: { strict: true }, include: ["src/**/*.ts"] }));
++    write(root, "src/values.ts", source);
++    write(root, "src/consumer.ts", [
++      'import { used, idle } from "./values";',
++      "export function read() { const { idle } = { idle: 9 }; return [used, idle]; }",
++      "export const separate = { idle: 10 }.idle;",
++      "",
++    ].join("\n"));
++    const response = runSidecar(semanticRequest(root, ["used", "idle"].map((name, id) => ({
++      id, operation: "symbol-use", symbol: symbolIdentity({
++        source, marker: name, file: "src/values.ts", namespace: "value", declarationKind: "export", exportedName: name,
++      }),
++    }))));
++    assert.deepEqual(response.results.map(({ assertion }) => assertion), ["confirmed-used", "confirmed-no-static-references"]);
++    assert.ok(response.results.every(({ status }) => status === "complete"));
++    assert.equal(response.results[1].total_evidence_count, 0);
++    assert.deepEqual(response.results[1].evidence, []);
++  } finally {
++    rmSync(root, { recursive: true, force: true });
++  }
++});
++
++test("protocol v7 refuses nonexported bindings, parameters, imports, and inexact binding identities", () => {
++  const root = makeProject();
++  try {
++    const source = [
++      'import { input as imported } from "./input";',
++      "export const { sourceName: renamed } = { sourceName: 1 };",
++      "const { hidden } = { hidden: 2 };",
++      "export function read({ parameter }: { parameter: number }) { return parameter + hidden + imported; }",
++      "",
++    ].join("\n");
++    write(root, "tsconfig.json", JSON.stringify({ compilerOptions: { strict: true }, include: ["src/**/*.ts"] }));
++    write(root, "src/values.ts", source);
++    write(root, "src/input.ts", "export const input = 1;\n");
++    const exact = symbolIdentity({
++      source, marker: "sourceName: renamed", file: "src/values.ts", namespace: "value", declarationKind: "export", exportedName: "renamed",
++    });
++    const invalid = [
++      ...["hidden", "parameter", "imported"].map((name) => symbolIdentity({
++        source, marker: name, file: "src/values.ts", namespace: "value", declarationKind: name === "hidden" ? "export" : "variable", exportedName: name,
++      })),
++      { ...exact, exported_name: "sourceName", local_name: "sourceName" },
++      { ...exact, local_name: "sourceName" },
++      { ...exact, namespace: "type" },
++      { ...exact, owner: "WrongOwner" },
++      { ...exact, col: exact.col + 1 },
++    ];
++    const response = runSidecar(semanticRequest(root, invalid.map((symbol, id) => ({ id, operation: "symbol-use", symbol }))));
++    for (const result of response.results) {
++      assert.equal(result.status, "unavailable");
++      assert.equal(result.reason_code, "unknown-symbol");
++      assert.equal(result.assertion, "no-confirmed-use");
++      assert.deepEqual(result.evidence, []);
++    }
++  } finally {
++    rmSync(root, { recursive: true, force: true });
++  }
++});
++
++test("protocol v7 keeps binding UTF8 positions and declaration guards exact after a source move", () => {
++  const root = makeProject();
++  try {
++    const source = "/* 雪 */ export const { origin: 名称 } = { origin: 1 };\n";
++    write(root, "tsconfig.json", JSON.stringify({ compilerOptions: { strict: true }, include: ["src/**/*.ts"] }));
++    write(root, "src/values.ts", source);
++    write(root, "src/consumer.ts", 'import { 名称 } from "./values";\nexport const read = 名称;\n');
++    const identity = symbolIdentity({
++      source, marker: "名称 }", file: "src/values.ts", namespace: "value", declarationKind: "export", exportedName: "名称",
++    });
++    const request = (symbol) => semanticRequest(root, [{ id: 0, operation: "symbol-use", symbol }]);
++    const response = runSidecar(request(identity));
++    assert.equal(response.results[0].assertion, "confirmed-used");
++    assert.equal(response.results[0].status, "complete");
++    assert.deepEqual(response.results[0].data.edit_guard, {
++      start: Buffer.byteLength(source.slice(0, source.indexOf("origin: 名称")), "utf8"),
++      end: Buffer.byteLength(source.slice(0, source.indexOf("origin: 名称") + "origin: 名称".length), "utf8"),
++      declaration_sha256: createHash("sha256").update("origin: 名称").digest("hex"),
++    });
++    const wrongColumn = runSidecar(request({ ...identity, col: source.indexOf("名称") }));
++    assert.equal(wrongColumn.results[0].reason_code, "unknown-symbol");
++    const movedSource = `\n${source}`;
++    write(root, "src/values.ts", movedSource);
++    const stale = runSidecar(request(identity));
++    assert.equal(stale.results[0].status, "unavailable");
++    assert.equal(stale.results[0].reason_code, "unknown-symbol");
++    const moved = runSidecar(request({ ...identity, ...utf8Position(movedSource, "名称 }") }));
++    assert.equal(moved.results[0].assertion, "confirmed-used");
++    assert.equal(moved.results[0].status, "complete");
++    assert.equal(moved.results[0].data.edit_guard.declaration_sha256, response.results[0].data.edit_guard.declaration_sha256);
++    assert.equal(moved.results[0].data.edit_guard.start, response.results[0].data.edit_guard.start + 1);
++  } finally {
++    rmSync(root, { recursive: true, force: true });
++  }
++});
++
++test("protocol v7 distinguishes same-named exported bindings across two selected projects", () => {
++  const root = makeProject();
++  try {
++    const source = "export const { value } = { value: 1 };\n";
++    for (const project of ["used", "idle"]) {
++      write(root, `packages/${project}/tsconfig.json`, JSON.stringify({ compilerOptions: { strict: true }, include: ["src/**/*.ts"] }));
++      write(root, `packages/${project}/src/values.ts`, source);
++    }
++    write(root, "packages/used/src/consumer.ts", 'import { value } from "./values";\nexport const read = value;\n');
++    const queries = ["used", "idle"].map((project, id) => ({
++      id, operation: "symbol-use", symbol: symbolIdentity({
++        source, marker: "value }", file: `packages/${project}/src/values.ts`, namespace: "value", declarationKind: "export", exportedName: "value",
++      }),
++    }));
++    const response = runSidecar(semanticRequest(root, queries, { projects: ["packages/used/tsconfig.json", "packages/idle/tsconfig.json"] }));
++    assert.deepEqual(response.results.map(({ assertion }) => assertion), ["confirmed-used", "confirmed-no-static-references"]);
++    assert.ok(response.results.every(({ status }) => status === "complete"));
++    assert.deepEqual(response.results.map(({ data }) => data.owning_projects), [["packages/used/tsconfig.json"], ["packages/idle/tsconfig.json"]]);
++    assert.ok(response.results[0].evidence.every(({ path: file }) => file.startsWith("packages/used/")));
++    assert.equal(response.results[1].total_evidence_count, 0);
++    assert.ok(response.projects.every(({ status }) => status === "complete"));
++  } finally {
++    rmSync(root, { recursive: true, force: true });
++  }
++});
++
++test("protocol v7 honors bounded symbol-use evidence limits and keeps true overflow partial", () => {
++  const root = makeProject();
++  try {
++    const source = "export const { used, unused, once } = { used: 1, unused: 2, once: 3 };\n";
++    write(root, "tsconfig.json", JSON.stringify({ compilerOptions: { strict: true }, include: ["src/**/*.ts"] }));
++    write(root, "src/values.ts", source);
++    write(root, "src/consumer.ts", 'import { used, unused, once } from "./values";\nexport const read = [used, used, used, once];\n');
++    const queries = ["used", "unused", "once"].map((name, id) => ({
++      id, operation: "symbol-use", symbol: symbolIdentity({
++        source, marker: `${name}${name === "once" ? " }" : ","}`, file: "src/values.ts", namespace: "value", declarationKind: "export", exportedName: name,
++      }),
++    }));
++    for (const evidenceLimit of [40, 3, 2, 1]) {
++      const response = runSidecar(semanticRequest(root, queries, { evidenceLimit }));
++      const [used, unused, once] = response.results;
++      assert.equal(used.assertion, "confirmed-used");
++      assert.equal(used.total_evidence_count, 3);
++      assert.equal(used.data.total_reference_count, 3);
++      assert.equal(used.evidence.length, Math.min(evidenceLimit, 3));
++      assert.equal(used.truncated, evidenceLimit < 3);
++      assert.equal(used.status, evidenceLimit < 3 ? "partial" : "complete");
++      assert.equal(used.reason_code, evidenceLimit < 3 ? "evidence-limit" : null);
++      assert.deepEqual(used.omissions, evidenceLimit < 3 ? [{ reason_code: "evidence-limit", count: 3 - evidenceLimit }] : []);
++      assert.equal(used.actions.length, evidenceLimit < 3 ? 1 : 0);
++      assert.equal(unused.assertion, "confirmed-no-static-references");
++      assert.equal(unused.total_evidence_count, 0);
++      assert.deepEqual(unused.evidence, []);
++      assert.equal(unused.status, "complete");
++      assert.equal(once.assertion, "confirmed-used");
++      assert.equal(once.total_evidence_count, 1);
++      assert.equal(once.evidence.length, 1);
++      assert.equal(once.status, "complete");
++      assert.deepEqual(once.omissions, []);
++    }
++    assert.throws(() => parseRequest(semanticRequest(root, queries, { evidenceLimit: 41 })), /exceeds the 40 item limit/);
++    assert.throws(() => parseRequest(semanticRequest(root, queries, { evidenceLimit: 0 })), /evidence_limit/);
+   } finally {
+     rmSync(root, { recursive: true, force: true });
+   }

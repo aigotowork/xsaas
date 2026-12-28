@@ -1,0 +1,16 @@
+{
+  "Client": {
+    "Admin": {
+      "Feedback": {
+        "blockedPatternExists": "This pattern is already blocked: {pattern}",
+        "blockedEntryCreateFailed": "The blocklist entry could not be created.",
+        "blockedEntryNotFound": "No blocklist entry exists with that id.",
+        "userNotFound": "User not found",
+        "cannotBanAdmin": "This account is an admin. Change its role to `user` before banning it.",
+        "invalidInternalScopes": "Not an internal scope: {scopes}",
+        "mediaStorageNotConfigured": "R2 bucket not configured",
+        "mediaInUse": "Cannot delete media: it is used in {count, plural, one {# entry} other {# entries}}"
+      }
+    }
+  }
+}

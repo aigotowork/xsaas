@@ -1,0 +1,303 @@
+
+Install with npx skills add <owner/repo@skill>
+
+iart-ai/motion-design-skills@motion-art-direction 4.3K installs
+└ https://skills.sh/iart-ai/motion-design-skills/motion-art-direction
+
+layerai/skills@layer-art-direction 4.3K installs
+└ https://skills.sh/layerai/skills/layer-art-direction
+
+rampstackco/claude-skills@art-direction 710 installs
+└ https://skills.sh/rampstackco/claude-skills/art-direction
+
+growthx-club/build-sprint-skills@art-direction 172 installs
+└ https://skills.sh/growthx-club/build-sprint-skills/art-direction
+
+zenstory-ai/novel-to-game@game-art-direction 339 installs
+└ https://skills.sh/zenstory-ai/novel-to-game/game-art-direction
+
+respira-press/agent-skills-wordpress@art-direction 72 installs
+└ https://skills.sh/respira-press/agent-skills-wordpress/art-direction
+
+davaded/frontend-art-direction@frontend-art-direction 66 installs
+└ https://skills.sh/davaded/frontend-art-direction/frontend-art-direction
+
+ifbars/blender-agent-studio@blender-art-direction-intake 91 installs
+└ https://skills.sh/ifbars/blender-agent-studio/blender-art-direction-intake
+
+filipwojda/regards-skill@regards-art-direction 50 installs
+└ https://skills.sh/filipwojda/regards-skill/regards-art-direction
+
+spellbournedz/ui-design-skill@ui-art-direction 25 installs
+└ https://skills.sh/spellbournedz/ui-design-skill/ui-art-direction
+
+mike007jd/game-superpowers@gsp-procedural-art-direction 25 installs
+└ https://skills.sh/mike007jd/game-superpowers/gsp-procedural-art-direction
+
+kyanitelabs/tastecheck@art-direction 11 installs
+└ https://skills.sh/kyanitelabs/tastecheck/art-direction
+
+qb-lab/godot-agent-skills@art-direction 10 installs
+└ https://skills.sh/qb-lab/godot-agent-skills/art-direction
+
+flpbalada/my-opencode-config@nextjs-image-art-direction 19 installs
+└ https://skills.sh/flpbalada/my-opencode-config/nextjs-image-art-direction
+
+tea-x-random/unity-game-skills@unity-art-direction 18 installs
+└ https://skills.sh/tea-x-random/unity-game-skills/unity-art-direction
+
+0xheycat/isometric-game-skills@isometric-art-direction 13 installs
+└ https://skills.sh/0xheycat/isometric-game-skills/isometric-art-direction
+
+thegoat395/codex-skills@hero-image-art-direction 13 installs
+└ https://skills.sh/thegoat395/codex-skills/hero-image-art-direction
+
+flpbalada/fb-skills@nextjs-image-art-direction 11 installs
+└ https://skills.sh/flpbalada/fb-skills/nextjs-image-art-direction
+
+paldom/landing-page-builder-skills@landing-page-art-direction 10 installs
+└ https://skills.sh/paldom/landing-page-builder-skills/landing-page-art-direction
+
+nextlevelbuilder/ui-ux-pro-max-skill@banner-design 44.3K installs
+└ https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/banner-design
+
+nextlevelbuilder/ui-ux-pro-max-skill@banner-design 32K installs
+└ https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ckmbanner-design
+
+mbfinotti/advertising-skills@ad-creative-brief 26K installs
+└ https://skills.sh/mbfinotti/advertising-skills/ad-creative-brief
+
+gamedev-skills/awesome-gamedev-agent-skills@create-game-assets 9.3K installs
+└ https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/create-game-assets
+
+suzheng/k2f@k2f-idml 4.6K installs
+└ https://skills.sh/suzheng/k2f/k2f-idml
+
+layerai/skills@layer-reference-sets 4.2K installs
+└ https://skills.sh/layerai/skills/layer-reference-sets
+
+majidmanzarpour/threejs-game-skills@threejs-aaa-graphics-builder 3.5K installs
+└ https://skills.sh/majidmanzarpour/threejs-game-skills/threejs-aaa-graphics-builder
+
+minimax-ai/minimax-h3@papercraft-stop-motion-explainer 3.5K installs
+└ https://skills.sh/minimax-ai/minimax-h3/papercraft-stop-motion-explainer
+
+juliobsz/skills@awwwards 1.7K installs
+└ https://skills.sh/juliobsz/skills/awwwards
+
+mengto/skills@no-ai-design-slop 1.6K installs
+└ https://skills.sh/mengto/skills/no-ai-design-slop
+
+athevon/genjutsu@paint 1.4K installs
+└ https://skills.sh/athevon/genjutsu/paint
+
+scenario-labs/skills@scenario-sprite-animation 743 installs
+└ https://skills.sh/scenario-labs/skills/scenario-sprite-animation
+
+osmontero/opencode-skills@designing-frontend-interfaces 702 installs
+└ https://skills.sh/osmontero/opencode-skills/designing-frontend-interfaces
+
+srinitude/skills@visual-design-system-extractor 688 installs
+└ https://skills.sh/srinitude/skills/visual-design-system-extractor
+
+scenario-labs/skills@scenario-inspiration 620 installs
+└ https://skills.sh/scenario-labs/skills/scenario-inspiration
+
+edgesparkhq/agent-skills@edgespark-frontend-design 589 installs
+└ https://skills.sh/edgesparkhq/agent-skills/edgespark-frontend-design
+
+rampstackco/claude-skills@creative-direction 448 installs
+└ https://skills.sh/rampstackco/claude-skills/creative-direction
+
+mengto/skills@game-dev-combat-skill-polish 424 installs
+└ https://skills.sh/mengto/skills/game-dev-combat-skill-polish
+
+omer-metin/skills-for-antigravity@character-design 417 installs
+└ https://skills.sh/omer-metin/skills-for-antigravity/character-design
+
+zeejay0/gathered-scenes-zine-skill@scene-distillation-zine-v1-3 386 installs
+└ https://skills.sh/zeejay0/gathered-scenes-zine-skill/scene-distillation-zine-v1-3
+
+athevon/genjutsu@bunshin 380 installs
+└ https://skills.sh/athevon/genjutsu/bunshin
+
+arjun988/blender-skills@lowpoly-style 362 installs
+└ https://skills.sh/arjun988/blender-skills/lowpoly-style
+
+nextlevelbuilder/ui-ux-pro-max-skill@ckm-banner-design 359 installs
+└ https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ckm-banner-design
+
+arjun988/blender-skills@stylized-style 332 installs
+└ https://skills.sh/arjun988/blender-skills/stylized-style
+
+arjun988/blender-skills@realistic-style 311 installs
+└ https://skills.sh/arjun988/blender-skills/realistic-style
+
+guia-matthieu/clawfu-skills@voiceover-direction 311 installs
+└ https://skills.sh/guia-matthieu/clawfu-skills/voiceover-direction
+
+zenstory-ai/novel-to-game@game-build 308 installs
+└ https://skills.sh/zenstory-ai/novel-to-game/game-build
+
+scenario-labs/skills@scenario-chatgpt-pet-create 300 installs
+└ https://skills.sh/scenario-labs/skills/scenario-chatgpt-pet-create
+
+arjun988/blender-skills@anime-style 289 installs
+└ https://skills.sh/arjun988/blender-skills/anime-style
+
+arjun988/blender-skills@cartoon-style 281 installs
+└ https://skills.sh/arjun988/blender-skills/cartoon-style
+
+arjun988/blender-skills@chibi-style 279 installs
+└ https://skills.sh/arjun988/blender-skills/chibi-style
+
+arjun988/blender-skills@voxel-style 278 installs
+└ https://skills.sh/arjun988/blender-skills/voxel-style
+
+arjun988/blender-skills@hand-painted-style 277 installs
+└ https://skills.sh/arjun988/blender-skills/hand-painted-style
+
+arjun988/blender-skills@character-archetypes 276 installs
+└ https://skills.sh/arjun988/blender-skills/character-archetypes
+
+arjun988/blender-skills@psx-horror-style 276 installs
+└ https://skills.sh/arjun988/blender-skills/psx-horror-style
+
+arjun988/blender-skills@fantasy-worlds 274 installs
+└ https://skills.sh/arjun988/blender-skills/fantasy-worlds
+
+arjun988/blender-skills@horror-style 273 installs
+└ https://skills.sh/arjun988/blender-skills/horror-style
+
+arjun988/blender-skills@isometric-style 273 installs
+└ https://skills.sh/arjun988/blender-skills/isometric-style
+
+arjun988/blender-skills@historical-worlds 273 installs
+└ https://skills.sh/arjun988/blender-skills/historical-worlds
+
+arjun988/blender-skills@genre-action-combat 272 installs
+└ https://skills.sh/arjun988/blender-skills/genre-action-combat
+
+arjun988/blender-skills@hd-2d-style 269 installs
+└ https://skills.sh/arjun988/blender-skills/hd-2d-style
+
+arjun988/blender-skills@comic-book-style 269 installs
+└ https://skills.sh/arjun988/blender-skills/comic-book-style
+
+arjun988/blender-skills@genre-rpg 268 installs
+└ https://skills.sh/arjun988/blender-skills/genre-rpg
+
+arjun988/blender-skills@manga-style 268 installs
+└ https://skills.sh/arjun988/blender-skills/manga-style
+
+arjun988/blender-skills@folk-horror-style 268 installs
+└ https://skills.sh/arjun988/blender-skills/folk-horror-style
+
+arjun988/blender-skills@liminal-space-style 267 installs
+└ https://skills.sh/arjun988/blender-skills/liminal-space-style
+
+arjun988/blender-skills@sci-fi-punk-worlds 267 installs
+└ https://skills.sh/arjun988/blender-skills/sci-fi-punk-worlds
+
+arjun988/blender-skills@genre-strategy-sim 266 installs
+└ https://skills.sh/arjun988/blender-skills/genre-strategy-sim
+
+arjun988/blender-skills@genre-open-world-sandbox 266 installs
+└ https://skills.sh/arjun988/blender-skills/genre-open-world-sandbox
+
+arjun988/blender-skills@pixel-art-style 266 installs
+└ https://skills.sh/arjun988/blender-skills/pixel-art-style
+
+arjun988/blender-skills@dream-weirdcore-style 266 installs
+└ https://skills.sh/arjun988/blender-skills/dream-weirdcore-style
+
+arjun988/blender-skills@neon-retrofuturism 266 installs
+└ https://skills.sh/arjun988/blender-skills/neon-retrofuturism
+
+arjun988/blender-skills@genre-survival 265 installs
+└ https://skills.sh/arjun988/blender-skills/genre-survival
+
+arjun988/blender-skills@genre-racing-sports 265 installs
+└ https://skills.sh/arjun988/blender-skills/genre-racing-sports
+
+arjun988/blender-skills@painterly-style 265 installs
+└ https://skills.sh/arjun988/blender-skills/painterly-style
+
+arjun988/blender-skills@frutiger-aero-style 265 installs
+└ https://skills.sh/arjun988/blender-skills/frutiger-aero-style
+
+arjun988/blender-skills@biome-worlds 265 installs
+└ https://skills.sh/arjun988/blender-skills/biome-worlds
+
+arjun988/blender-skills@genre-stealth 264 installs
+└ https://skills.sh/arjun988/blender-skills/genre-stealth
+
+arjun988/blender-skills@genre-soulslike 264 installs
+└ https://skills.sh/arjun988/blender-skills/genre-soulslike
+
+arjun988/blender-skills@genre-shooter 264 installs
+└ https://skills.sh/arjun988/blender-skills/genre-shooter
+
+arjun988/blender-skills@genre-puzzle-platformer 264 installs
+└ https://skills.sh/arjun988/blender-skills/genre-puzzle-platformer
+
+arjun988/blender-skills@genre-narrative-vn 264 installs
+└ https://skills.sh/arjun988/blender-skills/genre-narrative-vn
+
+arjun988/blender-skills@genre-card-party-idle 264 installs
+└ https://skills.sh/arjun988/blender-skills/genre-card-party-idle
+
+arjun988/blender-skills@mascot-puppet-horror 264 installs
+└ https://skills.sh/arjun988/blender-skills/mascot-puppet-horror
+
+arjun988/blender-skills@genre-metroidvania-roguelike 263 installs
+└ https://skills.sh/arjun988/blender-skills/genre-metroidvania-roguelike
+
+arjun988/blender-skills@minimalist-style 263 installs
+└ https://skills.sh/arjun988/blender-skills/minimalist-style
+
+arjun988/blender-skills@noir-style 262 installs
+└ https://skills.sh/arjun988/blender-skills/noir-style
+
+arjun988/blender-skills@visual-console-eras 262 installs
+└ https://skills.sh/arjun988/blender-skills/visual-console-eras
+
+arjun988/blender-skills@retro-16bit-style 262 installs
+└ https://skills.sh/arjun988/blender-skills/retro-16bit-style
+
+arjun988/blender-skills@apocalypse-worlds 262 installs
+└ https://skills.sh/arjun988/blender-skills/apocalypse-worlds
+
+arjun988/blender-skills@vector-style 261 installs
+└ https://skills.sh/arjun988/blender-skills/vector-style
+
+arjun988/blender-skills@retro-8bit-style 260 installs
+└ https://skills.sh/arjun988/blender-skills/retro-8bit-style
+
+modelscope.cn@papercraft-stop-motion-explainer 260 installs
+└ https://skills.sh/modelscope.cn/papercraft-stop-motion-explainer
+
+arjun988/blender-skills@body-horror-style 259 installs
+└ https://skills.sh/arjun988/blender-skills/body-horror-style
+
+arjun988/blender-skills@cosmic-eldritch-horror 259 installs
+└ https://skills.sh/arjun988/blender-skills/cosmic-eldritch-horror
+
+agentara/skills@video-poster-design 257 installs
+└ https://skills.sh/agentara/skills/video-poster-design
+
+xiaodong-wu/web-design-studio@web-design-studio 237 installs
+└ https://skills.sh/xiaodong-wu/web-design-studio/web-design-studio
+
+practicalswan/agent-skills@frontend-design 231 installs
+└ https://skills.sh/practicalswan/agent-skills/frontend-design
+
+mustbesimo/web-design-studio@cinematic-scroll 227 installs
+└ https://skills.sh/mustbesimo/web-design-studio/cinematic-scroll
+
+kelvinkn17/skills@fun-isometric 213 installs
+└ https://skills.sh/kelvinkn17/skills/fun-isometric
+
+yakoub-ai/phaser4-gamedev@phaser-gdd 203 installs
+└ https://skills.sh/yakoub-ai/phaser4-gamedev/phaser-gdd
+

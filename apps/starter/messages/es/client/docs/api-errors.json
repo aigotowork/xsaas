@@ -1,0 +1,77 @@
+{
+  "Client": {
+    "Docs": {
+      "ApiErrors": {
+        "title": "Códigos de error de la API",
+        "description": "Cada fallo de la API pública es un documento de problema RFC 9457. Su miembro code es estable y no se traduce, así que reacciona al código y no al texto legible de detail.",
+        "apiReferenceLink": "Volver a la referencia de la API",
+        "shapeTitle": "El documento de problema",
+        "shapeBody": "Las respuestas usan el tipo de contenido application/problem+json y llevan type, title, status, code y detail. El miembro type enlaza de vuelta a esta página, anclado en el código. El miembro detail indica el motivo concreto por el que se rechazó la llamada —un plan sin asientos libres, un id de rol desconocido—, así que es lo que hay que leer para decidir el siguiente paso, mientras que code sigue siendo aquello sobre lo que ramificar. Cuando el edge proporciona un ray id se devuelve como requestId, que es el valor que conviene citar en una consulta de soporte, y los fallos de validación añaden un array errors con una entrada por cada valor rechazado.",
+        "codesTitle": "Códigos",
+        "codesBody": "El estado HTTP se deriva del código, así que un cliente puede basarse en cualquiera de los dos. Trata un código desconocido como un error del servidor.",
+        "columnCode": "Código",
+        "columnStatus": "Estado HTTP",
+        "columnMeaning": "Significado",
+        "codes": {
+          "INPUT_PARSE_ERROR": "El cuerpo, la consulta o los parámetros de ruta no pasaron la validación del esquema. El array errors localiza cada valor rechazado y nombra la restricción que incumplió.",
+          "BAD_REQUEST": "La petición se entendió pero no es válida en este contexto.",
+          "NOT_AUTHORIZED": "No se presentó ninguna credencial, o está malformada, caducada, revocada, o es una clave API usada mientras la función de claves API está desactivada. La cabecera WWW-Authenticate apunta a los metadatos del recurso que un cliente OAuth necesita para iniciar la conexión.",
+          "FORBIDDEN": "La credencial es válida pero le falta el permiso necesario, es una clave de equipo usada fuera de su propio equipo o en una operación de la cuenta, su propietario no tiene el permiso de equipo que requiere esta operación, o lo impide un límite del plan como el número de asientos del equipo. El miembro detail indica cuál.",
+          "NOT_FOUND": "El recurso indicado no existe o no es visible para esta credencial.",
+          "CONFLICT": "La petición entra en conflicto con el estado actual del recurso.",
+          "PRECONDITION_FAILED": "No se cumplió una regla de la operación, como el límite de claves API activas o un intento autenticado de crear claves o cambiar sus permisos mientras la función está desactivada. El detalle identifica la causa. Las claves se conservan y los clientes OAuth autorizados aún pueden listarlas o revocarlas. La autenticación con claves API desactivadas devuelve 401.",
+          "RATE_LIMITED": "Demasiadas peticiones para esta credencial o dirección IP. Las credenciales autenticadas permiten {limit, number} peticiones por cada {windowInSeconds, number} segundos; los intentos de autenticación fallidos usan un límite por IP independiente. Espera los segundos indicados en retry-after.",
+          "INTERNAL_SERVER_ERROR": "Algo falló en el servidor. Los detalles se omiten a propósito; reintenta y cita requestId si el problema persiste.",
+          "SERVICE_UNAVAILABLE": "Un servicio necesario o el estado autorizado de las claves API no está disponible temporalmente. Si no se puede leer el estado de la función, se bloquean la autenticación, la creación y los cambios de permisos de claves API. Reintenta con la misma clave de solicitud y parámetros cuando el servicio esté disponible.",
+          "PAYLOAD_TOO_LARGE": "El cuerpo de la solicitud supera el tamaño permitido. Redúcelo antes de reintentar.",
+          "UNSUPPORTED_MEDIA_TYPE": "Envía el tipo de contenido que acepta este endpoint.",
+          "notification_invalid_input": "Revisa el contenido, los destinatarios y las fechas de la notificación.",
+          "notification_target_not_allowed": "Elige una página de destino permitida o deja el enlace vacío.",
+          "notification_recipient_unavailable": "Este usuario no puede recibir la notificación. Elige un usuario apto.",
+          "notification_team_unavailable": "Este equipo no está disponible. Elige un equipo existente.",
+          "notification_not_found": "No se encontró la notificación o no tienes acceso a ella.",
+          "notification_idempotency_conflict": "Esta clave pertenece a otro contenido o destinatarios. Recupera la solicitud original.",
+          "notification_request_expired": "Esta solicitud ha caducado. Consulta su clave original para recuperar una publicación anterior.",
+          "notification_snapshot_capacity_exceeded": "El conjunto de destinatarios supera el límite de publicación. Elige uno menor.",
+          "notification_temporarily_unavailable": "Las notificaciones no están disponibles temporalmente. Reintenta con la misma clave y contenido.",
+          "EMAIL_INVALID_INPUT": "Revisa los datos del buzón y la paginación.",
+          "EMAIL_INPUT_INVALID": "Revisa el destinatario, el contenido y las fechas del correo.",
+          "EMAIL_CURSOR_INVALID": "Conserva los filtros originales con el cursor o reinicia sin cursor.",
+          "EMAIL_REPLY_ADDRESS_INVALID": "La dirección de respuesta guardada no es válida. Elige otro canal.",
+          "EMAIL_NOT_FOUND": "No existe un registro de correo con este identificador.",
+          "EMAIL_RECIPIENT_NOT_FOUND": "El usuario seleccionado no tiene un correo verificado apto.",
+          "EMAIL_REQUEST_CONFLICT": "Esta clave pertenece a otro correo. Recupera la solicitud original.",
+          "EMAIL_RETRY_UNSAFE": "Revisa el intento y el recibo originales antes de enviar otro mensaje.",
+          "EMAIL_REPLY_UNAVAILABLE": "No se puede responder a este mensaje en su estado actual.",
+          "EMAIL_CONTENT_EXPIRED": "El contenido privado ha caducado; los metadatos pueden seguir disponibles.",
+          "EMAIL_REQUEST_EXPIRED": "El plazo del primer envío ha caducado. Consulta la clave original.",
+          "EMAIL_CONTENT_TOO_LARGE": "El correo supera el tamaño permitido. Redúcelo antes de reintentar.",
+          "EMAIL_PARSE_LIMIT": "El correo supera los límites de MIME o de archivos adjuntos.",
+          "EMAIL_FORBIDDEN": "Este solicitante no tiene acceso al contenido o evento del correo.",
+          "EMAIL_CONTENT_UNAVAILABLE": "El contenido privado no está disponible temporalmente. Conserva la clave original.",
+          "EMAIL_STORAGE_UNAVAILABLE": "El almacenamiento privado no está disponible temporalmente. Conserva la clave original.",
+          "EMAIL_FROM_MISSING": "La dirección del remitente no está configurada. Revisa el diagnóstico del correo.",
+          "EMAIL_SUPPORT_NOT_READY": "El buzón de soporte no está listo. Revisa el diagnóstico del correo."
+        },
+        "fieldsTitle": "Errores de campo",
+        "fieldsBody": "Un INPUT_PARSE_ERROR incluye un array errors con una entrada por cada valor rechazado. Cada entrada localiza el valor e indica qué falló: in dice de qué parte de la petición procede, con el mismo vocabulario que un parámetro de OpenAPI (body, query, path, header, cookie); pointer es un JSON Pointer según RFC 6901, de modo que /scopes/1 direcciona el segundo elemento y una cadena vacía direcciona todo el cuerpo; code es un identificador estable y sin traducir de la tabla siguiente; y params incluye la restricción incumplida, como '{\"min\": 2}', cuando el código tiene alguna. Los códigos describen la forma del fallo y no el texto mostrado al usuario, así que es seguro ramificar sobre ellos.",
+        "fieldCodes": {
+          "required": "Falta el valor. Envía el miembro, o no realices la petición hasta que puedas.",
+          "invalid_type": "El valor es de un tipo incorrecto. params.expected indica el tipo de JSON Schema que documenta la operación.",
+          "invalid_value": "El valor es del tipo correcto pero no es uno que la operación acepte: un valor fuera de una enumeración, o rechazado por una regla propia de esta operación. El documento OpenAPI enumera los valores permitidos.",
+          "invalid_format": "El valor no cumple el formato que exige el miembro. params.format lo indica, por ejemplo email.",
+          "min_length": "La cadena o el array es más corto de lo permitido. params.min es el mínimo.",
+          "max_length": "La cadena o el array es más largo de lo permitido. params.max es el máximo.",
+          "min_value": "El número está por debajo del rango permitido. params.min es el mínimo.",
+          "max_value": "El número está por encima del rango permitido. params.max es el máximo."
+        },
+        "retryTitle": "Reintentar con seguridad",
+        "retryBody": "Vale la pena reintentar las respuestas 429 y 5xx con backoff, respetando retry-after cuando está presente. Mejor aún, ajusta el ritmo con RateLimit-Remaining y RateLimit-Reset, que vienen en todas las respuestas, y reduce la frecuencia antes de alcanzar el límite. Los demás códigos 4xx volverán a fallar igual y necesitan otra petición, otra credencial o un permiso que la credencial todavía no tiene.",
+        "meta": {
+          "title": "Códigos de error de la API",
+          "description": "Los códigos de error estables que devuelven la API REST pública y el servidor MCP, con sus estados HTTP y su significado."
+        }
+      }
+    }
+  }
+}

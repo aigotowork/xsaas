@@ -1,0 +1,19 @@
+{
+  "Client": {
+    "Errors": {
+      "cmsDisabled": "CMS está desactivado en este despliegue. Cambia FEATURE_CMS_ENABLED y vuelve a compilar y desplegar para activarlo.",
+      "unexpected": "Ocurrió un error inesperado",
+      "notAuthenticated": "No autenticado",
+      "notAuthorized": "No autorizado",
+      "requiresBrowserSession": "Esta acción solo está disponible con la sesión iniciada en la app desde un navegador",
+      "emailVerificationRequired": "Primero verifica tu correo electrónico",
+      "userNotFound": "Usuario no encontrado",
+      "invalidInput": "Entrada no válida",
+      "tooManyRequests": "Demasiadas solicitudes. Inténtalo de nuevo más tarde.",
+      "rateLimitExceeded": "Se ha superado el límite de solicitudes. Inténtalo de nuevo en {minutes, plural, =1 {1 minuto} other {# minutos}}.",
+      "pageErrorTitle": "No se pudo cargar esta sección",
+      "retry": "Reintentar",
+      "retrying": "Reintentando…"
+    }
+  }
+}

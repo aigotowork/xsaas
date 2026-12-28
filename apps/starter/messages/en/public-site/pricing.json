@@ -1,0 +1,83 @@
+{
+  "PublicSite": {
+    "Pricing": {
+      "meta": {
+        "title": "Pricing",
+        "description": "Compare current plans, billing periods and workspace benefits. Review available purchases or contact us about an offer."
+      },
+      "eyebrow": "Plans & pricing",
+      "title": "Choose the capacity you need.",
+      "description": "Compare the current offers, see what each includes, and continue to your workspace to review billing.",
+      "signIn": "Sign in to billing",
+      "contactAction": "Contact us",
+      "plans": "Subscription plans",
+      "categories": {
+        "free": "Free plan",
+        "subscription": "Subscription",
+        "addon": "Add-on",
+        "one_time": "One-time purchase"
+      },
+      "included": "Included",
+      "capacity": "{amount, number} included",
+      "additional": "+{amount, number} per unit",
+      "quota": "{amount, number} per {interval, select, day {day} month {month} year {year} other {period}}",
+      "credits": "{amount, number} credits {interval, select, once {once} month {per month} year {per year} other {per grant}}",
+      "creditExpiry": "{expiry, select, never {These credits do not expire.} grant_period_end {Unused credits expire at the end of their grant period.} after_days {Unused credits expire after {days, plural, one {# day} other {# days}}.} other {Check the grant terms before purchase.}}",
+      "addonsEyebrow": "Room to grow",
+      "addonsTitle": "Add capacity when you need it.",
+      "addonsDescription": "Add-ons increase specific benefits. They are listed separately from base plans; review eligibility and quantity in workspace billing.",
+      "offerDescription": "Review the included benefits and billing terms below.",
+      "freePeriod": "no subscription charge",
+      "once": "one-time",
+      "pricePeriod": "/ {interval, select, month {month} year {year} other {period}}",
+      "perUnit": "Price for one add-on unit.",
+      "billedYearly": "The displayed amount is billed annually, in one payment.",
+      "quantityLimit": "Up to {maximum, number} units per purchase.",
+      "reviewBilling": "Review billing options",
+      "startFree": "Create a free account",
+      "freeNote": "Start with the included baseline benefits.",
+      "checkoutNote": "Sign in and review the workspace and terms before paying.",
+      "unavailableNote": "Online purchase is unavailable for this offer. Contact us to ask about availability.",
+      "comparisonTitle": "Compare the included benefits.",
+      "comparisonDescription": "The same plan benefits are shown here side by side. Add-ons and one-time purchases are listed separately.",
+      "benefit": "Benefit",
+      "notIncluded": "Not included",
+      "scopeNote": "These are the benefits of one product unit. Your workspace may also have active add-ons or separately granted benefits. Capacity limits describe entitlements; available application features depend on this deployment.",
+      "oneTimeTitle": "One-time purchases",
+      "oneTimeDescription": "These purchases do not create a recurring subscription. Check each offer for credit expiry and included benefits.",
+      "billingDisabledTitle": "Online billing is not available here.",
+      "billingDisabledDescription": "You can compare the published offers, but this site is not accepting online purchases.",
+      "checkoutPausedTitle": "New purchases are currently paused.",
+      "checkoutPausedDescription": "You can still compare offers. Existing customers can sign in to review billing and manage their subscription.",
+      "emptyTitle": "No public offers are listed.",
+      "emptyDescription": "Contact us to ask about available plans and purchasing options.",
+      "faqEyebrow": "Before you choose",
+      "faqTitle": "Billing, explained.",
+      "faqDescription": "A few details to help you choose the right offer and understand the next step.",
+      "faq": {
+        "billing": {
+          "question": "How do I purchase a plan?",
+          "answer": "When online purchase is available, continue to billing and sign in. Review the workspace, offer and payment terms before confirming. If a purchase is unavailable, use the contact link to ask about availability."
+        },
+        "workspace": {
+          "question": "Does a plan cover every workspace?",
+          "answer": "Billing belongs to a workspace. Your personal workspace and any shared workspaces have separate subscriptions and benefits. The billing page opens your selected workspace; confirm it before making a purchase."
+        },
+        "addons": {
+          "question": "How do add-ons and one-time purchases differ?",
+          "answer": "Add-ons provide extra benefits alongside a base plan. Their recurring charges and quantity are shown separately. One-time purchases have no recurring subscription charge; their benefits may have expiry rules. Only currently offered products appear on this page."
+        },
+        "trial": {
+          "question": "Is a free trial guaranteed?",
+          "answer": "No. A displayed trial length belongs to that offer. Trial availability is confirmed in the signed-in billing flow and depends on account eligibility. Review the terms there before starting."
+        },
+        "access": {
+          "question": "When do paid benefits become available?",
+          "answer": "Paid access follows the payment and subscription state recorded by the billing service. Returning from payment alone does not activate benefits. Review the status in workspace billing and contact us if access needs attention."
+        }
+      },
+      "trial": "{days, plural, one {#-day trial for eligible accounts} other {#-day trial for eligible accounts}}",
+      "additionalQuota": "+{amount, number} per {interval, select, day {day} month {month} year {year} other {period}} per unit"
+    }
+  }
+}

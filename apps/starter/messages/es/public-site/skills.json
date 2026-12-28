@@ -1,0 +1,39 @@
+{
+  "PublicSite": {
+    "Skills": {
+      "meta": {
+        "title": "Habilidades para agentes",
+        "description": "Consulta y descarga una habilidad de operaciones de espacios de trabajo con versión, permisos reales de API e instrucciones de instalación."
+      },
+      "eyebrow": "Para agentes",
+      "title": "Dale a tu agente una guía de trabajo",
+      "description": "Descarga instrucciones concretas para la API pública y el servidor MCP. Cada habilidad explica qué puede hacer, qué permisos necesita y cómo gestionar una solicitud de forma segura.",
+      "integrationsLink": "Conectar un agente",
+      "formatNote": "Son habilidades públicas del producto en el formato de directorio Agent Skills: una carpeta con nombre que contiene SKILL.md. La URL sirve para distribuir el archivo; no es un estándar universal de descubrimiento de habilidades por HTTP.",
+      "version": "Versión {version}",
+      "formatLabel": "SKILL.md",
+      "workspaceTitle": "Operaciones de espacios de trabajo",
+      "workspaceDescription": "Consulta la credencial actual, busca un espacio de trabajo, lee sus datos y miembros y cambia su nombre visible cuando el usuario autorice ese cambio.",
+      "permissionsTitle": "Permisos de lectura",
+      "readPermissions": "Los datos del espacio necesitan teams:read. Consultar miembros también necesita members:read; omite esa llamada si no es necesaria.",
+      "optionalPermissionTitle": "Permiso opcional para cambiar el nombre",
+      "writePermission": "Cambiar el nombre requiere teams:write y el permiso vigente edit_team_settings. Conserva el slug y los enlaces existentes. Si el usuario ya autorizó ese cambio concreto, no hace falta pedir otra confirmación.",
+      "accessNote": "Una habilidad no concede acceso. El consentimiento OAuth o una clave de API deben proporcionar los ámbitos, y se siguen comprobando la pertenencia y el rol. Una clave limitada a un espacio no puede actuar fuera de él.",
+      "download": "Descargar SKILL.md",
+      "authLink": "Autenticación y ámbitos",
+      "installTitle": "Instalar y usar",
+      "installConnect": "Conecta el agente a MCP o configura una credencial de API pública siguiendo la guía de conexión.",
+      "connectionGuide": "Abrir la guía",
+      "installSave": "Guarda el archivo en una carpeta llamada workspace-operations, manteniendo el nombre SKILL.md. El comando crea esa carpeta en .agents/skills dentro del proyecto actual.",
+      "installReview": "Lee el archivo antes de activarlo. Empieza con acceso de lectura y añade escritura solo si necesitas cambiar un nombre.",
+      "installActivate": "Sigue las instrucciones de activación de habilidades de tu cliente y pídele que use {skill} para listar tus espacios o consultar uno concreto.",
+      "commandLabel": "Guardar la carpeta local de la habilidad",
+      "copyCommand": "Copiar el comando de instalación",
+      "directoryNote": "Cada cliente puede usar un directorio distinto. Si es tu caso, mueve esta carpeta a la ubicación documentada. Los clientes sin soporte de habilidades locales pueden leer el archivo como instrucciones, pero recibir su URL no instala la habilidad.",
+      "urlLabel": "URL pública de descarga · versión fijada",
+      "copyUrl": "Copiar la URL pública de descarga",
+      "previewTitle": "Leer la habilidad completa antes de descargarla",
+      "previewNote": "El documento de instrucciones para el agente está en inglés. La vista previa y la descarga contienen la misma versión e instrucciones."
+    }
+  }
+}

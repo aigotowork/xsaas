@@ -1,0 +1,23 @@
+{
+  "Client": {
+    "Admin": {
+      "IconErrors": {
+        "serviceUnreachable": "The icon service could not be reached.",
+        "serviceError": "The icon service returned an error.",
+        "iconsUnavailable": "We cannot use these icons: {icons}.",
+        "markupTooLong": "Icon markup rejected: longer than {max, number} characters",
+        "unsupportedContent": "Icon markup rejected: contains a comment, a processing instruction, or CDATA",
+        "unreadableMarkup": "Icon markup rejected: contains markup this parser could not read",
+        "elementNotAllowed": "Icon markup rejected: <{element}> is not an allowed element",
+        "eventHandler": "Icon markup rejected: \"{attribute}\" is an event handler",
+        "unsafeAttributeValue": "Icon markup rejected: \"{attribute}\" carries a value we do not inline",
+        "referenceNotDefined": "Icon markup rejected: \"{attribute}\" references \"{reference}\", which is not defined inside the icon",
+        "unreadableReference": "Icon markup rejected: \"{attribute}\" carries a reference we could not read",
+        "uploadTooLarge": "That SVG is larger than {max, number} characters.",
+        "notSvgDocument": "That file is not an SVG document.",
+        "invalidIconKey": "\"{key}\" is not an icon we can use.",
+        "uploadDetached": "The uploaded icon \"{key}\" is no longer attached. Upload it again on that row."
+      }
+    }
+  }
+}

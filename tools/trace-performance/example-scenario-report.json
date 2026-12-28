@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "kind": "scenario-performance-report",
+  "run": {
+    "id": "run-1",
+    "scenarioId": "teams-navigation",
+    "durationMs": 150,
+    "status": "completed"
+  },
+  "coverage": {
+    "status": "insufficient",
+    "reasons": [
+      "native_evidence_missing"
+    ],
+    "headSamplingRate": 0.1,
+    "droppedRequests": 0,
+    "limitations": [
+      "page_only_worker_network_unobserved"
+    ]
+  },
+  "interactions": [
+    {
+      "id": "step-1",
+      "label": "Open teams",
+      "kind": "click",
+      "startMs": 0,
+      "endMs": 150,
+      "status": "completed"
+    }
+  ],
+  "requests": [
+    {
+      "id": "request-1",
+      "interactionId": "step-1",
+      "method": "GET",
+      "routeLabel": "teams",
+      "category": "document",
+      "startMs": 2,
+      "responseMs": 100,
+      "endMs": 140,
+      "status": "completed",
+      "statusCode": 200,
+      "encodedBytes": 1200,
+      "decodedBytes": 3400,
+      "transferBytes": 1500,
+      "cacheSource": "unknown",
+      "edgeCache": "DYNAMIC",
+      "link": {
+        "status": "missing",
+        "reason": "no_native_match",
+        "invocationIds": []
+      }
+    }
+  ],
+  "invocations": [],
+  "summary": {
+    "browserRequests": 1,
+    "exactLinks": 0,
+    "ambiguousLinks": 0,
+    "missingLinks": 1,
+    "invocations": 0,
+    "logicalOperations": null,
+    "d1Calls": null,
+    "d1Statements": null,
+    "kvCalls": null,
+    "fetchCalls": null,
+    "r2Calls": null
+  },
+  "audit": {
+    "version": 1,
+    "status": "insufficient",
+    "issues": [
+      "minimum_complete_samples_not_met"
+    ],
+    "headSamplingRate": 0.1,
+    "duplicateSpans": 0,
+    "duplicateSamples": 0,
+    "scenarios": [
+      {
+        "id": "teams-navigation",
+        "status": "insufficient",
+        "observed": 0,
+        "complete": 0,
+        "required": 1
+      }
+    ],
+    "samples": []
+  }
+}

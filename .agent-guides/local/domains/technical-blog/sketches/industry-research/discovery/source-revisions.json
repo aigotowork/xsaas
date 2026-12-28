@@ -1,0 +1,62 @@
+[
+  {
+    "repo": "gmchande/explorable-skills",
+    "commit": "0d677335f2241c95b243d4dcbf4508c8c087fde9",
+    "exit": 0,
+    "stderr": ""
+  },
+  {
+    "repo": "narosemena/master-instructional-design",
+    "commit": "38d2c522260bd3a050ee0f10ea0ffb2e5c1b9e2c",
+    "exit": 0,
+    "stderr": ""
+  },
+  {
+    "repo": "calesthio/generative-media-skills",
+    "commit": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+    "exit": 0,
+    "stderr": ""
+  },
+  {
+    "repo": "adithya-s-k/manim_skill",
+    "commit": "cef045011722d285692e3381d12d4d637da56e18",
+    "exit": 0,
+    "stderr": ""
+  },
+  {
+    "repo": "riekelt/technical-writer",
+    "commit": "85e53729dd959a2795d593d6769068e342cf3486",
+    "exit": 0,
+    "stderr": ""
+  },
+  {
+    "repo": "anthropics/knowledge-work-plugins",
+    "commit": "d900840716eb262e1feb17c6f4406c9ce0e06bcf",
+    "exit": 0,
+    "stderr": ""
+  },
+  {
+    "repo": "remotion-dev/skills",
+    "commit": "c7cb2fdcacd134fb2ccb9b7a44f9ffa44e467271",
+    "exit": 0,
+    "stderr": ""
+  },
+  {
+    "repo": "vercel-labs/skill-geist-learning-labs",
+    "commit": "5fb4ff07b6dd79bb19076beb67bdda6edffc6ffc",
+    "exit": 0,
+    "stderr": ""
+  },
+  {
+    "repo": "op7418/humanizer-zh",
+    "commit": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+    "exit": 0,
+    "stderr": ""
+  },
+  {
+    "repo": "rlespinasse/agent-skills",
+    "commit": "332878305326d0f4e8067307adf0aa68a35bf800",
+    "exit": 0,
+    "stderr": ""
+  }
+]

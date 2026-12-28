@@ -1,0 +1,24 @@
+{
+  "name": "@xsaas/cli",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "files": [
+    "xsaas-cli",
+    "README.md",
+    "COMMANDS.md"
+  ],
+  "bin": {
+    "xsaas": "./xsaas-cli"
+  },
+  "publishConfig": {
+    "directory": "../../.build/clients/xsaas-cli"
+  },
+  "scripts": {
+    "build": "node ../../../../packages/tooling/src/application/command.mjs --app starter build:clients --surface public"
+  }
+}

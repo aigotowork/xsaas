@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "credits-500-entitlements",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Una receta de créditos sujeta a cobertura pagada",
+  "description": "Define una concesión con elegibilidad de pago, calendario y vencimiento explícitos. La receta no representa el saldo actual.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

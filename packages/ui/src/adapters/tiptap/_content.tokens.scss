@@ -1,0 +1,130 @@
+@use "../../editor/nodes/node.tokens";
+
+/* TipTap tokens that rendered CMS content needs, so they ship with `cms-content-styles.scss` on the
+   blog and docs pages. The editor-only rest lives in `_editor.tokens.scss`; keep the split when
+   you merge a TipTap upgrade. Nothing here is global — no public page without CMS content loads it. */
+:root {
+  /******************
+  Colors variables
+  ******************/
+
+  /* Gray alpha (light mode) */
+  --tt-gray-light-a-50: rgba(56, 56, 56, 0.04);
+  --tt-gray-light-a-100: rgba(15, 22, 36, 0.05);
+  --tt-gray-light-a-200: rgba(37, 39, 45, 0.1);
+  --tt-gray-light-a-400: rgba(40, 44, 51, 0.42);
+  --tt-gray-light-a-500: rgba(52, 55, 60, 0.64);
+  --tt-gray-light-a-700: rgba(35, 37, 42, 0.87);
+  --tt-gray-light-a-900: rgba(29, 30, 32, 0.98);
+
+  /* Gray (light mode) */
+  --tt-gray-light-900: rgba(34, 35, 37, 1);
+
+  /* Gray alpha (dark mode) */
+  --tt-gray-dark-a-100: rgba(231, 231, 243, 0.07);
+  --tt-gray-dark-a-200: rgba(238, 238, 246, 0.11);
+  --tt-gray-dark-a-400: rgba(244, 244, 255, 0.37);
+  --tt-gray-dark-a-500: rgba(236, 238, 253, 0.5);
+  --tt-gray-dark-a-700: rgba(251, 251, 254, 0.75);
+  --tt-gray-dark-a-900: rgba(255, 255, 255, 0.96);
+
+  /* Gray (dark mode) */
+  --tt-gray-dark-100: rgba(32, 32, 34, 1);
+  --tt-gray-dark-900: rgba(245, 245, 245, 1);
+
+  /* Brand colors */
+  --tt-brand-color-100: rgba(222, 219, 255, 1);
+  --tt-brand-color-300: rgba(157, 138, 255, 1);
+  --tt-brand-color-400: rgba(122, 82, 255, 1);
+  --tt-brand-color-500: rgba(98, 41, 255, 1);
+  --tt-brand-color-600: rgba(84, 0, 229, 1);
+  --tt-brand-color-900: rgba(43, 25, 102, 1);
+
+  /* Yellow */
+  --tt-color-yellow-inc-2: hsla(50, 100%, 77%, 1);
+  --tt-color-yellow-base: hsla(52, 100%, 50%, 1);
+  --tt-color-yellow-dec-2: hsla(52, 100%, 32%, 1);
+
+  /* Basic colors */
+  --white: rgba(255, 255, 255, 1);
+  --black: rgba(14, 14, 17, 1);
+
+  /**************************************************
+       Radius variables
+    **************************************************/
+
+  --tt-radius-xs: 0.25rem; /* 4px */
+  --tt-radius-md: 0.5rem; /* 8px */
+
+  /**************************************************
+       Transition variables
+    **************************************************/
+
+  --tt-transition-duration-default: 0.2s;
+  --tt-transition-easing-default: cubic-bezier(0.46, 0.03, 0.52, 0.96);
+}
+
+.tiptap,
+.tiptap *,
+.tiptap::before,
+.tiptap::after,
+.tiptap *::before,
+.tiptap *::after,
+[class^="tiptap-"],
+[class*=" tiptap-"],
+[class^="tiptap-"] *,
+[class*=" tiptap-"] *,
+[class^="tiptap-"]::before,
+[class*=" tiptap-"]::before,
+[class^="tiptap-"]::after,
+[class*=" tiptap-"]::after {
+  box-sizing: border-box;
+  transition: none var(--tt-transition-duration-default)
+    var(--tt-transition-easing-default);
+}
+
+:root {
+  /**************************************************
+      Global colors
+  **************************************************/
+
+  /* Global colors - Light mode */
+  --tt-border-color: var(--tt-gray-light-a-200);
+  --tt-cursor-color: var(--tt-brand-color-500);
+  --tt-selection-color: rgba(157, 138, 255, 0.2);
+  --tt-codeblock-keyword: #b31d28;
+}
+
+/* Global colors - Dark mode */
+.dark {
+  --tt-border-color: var(--tt-gray-dark-a-200);
+  --tt-cursor-color: var(--tt-brand-color-400);
+  --tt-selection-color: rgba(122, 82, 255, 0.2);
+  --tt-codeblock-keyword: #ff7b72;
+}
+
+/* Highlight colors. Saved documents reference these by name in an inline style, so a published
+   page needs them even though only the editor writes them. */
+:root {
+  --tt-color-highlight-yellow: #fef9c3;
+  --tt-color-highlight-green: #dcfce7;
+  --tt-color-highlight-blue: #e0f2fe;
+  --tt-color-highlight-purple: #f3e8ff;
+  --tt-color-highlight-red: #ffe4e6;
+  --tt-color-highlight-gray: rgb(248, 248, 247);
+  --tt-color-highlight-brown: rgb(244, 238, 238);
+  --tt-color-highlight-orange: rgb(251, 236, 221);
+  --tt-color-highlight-pink: rgb(252, 241, 246);
+}
+
+.dark {
+  --tt-color-highlight-yellow: #6b6524;
+  --tt-color-highlight-green: #509568;
+  --tt-color-highlight-blue: #6e92aa;
+  --tt-color-highlight-purple: #583e74;
+  --tt-color-highlight-red: #743e42;
+  --tt-color-highlight-gray: rgb(47, 47, 47);
+  --tt-color-highlight-brown: rgb(74, 50, 40);
+  --tt-color-highlight-orange: rgb(92, 59, 35);
+  --tt-color-highlight-pink: rgb(78, 44, 60);
+}

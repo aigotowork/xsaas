@@ -1,0 +1,5 @@
+schema: package
+description: "Compose navigation and location controls; callers own routes, links and selection."
+content: |
+  Sidebar requires SidebarProvider and translated Common copy; it owns presentation-only expansion state and its existing cookie. Supply links and authorization decisions from the application.
+  AntdTabs is a version-bound compatibility adapter for noneditable configuration, Inspector and Promotion tabs. Supply a translated tabListLabel and native selection props; an optional React ref exposes the native TabsRef after committed semantics. ConfigProvider owns Ant Design prefix and theme. Keep native overflow controls outside the named tab collection.

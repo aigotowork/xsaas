@@ -1,0 +1,14 @@
+{
+  "product": "Lumen Library",
+  "version": "0.1.0",
+  "command": "lumen-library",
+  "envPrefix": "LUMEN_LIBRARY",
+  "configDirectory": "lumen-library",
+  "endpoint": "http://localhost:4410",
+  "oauth": {
+    "authorizationPath": "/oauth/authorize",
+    "tokenPath": "/oauth/token",
+    "scopes": []
+  },
+  "allowOAuth": true
+}

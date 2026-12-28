@@ -1,0 +1,24 @@
+{
+  "Client": {
+    "Feedback": {
+      "title": "Send feedback",
+      "description": "Share a problem or suggestion. Your submission is complete once it is saved.",
+      "message": "Feedback",
+      "email": "Contact email (optional)",
+      "emailHint": "You can leave this blank. This address is unverified and independent of your account.",
+      "submit": "Submit feedback",
+      "submitting": "Submitting…",
+      "successTitle": "Feedback submitted",
+      "successDescription": "Your feedback has been saved. Thank you for sharing it.",
+      "another": "Send another feedback",
+      "unknown": "The result is uncertain. Keep this page open and retry with the same content.",
+      "identityChanged": "Your sign-in status changed. The previous result is uncertain; do not submit again as a different account.",
+      "retry": "Retry this submission",
+      "errorConflict": "This submission conflicts with an earlier attempt. Keep this page open; do not start another attempt automatically.",
+      "errorUnavailable": "Feedback is temporarily unavailable. Keep this page open and retry.",
+      "errorOrigin": "Feedback must be submitted from the same site.",
+      "errorPayload": "The feedback request is too large.",
+      "errorMedia": "Use a JSON request body."
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "PublicSite": {
+    "About": {
+      "meta": {
+        "title": "About",
+        "description": "A source-backed SaaS foundation on Cloudflare Workers, with accounts, workspaces, billing and an API you can adapt."
+      },
+      "eyebrow": "About {siteName}",
+      "title": "A foundation for your next SaaS product.",
+      "description": "Start with working accounts, team workspaces, billing and developer access. Adapt the template to your product, your brand and the way you operate.",
+      "sourceAction": "Explore the source",
+      "docsAction": "Read the documentation",
+      "foundationTitle": "The groundwork is already connected.",
+      "foundationDescription": "These capabilities share application services, so the website and developer tools use the same rules. Available integrations depend on each deployment’s configuration.",
+      "features": {
+        "runtime": {
+          "title": "Built for Cloudflare Workers",
+          "description": "Next.js App Router patterns run through Vinext and Vite, with D1, KV and object storage for application data."
+        },
+        "identity": {
+          "title": "Accounts and sessions",
+          "description": "Better Auth handles email and password access, passkeys and sessions, with Google and GitHub OAuth and optional OpenID Connect available when configured."
+        },
+        "workspaces": {
+          "title": "Teams with boundaries",
+          "description": "Team workspaces, invitations, roles and permissions keep shared work separate from individual account settings."
+        },
+        "billing": {
+          "title": "Billing with shared rules",
+          "description": "The billing catalog connects plans, entitlements and usage with Stripe-backed purchasing when payment integrations are configured."
+        },
+        "api": {
+          "title": "Access for developers and agents",
+          "description": "A versioned REST API, OpenAPI reference, scoped credentials and MCP expose application services beyond the browser."
+        },
+        "content": {
+          "title": "A localized public site",
+          "description": "English, Spanish and Chinese pages share the design system, with documentation and publishing capabilities for public content."
+        }
+      },
+      "adaptTitle": "Make the template your own.",
+      "adaptDescription": "This is a starting point for a product you own and operate. A fork’s service promises, policies and support come from its operator.",
+      "steps": {
+        "define": {
+          "title": "Define the product and brand",
+          "description": "Choose the audience and core workflow. Replace the name, visual identity, public copy and policy details with your own."
+        },
+        "configure": {
+          "title": "Connect only what you need",
+          "description": "Configure your Cloudflare resources and the login, email or payment providers your product uses. Review which capabilities are enabled."
+        },
+        "operate": {
+          "title": "Review, deploy and maintain",
+          "description": "Review permissions and data handling, verify your user journeys, and establish real contact channels, monitoring and maintenance practices."
+        }
+      },
+      "resourcesTitle": "Take a closer look.",
+      "resources": {
+        "security": {
+          "title": "Security and reporting",
+          "description": "Review implemented safeguards and the steps for reporting a vulnerability."
+        },
+        "contact": {
+          "title": "Questions or feedback?",
+          "description": "Find the contact path and what to include in a useful report."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "PublicSite": {
+    "Navigation": {
+      "product": "产品",
+      "pricing": "价格方案",
+      "integrations": "集成指南",
+      "skills": "Agent 技能",
+      "changelog": "产品更新",
+      "api": "API 参考",
+      "swagger": "Swagger 浏览器",
+      "about": "关于我们",
+      "contact": "联系我们",
+      "status": "服务状态",
+      "security": "安全说明",
+      "description": "连接账户、团队、计费与 Agent 工作流的产品底座。了解产品能力与边界，构建你的下一项服务。"
+    }
+  }
+}

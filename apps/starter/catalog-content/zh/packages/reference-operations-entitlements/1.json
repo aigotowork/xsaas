@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "reference-operations-entitlements",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "需明确授予的参考权益包",
+  "description": "演示可信业务消费中的功能、周期额度与积分授予。不会创建业务接口或自动给客户发放权益。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

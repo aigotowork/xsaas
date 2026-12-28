@@ -1,0 +1,509 @@
+{
+  "Client": {
+    "Admin": {
+      "Config": {
+        "metaTitle": "Configuration workspace",
+        "title": "Configuration",
+        "description": "Manage operational switches and inspect deployment configuration by service.",
+        "noticeTitle": "Deployment settings",
+        "noticeDescription": "Deployment values are read-only here. Credentials and arbitrary configuration cannot be edited in this workspace.",
+        "updateHelp": "This page is read-only. Editing .env does not update deployed services. Update the listed destination, then use the existing setup and GitHub Actions workflow to build or deploy when indicated.",
+        "featuresTitle": "Operational switches",
+        "featuresDescription": "Requested state comes from the database override or deployment default. Actual enablement also requires valid provider configuration; Turnstile remains bypassed in test mode.",
+        "readiness": "Configuration",
+        "activationState": "Activation",
+        "configured": "Configured",
+        "notReady": "Not ready",
+        "enabled": "Enabled",
+        "disabled": "Disabled",
+        "missingKeys": "Missing settings",
+        "variablesTitle": "Configuration variables",
+        "variablesDescription": "Status reflects the current server environment. Local setup inputs may be unset here; use setup --check to inspect local preparation. No values are shown.",
+        "variable": "Variable",
+        "status": "Status",
+        "purpose": "Purpose and requirement",
+        "source": "Source",
+        "updateLocation": "Update location and activation",
+        "sensitive": "Sensitive",
+        "features": {
+          "googleLogin": {
+            "title": "Google login",
+            "description": "Google OAuth credentials and the login switch."
+          },
+          "turnstile": {
+            "title": "Turnstile",
+            "description": "Widget credentials, the verification switch, and test mode."
+          },
+          "billing": {
+            "title": "Billing checkout",
+            "description": "Billing configuration readiness and activation of new checkout."
+          }
+        },
+        "statuses": {
+          "configured": "Configured",
+          "missing": "Missing",
+          "invalid": "Invalid",
+          "unset": "Not set"
+        },
+        "issues": {
+          "missing": "Required for this feature.",
+          "invalid": "Invalid format or conflicting configuration."
+        },
+        "destinations": {
+          "local": "Local .env or setup input",
+          "worker-var": "wrangler.jsonc → vars",
+          "worker-secret": "Worker secrets",
+          "github-variable": "GitHub Actions → Variables",
+          "github-secret": "GitHub Actions → Secrets"
+        },
+        "activation": {
+          "local": "Used on the next local tooling run; generated deployment changes still need deployment.",
+          "deploy": "Deploy to apply changes.",
+          "build": "Rebuild and deploy to apply changes."
+        },
+        "variables": {
+          "SETUP_PROJECT": {
+            "purpose": "Project name and resource prefix.",
+            "source": "CLI, environment, or package.json name.",
+            "requirement": "Optional; defaults to the current project name."
+          },
+          "SETUP_DOMAIN": {
+            "purpose": "Production domain.",
+            "source": "CLI, environment, or the Wrangler custom domain.",
+            "requirement": "Required for a new project; specify a new domain when renaming."
+          },
+          "SETUP_REPO": {
+            "purpose": "GitHub repository in OWNER/REPO format.",
+            "source": "CLI, environment, existing repository, or gh account.",
+            "requirement": "Optional; newly created repositories are private."
+          },
+          "SETUP_EMAIL": {
+            "purpose": "Reply address for notification emails; grants no admin access.",
+            "source": "CLI, environment, or Wrangler EMAIL_REPLY_TO.",
+            "requirement": "Optional."
+          },
+          "SETUP_ADMIN_EMAIL": {
+            "purpose": "Email for the first platform administrator.",
+            "source": "CLI, environment, or interactive setup.",
+            "requirement": "Required for the first administrator; existing accounts are preserved."
+          },
+          "SETUP_ADMIN_PASSWORD": {
+            "purpose": "Password for a newly created administrator.",
+            "source": "Environment, local .env, or hidden interactive input.",
+            "requirement": "Required when creating an administrator; never automatically saved or uploaded."
+          },
+          "SETUP_STRIPE": {
+            "purpose": "Choose whether setup prepares Stripe test resources.",
+            "source": "CLI or environment.",
+            "requirement": "Optional; an unset value follows existing Stripe configuration. False preserves deployed billing."
+          },
+          "SETUP_GOOGLE_CLIENT": {
+            "purpose": "Path to a Google Web OAuth client JSON file.",
+            "source": "Client JSON exported from Google Cloud Console.",
+            "requirement": "Used for client import; select explicitly when multiple files exist."
+          },
+          "CLOUDFLARE_ACCOUNT_ID": {
+            "purpose": "Cloudflare account ID; explicit input limits the target account.",
+            "source": "Discovered by setup from the production domain.",
+            "requirement": "Needed for Cloudflare management operations."
+          },
+          "CLOUDFLARE_API_TOKEN": {
+            "purpose": "Long-lived token for deployment, migrations, and cache purges.",
+            "source": "Cloudflare dashboard → API Tokens.",
+            "requirement": "Required for CI deployment; permissions and scopes are described in docs/setup.md."
+          },
+          "CLOUDFLARE_ZONE_ID": {
+            "purpose": "Zone ID for the production domain; avoids runtime zone discovery.",
+            "source": "Discovered by setup from the domain.",
+            "requirement": "Optional; an explicit value must match the domain."
+          },
+          "CLOUDFLARE_S3_ACCESS_KEY": {
+            "purpose": "R2 S3 access key ID for separately configured external clients.",
+            "source": "Cloudflare R2 S3 API credentials.",
+            "requirement": "Not needed by this app, which uses the R2_BUCKET binding."
+          },
+          "CLOUDFLARE_S3_SECRET_KEY": {
+            "purpose": "R2 S3 signing secret paired with the access key ID.",
+            "source": "Cloudflare R2 S3 API credentials.",
+            "requirement": "Optional for external S3 clients; setup does not upload it."
+          },
+          "CLOUDFLARE_S3_ENDPOINT": {
+            "purpose": "R2 S3 endpoint for an external client.",
+            "source": "Endpoint shown in the Cloudflare R2 dashboard.",
+            "requirement": "Optional for external S3 clients; jurisdiction can change the endpoint."
+          },
+          "NEXT_PUBLIC_TURNSTILE_SITE_KEY": {
+            "purpose": "Public Turnstile widget site key.",
+            "source": "Cloudflare Turnstile; setup creates or reuses the widget.",
+            "requirement": "Pair with the secret key when verification is enabled."
+          },
+          "TURNSTILE_SECRET_KEY": {
+            "purpose": "Server verification secret for the same Turnstile widget.",
+            "source": "Cloudflare Turnstile widget.",
+            "requirement": "Required for verification; retain the secret for an existing widget."
+          },
+          "NEXT_PUBLIC_SITE_URL": {
+            "purpose": "Full public site origin.",
+            "source": "Generated by setup from --domain.",
+            "requirement": "Required for production; use the development origin locally."
+          },
+          "GITHUB_TOKEN": {
+            "purpose": "Increase the GitHub API limit for the site star count.",
+            "source": "GitHub settings → Tokens.",
+            "requirement": "Optional; setup does not upload it. Distinct from gh authentication and the Actions token."
+          },
+          "AUTH_SECRET": {
+            "purpose": "Private Better Auth signing secret for sessions and OAuth state.",
+            "source": "Generate a random value with openssl rand -base64 32.",
+            "requirement": "Required for authentication; at least 32 characters. Keep separate local and production values stable."
+          },
+          "GITHUB_CLIENT_ID": {
+            "purpose": "GitHub OAuth App client ID for user sign-in.",
+            "source": "GitHub settings → Developer settings → OAuth Apps.",
+            "requirement": "Requires the matching client secret. Separate from the repository statistics token GITHUB_TOKEN."
+          },
+          "GITHUB_CLIENT_SECRET": {
+            "purpose": "Private secret for the matching GitHub OAuth App.",
+            "source": "GitHub OAuth App → Generate a new client secret.",
+            "requirement": "Required for GitHub sign-in; register /api/auth/callback/github with the provider."
+          },
+          "OIDC_ISSUER_URL": {
+            "purpose": "HTTPS issuer of the optional OpenID Connect provider, including any tenant path.",
+            "source": "Your identity provider’s application or tenant configuration.",
+            "requirement": "All five OIDC settings are required. Discovery uses issuer/.well-known/openid-configuration."
+          },
+          "OIDC_CLIENT_ID": {
+            "purpose": "Client ID for the optional OpenID Connect application.",
+            "source": "Application registration at your OIDC provider.",
+            "requirement": "Required with the matching client secret, issuer, provider ID and display name."
+          },
+          "OIDC_CLIENT_SECRET": {
+            "purpose": "Private client secret for the optional OpenID Connect application.",
+            "source": "The same OIDC application as the client ID.",
+            "requirement": "Required for OIDC sign-in; store as a Worker secret."
+          },
+          "OIDC_PROVIDER_ID": {
+            "purpose": "Stable identifier for the optional OpenID Connect provider.",
+            "source": "A project-selected identifier, such as company.",
+            "requirement": "Up to 64 lowercase letters, digits or hyphens, starting with a letter; google, github and credential are reserved. Callback: /api/auth/callback/'{providerId}'."
+          },
+          "OIDC_PROVIDER_NAME": {
+            "purpose": "Public display name on the optional OpenID Connect sign-in button.",
+            "source": "A project-selected provider display name.",
+            "requirement": "Required for OIDC sign-in; up to 100 characters. No credentials in this label."
+          },
+          "GOOGLE_CLIENT_ID": {
+            "purpose": "Google Web OAuth client ID.",
+            "source": "Google Cloud Console → Auth → Clients, or client JSON.",
+            "requirement": "Required for Google login; use the same client as the secret."
+          },
+          "GOOGLE_CLIENT_SECRET": {
+            "purpose": "Secret for the matching Google Web OAuth client.",
+            "source": "Google Cloud Console or client JSON.",
+            "requirement": "Required for Google login; configure the production origin and /api/auth/callback/google in Google."
+          },
+          "STRIPE_SECRET_KEY": {
+            "purpose": "Server-side Stripe secret or restricted key.",
+            "source": "Stripe Dashboard → API keys.",
+            "requirement": "Required for billing; setup prepares test resources only."
+          },
+          "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY": {
+            "purpose": "Public key used by Stripe.js to display and confirm payments.",
+            "source": "API keys for the same Stripe account and mode.",
+            "requirement": "Required for billing; cannot replace the server secret."
+          },
+          "STRIPE_ACCOUNT_ID": {
+            "purpose": "Expected Stripe account ID for billing account checks.",
+            "source": "Stripe account identifier.",
+            "requirement": "Optional; configure Wrangler vars manually if needed; does not replace the secret key."
+          },
+          "STRIPE_MODE": {
+            "purpose": "Expected Stripe mode: test or live.",
+            "source": "Deployment configuration; otherwise inferred from the secret.",
+            "requirement": "Optional; mismatches are rejected. Does not enable live setup provisioning."
+          },
+          "STRIPE_WEBHOOK_SECRET": {
+            "purpose": "Signing secret for the production /api/stripe/webhook endpoint.",
+            "source": "Stripe webhook endpoint; setup receives the secret on creation.",
+            "requirement": "Required for billing; a local stripe listen secret is not the production endpoint secret."
+          },
+          "STRIPE_PORTAL_CONFIG_ID": {
+            "purpose": "Stripe customer portal configuration ID.",
+            "source": "Created or reused by setup.",
+            "requirement": "Optional; defaults to the account portal configuration."
+          },
+          "ICONIFY_API_ORIGIN": {
+            "purpose": "Service origin for CMS icon search and icon content requests.",
+            "source": "Wrangler vars; the existing Iconify service by default.",
+            "requirement": "Needed for CMS icons; change Wrangler vars manually and redeploy if using another service."
+          },
+          "EMAIL_FROM": {
+            "purpose": "Sender address for notification emails.",
+            "source": "Wrangler vars.",
+            "requirement": "Needed for sending email; presence does not confirm domain verification or delivery."
+          },
+          "EMAIL_FROM_NAME": {
+            "purpose": "Sender display name for notification emails.",
+            "source": "Wrangler vars.",
+            "requirement": "Optional."
+          },
+          "EMAIL_REPLY_TO": {
+            "purpose": "Reply address for notification emails; unrelated to admin identity.",
+            "source": "Wrangler vars or setup --email.",
+            "requirement": "Optional."
+          },
+          "INSPECTION_PLUGIN_ENTRY": {
+            "purpose": "Absolute ESM entry of the external development Inspection plugin.",
+            "source": "A locally installed or unpacked Inspection toolchain.",
+            "requirement": "Optional; loaded only for explicitly enabled development observation."
+          },
+          "INSPECTION_APP_CONFIG": {
+            "purpose": "Private Inspection configuration path for the SaaS development page.",
+            "source": "Project credentials issued by the central Inspection service.",
+            "requirement": "Optional; keep the owner-only file outside the repository and match the actual development origin."
+          },
+          "INSPECTION_WORKBENCH_CONFIG": {
+            "purpose": "Private Inspection configuration path for the design system workbench.",
+            "source": "Project credentials issued for the workbench origin.",
+            "requirement": "Optional; used by development preview only, with no effect on the offline HTML."
+          },
+          "APP_TEST_MODE": {
+            "purpose": "Application test mode; true bypasses Turnstile verification.",
+            "source": "Wrangler vars.",
+            "requirement": "Optional; defaults to false."
+          },
+          "FEATURE_API_KEYS_ENABLED": {
+            "purpose": "Deployment default for API key authentication, creation and scope changes.",
+            "source": "Deployment configuration.",
+            "requirement": "Optional; defaults to true. Browser inspection, revocation and feature recovery remain available."
+          },
+          "FEATURE_GOOGLE_LOGIN_ENABLED": {
+            "purpose": "Deployment switch for Google login.",
+            "source": "Deployment configuration.",
+            "requirement": "Optional; defaults to true. Credentials must also be configured."
+          },
+          "FEATURE_TURNSTILE_ENABLED": {
+            "purpose": "Deployment switch for Turnstile verification.",
+            "source": "Deployment configuration.",
+            "requirement": "Optional; defaults to true. Test mode still bypasses verification."
+          },
+          "FEATURE_CMS_ENABLED": {
+            "purpose": "Deployment capability for CMS management, APIs, media, and public CMS sources; data is retained when disabled.",
+            "source": "Build and deployment configuration.",
+            "requirement": "Optional; defaults to true. Changes require a rebuild and deployment."
+          },
+          "FEATURE_SEO_INDEXING_ENABLED": {
+            "purpose": "Allow indexing in this deployment. Preview and new forks default to no indexing.",
+            "source": "Build and deployment configuration.",
+            "requirement": "Optional; defaults to false. Production must explicitly enable it and rebuild."
+          },
+          "FEATURE_BILLING_CHECKOUT_ENABLED": {
+            "purpose": "Deployment switch for initiating new checkout.",
+            "source": "Deployment configuration.",
+            "requirement": "Optional; defaults to true. Webhooks, settlement, renewals, cancellations, and recovery continue."
+          },
+          "FEATURE_PROMOTION_ADMISSIONS_ENABLED": {
+            "purpose": "Deployment switch for accepting new promotion participants and claims.",
+            "source": "Deployment configuration.",
+            "requirement": "Optional; defaults to false. Historical records, accepted rewards and recovery remain available. Local rewards do not require Stripe."
+          },
+          "STRIPE_PRICE": {
+            "purpose": "Stripe product or add-on price ID from this project catalog.",
+            "source": "Setup or Stripe Dashboard.",
+            "requirement": "Needed by the matching catalog item; yearly prices are needed only when yearly billing is enabled."
+          },
+          "unknown": {
+            "purpose": "Setting defined by the project configuration.",
+            "source": "src/config/definitions.ts",
+            "requirement": "Consult the configuration definition for its requirements."
+          },
+          "CLOUDFLARE_QUEUE_IDS": {
+            "purpose": "Nonsecret account, name and ID records used to locate this project’s Queues.",
+            "source": "Authenticated Queue lookup or creation responses, saved by setup in Wrangler vars.",
+            "requirement": "Optional; setup generates it automatically. Rebuild after changes. Missing or mismatched records use the Queues platform entrance."
+          },
+          "GITHUB_REPOSITORY": {
+            "purpose": "GitHub OWNER/REPO for this project’s source and deployment links.",
+            "source": "The current project repository, rather than the template upstream.",
+            "requirement": "Optional; without it, links open GitHub at platform level."
+          },
+          "GOOGLE_CLOUD_PROJECT_ID": {
+            "purpose": "Google Cloud project containing the Google sign-in client.",
+            "source": "Google Cloud Console project selector.",
+            "requirement": "Optional; locates OAuth configuration without changing sign-in."
+          },
+          "GOOGLE_ANALYTICS_PROPERTY_ID": {
+            "purpose": "Numeric GA4 Property ID used to open reports.",
+            "source": "Google Analytics → Admin → Property details.",
+            "requirement": "Optional; does not enable collection. This is not the G- Measurement ID."
+          },
+          "GOOGLE_SEARCH_CONSOLE_PROPERTY": {
+            "purpose": "Exact Search Console domain or URL-prefix property.",
+            "source": "The Search Console property selector.",
+            "requirement": "Optional; use sc-domain:example.com or a full https://example.com/ prefix."
+          },
+          "FEATURE_ANALYTICS_ENABLED": {
+            "purpose": "Allow this deployment to attempt Analytics collection after browser consent.",
+            "source": "Deployment configuration.",
+            "requirement": "Optional; defaults to false. Configuration and consent are checked separately."
+          },
+          "GOOGLE_ANALYTICS_MEASUREMENT_ID": {
+            "purpose": "G- Measurement ID for the GA4 Web stream used by the browser tag and Measurement Protocol.",
+            "source": "Google Analytics → Admin → Data streams → Web stream.",
+            "requirement": "Required for browser and server collection. This is not the numeric Property ID."
+          },
+          "GOOGLE_ANALYTICS_API_SECRET": {
+            "purpose": "Private Measurement Protocol credential for the same GA4 Web stream.",
+            "source": "Google Analytics → Admin → Data streams → Web stream → Measurement Protocol API secrets.",
+            "requirement": "Required only for server delivery. Store as a Worker secret; never expose it to the browser or reports."
+          },
+          "FEATURE_GITHUB_LOGIN_ENABLED": {
+            "purpose": "Deployment switch for GitHub login.",
+            "source": "Deployment configuration.",
+            "requirement": "Optional; defaults to true. Both GitHub OAuth credentials must also be configured."
+          },
+          "FEATURE_OIDC_LOGIN_ENABLED": {
+            "purpose": "Deployment switch for the single configured OIDC login provider.",
+            "source": "Deployment configuration.",
+            "requirement": "Optional; defaults to true. All five OIDC inputs must also be valid and complete."
+          },
+          "HTTP_PROXY": {
+            "purpose": "Local HTTP proxy for setup and supported child commands. Its URL may contain private credentials.",
+            "source": "The HTTP or mixed listener address and actual port in your proxy client.",
+            "requirement": "Optional. Use HTTP(S), not a SOCKS port. Process values override .env; lowercase variants win within each source. Never synchronized to Worker or GitHub."
+          },
+          "http_proxy": {
+            "purpose": "Local HTTP proxy for setup and supported child commands. Its URL may contain private credentials.",
+            "source": "The HTTP or mixed listener address and actual port in your proxy client.",
+            "requirement": "Optional. Use HTTP(S), not a SOCKS port. Process values override .env; lowercase variants win within each source. Never synchronized to Worker or GitHub."
+          },
+          "HTTPS_PROXY": {
+            "purpose": "Local proxy for HTTPS requests, usually an HTTP listener that supports CONNECT.",
+            "source": "The HTTP or mixed listener address and actual port in your proxy client.",
+            "requirement": "Optional. Node 24.5+ fetch and supported commands read it on their next start. Credentials remain local and are never synchronized to Worker or GitHub."
+          },
+          "https_proxy": {
+            "purpose": "Local proxy for HTTPS requests, usually an HTTP listener that supports CONNECT.",
+            "source": "The HTTP or mixed listener address and actual port in your proxy client.",
+            "requirement": "Optional. Node 24.5+ fetch and supported commands read it on their next start. Credentials remain local and are never synchronized to Worker or GitHub."
+          },
+          "NO_PROXY": {
+            "purpose": "Comma-separated hosts that bypass the local proxy.",
+            "source": "Your local network and proxy bypass requirements.",
+            "requirement": "Optional. Setup always adds localhost, 127.0.0.1 and IPv6 loopback. Process values override .env; lowercase variants win within each source. Never synchronized remotely."
+          },
+          "no_proxy": {
+            "purpose": "Comma-separated hosts that bypass the local proxy.",
+            "source": "Your local network and proxy bypass requirements.",
+            "requirement": "Optional. Setup always adds localhost, 127.0.0.1 and IPv6 loopback. Process values override .env; lowercase variants win within each source. Never synchronized remotely."
+          }
+        },
+        "deploymentDetails": "Source and update instructions",
+        "sections": {
+          "label": "Configuration sections",
+          "switches": "Operational switches",
+          "integrations": "External services",
+          "infrastructure": "Infrastructure / site",
+          "setup": "Setup inputs"
+        },
+        "sectionHelp": {
+          "switches": "Apply global switch overrides with an audit reason. Deployment defaults remain available below.",
+          "integrations": "Inspect each service’s required settings and update instructions. Presence does not verify provider operation.",
+          "infrastructure": "Inspect site and deployment inputs. Resource bindings are managed in deployment configuration.",
+          "setup": "These inputs belong to local setup tooling. An unset server status does not mean local preparation failed; run setup --check locally."
+        },
+        "summary": {
+          "missing": "{count, number} missing",
+          "invalid": "{count, number} invalid",
+          "total": "{count, number} settings"
+        },
+        "bindings": {
+          "title": "Resource bindings are deployment capabilities",
+          "description": "D1, KV, R2, Images, queues and email bindings are configured in wrangler.jsonc and deployment setup. These input statuses do not verify a binding, resource health, access rights or provider delivery."
+        },
+        "switches": {
+          "default": "Deployment default",
+          "source": "Effective source",
+          "override": "Saved override",
+          "requested": "Requested state",
+          "deploymentSource": "Deployment configuration",
+          "databaseSource": "Database override",
+          "revision": "Revision",
+          "edit": "Change operational switch",
+          "choice": "Override choice",
+          "inherit": "Inherit deployment default",
+          "on": "On",
+          "off": "Off",
+          "reason": "Reason for change",
+          "save": "Save override",
+          "saving": "Saving…",
+          "refresh": "Refresh current state",
+          "timingTitle": "When changes take effect",
+          "timing": "Saved changes apply to new server requests. Navigate or refresh to load current page controls; existing pages receive no pushed update. The server checks admission independently of the displayed state.",
+          "notReadyHelp": "Choosing On cannot supply missing or invalid provider settings. Review External services; Turnstile also respects test mode.",
+          "saved": "Override saved. Refreshing current state and history.",
+          "conflict": "Another administrator changed this switch. Your draft was not saved. Refresh current state before choosing again.",
+          "invalid": "The switch change is invalid. Refresh current state and check the choice and reason.",
+          "unknownResult": "The save result could not be confirmed. The change may already be saved. Refresh current state and history before submitting again.",
+          "unavailableTitle": "Operational state is unavailable",
+          "unavailable": "Current switches and history could not be loaded. No deployment fallback is shown as live state. Refresh to read durable state before making a change.",
+          "updated": "Updated by {actor} · {date}",
+          "historyTitle": "Recent switch changes",
+          "historyDescription": "Most recent {count, number} changes across all switches, newest first. Reasons and actor IDs are recorded as submitted.",
+          "noHistory": "No switch changes have been recorded.",
+          "changed": "{previous} → {next}",
+          "features": {
+            "apiKeys": {
+              "title": "API keys",
+              "effect": "Pause API key authentication, creation and scope changes across REST and MCP. Browser inspection and revocation remain available. Re-enabling resumes keys that remain live; revocation is permanent."
+            },
+            "googleLogin": {
+              "title": "Google login",
+              "effect": "Allow new Google sign-ins when OAuth credentials are ready. Turning this off keeps existing sessions and password sign-in available."
+            },
+            "turnstile": {
+              "title": "Turnstile verification",
+              "effect": "Require captcha verification when configured. Test mode still bypasses verification even when On is requested."
+            },
+            "billingCheckout": {
+              "title": "New billing checkout",
+              "effect": "Control admission to new checkout. Turning this off keeps webhooks, settlement, renewals, subscription management, cancellations and recovery running."
+            },
+            "githubLogin": {
+              "title": "GitHub login",
+              "effect": "Allow new GitHub sign-ins and account linking when OAuth credentials are ready. Turning this off keeps existing account associations and sessions."
+            },
+            "oidcLogin": {
+              "title": "OIDC login",
+              "effect": "Allow sign-in and account linking through the single configured OIDC provider when its configuration is ready. Turning this off keeps existing account associations and sessions."
+            }
+          },
+          "historyFeature": "Switch",
+          "historyChange": "Change",
+          "historyActor": "Administrator ID",
+          "historyTime": "Changed at"
+        },
+        "groups": {
+          "auth": "Authentication",
+          "github-auth": "GitHub sign-in",
+          "oidc": "OpenID Connect sign-in",
+          "setup": "Setup inputs",
+          "cloudflare": "Cloudflare account and deployment",
+          "storage": "External storage clients",
+          "turnstile": "Turnstile verification",
+          "site": "Site identity",
+          "cms": "CMS services",
+          "google": "Google sign-in",
+          "billing": "Stripe billing",
+          "email": "Email delivery",
+          "testing": "Testing",
+          "features": "Deployment switch defaults",
+          "other": "Other settings",
+          "resources": "External resource locations",
+          "analytics": "Google Analytics",
+          "proxy": "Local proxy"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "Client": {
+    "Admin": {
+      "DatabaseScenarios": {
+        "team-members": {
+          "title": "Miembros del equipo y usuarios",
+          "description": "Inspeccione en una lectura los miembros del equipo, sus usuarios e invitadores opcionales.",
+          "whenToUse": "Para entender las membresías y distinguir los roles de miembro e invitador.",
+          "resultDescription": "Cada fila es una membresía, incluidas las inactivas, ordenada por su ID. El usuario miembro es obligatorio; el invitador puede ser nulo. Se devuelven como máximo {maxRows, number} filas.",
+          "emptyDescription": "No hay membresías que coincidan con este equipo."
+        },
+        "scheduled-jobs": {
+          "title": "Tareas programadas pendientes",
+          "description": "Consulta las tareas D1 pendientes de envío a la cola.",
+          "whenToUse": "Úsalo cuando una acción programada se retrase o no llegue a la cola.",
+          "resultDescription": "Cada fila es una tarea D1 pendiente, ordenada por runAt. Al enviarse se elimina: no es el contenido de la cola ni el historial de ejecución. Se omite el payload.",
+          "emptyDescription": "No hay tareas D1 pendientes con estos filtros; no incluye tareas enviadas ni resultados de ejecución."
+        },
+        "billing-balances": {
+          "title": "Saldos efectivos del espacio",
+          "description": "Consulta los saldos efectivos de la cuenta del espacio.",
+          "whenToUse": "Úsalo para revisar crédito disponible, fondos retenidos y consumo sin ejecutar recuperación.",
+          "resultDescription": "Cada fila representa una dimensión de saldo del espacio. El libro mayor aplica vigencia, caducidad, revocaciones, retenciones y límites de cuota. Las cuentas de recursos son independientes. Máximo {maxRows, number} dimensiones.",
+          "emptyDescription": "No hay dimensiones de saldo en esta cuenta; las cuentas de recursos independientes no se incluyen."
+        },
+        "billing-fulfillments": {
+          "title": "Diagnóstico de entregas",
+          "description": "Consulta estados y códigos de error originales sin reintentar entregas.",
+          "whenToUse": "Úsalo si una compra pagada o una concesión manual no produjo el efecto esperado.",
+          "resultDescription": "Cada fila es una entrega del espacio o de sus recursos. El intervalo filtra createdAt en milisegundos UTC. code es el código de error; reason es el motivo original de la concesión.",
+          "emptyDescription": "No hay entregas con este espacio, estado e intervalo de creación."
+        },
+        "feature-changes": {
+          "title": "Cambios de funciones",
+          "description": "Consulta los cambios recientes de los operadores en las funciones declaradas.",
+          "whenToUse": "Úsalo para identificar quién cambió una anulación y por qué, incluido volver al valor del despliegue.",
+          "resultDescription": "Lee los {historyLimit, number} cambios globales más recientes y después filtra por clave. null significa heredar el valor del despliegue, no desactivar. Al alcanzar el límite puede haber cambios anteriores.",
+          "emptyDescription": "No hay cambios coincidentes en los últimos {historyLimit, number} registros globales; puede haber coincidencias anteriores."
+        },
+        "parameters": {
+          "teamId": {
+            "label": "ID del equipo",
+            "description": "Identificador exacto y obligatorio del equipo."
+          },
+          "workspaceId": {
+            "label": "ID del espacio",
+            "description": "Identificador exacto obligatorio. Saldos: cuenta del espacio; entregas: también sus recursos."
+          },
+          "type": {
+            "label": "Tipo de tarea",
+            "description": "Tipo de tarea declarado opcional. Vacío incluye todos."
+          },
+          "from": {
+            "label": "Desde (incluido)",
+            "description": "Fecha ISO con zona horaria. Filtra runAt en tareas y createdAt en entregas."
+          },
+          "until": {
+            "label": "Hasta (excluido)",
+            "description": "Fecha ISO con zona horaria posterior a desde. Límite superior exclusivo."
+          },
+          "limit": {
+            "label": "Límite de filas",
+            "description": "Entero de 1 a {maxRows, number}; por defecto {defaultRows, number}. Una fila adicional indica truncamiento."
+          },
+          "status": {
+            "label": "Estado de entrega",
+            "description": "Estado original opcional; vacío incluye todos."
+          },
+          "key": {
+            "label": "Clave de función",
+            "description": "Clave declarada opcional, filtrada entre los últimos {historyLimit, number} cambios globales."
+          },
+          "userId": {
+            "label": "ID de usuario",
+            "description": "Propietario exacto y obligatorio de los recibos personales."
+          },
+          "unreadOnly": {
+            "label": "Solo sin leer",
+            "description": "El valor true limita la consulta a recibos sin fecha de lectura."
+          },
+          "beforeAt": {
+            "label": "Antes de la fecha de publicación",
+            "description": "Fecha ISO opcional; debe acompañarse del ID de publicación."
+          },
+          "beforeId": {
+            "label": "Antes del ID de publicación",
+            "description": "ID de publicación opcional; debe indicarse junto con la fecha del cursor."
+          }
+        },
+        "columns": {
+          "inviterEmail": {
+            "label": "Correo del invitador",
+            "description": "Correo del invitador opcional; nulo si no existe."
+          },
+          "inviterUserId": {
+            "label": "ID del usuario invitador",
+            "description": "Clave primaria del invitador opcional; nula si no existe."
+          },
+          "memberEmail": {
+            "label": "Correo del miembro",
+            "description": "Correo del usuario con rol de miembro."
+          },
+          "memberUserId": {
+            "label": "ID del usuario miembro",
+            "description": "Clave primaria del usuario con rol de miembro."
+          },
+          "roleId": {
+            "label": "ID del rol",
+            "description": "Referencia opcional al rol del equipo."
+          },
+          "isActive": {
+            "label": "Membresía activa",
+            "description": "Indica si la membresía está activa; se incluyen las inactivas."
+          },
+          "membershipInvitedBy": {
+            "label": "Referencia del invitador",
+            "description": "Referencia opcional al usuario invitador guardada en la membresía."
+          },
+          "membershipUserId": {
+            "label": "ID del usuario de la membresía",
+            "description": "Referencia al usuario miembro guardada en la membresía."
+          },
+          "membershipTeamId": {
+            "label": "ID del equipo de la membresía",
+            "description": "Referencia al equipo almacenada en la membresía."
+          },
+          "membershipId": {
+            "label": "ID de membresía",
+            "description": "Clave primaria del registro de membresía."
+          },
+          "teamName": {
+            "label": "Nombre del equipo",
+            "description": "Nombre del equipo unido."
+          },
+          "teamId": {
+            "label": "ID del equipo",
+            "description": "Clave primaria del equipo unido."
+          },
+          "id": {
+            "label": "ID del registro",
+            "description": "Identificador original del registro."
+          },
+          "type": {
+            "label": "Tipo de tarea",
+            "description": "Tipo de tarea programada declarado."
+          },
+          "dedupeKey": {
+            "label": "Clave de deduplicación",
+            "description": "Identidad de deduplicación dentro del tipo."
+          },
+          "runAt": {
+            "label": "Hora programada",
+            "description": "ISO UTC; scheduled_job almacena segundos Unix."
+          },
+          "createdAt": {
+            "label": "Creado",
+            "description": "ISO UTC; scheduled_job almacena segundos Unix."
+          },
+          "updatedAt": {
+            "label": "Actualizado",
+            "description": "ISO UTC; scheduled_job almacena segundos Unix."
+          },
+          "kind": {
+            "label": "Tipo de saldo",
+            "description": "Dimensión de crédito o cuota por período."
+          },
+          "definitionId": {
+            "label": "ID de definición",
+            "description": "Identificador original de cartera o derecho."
+          },
+          "revision": {
+            "label": "Revisión",
+            "description": "Revisión de definición de saldo o cambio de función."
+          },
+          "unit": {
+            "label": "Unidad",
+            "description": "Unidad contable entera de la definición."
+          },
+          "available": {
+            "label": "Disponible",
+            "description": "Cantidad utilizable tras vigencia y límites de cuota."
+          },
+          "held": {
+            "label": "Retenido",
+            "description": "Cantidad reservada pendiente de liquidación."
+          },
+          "consumed": {
+            "label": "Consumido",
+            "description": "Consumo confirmado de esta dimensión."
+          },
+          "periodStart": {
+            "label": "Inicio del período",
+            "description": "ISO UTC desde milisegundos; null si no tiene período."
+          },
+          "periodEnd": {
+            "label": "Fin del período",
+            "description": "Fin exclusivo en ISO UTC; null sin período."
+          },
+          "nextExpiry": {
+            "label": "Próxima caducidad",
+            "description": "Próxima caducidad utilizable en ISO UTC; null si no existe."
+          },
+          "workspaceId": {
+            "label": "ID del espacio",
+            "description": "Espacio propietario de la entrega original."
+          },
+          "resourceKind": {
+            "label": "Tipo de recurso",
+            "description": "Tipo de cuenta de recurso; null para la cuenta del espacio."
+          },
+          "resourceId": {
+            "label": "ID del recurso",
+            "description": "Identificador de cuenta de recurso; null para la cuenta del espacio."
+          },
+          "sourceId": {
+            "label": "ID de origen",
+            "description": "Compra original u origen de la concesión administrativa."
+          },
+          "status": {
+            "label": "Estado",
+            "description": "Estado original de entrega; la consulta no lo modifica."
+          },
+          "code": {
+            "label": "Código de error",
+            "description": "Código de error registrado; null si no hay código."
+          },
+          "packageId": {
+            "label": "ID del paquete",
+            "description": "Identificador de definición del paquete original."
+          },
+          "packageRevision": {
+            "label": "Revisión del paquete",
+            "description": "Revisión conservada del paquete original."
+          },
+          "effectId": {
+            "label": "ID del efecto",
+            "description": "Identificador original del efecto dentro del paquete."
+          },
+          "startsAt": {
+            "label": "Inicio de vigencia",
+            "description": "Inicio del efecto en ISO UTC convertido de milisegundos."
+          },
+          "expiresAt": {
+            "label": "Caducidad",
+            "description": "Fin del efecto en ISO UTC; null indica que no tiene fin fijo."
+          },
+          "grantId": {
+            "label": "ID de concesión",
+            "description": "Identificador emitido; null si no se emitió."
+          },
+          "reason": {
+            "label": "Motivo",
+            "description": "Motivo original de la concesión o del cambio; no es un código de error."
+          },
+          "key": {
+            "label": "Clave de función",
+            "description": "Identificador de función declarada."
+          },
+          "previousValue": {
+            "label": "Anulación anterior",
+            "description": "Valor booleano anterior; null hereda el despliegue."
+          },
+          "value": {
+            "label": "Nueva anulación",
+            "description": "Nuevo valor booleano; null hereda el despliegue."
+          },
+          "actorId": {
+            "label": "ID del actor",
+            "description": "Identidad administrativa conservada tras eliminar la cuenta."
+          },
+          "changedAt": {
+            "label": "Fecha del cambio",
+            "description": "Marca ISO UTC almacenada como texto."
+          },
+          "notificationId": {
+            "label": "ID de notificación",
+            "description": "Identidad de la notificación publicada e inmutable."
+          },
+          "category": {
+            "label": "Categoría",
+            "description": "Categoría original de la notificación."
+          },
+          "recipientCount": {
+            "label": "Destinatarios",
+            "description": "Número de destinatarios fijado en la publicación atómica."
+          },
+          "readAt": {
+            "label": "Fecha de lectura",
+            "description": "Primera lectura; null indica que no se ha leído."
+          },
+          "receiptNotificationId": {
+            "label": "Notificación del recibo",
+            "description": "Identidad de la publicación del recibo personal."
+          },
+          "receiptUserId": {
+            "label": "Propietario del recibo",
+            "description": "Identidad del usuario propietario del recibo."
+          },
+          "publishedAt": {
+            "label": "Fecha de publicación",
+            "description": "Fecha UTC de publicación de la notificación completada."
+          }
+        },
+        "errors": {
+          "forbidden": "Se requiere una sesión de navegador de administrador.",
+          "origin": "No se permiten consultas entre orígenes.",
+          "contentType": "Se esperaba application/json.",
+          "tooLarge": "La solicitud es demasiado grande.",
+          "invalid": "Escenario o parámetros no válidos. Revisa los valores obligatorios, fechas ISO y límites.",
+          "failed": "No se pudo consultar el escenario. Inténtalo de nuevo."
+        },
+        "notification-inbox": {
+          "title": "Bandeja de notificaciones",
+          "description": "Inspecciona los recibos visibles de un usuario con la misma consulta de su bandeja personal.",
+          "whenToUse": "Para diagnosticar visibilidad, estado de lectura y límites de paginación.",
+          "resultDescription": "Cada fila representa una notificación publicada y vigente con su recibo personal. El orden es descendente por fecha de publicación e ID. Se omite el contenido. Se devuelven hasta {maxRows, number} filas.",
+          "emptyDescription": "No hay notificaciones visibles para este usuario, filtro de lectura y límite de paginación."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+@use "sass:map";
+@use "../../../styles/content/code-highlighting.tokens" as highlighting;
+
+.tiptap.ProseMirror {
+  --tt-codeblock-bg: #f6f8fa;
+  --tt-codeblock-text: #24292f;
+  --tt-inline-code-size: 0.875em;
+  --tt-inline-code-leading: 1.4;
+  --tt-inline-code-padding: 0.1em 0.2em;
+  --tt-codeblock-size: 0.95rem;
+  // Preserve elliptical corners when the root font size differs from 16px.
+  --tt-code-radius: 6px / 0.375rem;
+  --tt-code-diff-deletion: #{map.get(highlighting.$hljs-light, deletion)};
+  --tt-code-diff-deletion-bg: #{map.get(highlighting.$hljs-light, deletion-bg)};
+  --tt-code-diff-addition: #{map.get(highlighting.$hljs-light, addition)};
+  --tt-code-diff-addition-bg: #{map.get(highlighting.$hljs-light, addition-bg)};
+
+  .dark & {
+    --tt-codeblock-bg: #0d1117;
+    --tt-codeblock-text: #{map.get(highlighting.$hljs-dark, subst)};
+    // The node's legacy diff palette precedes the shared content highlighter.
+    --tt-code-diff-deletion: #ffa198;
+    --tt-code-diff-deletion-bg: #490202;
+    --tt-code-diff-addition: #{map.get(highlighting.$hljs-dark, name)};
+    --tt-code-diff-addition-bg: #04260f;
+  }
+}

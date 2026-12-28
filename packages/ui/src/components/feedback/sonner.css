@@ -1,0 +1,6 @@
+@import "./sonner.tokens.css";
+
+.toaster[data-sonner-toaster][data-sonner-theme="light"] {
+  --success-text: var(--toast-success-foreground);
+  --error-text: var(--error-foreground);
+}

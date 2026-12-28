@@ -1,0 +1,50 @@
+{
+  "Client": {
+    "Admin": {
+      "OAuthApps": {
+        "metaTitle": "Apps OAuth | Admin",
+        "breadcrumbAdmin": "Administración",
+        "breadcrumbOAuthApps": "Apps de OAuth",
+        "metaDescription": "Revisa, verifica y elimina clientes OAuth registrados",
+        "title": "Apps OAuth",
+        "description": "Revisa cada ID de cliente por separado; los nombres o redirecciones coincidentes nunca se fusionan ni reciben confianza automáticamente. Para integraciones estables se prefieren las identidades mediante documento de metadatos o emitidas por un operador. Los registros dinámicos verificados se renuevan mientras sigan aprobados.",
+        "columnName": "Nombre",
+        "columnClientId": "ID de cliente",
+        "columnSource": "Origen",
+        "columnVerified": "Estado",
+        "columnCreated": "Creada",
+        "columnLastRenewed": "Última renovación",
+        "sourceCimd": "Documento de metadatos (preferido)",
+        "sourceDcr": "Registro dinámico (alternativa)",
+        "sourcePortal": "Emitido por operador (preferido)",
+        "sourceUnknown": "Heredado / desconocido",
+        "verified": "Verificada",
+        "unverified": "Sin verificar",
+        "unnamed": "App sin nombre",
+        "never": "Nunca",
+        "notApplicable": "No aplicable",
+        "actions": "Acciones",
+        "openMenu": "Abrir menú",
+        "copyClientId": "Copiar ID de cliente",
+        "verifyAction": "Marcar como verificada",
+        "unverifyAction": "Quitar verificación",
+        "deleteAction": "Eliminar app y revocar accesos",
+        "loading": "Cargando...",
+        "loadError": "No se pudieron cargar las apps OAuth",
+        "empty": "No se encontraron apps OAuth",
+        "itemSingular": "app",
+        "itemPlural": "apps",
+        "toastVerifySuccess": "Verificación actualizada",
+        "toastVerifyError": "No se pudo actualizar la verificación",
+        "toastDeleteSuccess": "App eliminada y accesos revocados",
+        "toastDeleteError": "No se pudo eliminar la app",
+        "cancel": "Cancelar",
+        "retry": "Reintentar",
+        "verificationMeaning": "La verificación controla los permisos ofrecidos durante el consentimiento. Los registros dinámicos verificados pueden renovarse; los nombres y las redirecciones no establecen confianza.",
+        "verifyConsequence": "Se ofrecerán a este cliente los permisos de clientes verificados durante el consentimiento. Un registro dinámico verificado puede renovarse mientras siga aprobado. Los tokens existentes no amplían sus permisos.",
+        "unverifyConsequence": "El consentimiento futuro usará los permisos de clientes no verificados. La renovación del registro dinámico deja de estar aprobada. Este cambio no revoca los tokens existentes.",
+        "deleteConsequence": "Elimina este cliente y revoca todas sus autorizaciones y tokens, de todos los usuarios. No se puede deshacer."
+      }
+    }
+  }
+}

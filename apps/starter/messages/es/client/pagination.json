@@ -1,0 +1,12 @@
+{
+  "Client": {
+    "Pagination": {
+      "navAria": "Paginación",
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "previousAria": "Ir a la página anterior",
+      "nextAria": "Ir a la página siguiente",
+      "morePages": "Más páginas"
+    }
+  }
+}

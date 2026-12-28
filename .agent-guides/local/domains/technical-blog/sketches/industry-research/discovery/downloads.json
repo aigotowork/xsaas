@@ -1,0 +1,282 @@
+[
+  {
+    "source": "gmchande/explorable-skills",
+    "revision": "0d677335f2241c95b243d4dcbf4508c8c087fde9",
+    "path": "skills/explorable/SKILL.md",
+    "local": "sources/explorable/skills/explorable/SKILL.md",
+    "bytes": 18994,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/gmchande/explorable-skills/0d677335f2241c95b243d4dcbf4508c8c087fde9/skills/explorable/SKILL.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "gmchande/explorable-skills",
+    "revision": "0d677335f2241c95b243d4dcbf4508c8c087fde9",
+    "path": "skills/explorable/primitives.md",
+    "local": "sources/explorable/skills/explorable/primitives.md",
+    "bytes": 7937,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/gmchande/explorable-skills/0d677335f2241c95b243d4dcbf4508c8c087fde9/skills/explorable/primitives.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "gmchande/explorable-skills",
+    "revision": "0d677335f2241c95b243d4dcbf4508c8c087fde9",
+    "path": "skills/explorable/writing.md",
+    "local": "sources/explorable/skills/explorable/writing.md",
+    "bytes": 9752,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/gmchande/explorable-skills/0d677335f2241c95b243d4dcbf4508c8c087fde9/skills/explorable/writing.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "gmchande/explorable-skills",
+    "revision": "0d677335f2241c95b243d4dcbf4508c8c087fde9",
+    "path": "skills/explorable/aesthetics.md",
+    "local": "sources/explorable/skills/explorable/aesthetics.md",
+    "bytes": 4714,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/gmchande/explorable-skills/0d677335f2241c95b243d4dcbf4508c8c087fde9/skills/explorable/aesthetics.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "gmchande/explorable-skills",
+    "revision": "0d677335f2241c95b243d4dcbf4508c8c087fde9",
+    "path": "LICENSE.txt",
+    "local": "sources/explorable/LICENSE.txt",
+    "bytes": 1070,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/gmchande/explorable-skills/0d677335f2241c95b243d4dcbf4508c8c087fde9/LICENSE.txt",
+    "read": "license identified; verbatim notice retained"
+  },
+  {
+    "source": "anthropics/knowledge-work-plugins",
+    "revision": "d900840716eb262e1feb17c6f4406c9ce0e06bcf",
+    "path": "data/skills/data-visualization/SKILL.md",
+    "local": "sources/visualization/data/skills/data-visualization/SKILL.md",
+    "bytes": 11051,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/d900840716eb262e1feb17c6f4406c9ce0e06bcf/data/skills/data-visualization/SKILL.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "anthropics/knowledge-work-plugins",
+    "revision": "d900840716eb262e1feb17c6f4406c9ce0e06bcf",
+    "path": "LICENSE",
+    "local": "sources/visualization/LICENSE",
+    "bytes": 11607,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/d900840716eb262e1feb17c6f4406c9ce0e06bcf/LICENSE",
+    "read": "license identified; verbatim notice retained"
+  },
+  {
+    "source": "calesthio/generative-media-skills",
+    "revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+    "path": "skills/production/content-formats/saas-product-demo-production/SKILL.md",
+    "local": "sources/demo-production/skills/production/content-formats/saas-product-demo-production/SKILL.md",
+    "bytes": 36956,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/calesthio/generative-media-skills/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/saas-product-demo-production/SKILL.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "calesthio/generative-media-skills",
+    "revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+    "path": "skills/production/content-formats/saas-product-demo-production/EVAL.md",
+    "local": "sources/demo-production/skills/production/content-formats/saas-product-demo-production/EVAL.md",
+    "bytes": 13185,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/calesthio/generative-media-skills/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/saas-product-demo-production/EVAL.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "calesthio/generative-media-skills",
+    "revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+    "path": "skills/production/creative-direction/storyboard-previsualization/SKILL.md",
+    "local": "sources/demo-production/skills/production/creative-direction/storyboard-previsualization/SKILL.md",
+    "bytes": 24009,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/calesthio/generative-media-skills/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/creative-direction/storyboard-previsualization/SKILL.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "calesthio/generative-media-skills",
+    "revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+    "path": "skills/production/creative-direction/storyboard-previsualization/EVAL.md",
+    "local": "sources/demo-production/skills/production/creative-direction/storyboard-previsualization/EVAL.md",
+    "bytes": 12257,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/calesthio/generative-media-skills/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/creative-direction/storyboard-previsualization/EVAL.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "calesthio/generative-media-skills",
+    "revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+    "path": "LICENSE",
+    "local": "sources/demo-production/LICENSE",
+    "bytes": 1093,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/calesthio/generative-media-skills/8c85352d5d75d4dcbe58480bd138e37b9742bab1/LICENSE",
+    "read": "license identified; verbatim notice retained"
+  },
+  {
+    "source": "adithya-s-k/manim_skill",
+    "revision": "cef045011722d285692e3381d12d4d637da56e18",
+    "path": "skills/manim-composer/SKILL.md",
+    "local": "sources/manim-composer/skills/manim-composer/SKILL.md",
+    "bytes": 4700,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/adithya-s-k/manim_skill/cef045011722d285692e3381d12d4d637da56e18/skills/manim-composer/SKILL.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "adithya-s-k/manim_skill",
+    "revision": "cef045011722d285692e3381d12d4d637da56e18",
+    "path": "skills/manim-composer/references/narrative-patterns.md",
+    "local": "sources/manim-composer/skills/manim-composer/references/narrative-patterns.md",
+    "bytes": 3535,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/adithya-s-k/manim_skill/cef045011722d285692e3381d12d4d637da56e18/skills/manim-composer/references/narrative-patterns.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "adithya-s-k/manim_skill",
+    "revision": "cef045011722d285692e3381d12d4d637da56e18",
+    "path": "skills/manim-composer/references/visual-techniques.md",
+    "local": "sources/manim-composer/skills/manim-composer/references/visual-techniques.md",
+    "bytes": 5599,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/adithya-s-k/manim_skill/cef045011722d285692e3381d12d4d637da56e18/skills/manim-composer/references/visual-techniques.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "adithya-s-k/manim_skill",
+    "revision": "cef045011722d285692e3381d12d4d637da56e18",
+    "path": "skills/manim-composer/references/scene-examples.md",
+    "local": "sources/manim-composer/skills/manim-composer/references/scene-examples.md",
+    "bytes": 5526,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/adithya-s-k/manim_skill/cef045011722d285692e3381d12d4d637da56e18/skills/manim-composer/references/scene-examples.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "adithya-s-k/manim_skill",
+    "revision": "cef045011722d285692e3381d12d4d637da56e18",
+    "path": "skills/manim-composer/templates/scenes-template.md",
+    "local": "sources/manim-composer/skills/manim-composer/templates/scenes-template.md",
+    "bytes": 3454,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/adithya-s-k/manim_skill/cef045011722d285692e3381d12d4d637da56e18/skills/manim-composer/templates/scenes-template.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "adithya-s-k/manim_skill",
+    "revision": "cef045011722d285692e3381d12d4d637da56e18",
+    "path": "LICENSE",
+    "local": "sources/manim-composer/LICENSE",
+    "bytes": 1100,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/adithya-s-k/manim_skill/cef045011722d285692e3381d12d4d637da56e18/LICENSE",
+    "read": "license identified; verbatim notice retained"
+  },
+  {
+    "source": "riekelt/technical-writer",
+    "revision": "85e53729dd959a2795d593d6769068e342cf3486",
+    "path": "plugins/technical-writer/skills/technical-writing/SKILL.md",
+    "local": "sources/technical-writing/plugins/technical-writer/skills/technical-writing/SKILL.md",
+    "bytes": 9955,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/riekelt/technical-writer/85e53729dd959a2795d593d6769068e342cf3486/plugins/technical-writer/skills/technical-writing/SKILL.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "riekelt/technical-writer",
+    "revision": "85e53729dd959a2795d593d6769068e342cf3486",
+    "path": "plugins/technical-writer/skills/technical-writing/references/truth.md",
+    "local": "sources/technical-writing/plugins/technical-writer/skills/technical-writing/references/truth.md",
+    "bytes": 6391,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/riekelt/technical-writer/85e53729dd959a2795d593d6769068e342cf3486/plugins/technical-writer/skills/technical-writing/references/truth.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "riekelt/technical-writer",
+    "revision": "85e53729dd959a2795d593d6769068e342cf3486",
+    "path": "plugins/technical-writer/skills/technical-writing/references/style.md",
+    "local": "sources/technical-writing/plugins/technical-writer/skills/technical-writing/references/style.md",
+    "bytes": 9522,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/riekelt/technical-writer/85e53729dd959a2795d593d6769068e342cf3486/plugins/technical-writer/skills/technical-writing/references/style.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "riekelt/technical-writer",
+    "revision": "85e53729dd959a2795d593d6769068e342cf3486",
+    "path": "plugins/technical-writer/skills/reviewing-technical-prose/SKILL.md",
+    "local": "sources/technical-writing/plugins/technical-writer/skills/reviewing-technical-prose/SKILL.md",
+    "bytes": 7051,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/riekelt/technical-writer/85e53729dd959a2795d593d6769068e342cf3486/plugins/technical-writer/skills/reviewing-technical-prose/SKILL.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "riekelt/technical-writer",
+    "revision": "85e53729dd959a2795d593d6769068e342cf3486",
+    "path": "LICENSE",
+    "local": "sources/technical-writing/LICENSE",
+    "bytes": 1064,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/riekelt/technical-writer/85e53729dd959a2795d593d6769068e342cf3486/LICENSE",
+    "read": "license identified; verbatim notice retained"
+  },
+  {
+    "source": "calesthio/generative-media-skills",
+    "revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+    "path": "skills/production/creative-direction/visual-style-direction/SKILL.md",
+    "local": "sources/demo-production/skills/production/creative-direction/visual-style-direction/SKILL.md",
+    "bytes": 41569,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/calesthio/generative-media-skills/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/creative-direction/visual-style-direction/SKILL.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "calesthio/generative-media-skills",
+    "revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+    "path": "skills/production/post-production/still-image-retouching-finishing/SKILL.md",
+    "local": "sources/demo-production/skills/production/post-production/still-image-retouching-finishing/SKILL.md",
+    "bytes": 36258,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/calesthio/generative-media-skills/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/post-production/still-image-retouching-finishing/SKILL.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "calesthio/generative-media-skills",
+    "revision": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+    "path": "skills/production/content-formats/screen-demo-production/SKILL.md",
+    "local": "sources/demo-production/skills/production/content-formats/screen-demo-production/SKILL.md",
+    "bytes": 13817,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/calesthio/generative-media-skills/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/screen-demo-production/SKILL.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "op7418/humanizer-zh",
+    "revision": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+    "path": "SKILL.md",
+    "local": "sources/humanizer-zh/SKILL.md",
+    "bytes": 20527,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/op7418/humanizer-zh/f4518a8eab97b8bfebc66a89d34320a89bef6930/SKILL.md",
+    "read": "complete; static only"
+  },
+  {
+    "source": "op7418/humanizer-zh",
+    "revision": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+    "path": "LICENSE",
+    "local": "sources/humanizer-zh/LICENSE",
+    "bytes": 1063,
+    "retrieved": "2026-11-04",
+    "url": "https://raw.githubusercontent.com/op7418/humanizer-zh/f4518a8eab97b8bfebc66a89d34320a89bef6930/LICENSE",
+    "read": "license identified; verbatim notice retained"
+  }
+]

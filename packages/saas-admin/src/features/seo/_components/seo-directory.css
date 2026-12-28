@@ -1,0 +1,6 @@
+.ant-typography a.seo-directory-help-link,
+.ant-typography a.seo-directory-help-link:hover,
+.ant-typography a.seo-directory-help-link:focus,
+.ant-typography a.seo-directory-help-link:active {
+  text-decoration: underline;
+}

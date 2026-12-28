@@ -1,0 +1,1200 @@
+{
+  "version": 1,
+  "sourceLocale": "en",
+  "baseline": {
+    "kind": "imported",
+    "reason": "Imported existing Fieldnotes notes copy and main native shell and email catalogs; no human translation approval."
+  },
+  "entries": {
+    "Client.Admin.Billing.title": {
+      "source": "Billing",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.admin": {
+      "source": "Admin",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.cancel": {
+      "source": "Return",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.collapseMenu": {
+      "source": "Collapse navigation",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.commercialOperations": {
+      "source": "Commerce",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.communicationsAndSupport": {
+      "source": "Support",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.contentAndDiscovery": {
+      "source": "Workspace content",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.customersAndAccess": {
+      "source": "People and access",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.entryLoadError": {
+      "source": "This administration view is unavailable.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.entryNotFound": {
+      "source": "This administration view was not found.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.expandMenu": {
+      "source": "Expand navigation",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.navigation": {
+      "source": "Administration navigation",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.openMenu": {
+      "source": "Open menu",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.panel": {
+      "source": "Library administration",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.platformAndDevelopment": {
+      "source": "Platform",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Admin.Shell.retry": {
+      "source": "Retry",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.backToLogin": {
+      "source": "Back to login",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.backToSignIn": {
+      "source": "Back to sign in",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.connectingProvider": {
+      "source": "Connecting to {provider}…",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.emailDescription": {
+      "source": "Enter the email address for your account.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.emailLabel": {
+      "source": "Email",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.emailPlaceholder": {
+      "source": "Email address",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.errorCaptcha": {
+      "source": "Please complete the captcha",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.errorEmailAlreadyVerified": {
+      "source": "Email is already verified",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.genericError": {
+      "source": "Something went wrong",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.linkProvider": {
+      "source": "Link {provider}",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.or": {
+      "source": "Or",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.passwordDescription": {
+      "source": "Enter the password you use to sign in.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.passwordPlaceholder": {
+      "source": "Password",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.signIn": {
+      "source": "Sign In",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.signInWithProvider": {
+      "source": "Sign in with {provider}",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.signUpWithProvider": {
+      "source": "Sign up with {provider}",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.socialAccountNotLinked": {
+      "source": "An account with this email already exists. Sign in with your existing method, then link this provider in Security settings.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.socialCallbackError": {
+      "source": "Sign-in was cancelled or could not be completed. Try again or use another sign-in method.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.socialLinkConflict": {
+      "source": "This provider account cannot be linked to your account. Use a different provider account or sign in with your existing method.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.Common.socialStartError": {
+      "source": "Could not connect to {provider}. Check your connection and try again.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignIn.errorAccountSuspended": {
+      "source": "This account is suspended. Contact support.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignIn.errorEmailNotVerified": {
+      "source": "Verify your email before signing in.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignIn.errorInvalidCredentials": {
+      "source": "The email or password is incorrect.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.agreementPrefix": {
+      "source": "By signing up, you agree to our",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.and": {
+      "source": "and",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.createAccountWithPassword": {
+      "source": "Create Account with Password",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.errorEmailNotAllowed": {
+      "source": "This email address cannot be used to register.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.errorEmailTaken": {
+      "source": "Email already taken",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.firstNamePlaceholder": {
+      "source": "First Name",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.hasAccountPrompt": {
+      "source": "Already have an account?",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.heading": {
+      "source": "Create your account",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.lastNamePlaceholder": {
+      "source": "Last Name",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.meta.description": {
+      "source": "Create a new account",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.meta.title": {
+      "source": "Sign Up",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.privacyPolicy": {
+      "source": "Privacy Policy",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.signInLink": {
+      "source": "Sign in",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.termsOfService": {
+      "source": "Terms of Service",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.toastAccountCreated": {
+      "source": "Account created successfully",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.SignUp.toastCreatingAccount": {
+      "source": "Creating your account...",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.errorTokenNotFound": {
+      "source": "Verification token not found or expired",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.failedDescription": {
+      "source": "Failed to verify email",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.failedTitle": {
+      "source": "Verification failed",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.goToHome": {
+      "source": "Go to Home",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.meta.description": {
+      "source": "Verify your email address",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.meta.title": {
+      "source": "Verify Email",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.notFoundDescription": {
+      "source": "The verification link you clicked is invalid or has expired. This can happen if:",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.notFoundReasonAlreadyVerified": {
+      "source": "You've already verified your email",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.notFoundReasonExpired": {
+      "source": "The link has expired (verification links are valid for 24 hours)",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.notFoundReasonModified": {
+      "source": "The link was modified or is incomplete",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.notFoundTitle": {
+      "source": "Invalid Verification Link",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.requestDescription": {
+      "source": "Enter your email address to request a verification link.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.toastInvalidToken": {
+      "source": "Invalid verification token",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.toastVerifyFailed": {
+      "source": "Failed to verify email",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.toastVerifySuccess": {
+      "source": "Email verified successfully",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.toastVerifying": {
+      "source": "Verifying your email...",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.verifyingDescription": {
+      "source": "Please wait while we verify your email address...",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.VerifyEmail.verifyingTitle": {
+      "source": "Verifying Email",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Dashboard.Teams.errorNoAccountEmail": {
+      "source": "This account needs an email address to continue.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Dashboard.Teams.errorTeamNotFoundOrNotMember": {
+      "source": "This workspace is unavailable to your account.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Dashboard.Teams.errorUpdateSelectedTeam": {
+      "source": "The workspace selection could not be saved.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Docs.meta.description": {
+      "source": "Published practical field guides.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Docs.meta.title": {
+      "source": "Library guides",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Errors.emailVerificationRequired": {
+      "source": "Verify your email to continue.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Errors.invalidInput": {
+      "source": "Check the submitted values.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Errors.notAuthenticated": {
+      "source": "Sign in to continue.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Errors.notAuthorized": {
+      "source": "This operation is unavailable.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Errors.pageErrorTitle": {
+      "source": "This page is unavailable.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Errors.rateLimitExceeded": {
+      "source": "Too many requests. Try again in {minutes, number} minutes.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Errors.requiresBrowserSession": {
+      "source": "Sign in through this browser to continue.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Errors.retry": {
+      "source": "Retry",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Errors.retrying": {
+      "source": "Retrying…",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Errors.tooManyRequests": {
+      "source": "Too many requests. Try again later.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Errors.unexpected": {
+      "source": "The service is unavailable. Try again.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.body": {
+      "source": "Content",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.conflict": {
+      "source": "This note has changed. Reload it before saving.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.description": {
+      "source": "Notes for your personal workspace.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.discard": {
+      "source": "Discard changes",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.empty": {
+      "source": "No notes yet.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.name": {
+      "source": "Fieldnotes",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.newNote": {
+      "source": "New note",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.notFound": {
+      "source": "This note was not found.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.notes": {
+      "source": "My notes",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.reload": {
+      "source": "Reload",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.save": {
+      "source": "Save",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.saved": {
+      "source": "Note saved",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.signIn": {
+      "source": "Sign in",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.signOut": {
+      "source": "Sign out",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.title": {
+      "source": "Title",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.unsavedChanges": {
+      "source": "You have unsaved changes. Discard them?",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Settings.Nav.toastSignOutError": {
+      "source": "Sign out could not be confirmed.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Settings.Nav.toastSigningOut": {
+      "source": "Signing out…",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Sidebar.user.account": {
+      "source": "Account",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Sidebar.user.changeLanguage": {
+      "source": "Change language",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Sidebar.user.changeTheme": {
+      "source": "Change theme",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Sidebar.user.logOut": {
+      "source": "Log out",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.ThemeSwitch.dark": {
+      "source": "Dark",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.ThemeSwitch.light": {
+      "source": "Light",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.ThemeSwitch.system": {
+      "source": "System default",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Validation.emailMaxLength": {
+      "source": "Use at most {max, number} characters for your email.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Validation.invalidEmail": {
+      "source": "Enter a valid email address.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Validation.invalidNumber": {
+      "source": "Enter a number.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Validation.invalidString": {
+      "source": "Enter text.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Validation.maxLength": {
+      "source": "Use at most {max, number} characters.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Validation.minLength": {
+      "source": "Use at least {min, number} characters.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Validation.passwordMaxLength": {
+      "source": "Use at most {max, number} characters for your password.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Validation.passwordMinLength": {
+      "source": "Use at least {min, number} characters for your password.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Validation.required": {
+      "source": "Enter a value.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.Common.fallbackText": {
+      "source": "If you're having trouble with the button above, copy and paste this URL into your browser:",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.Common.footerText": {
+      "source": "This is an automated message from {siteDomain}. Please do not reply to this email.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.Common.greeting": {
+      "source": "Hi {username},",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.EmailVerification.buttonLabel": {
+      "source": "Verify Email Address",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.EmailVerification.fallbackText": {
+      "source": "If you didn't create an account on {siteDomain}, you can safely ignore this email.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.EmailVerification.intro": {
+      "source": "Thanks for signing up for {siteDomain}! We need to verify your email address to complete your registration. Please click the button below to verify your email address.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.EmailVerification.secondaryText": {
+      "source": "This verification link will expire in {expirationHours, plural, =1 {1 hour} other {# hours}}. After that, you'll need to request a new verification email.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.EmailVerification.subject": {
+      "source": "Verify your email for {siteDomain}",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.EmailVerification.title": {
+      "source": "Verify your {siteDomain} email",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.PasswordReset.buttonLabel": {
+      "source": "Reset Password",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.PasswordReset.footerText": {
+      "source": "This is an automated message from {siteDomain}. If you did not request this email, please ignore it or contact support if you have concerns.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.PasswordReset.intro": {
+      "source": "We received a request to reset your password for your {siteDomain} account. Click the button below to choose a new password. For security reasons, this link will expire in 1 hour.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.PasswordReset.secondaryText": {
+      "source": "If you didn't request this password reset, you can safely ignore this email. Your {siteDomain} account password will remain unchanged.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.PasswordReset.subject": {
+      "source": "Reset your password for {siteDomain}",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.PasswordReset.title": {
+      "source": "Reset your {siteDomain} password",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.TeamInvitation.buttonLabel": {
+      "source": "Accept Invitation",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.TeamInvitation.fallbackText": {
+      "source": "If you didn't expect to receive an invitation to this team, you can safely ignore this email.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.TeamInvitation.greeting": {
+      "source": "Hello,",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.TeamInvitation.intro": {
+      "source": "{inviterName} has invited you to join the \"{teamName}\" team on {siteDomain}.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.TeamInvitation.secondaryText": {
+      "source": "This invitation was sent to {recipientEmail}. If you don't have an account yet, you'll be able to create one when you accept the invitation.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.TeamInvitation.subject": {
+      "source": "You've been invited to join a team on {siteDomain}",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Emails.TeamInvitation.title": {
+      "source": "You've been invited to join a team on {siteDomain}",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.email": {
+      "source": "Email",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.password": {
+      "source": "Password",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.admin": {
+      "source": "Staff access",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.loading": {
+      "source": "Loading…",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.signingIn": {
+      "source": "Signing in…",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.failed": {
+      "source": "The request failed. Try again.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.cancel": {
+      "source": "Cancel",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.signUp": {
+      "source": "Create an account",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.verifyEmail": {
+      "source": "Verify email",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.checkEmail": {
+      "source": "Check your email for the verification link.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.confirmPassword": {
+      "source": "Confirm password",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.previousPage": {
+      "source": "Previous page",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.nextPage": {
+      "source": "Next page",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.firstName": {
+      "source": "First name",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.lastName": {
+      "source": "Last name",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Fieldnotes.invalidVerification": {
+      "source": "The verification link is invalid or expired.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.ResetPassword.errorInvalidToken": {
+      "source": "Invalid or expired reset token",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Auth.ResetPassword.errorTokenExpired": {
+      "source": "Reset token has expired",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Client.Dashboard.Teams.errorInvitationEmailNotAllowed": {
+      "source": "This email address cannot be used to register.",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Server.mailOutbound.invalid": {
+      "source": "Invalid email request",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Server.mailOutbound.conflict": {
+      "source": "This request key was already used for different content",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Server.mailOutbound.retired": {
+      "source": "The original request has expired",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Server.mailOutbound.unavailable": {
+      "source": "Email service is unavailable",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Server.mailOutbound.notFound": {
+      "source": "Email not found",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    },
+    "Server.mailOutbound.expired": {
+      "source": "This request has expired",
+      "revision": 1,
+      "accepted": {
+        "es": 1
+      }
+    }
+  }
+}

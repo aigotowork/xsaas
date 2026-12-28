@@ -1,0 +1,14 @@
+{
+  "Client": {
+    "Docs": {
+      "meta": {
+        "title": "Docs",
+        "description": "Guides and reference for setting up, building, and deploying the app.",
+        "groupDescriptionWithPreview": "{group} docs: {previews}.",
+        "groupDescription": "Browse documentation in {group}.",
+        "pageDescription": "Documentation for {title}",
+        "andMore": ", and more"
+      }
+    }
+  }
+}

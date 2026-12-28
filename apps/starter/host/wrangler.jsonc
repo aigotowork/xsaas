@@ -1,0 +1,118 @@
+{
+    "$schema": "../../../node_modules/wrangler/config-schema.json",
+    "name": "xsaas",
+    "main": "./worker-entrypoint.ts",
+    "workers_dev": false,
+    "preview_urls": true,
+    "routes": [],
+    "compatibility_date": "2026-08-03",
+    // `global_fetch_strictly_public` is required by the OAuth provider's CIMD support: client_id
+    // metadata documents are fetched from the public internet, never looped back into this Worker.
+    "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+    "assets": {
+      "directory": "../.build/host/client",
+      "binding": "ASSETS",
+      "not_found_handling": "none"
+    },
+    "images": {
+      "binding": "IMAGES"
+    },
+    "cache": {
+      "enabled": true,
+    },
+    "observability": {
+      "enabled": true,
+      // GA Measurement Protocol authenticates in the query string; keep it out of runtime traces.
+      "redact_query_string": true,
+      "logs": {
+        "enabled": true
+      },
+      "traces": {
+        "enabled": true,
+        "head_sampling_rate": 0.1,
+      },
+      "issues": {
+        "enabled": true
+      }
+    },
+    "upload_source_maps": true,
+    // A render makes several sequential D1 and KV round trips, so the trips cost more than the
+    // first hop from the user. Smart Placement runs the Worker near the D1 primary instead.
+    "placement": { "mode": "smart" },
+    "triggers": {
+      "crons": ["*/5 * * * *"]
+    },
+    "queues": {
+      "producers": [
+        {
+          "binding": "SCHEDULER_QUEUE",
+          "queue": "xsaas-scheduler"
+        }
+      ],
+      "consumers": [
+        {
+          "queue": "xsaas-scheduler",
+          "max_batch_size": 20,
+          "max_batch_timeout": 5,
+          "max_retries": 5,
+          "retry_delay": 60,
+          "dead_letter_queue": "xsaas-scheduler-dlq"
+        }
+      ]
+    },
+
+
+    "ai": {
+      "binding": "AI"
+    },
+    "vars": {
+        "APP_TEST_MODE": "false",
+        "FEATURE_TURNSTILE_ENABLED": "false",
+        // Admin icon picker only; a fork that self-hosts Iconify changes this one value.
+        "ICONIFY_API_ORIGIN": "https://api.iconify.design",
+        "EMAIL_FROM": "no-reply@notifications.example.com",
+        "EMAIL_FROM_NAME": "xsaas"
+    },
+    "send_email": [
+        {
+            "name": "EMAIL",
+            "allowed_sender_addresses": [
+                "no-reply@notifications.example.com"
+            ],
+            "remote": false
+        }
+    ],
+    "d1_databases": [
+        {
+            "binding": "D1_DB",
+            "database_name": "xsaas-db",
+            "database_id": "00000000-0000-0000-0000-000000000001",
+            "remote": false,
+            "migrations_dir": "../db/migrations",
+            "migrations_pattern": "../db/migrations/*/migration.sql"
+        }
+    ],
+    "kv_namespaces": [
+        {
+            "binding": "KV_STORE",
+            "id": "00000000000000000000000000000001",
+            "remote": false
+        },
+        // Second binding onto the SAME namespace: @cloudflare/workers-oauth-provider hardcodes the
+        // `OAUTH_KV` binding name, and forking the template must not require provisioning anything
+        // extra. Its keys are prefix-scoped (see OAUTH_RESERVED_KV_PREFIXES in src/constants.ts);
+        // re-audit those prefixes whenever the library is upgraded.
+        {
+            "binding": "OAUTH_KV",
+            "id": "00000000000000000000000000000001",
+            "remote": false
+        }
+    ],
+    "r2_buckets": [
+        {
+            "binding": "R2_BUCKET",
+            "bucket_name": "xsaas-media",
+            "remote": false
+        }
+    ]
+  }

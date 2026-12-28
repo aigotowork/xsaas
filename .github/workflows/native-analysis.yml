@@ -1,0 +1,79 @@
+name: Native program analysis
+
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: ["main"]
+
+concurrency:
+  group: native-analysis-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  analysis-tool:
+    runs-on: ubuntu-latest
+    permissions: {contents: read}
+    name: Build disclosed native analysis toolchain
+    steps:
+      - uses: actions/checkout@v6
+      - uses: ./.github/actions/setup
+      - name: Install the pinned upstream Rust toolchain
+        run: rustup toolchain install 1.99.0 --profile minimal
+      - name: Build pinned native analyzer and semantic companion
+        run: node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 1800 node tools/lint/fallow/build.mjs "$RUNNER_TEMP/fallow-selected"
+      - name: Verify native selection and historical program controls
+        env:
+          FALLOW_TYPE_AWARE_BIN: ${{ runner.temp }}/fallow-selected/sidecar/fallow-type-aware.mjs
+        run: |
+          node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 90 node tools/lint/fallow-inputs.fixture.mjs "$RUNNER_TEMP/fallow-selected/bin/fallow"
+          node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 300 node tools/lint/fallow/baseline.fixture.mjs "$RUNNER_TEMP/fallow-selected/bin/fallow"
+          node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 300 node tools/lint/fallow/program-matrix.fixture.mjs "$RUNNER_TEMP/fallow-selected/bin/fallow" "$RUNNER_TEMP/fallow-selected/bin/fallow-program-audit"
+          node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 300 node tools/lint/fallow/applicability.fixture.mjs "$RUNNER_TEMP/fallow-selected/bin/fallow" "$RUNNER_TEMP/fallow-selected/bin/fallow-program-audit"
+          node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 300 node tools/lint/fallow/consumer-inputs.fixture.mjs "$RUNNER_TEMP/fallow-selected/bin/fallow" "$RUNNER_TEMP/fallow-selected/bin/fallow-program-audit"
+          node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 60 node tools/lint/fallow-policy.fixture.mjs "$RUNNER_TEMP/fallow-selected/bin/fallow"
+      - name: Archive the received toolchain
+        run: tar -C "$RUNNER_TEMP" -czf "$RUNNER_TEMP/fallow-selected.tar.gz" fallow-selected
+      - uses: actions/upload-artifact@v7
+        with:
+          name: analysis-toolchain
+          path: ${{ runner.temp }}/fallow-selected.tar.gz
+          if-no-files-found: error
+
+  repository-audit:
+    needs: [analysis-tool]
+    runs-on: ubuntu-latest
+    permissions: {contents: read}
+    env: {XSAAS_APP: "starter"}
+    name: Audit declared program consumption
+    steps:
+      - name: Checkout repository history
+        uses: actions/checkout@v6
+        with: {fetch-depth: 0}
+      - uses: ./.github/actions/setup
+      - name: Download the disclosed analysis toolchain
+        uses: actions/download-artifact@v8
+        with:
+          name: analysis-toolchain
+          path: ${{ runner.temp }}/analysis-toolchain
+
+      - name: Extract the analysis toolchain
+        run: tar -C "$RUNNER_TEMP" -xzf "$RUNNER_TEMP/analysis-toolchain/fallow-selected.tar.gz"
+
+      - name: Audit repository consumption across every declared program
+        shell: bash
+        env:
+          GIT_CONFIG_COUNT: '1'
+          GIT_CONFIG_KEY_0: diff.renameLimit
+          GIT_CONFIG_VALUE_0: '8192'
+        run: |
+          if ! git show-ref --verify --quiet refs/heads/main; then git branch main refs/remotes/origin/main; fi
+          node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 900 node tools/lint/fallow/audit.mjs "$RUNNER_TEMP/fallow-selected" main | tee "$RUNNER_TEMP/fallow-repository-audit.json"
+
+      - name: Retain repository verdict and per-program raw evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: repository-program-audit
+          path: ${{ runner.temp }}/fallow-repository-audit.json
+          if-no-files-found: warn

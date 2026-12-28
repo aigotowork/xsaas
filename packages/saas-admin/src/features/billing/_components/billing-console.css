@@ -1,0 +1,89 @@
+@import "./billing-console.tokens.css";
+
+.billing-workspace {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: var(--ds-space-3);
+}
+
+.billing-result-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ds-space-2);
+}
+
+.billing-result-heading {
+  margin: 0;
+  font-size: inherit;
+  font-weight: var(--font-weight-semibold);
+}
+
+.billing-filters .ant-form-item {
+  margin-bottom: var(--ds-space-3);
+}
+
+.billing-filters .ant-pro-query-filter-collapse-button {
+  color: var(--ant-color-link);
+}
+
+.billing-filter-disclosure.ant-btn {
+  padding-inline: 0;
+}
+
+.billing-record-facts .ant-descriptions-item-content {
+  overflow-wrap: anywhere;
+}
+
+.billing-record-id.ant-btn {
+  max-width: min(100%, var(--billing-record-id-width));
+  height: auto;
+  padding: 0;
+  white-space: nowrap;
+  text-align: start;
+}
+
+.billing-record-id.ant-btn > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.billing-table-date {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.billing-subscription-table .ant-table-cell,
+.billing-exception-table td {
+  overflow-wrap: anywhere;
+}
+
+.billing-exception-table .ant-tag {
+  white-space: normal;
+}
+
+.billing-exception-summary {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: var(--ds-space-2);
+}
+
+.billing-exception-summary > .ant-tag {
+  align-self: flex-start;
+}
+
+.billing-evidence {
+  max-height: var(--billing-evidence-height);
+  overflow: auto;
+  color: var(--ant-color-text);
+  background: var(--ant-color-bg-container);
+  font-size: var(--text-xs);
+}
+
+.billing-dialog .ant-modal-body {
+  max-height: var(--billing-dialog-height);
+  overflow: auto;
+}

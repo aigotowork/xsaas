@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "free-monthly",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "工作区基础商品",
+  "description": "以固定版本组织工作区基础权益。具体范围与可售性请查看所含权益包及当前销售选择。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

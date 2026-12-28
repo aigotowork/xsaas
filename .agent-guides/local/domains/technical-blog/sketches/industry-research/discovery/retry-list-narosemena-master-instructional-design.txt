@@ -1,0 +1,26 @@
+
+│
+●   codex  Agent detected — installing non-interactively
+│
+◇  Source: https://github.com/narosemena/master-instructional-design.git
+│
+│
+■  Failed to clone repository
+│
+│  Clone timed out after 300s. Common causes:
+│
+│    - Large repository: raise the timeout with SKILLS_CLONE_TIMEOUT_MS=600000 (10m)
+│
+│    - Slow network: retry, or clone manually and pass the local path to 'skills add'
+│
+│    - Private repo without credentials: ensure auth is configured
+│
+│        - For SSH: ssh-add -l (to check loaded keys)
+│
+│        - For HTTPS: gh auth status (if using GitHub CLI)
+│
+│  Tip: use the --yes (-y) and --global (-g) flags to install without prompts.
+│
+└  Installation failed
+
+■  Canceled

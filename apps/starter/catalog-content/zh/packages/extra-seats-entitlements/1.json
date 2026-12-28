@@ -1,0 +1,11 @@
+{
+  "collection": "packages",
+  "id": "extra-seats-entitlements",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "叠加席位容量效果",
+  "description": "为兼容的席位权益增加容量。它不会邀请成员或改变成员角色。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

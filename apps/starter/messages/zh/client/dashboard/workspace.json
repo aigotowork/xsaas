@@ -1,0 +1,16 @@
+{
+  "Client": {
+    "Dashboard": {
+      "Workspace": {
+        "personalName": "个人工作区",
+        "personalRole": "仅自己",
+        "personalDescription": "你的项目和资源，使用独立的个人订阅。",
+        "sharedDescription": "在此共享工作区中与团队协作。其订阅和资源独立于你的个人工作区。",
+        "billingDescription": "管理你的个人订阅和套餐。共享工作区的订阅单独计费。",
+        "historicalDescription": "访问和管理已有的共享工作区。当前不支持创建新的协作。",
+        "switchWorkspace": "切换工作区",
+        "switcherLabel": "工作区"
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+// Ant Design large/tablet boundaries; geometry stays local to the database workspace.
+$desktop-max: 1199px;
+$mobile-max: 767px;
+$short-height: 639px;
+
+.database-page, .database-explorer, .database-explorer-drawer, .database-context-drawer, .explorer-context-popover, .explorer-parameter-popover, .explorer-metrics-popover {
+  --explorer-gap: var(--ds-space-2);
+  --explorer-padding: var(--ds-space-3);
+  --explorer-radius: .5rem;
+  --explorer-line: 1px;
+  --explorer-flow-min-height: 20rem;
+  --explorer-navigation-width: 15rem;
+  --explorer-inspector-width: 20rem;
+  --explorer-results-height: 16rem;
+  --explorer-results-min-height: 10rem;
+  --explorer-canvas-min-width: 24rem;
+  --explorer-scope-drawer-width: 20rem;
+  --explorer-touch-height: 2.75rem;
+  --explorer-dock-height: 3rem;
+  --explorer-node-width: 17rem;
+  --explorer-field-height: 1.75rem;
+  --explorer-drawer-scope-height: 60dvh;
+  --explorer-drawer-detail-height: 45dvh;
+  --explorer-drawer-results-height: 65dvh;
+  --explorer-context-width: 32rem;
+  --explorer-parameter-height: 18rem;
+  --explorer-parameter-min-width: 12rem;
+  --explorer-inline-parameter-columns: 2;
+  --explorer-query-context-width: 24rem;
+  --explorer-page-title-size: 1.125rem;
+  --explorer-popover-max-width: 80vw;
+  --explorer-small-font: .875rem;
+  --explorer-icon-size: .875rem;
+  --explorer-node-shadow: 0 .125rem .5rem rgb(0 0 0 / .08);
+  --explorer-selection-width: 2px;
+  --explorer-action-padding: .25rem;
+  --explorer-field-gap: .25rem;
+  --explorer-value-max: 55%;
+  --explorer-disclosure-layer: 5;
+  --explorer-border: var(--border);
+  --explorer-surface: var(--card);
+  --explorer-text: var(--foreground);
+  --explorer-muted: var(--muted-foreground);
+  --explorer-accent: var(--primary);
+}

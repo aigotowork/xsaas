@@ -1,0 +1,16 @@
+{
+  "Client": {
+    "Admin": {
+      "Feedback": {
+        "blockedPatternExists": "Este patrón ya está bloqueado: {pattern}",
+        "blockedEntryCreateFailed": "No se pudo crear la entrada de la lista de bloqueo.",
+        "blockedEntryNotFound": "No existe ninguna entrada de la lista de bloqueo con ese ID.",
+        "userNotFound": "Usuario no encontrado",
+        "cannotBanAdmin": "Esta cuenta es de administrador. Cambia su rol a `user` antes de suspenderla.",
+        "invalidInternalScopes": "No es un permiso interno: {scopes}",
+        "mediaStorageNotConfigured": "El bucket R2 no está configurado",
+        "mediaInUse": "No se puede eliminar el archivo: se usa en {count, plural, one {# entrada} other {# entradas}}"
+      }
+    }
+  }
+}

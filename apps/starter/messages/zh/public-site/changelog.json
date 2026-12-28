@@ -1,0 +1,54 @@
+{
+  "PublicSite": {
+    "Changelog": {
+      "meta": {
+        "title": "更新记录",
+        "description": "了解模板已经具备的能力，并通过 RSS 订阅公开博客文章。"
+      },
+      "eyebrow": "产品更新",
+      "title": "清晰的起点，持续构建的空间。",
+      "description": "了解模板已经提供的能力，再通过公开博客关注本站维护者发布的文章与更新。",
+      "docsLink": "浏览文档",
+      "timelineTitle": "模板能力基线",
+      "timelineDescription": "这里记录代码中已有的能力，并非带有发布日期的产品历史。每个部署实际启用的功能取决于其配置。",
+      "baseline": {
+        "badge": "模板已包含",
+        "title": "可运行 SaaS 的基础能力",
+        "description": "身份认证、工作区、计费、内容与开发者接入在同一个应用中协作。以这些能力为起点，在产品演进时发布属于自己的版本记录。",
+        "identity": {
+          "title": "账户与身份认证",
+          "description": "Better Auth 提供邮箱密码流程、通行密钥和会话管理；配置后可使用 Google、GitHub OAuth，以及可选的 OpenID Connect。API 密钥与 OAuth 支持授权访问。",
+          "link": "阅读身份认证指南"
+        },
+        "workspaces": {
+          "title": "工作区与计费",
+          "description": "个人与共享工作区将权限和计费关联起来。产品与权益来自同一份目录，是否开放结账由站点配置控制。",
+          "link": "了解价格与能力"
+        },
+        "developers": {
+          "title": "公开 API 与 MCP",
+          "description": "REST 操作、参考文档与 MCP 工具共用操作声明和授权范围。按照指南，为客户端授予所需权限并完成接入。",
+          "link": "阅读 MCP 指南"
+        },
+        "content": {
+          "title": "内容与管理",
+          "description": "博客和文档页面共用公开内容服务，支持 CMS 与仓库内的 MDX 来源。本地化页面与管理工具支持持续维护。",
+          "link": "浏览文档"
+        }
+      },
+      "subscribe": {
+        "title": "关注公开博客",
+        "description": "RSS 最多包含 {limit, number} 篇与本页语言相同的最新已发布博客文章，与上方的模板能力基线分别维护。",
+        "feedLink": "打开 RSS 订阅源",
+        "instructions": "将订阅源网址复制到 RSS 阅读器即可，无需邮箱或账户。",
+        "blogLink": "阅读博客",
+        "disabledTitle": "博客订阅不可用",
+        "disabledDescription": "此部署已关闭博客集合，因此不提供 RSS 订阅源。你仍可通过文档了解模板能力。"
+      },
+      "feed": {
+        "title": "公开博客",
+        "description": "公开博客中最新发布的文章。"
+      }
+    }
+  }
+}

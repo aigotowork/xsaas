@@ -1,0 +1,4 @@
+schema: package
+description: "Domain-independent controls, surfaces and composition slots. Choose a direct category before opening component declarations."
+content: |
+  Use semantic variants and the shared CSS entry. Pass product data, translated copy and callbacks from the caller. Do not import application actions or domain services here. Import concrete modules; there is no aggregate runtime barrel. Usage guides are generated; change .xmeta.yaml or export @aiusage and run pnpm design-system:guides.

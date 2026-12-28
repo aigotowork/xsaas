@@ -1,0 +1,10 @@
+{
+  "Client": {
+    "Settings": {
+      "Nav": {
+        "toastSigningOut": "Cerrando sesión...",
+        "toastSignOutError": "No se pudo cerrar la sesión"
+      }
+    }
+  }
+}

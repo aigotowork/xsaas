@@ -1,0 +1,27 @@
+{
+  "Client": {
+    "Auth": {
+      "SignIn": {
+        "meta": {
+          "title": "Sign In",
+          "description": "Sign in to your account"
+        },
+        "heading": "Sign in to your account",
+        "noAccountPrompt": "Or",
+        "createAccountLink": "create a new account",
+        "signInWithPasskey": "Sign in with a Passkey",
+        "authenticatingPasskey": "Authenticating...",
+        "signInWithPassword": "Sign In with Password",
+        "signingIn": "Signing in...",
+        "forgotPassword": "Forgot your password?",
+        "toastPasskeyAuthError": "Authentication failed",
+        "toastAuthSuccess": "Authentication successful",
+        "toastSigningIn": "Signing you in...",
+        "toastSignInSuccess": "Signed in successfully",
+        "errorInvalidCredentials": "Invalid email or password",
+        "errorAccountSuspended": "This account is suspended. Contact support for help.",
+        "errorEmailNotVerified": "Verify your email before signing in."
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "product": "xsaas",
+  "version": "0.1.0",
+  "sdkPackage": "@xsaas/sdk",
+  "cliPackage": "@xsaas/cli",
+  "command": "xsaas",
+  "envPrefix": "XSAAS",
+  "configDirectory": "xsaas",
+  "oauth": {
+    "clientId": null,
+    "scopes": null
+  },
+  "admin": {
+    "sdkPackage": "@xsaas/admin-sdk",
+    "cliPackage": "@xsaas/admin-cli",
+    "command": "xsaas-admin",
+    "envPrefix": "XSAAS_ADMIN",
+    "configDirectory": "xsaas-admin"
+  }
+}

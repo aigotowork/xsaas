@@ -1,0 +1,2 @@
+schema: package
+description: "List presentation and accessible task-item serialization shared by editor and static rendering."

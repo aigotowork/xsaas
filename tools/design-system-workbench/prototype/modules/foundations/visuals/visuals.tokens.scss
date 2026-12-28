@@ -1,0 +1,34 @@
+.token-visual {
+  --token-visual-height: 4rem;
+  --token-visual-height-compact: 3.5rem;
+  --token-visual-label-size: 0.6875rem;
+  --token-visual-font-size: 1.125rem;
+  --token-visual-caption-size: 0.75rem;
+  --token-visual-box-sides: 2;
+  --token-visual-tick-quarter: 25%;
+  --token-visual-tick-half: 50%;
+  --token-visual-tick-three-quarter: 75%;
+  --token-visual-line-height: 1.5;
+  --token-visual-label-line-height: 1;
+  --token-visual-rule: 1px;
+  --token-visual-tick-height: 0.5rem;
+  --token-visual-ruler-top: 1.25rem;
+  --token-visual-ruler-label-top: 2rem;
+  --token-visual-padding-max: 8rem;
+  --token-visual-height-context: 2rem;
+  --token-visual-height-max: 8rem;
+  --token-visual-ruler-short: 4rem;
+  --token-visual-content-width: 2.25rem;
+  --token-visual-content-height: 1.5rem;
+  --token-visual-shape-width: 4rem;
+  --token-visual-shape-height: 3rem;
+  --token-visual-chart-short: 30%;
+  --token-visual-chart-middle: 60%;
+  --token-visual-chart-tall: 90%;
+  --token-visual-color-letter: 1.75rem;
+  --token-visual-frame: var(--border);
+  --token-visual-ink: var(--foreground);
+  --token-visual-guide: var(--muted-foreground);
+  --token-visual-highlight: var(--primary);
+  --token-visual-guide-fill: color-mix(in srgb, var(--primary) 14%, transparent);
+}

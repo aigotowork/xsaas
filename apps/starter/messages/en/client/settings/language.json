@@ -1,0 +1,10 @@
+{
+  "Client": {
+    "Settings": {
+      "Language": {
+        "cardTitle": "Language",
+        "cardDescription": "Choose the language for your dashboard and account pages."
+      }
+    }
+  }
+}

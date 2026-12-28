@@ -1,0 +1,20 @@
+日期：2026-11-04
+范围：industry-research 内五份自有分析 Markdown、CLI 回执、固定版本清单与原文快照。
+方式：一次性 Python 标准库核对与 git diff --check；未安装检查依赖，未运行候选脚本。
+
+通过项：
+- README.md、sources.md、method-analysis.md、integration.md、topic-coverage.md 的 frontmatter、代码围栏、表格列数、尾部空白与末尾换行。
+- 五份文档的 103 个本地文件链接和其中 4 个 Markdown 标题锚点，含控制者 Task 的相对路径。
+- 17 组不同查询的成功回执；按实际 skills.sh 结果链接核对各查询返回项数。初稿中四处旧计数已按完整回执修正：explorable explanations 11、interactive tutorial 100、instructional design 66、manim 100；100 不是目录完整总数。
+- 十份 proxy-list 回执均含成功列举结果，与来源表所列项数相符。
+- downloads.json 与 sources/ 文件集合完全对应：28 文件、323756 字节、六组、11 份完整 SKILL.md；逐文件字节数、固定 revision、远端路径和取得日期一致。
+- source-revisions.json 含十个仓库的固定 commit；六组保留各自原始许可。
+- 清理前，对仍有临时下载副本的 24 个留存文件做逐字节比较，全部一致；没有生成校验哈希台账。
+- 清理后，本任务 .cli-cache/、.fetch/ 均不存在；留存目录无依赖树、注册目录、符号链接或二进制。
+- 自有文档 git diff --check 无发现；未追踪文件另外由上述空白检查覆盖。
+
+检查边界：
+- 外部链接不在本次收尾核对中重新请求；固定文本与许可取得记录见 sources.md 和 downloads.json。
+- 第三方原文保持原样；未复制的同仓库参考可能使其相对链接不完整，不把精选快照当作可运行技能包。
+- 没有执行图像／视频工具、浏览器采集、媒体渲染、读者研究、主应用检查矩阵或全仓审计。构造情境是纸面边界检查。
+- known-methods.md、search-topics.md、Task、上层索引和现行指南由控制者维护，本执行者未修改。

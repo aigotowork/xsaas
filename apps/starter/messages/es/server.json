@@ -1,0 +1,12 @@
+{
+  "Server": {
+    "mailOutbound": {
+      "invalid": "Solicitud de correo no válida",
+      "conflict": "Esta clave ya se usó para otro contenido",
+      "retired": "La solicitud original ha caducado",
+      "unavailable": "El servicio de correo no está disponible",
+      "notFound": "Correo no encontrado",
+      "expired": "Esta solicitud ha caducado"
+    }
+  }
+}

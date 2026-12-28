@@ -1,0 +1,303 @@
+
+Install with npx skills add <owner/repo@skill>
+
+vercel/eve@technical-writing 1.4K installs
+└ https://skills.sh/vercel/eve/technical-writing
+
+riekelt/technical-writer@technical-writing 22.3K installs
+└ https://skills.sh/riekelt/technical-writer/technical-writing
+
+backnotprop/pstack@technical-writing 7.6K installs
+└ https://skills.sh/backnotprop/pstack/technical-writing
+
+cursor/plugins@technical-writing 5.8K installs
+└ https://skills.sh/cursor/plugins/technical-writing
+
+mindrally/skills@technical-writing 1.2K installs
+└ https://skills.sh/mindrally/skills/technical-writing
+
+michael-denyer/pstack-claude@technical-writing 931 installs
+└ https://skills.sh/michael-denyer/pstack-claude/technical-writing
+
+frappe/skills@technical-writing 618 installs
+└ https://skills.sh/frappe/skills/technical-writing
+
+akillness/jeo-skills@technical-writing 518 installs
+└ https://skills.sh/akillness/jeo-skills/technical-writing
+
+luoling8192/technical-writing@technical-writing 242 installs
+└ https://skills.sh/luoling8192/technical-writing/technical-writing
+
+proffesor-for-testing/agentic-qe@technical-writing 204 installs
+└ https://skills.sh/proffesor-for-testing/agentic-qe/technical-writing
+
+richtabor/agent-skills@technical-writing 197 installs
+└ https://skills.sh/richtabor/agent-skills/technical-writing
+
+posthog/ai-plugin@writing-simplified-technical-english 141 installs
+└ https://skills.sh/posthog/ai-plugin/writing-simplified-technical-english
+
+mdsmithaustin/pstack@technical-writing 173 installs
+└ https://skills.sh/mdsmithaustin/pstack/technical-writing
+
+seb1n/awesome-ai-agent-skills@technical-writing 150 installs
+└ https://skills.sh/seb1n/awesome-ai-agent-skills/technical-writing
+
+dhruvjainin/absolute@technical-writing 144 installs
+└ https://skills.sh/dhruvjainin/absolute/technical-writing
+
+blockmatic-icebox/basilic-skills@technical-writing 105 installs
+└ https://skills.sh/blockmatic-icebox/basilic-skills/technical-writing
+
+mariusflorescu/pstack-t3@technical-writing 93 installs
+└ https://skills.sh/mariusflorescu/pstack-t3/technical-writing
+
+netresearch/german-technical-writing-skill@german-technical-writing 107 installs
+└ https://skills.sh/netresearch/german-technical-writing-skill/german-technical-writing
+
+proffesor-for-testing/agentic-qe@qe-technical-writing 89 installs
+└ https://skills.sh/proffesor-for-testing/agentic-qe/qe-technical-writing
+
+inference-sh/skills@technical-blog-writing 6 installs
+└ https://skills.sh/inference-sh/skills/technical-blog-writing
+
+anthropics/skills@doc-coauthoring 97.5K installs
+└ https://skills.sh/anthropics/skills/doc-coauthoring
+
+anthropics/knowledge-work-plugins@documentation 10.4K installs
+└ https://skills.sh/anthropics/knowledge-work-plugins/documentation
+
+riekelt/technical-writer@writing-design-docs 21.6K installs
+└ https://skills.sh/riekelt/technical-writer/writing-design-docs
+
+riekelt/technical-writer@writing-runbooks 21.4K installs
+└ https://skills.sh/riekelt/technical-writer/writing-runbooks
+
+riekelt/technical-writer@writing-changelogs 21.4K installs
+└ https://skills.sh/riekelt/technical-writer/writing-changelogs
+
+riekelt/technical-writer@writing-postmortems 21.3K installs
+└ https://skills.sh/riekelt/technical-writer/writing-postmortems
+
+riekelt/technical-writer@writing-issues 21.3K installs
+└ https://skills.sh/riekelt/technical-writer/writing-issues
+
+riekelt/technical-writer@reviewing-technical-prose 21.6K installs
+└ https://skills.sh/riekelt/technical-writer/reviewing-technical-prose
+
+riekelt/technical-writer@documenting-contracts 21K installs
+└ https://skills.sh/riekelt/technical-writer/documenting-contracts
+
+getsentry/skills@blog-writing-guide 3.3K installs
+└ https://skills.sh/getsentry/skills/blog-writing-guide
+
+yuan1z0825/nature-skills@nature-paper-to-patent 13.1K installs
+└ https://skills.sh/yuan1z0825/nature-skills/nature-paper-to-patent
+
+langchain-ai/deepagents@blog-post 2.2K installs
+└ https://skills.sh/langchain-ai/deepagents/blog-post
+
+composiohq/awesome-claude-skills@changelog-generator 7.5K installs
+└ https://skills.sh/composiohq/awesome-claude-skills/changelog-generator
+
+wshobson/agents@hads 6.8K installs
+└ https://skills.sh/wshobson/agents/hads
+
+jeffallan/claude-skills@code-documenter 5.9K installs
+└ https://skills.sh/jeffallan/claude-skills/code-documenter
+
+samber/cc-skills@copywriting-prose-creator 5.2K installs
+└ https://skills.sh/samber/cc-skills/copywriting-prose-creator
+
+samber/cc-skills@substack-ghostwriting 5.1K installs
+└ https://skills.sh/samber/cc-skills/substack-ghostwriting
+
+conorbronsdon/avoid-ai-writing@avoid-ai-writing 4.9K installs
+└ https://skills.sh/conorbronsdon/avoid-ai-writing/avoid-ai-writing
+
+starchild-ai-agent/official-skills@coder 4.1K installs
+└ https://skills.sh/starchild-ai-agent/official-skills/coder
+
+amelnagdy/guard-skills@docs-guard 4K installs
+└ https://skills.sh/amelnagdy/guard-skills/docs-guard
+
+refoundai/lenny-skills@writing-specs-designs 1.8K installs
+└ https://skills.sh/refoundai/lenny-skills/writing-specs-designs
+
+samber/cc-skills@humanizer-en-asd-ste100 3.4K installs
+└ https://skills.sh/samber/cc-skills/humanizer-en-asd-ste100
+
+wondelai/skills@technical-documentation 1.6K installs
+└ https://skills.sh/wondelai/skills/technical-documentation
+
+onmax/nuxt-skills@writing-web-documentation 965 installs
+└ https://skills.sh/onmax/nuxt-skills/writing-web-documentation
+
+mcollina/skills@documentation 1.9K installs
+└ https://skills.sh/mcollina/skills/documentation
+
+nanako0129/sepia@sepia 1.6K installs
+└ https://skills.sh/nanako0129/sepia/sepia
+
+vishalsachdev/claude-code-skills@paper-writing 1.3K installs
+└ https://skills.sh/vishalsachdev/claude-code-skills/paper-writing
+
+sammcj/agentic-coding@writing-documentation-with-diataxis 618 installs
+└ https://skills.sh/sammcj/agentic-coding/writing-documentation-with-diataxis
+
+mblode/agent-skills@docs-writing 949 installs
+└ https://skills.sh/mblode/agent-skills/docs-writing
+
+github/awesome-copilot@technical-job-search 94 installs
+└ https://skills.sh/github/awesome-copilot/technical-job-search
+
+angular/angular@adev-writing-guide 914 installs
+└ https://skills.sh/angular/angular/adev-writing-guide
+
+tldraw/tldraw@write-tbp 165 installs
+└ https://skills.sh/tldraw/tldraw/write-tbp
+
+moizibnyousaf/ai-agent-skills@code-documentation 565 installs
+└ https://skills.sh/moizibnyousaf/ai-agent-skills/code-documentation
+
+chrisbanes/skills@grounded-writing 534 installs
+└ https://skills.sh/chrisbanes/skills/grounded-writing
+
+curiositech/some_claude_skills@technical-writer 213 installs
+└ https://skills.sh/curiositech/some_claude_skills/technical-writer
+
+majiayu000/spellbook@technical-spec 205 installs
+└ https://skills.sh/majiayu000/spellbook/technical-spec
+
+davila7/claude-code-templates@email-composer 406 installs
+└ https://skills.sh/davila7/claude-code-templates/email-composer
+
+czm15053/write-notes-like-deepseek@write-notes-like-deepseek 368 installs
+└ https://skills.sh/czm15053/write-notes-like-deepseek/write-notes-like-deepseek
+
+eliasmalmsandberg/google-ads-skills@google-ads-ad-copy 345 installs
+└ https://skills.sh/eliasmalmsandberg/google-ads-skills/google-ads-ad-copy
+
+akillness/jeo-skills@changelog-maintenance 342 installs
+└ https://skills.sh/akillness/jeo-skills/changelog-maintenance
+
+oakoss/agent-skills@technical-docs 169 installs
+└ https://skills.sh/oakoss/agent-skills/technical-docs
+
+wkentaro/agent-skills@writing-social-posts 166 installs
+└ https://skills.sh/wkentaro/agent-skills/writing-social-posts
+
+mblode/agent-skills@seo 327 installs
+└ https://skills.sh/mblode/agent-skills/seo
+
+shining319/claude-code-single-person-workflow@academic-writing-style 323 installs
+└ https://skills.sh/shining319/claude-code-single-person-workflow/academic-writing-style
+
+daffy0208/ai-dev-standards@Technical Writer 159 installs
+└ https://skills.sh/daffy0208/ai-dev-standards/technical-writer
+
+kiterlin/anti-defensive-writing@anti-defensive-writing 308 installs
+└ https://skills.sh/kiterlin/anti-defensive-writing/anti-defensive-writing
+
+pedronauck/skills@creating-spec 274 installs
+└ https://skills.sh/pedronauck/skills/creating-spec
+
+scenario-labs/skills@scenario-godot-shaders 273 installs
+└ https://skills.sh/scenario-labs/skills/scenario-godot-shaders
+
+manojbajaj95/claude-gtm-plugin@blog-writing-specialist 268 installs
+└ https://skills.sh/manojbajaj95/claude-gtm-plugin/blog-writing-specialist
+
+bitwize-music-studio/claude-ai-music-skills@pronunciation-specialist 259 installs
+└ https://skills.sh/bitwize-music-studio/claude-ai-music-skills/pronunciation-specialist
+
+woosal1337/blog@asd-ste100 245 installs
+└ https://skills.sh/woosal1337/blog/asd-ste100
+
+rampstackco/claude-skills@stakeholder-communication 245 installs
+└ https://skills.sh/rampstackco/claude-skills/stakeholder-communication
+
+rampstackco/claude-skills@documentation-strategy 243 installs
+└ https://skills.sh/rampstackco/claude-skills/documentation-strategy
+
+lyndonkl/claude@communication-storytelling 240 installs
+└ https://skills.sh/lyndonkl/claude/communication-storytelling
+
+sickn33/agentic-awesome-skills@documentation 239 installs
+└ https://skills.sh/sickn33/agentic-awesome-skills/documentation
+
+snailsploit/claude-red@offensive-reporting 239 installs
+└ https://skills.sh/snailsploit/claude-red/offensive-reporting
+
+jst-well-dan/skill-box@development-brainstorming 238 installs
+└ https://skills.sh/jst-well-dan/skill-box/development-brainstorming
+
+jcardif/agent-skills@scientific-paper 237 installs
+└ https://skills.sh/jcardif/agent-skills/scientific-paper
+
+aktsmm/agent-skills@book-writing-workspace 235 installs
+└ https://skills.sh/aktsmm/agent-skills/book-writing-workspace
+
+trussary/vietnamese-language-skill@vietnamese-tech-writing 224 installs
+└ https://skills.sh/trussary/vietnamese-language-skill/vietnamese-tech-writing
+
+tamdogood/builder-essential-skills@orwell-writing 222 installs
+└ https://skills.sh/tamdogood/builder-essential-skills/orwell-writing
+
+rightnow-ai/openfang@technical-writer 106 installs
+└ https://skills.sh/rightnow-ai/openfang/technical-writer
+
+pproenca/dot-skills@human-copywrite 194 installs
+└ https://skills.sh/pproenca/dot-skills/human-copywrite
+
+curiositech/some_claude_skills@email-composer 191 installs
+└ https://skills.sh/curiositech/some_claude_skills/email-composer
+
+citypaul/.dotfiles@expectations 187 installs
+└ https://skills.sh/citypaul/.dotfiles/expectations
+
+shipshitdev/skills@docs 181 installs
+└ https://skills.sh/shipshitdev/skills/docs
+
+eyadsibai/ltk@content-writing 174 installs
+└ https://skills.sh/eyadsibai/ltk/content-writing
+
+existential-birds/beagle@docs-style 173 installs
+└ https://skills.sh/existential-birds/beagle/docs-style
+
+arthurzakirov/systemsmith@messaging-framework 172 installs
+└ https://skills.sh/arthurzakirov/systemsmith/messaging-framework
+
+open-slide/open-slide@slide-authoring 169 installs
+└ https://skills.sh/open-slide/open-slide/slide-authoring
+
+dralgorhythm/claude-agentic-framework@writing-adrs 81 installs
+└ https://skills.sh/dralgorhythm/claude-agentic-framework/writing-adrs
+
+owainlewis/agent-skills@explain-visually 148 installs
+└ https://skills.sh/owainlewis/agent-skills/explain-visually
+
+pproenca/dot-skills@diataxis 139 installs
+└ https://skills.sh/pproenca/dot-skills/diataxis
+
+jtydhr88/screenwriting-skills@sw-chinese-opera-banqiang 134 installs
+└ https://skills.sh/jtydhr88/screenwriting-skills/sw-chinese-opera-banqiang
+
+yonatangross/orchestkit@documentation-patterns 132 installs
+└ https://skills.sh/yonatangross/orchestkit/documentation-patterns
+
+companion-inc/feynman@paper-writing 130 installs
+└ https://skills.sh/companion-inc/feynman/paper-writing
+
+composiohq/composio@good-docs-writing 127 installs
+└ https://skills.sh/composiohq/composio/good-docs-writing
+
+jpcaparas/skills@better-writing 126 installs
+└ https://skills.sh/jpcaparas/skills/better-writing
+
+aperivue/medsci-skills@humanize 121 installs
+└ https://skills.sh/aperivue/medsci-skills/humanize
+
+jonathimer/devmarketing-skills@devrel-content 120 installs
+└ https://skills.sh/jonathimer/devmarketing-skills/devrel-content
+

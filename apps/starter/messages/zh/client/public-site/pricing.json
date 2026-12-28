@@ -1,0 +1,11 @@
+{
+  "Client": {
+    "PublicSite": {
+      "Pricing": {
+        "billingPeriod": "计费周期",
+        "month": "按月",
+        "year": "按年"
+      }
+    }
+  }
+}

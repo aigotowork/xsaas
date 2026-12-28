@@ -1,0 +1,14 @@
+{
+  "Client": {
+    "Docs": {
+      "meta": {
+        "title": "文档",
+        "description": "应用配置、开发与部署指南及参考文档。",
+        "groupDescriptionWithPreview": "{group} 文档：{previews}。",
+        "groupDescription": "浏览 {group} 中的文档。",
+        "pageDescription": "{title}的文档",
+        "andMore": "等"
+      }
+    }
+  }
+}

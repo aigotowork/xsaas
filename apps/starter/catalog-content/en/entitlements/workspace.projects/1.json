@@ -1,0 +1,11 @@
+{
+  "collection": "entitlements",
+  "id": "workspace.projects",
+  "revision": 1,
+  "locale": "en",
+  "summary": "Workspace project capacity",
+  "description": "Defines a capacity unit and combination rule. A project resource store or admission integration must be supplied by the application.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

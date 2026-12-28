@@ -1,0 +1,303 @@
+
+Install with npx skills add <owner/repo@skill>
+
+software-mansion/argent@argent-screen-recording 20K installs
+└ https://skills.sh/software-mansion/argent/argent-screen-recording
+
+github/awesome-copilot@screen-recording 154 installs
+└ https://skills.sh/github/awesome-copilot/screen-recording
+
+calesthio/openmontage@synthetic-screen-recording 1.1K installs
+└ https://skills.sh/calesthio/openmontage/synthetic-screen-recording
+
+chaiwithjai/davinci-resolve-claude-skills@davinci-resolve-cut-screen-recording 81 installs
+└ https://skills.sh/chaiwithjai/davinci-resolve-claude-skills/davinci-resolve-cut-screen-recording
+
+biggora/claude-plugins-registry@screen-recording 13 installs
+└ https://skills.sh/biggora/claude-plugins-registry/screen-recording
+
+skills.volces.com@best-screen-recording-editor 11 installs
+└ https://skills.sh/skills.volces.com/best-screen-recording-editor
+
+picsart/gen-ai-skills@screen-recording-zoom 6 installs
+└ https://skills.sh/picsart/gen-ai-skills/screen-recording-zoom
+
+picsart/gen-ai-skills@screen-recording-layouts 6 installs
+└ https://skills.sh/picsart/gen-ai-skills/screen-recording-layouts
+
+picsart/gen-ai-skills@screen-recording-analysis 6 installs
+└ https://skills.sh/picsart/gen-ai-skills/screen-recording-analysis
+
+vercel-labs/before-and-after@before-and-after 3K installs
+└ https://skills.sh/vercel-labs/before-and-after/before-and-after
+
+warpdotdev/common-skills@reproduce-bug-report 26.9K installs
+└ https://skills.sh/warpdotdev/common-skills/reproduce-bug-report
+
+vercel-labs/webreel@webreel 258 installs
+└ https://skills.sh/vercel-labs/webreel/webreel
+
+software-mansion/argent@argent-create-flow 25.5K installs
+└ https://skills.sh/software-mansion/argent/argent-create-flow
+
+samber/developer-relations-skills@technical-video-script 13.4K installs
+└ https://skills.sh/samber/developer-relations-skills/technical-video-script
+
+github/awesome-copilot@automate-this 2.3K installs
+└ https://skills.sh/github/awesome-copilot/automate-this
+
+affaan-m/ecc@ui-demo 9.9K installs
+└ https://skills.sh/affaan-m/ecc/ui-demo
+
+zc277584121/marketing-skills@raw-video-processing 3.9K installs
+└ https://skills.sh/zc277584121/marketing-skills/raw-video-processing
+
+software-mansion/argent@argent-create-e2e 3.1K installs
+└ https://skills.sh/software-mansion/argent/argent-create-e2e
+
+everyinc/compound-engineering-plugin@ce-riffrec-feedback-analysis 2.9K installs
+└ https://skills.sh/everyinc/compound-engineering-plugin/ce-riffrec-feedback-analysis
+
+upstash/skills@upstash-box-remote-work 529 installs
+└ https://skills.sh/upstash/skills/upstash-box-remote-work
+
+charlie947/motion-graphics-skills@apple-launch-film 2.2K installs
+└ https://skills.sh/charlie947/motion-graphics-skills/apple-launch-film
+
+video-db/skills@videodb 1.6K installs
+└ https://skills.sh/video-db/skills/videodb
+
+mengto/skills@browser-video-recording 1.5K installs
+└ https://skills.sh/mengto/skills/browser-video-recording
+
+digitalsamba/claude-code-video-toolkit@playwright-recording 1.5K installs
+└ https://skills.sh/digitalsamba/claude-code-video-toolkit/playwright-recording
+
+charleswiltgen/axiom@axiom-media 1.4K installs
+└ https://skills.sh/charleswiltgen/axiom/axiom-media
+
+serpdownloaders/skills@tellatv-downloader 957 installs
+└ https://skills.sh/serpdownloaders/skills/tellatv-downloader
+
+melvynx/video-agent-skills@broll 741 installs
+└ https://skills.sh/melvynx/video-agent-skills/broll
+
+niazmorshed2007/reanimate@reanimate 703 installs
+└ https://skills.sh/niazmorshed2007/reanimate/reanimate
+
+anycap-ai/anycap@anycap-human-interaction 683 installs
+└ https://skills.sh/anycap-ai/anycap/anycap-human-interaction
+
+daveebbelaar/bama@os-integrations 654 installs
+└ https://skills.sh/daveebbelaar/bama/os-integrations
+
+oxbshw/watch-skill@watching-videos 631 installs
+└ https://skills.sh/oxbshw/watch-skill/watching-videos
+
+oxbshw/watch-skill@extracting-structure 586 installs
+└ https://skills.sh/oxbshw/watch-skill/extracting-structure
+
+getopenscreen/openscreen@openscreen-demo 555 installs
+└ https://skills.sh/getopenscreen/openscreen/openscreen-demo
+
+feitangyuan/onetake@onetake 538 installs
+└ https://skills.sh/feitangyuan/onetake/onetake
+
+jezweb/claude-skills@walkthrough-video 473 installs
+└ https://skills.sh/jezweb/claude-skills/walkthrough-video
+
+nilbuild/video-demo@video-demo 413 installs
+└ https://skills.sh/nilbuild/video-demo/video-demo
+
+hkuds/cli-anything@cli-anything-quietshrink 407 installs
+└ https://skills.sh/hkuds/cli-anything/cli-anything-quietshrink
+
+maxazure/video-editing-skill@video-editing 391 installs
+└ https://skills.sh/maxazure/video-editing-skill/video-editing
+
+glebis/claude-skills@recording 182 installs
+└ https://skills.sh/glebis/claude-skills/recording
+
+mengto/skills@html-demo 325 installs
+└ https://skills.sh/mengto/skills/html-demo
+
+mvanhorn/printing-press-library@pp-agent-capture 289 installs
+└ https://skills.sh/mvanhorn/printing-press-library/pp-agent-capture
+
+feiskyer/video-skills@narrate-video 183 installs
+└ https://skills.sh/feiskyer/video-skills/narrate-video
+
+pluviobyte/rnskill@ra-local-talking-head-cut 181 installs
+└ https://skills.sh/pluviobyte/rnskill/ra-local-talking-head-cut
+
+anthropics/knowledge-work-plugins@video-sdk/windows 35 installs
+└ https://skills.sh/anthropics/knowledge-work-plugins/video-sdkwindows
+
+anthropics/knowledge-work-plugins@video-sdk/web 35 installs
+└ https://skills.sh/anthropics/knowledge-work-plugins/video-sdkweb
+
+marks97/work-hours@work-hours 174 installs
+└ https://skills.sh/marks97/work-hours/work-hours
+
+digitalsamba/claude-code-video-toolkit@synthetic-ui-demo 166 installs
+└ https://skills.sh/digitalsamba/claude-code-video-toolkit/synthetic-ui-demo
+
+moonlight-lupin/agent-skills@youtube-topic-research 132 installs
+└ https://skills.sh/moonlight-lupin/agent-skills/youtube-topic-research
+
+mobile-next/mobilecli@mobilecli 128 installs
+└ https://skills.sh/mobile-next/mobilecli/mobilecli
+
+gitethanwoo/video-editing@video-editing 127 installs
+└ https://skills.sh/gitethanwoo/video-editing/video-editing
+
+moritzkremb/framejam@framejam 117 installs
+└ https://skills.sh/moritzkremb/framejam/framejam
+
+cofoundy/brand-skills@brand-mod 114 installs
+└ https://skills.sh/cofoundy/brand-skills/brand-mod
+
+tenequm/skills@swift-macos 113 installs
+└ https://skills.sh/tenequm/skills/swift-macos
+
+video-db/pair-programmer@pair-programmer 109 installs
+└ https://skills.sh/video-db/pair-programmer/pair-programmer
+
+mblode/agent-skills@reverse-engineer-animation 104 installs
+└ https://skills.sh/mblode/agent-skills/reverse-engineer-animation
+
+breverdbidder/life-os@screen-control-operator-v3 49 installs
+└ https://skills.sh/breverdbidder/life-os/screen-control-operator-v3
+
+yonatangross/orchestkit@design-context-extract 95 installs
+└ https://skills.sh/yonatangross/orchestkit/design-context-extract
+
+coleam00/skills@drive-screen 95 installs
+└ https://skills.sh/coleam00/skills/drive-screen
+
+getsentry/junior@demo-video 17 installs
+└ https://skills.sh/getsentry/junior/demo-video
+
+chrisgliddon/bevy-skills@bevy-capture 84 installs
+└ https://skills.sh/chrisgliddon/bevy-skills/bevy-capture
+
+faviovazquez/showtime@showtime 83 installs
+└ https://skills.sh/faviovazquez/showtime/showtime
+
+moh4696/open-3d-skills@frame-capture 75 installs
+└ https://skills.sh/moh4696/open-3d-skills/frame-capture
+
+mason0510/video-frame-analysis-skills@video-frame-analysis 72 installs
+└ https://skills.sh/mason0510/video-frame-analysis-skills/video-frame-analysis
+
+screenkite/awesome-ai-video-editing@use-screenkite-advanced-b-roll 68 installs
+└ https://skills.sh/screenkite/awesome-ai-video-editing/use-screenkite-advanced-b-roll
+
+djalmajr/skills@ux-persona 57 installs
+└ https://skills.sh/djalmajr/skills/ux-persona
+
+ythx-101/live-panel-skill@live-panel 53 installs
+└ https://skills.sh/ythx-101/live-panel-skill/live-panel
+
+ericosiu/ai-marketing-skills@video-content-engine 52 installs
+└ https://skills.sh/ericosiu/ai-marketing-skills/video-content-engine
+
+rauchg/skills@ui-recording-timeline 48 installs
+└ https://skills.sh/rauchg/skills/ui-recording-timeline
+
+cognyai/claude-code-marketing-skills@video-to-gif 48 installs
+└ https://skills.sh/cognyai/claude-code-marketing-skills/video-to-gif
+
+arenukvern/mcp_flutter@flutter-mcp-toolkit-maintain-macos 48 installs
+└ https://skills.sh/arenukvern/mcp_flutter/flutter-mcp-toolkit-maintain-macos
+
+atharvadeosthale/takeone@takeone 47 installs
+└ https://skills.sh/atharvadeosthale/takeone/takeone
+
+choism4/macos-disk-cleanup@macos-disk-cleanup 45 installs
+└ https://skills.sh/choism4/macos-disk-cleanup/macos-disk-cleanup
+
+casperliu7/small-company-agent@Video Producer 42 installs
+└ https://skills.sh/casperliu7/small-company-agent/video-producer
+
+tellahq/skills@tella-auto-layouts 42 installs
+└ https://skills.sh/tellahq/skills/tella-auto-layouts
+
+ayangabryl/seenry-skills@seenry-video 42 installs
+└ https://skills.sh/ayangabryl/seenry-skills/seenry-video
+
+anshgrover23/product-demo-playbook@product-demo 40 installs
+└ https://skills.sh/anshgrover23/product-demo-playbook/product-demo
+
+learnprompt/awesome-seedance@seedance-game-ui-livestream 38 installs
+└ https://skills.sh/learnprompt/awesome-seedance/seedance-game-ui-livestream
+
+huytieu/cog-second-brain@release-video 36 installs
+└ https://skills.sh/huytieu/cog-second-brain/release-video
+
+letta-ai/skills@extract-moves-from-video 36 installs
+└ https://skills.sh/letta-ai/skills/extract-moves-from-video
+
+charlie947/reel-editing-skills@product-demo 36 installs
+└ https://skills.sh/charlie947/reel-editing-skills/product-demo
+
+valdesrosier/skills@demo-director 34 installs
+└ https://skills.sh/valdesrosier/skills/demo-director
+
+display-dev/product-film@product-film 34 installs
+└ https://skills.sh/display-dev/product-film/product-film
+
+lkshrk/linear-ai@linear-nontech-intake 33 installs
+└ https://skills.sh/lkshrk/linear-ai/linear-nontech-intake
+
+codalabs-xyz/ai-video-creator-skill@ai-video-creator 31 installs
+└ https://skills.sh/codalabs-xyz/ai-video-creator-skill/ai-video-creator
+
+alpex-ai/ui-extractor@ui-extractor 30 installs
+└ https://skills.sh/alpex-ai/ui-extractor/ui-extractor
+
+petem24/skills@pr-screenshots 30 installs
+└ https://skills.sh/petem24/skills/pr-screenshots
+
+michaelboeding/skills@device-framer 29 installs
+└ https://skills.sh/michaelboeding/skills/device-framer
+
+tellahq/skills@tella-screen-callouts 28 installs
+└ https://skills.sh/tellahq/skills/tella-screen-callouts
+
+gooseworks-ai/goose-skills@video-polish 27 installs
+└ https://skills.sh/gooseworks-ai/goose-skills/video-polish
+
+makgunay/claude-swift-skills@macos-permissions 27 installs
+└ https://skills.sh/makgunay/claude-swift-skills/macos-permissions
+
+benlaval23/product-launch-video@product-launch-video 26 installs
+└ https://skills.sh/benlaval23/product-launch-video/product-launch-video
+
+getopenscreen/openscreen@openscreen-design 25 installs
+└ https://skills.sh/getopenscreen/openscreen/openscreen-design
+
+tdimino/claude-code-minoan@recordly 24 installs
+└ https://skills.sh/tdimino/claude-code-minoan/recordly
+
+jeremylongshore/tons-of-skills-marketplace@granola-install-auth 23 installs
+└ https://skills.sh/jeremylongshore/tons-of-skills-marketplace/granola-install-auth
+
+saranambiar/hyperframes-video-agent-skills@product-demo-integration 23 installs
+└ https://skills.sh/saranambiar/hyperframes-video-agent-skills/product-demo-integration
+
+immamdouhaboammar/motion-graphics-skills@apple-launch-film 23 installs
+└ https://skills.sh/immamdouhaboammar/motion-graphics-skills/apple-launch-film
+
+sales-skills/sales@sales-bluedot 22 installs
+└ https://skills.sh/sales-skills/sales/sales-bluedot
+
+shreyaskarnik/argo@argo-guide 22 installs
+└ https://skills.sh/shreyaskarnik/argo/argo-guide
+
+alexansart/demo-studio@sync-narration 20 installs
+└ https://skills.sh/alexansart/demo-studio/sync-narration
+
+sendaifun/skills@animation-reverse-engineering 20 installs
+└ https://skills.sh/sendaifun/skills/animation-reverse-engineering
+

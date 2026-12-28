@@ -1,0 +1,11 @@
+{
+  "Client": {
+    "GithubStars": {
+      "starTheRepo": "dar estrella al repo",
+      "stars": "estrellas",
+      "github": "GitHub",
+      "starAria": "Dar estrella al repositorio en GitHub",
+      "starAriaWithCount": "Dar estrella al repositorio en GitHub — {count, number} estrellas"
+    }
+  }
+}

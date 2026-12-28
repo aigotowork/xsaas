@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "free-monthly",
+  "revision": 1,
+  "locale": "en",
+  "summary": "The baseline workspace offering",
+  "description": "Groups the baseline workspace benefits in a fixed product version. Review its packages and current sales selection to understand availability.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

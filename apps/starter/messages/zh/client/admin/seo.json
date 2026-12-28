@@ -1,0 +1,289 @@
+{
+  "Client": {
+    "Admin": {
+      "Seo": {
+        "title": "SEO",
+        "navigation": "SEO 工作台",
+        "overview": "概览",
+        "pages": "页面目录",
+        "sitemap": "Sitemap",
+        "checks": "检查",
+        "knownCount": "{count, number}",
+        "unknownCount": "已知 {count, number}，总量未知",
+        "basisHelp": "计数对应本次收集的候选。来源失败或收集上限可能导致总量未知。",
+        "collectedAt": "读取时间",
+        "configurationRevision": "配置版本",
+        "contentRelease": "内容版本",
+        "diagnostics": "目录诊断",
+        "invalidQuery": "目录查询参数无效",
+        "invalidQueryHelp": "请检查筛选值和每页条数。重复参数、不安全偏移或无效候选引用均会被拒绝。",
+        "reset": "重置筛选",
+        "previous": "上一页",
+        "next": "下一页",
+        "first": "回到第一页",
+        "currentPage": "第 {page, number} 页",
+        "observedEnd": "已加载已知结果",
+        "overviewHelp": "查找候选、理解 SEO 决定，再到所属来源修改。统计粒度为候选，不代表去重后的公开 URL。",
+        "candidates": "候选数",
+        "indexable": "允许索引",
+        "inSitemap": "预期进入 Sitemap",
+        "investigate": "待处理范围",
+        "excludedIndexing": "索引被排除",
+        "excludedSitemap": "Sitemap 被排除",
+        "conflicts": "来源冲突",
+        "unmapped": "尚无公开路径",
+        "metadataIssues": "标题缺失",
+        "officialUnavailable": "尚未接入官方收录数据。",
+        "observationHelp": "打开工作台只读取目录事实。HTTP 与 XML 观测需主动检查，报告仅保留在当前页面会话。",
+        "search": "标题、路径或来源记录",
+        "contentLocale": "内容语言",
+        "urlLocale": "URL 语言",
+        "source": "来源",
+        "collection": "集合",
+        "publication": "发布状态",
+        "allowed": "允许",
+        "included": "包含",
+        "excluded": "排除",
+        "reason": "规则原因",
+        "issue": "问题代码",
+        "pageSize": "每页条数",
+        "apply": "应用筛选",
+        "moreFilters": "更多筛选（已用 {count, number} 项）",
+        "directoryBasis": "目录依据",
+        "page": "页面 / 候选",
+        "untitled": "无标题候选",
+        "liveBasisHelp": "此处为实时读取。配置或内容可能在请求间变化；查询或目录依据变化时清空选择。",
+        "unavailableFilter": "所选来源或集合未出现在本次读取中。请查看来源可用性或重置筛选。",
+        "list": "列表",
+        "tree": "路径树",
+        "pathPrefix": "路径范围",
+        "pathGroups": "直接子路径组",
+        "matchingCandidates": "匹配候选",
+        "outOfRange": "当前页超出本次已知结果范围。",
+        "selectionHelp": "最多选择已加载的 {max, number} 个公开页面，仅限当前窗口。筛选、翻页或重新读取会清空选择；未发布或不可服务候选不支持 HTTP 检查。",
+        "emptyDirectory": "配置的来源未返回候选。",
+        "noResults": "已知候选中没有符合筛选的结果。",
+        "sortHelp": "结果沿用核心目录顺序：路径与稳定候选引用。",
+        "selfCandidates": "当前路径本身的候选",
+        "pagesUnderPath": "查看此路径及下级候选",
+        "viewUnmapped": "查看未映射候选",
+        "noPathGroups": "未发现直接子路径组。",
+        "directCandidates": "直接候选",
+        "descendantCandidates": "后代候选",
+        "treeHelp": "路径组基于本次目录在分页前聚合。打开路径逐级查看直接子节点；虚拟目录本身不是页面。",
+        "back": "返回目录",
+        "returnLost": "先前目录上下文未能保留，返回链接将打开默认目录。",
+        "detail": "候选详情",
+        "sourceKind": "来源类型",
+        "recordId": "来源记录",
+        "sourceAvailability": "来源可用性",
+        "notProvided": "未提供",
+        "sourceUnavailable": "当前来源不可用。",
+        "candidateMissing": "当前来源未找到此候选。",
+        "candidateMissingHelp": "上方保留原请求的来源引用。请查看来源配置或返回目录；此处没有自动替换为其他同名候选。",
+        "openConfiguration": "查看部署配置",
+        "expected": "规则预期",
+        "actualXml": "实际 XML",
+        "notObserved": "此页尚未取得实际 XML 观测。",
+        "openSitemap": "查看 Sitemap 检查",
+        "responseCheck": "页面响应检查",
+        "notChecked": "主动检查后，响应证据在下方检查报告中展示。",
+        "officialIndexing": "官方收录",
+        "issues": "当前规则问题",
+        "metadata": "解析后的 Metadata",
+        "documentTitle": "文档标题",
+        "description": "描述",
+        "canonical": "Canonical URL",
+        "languages": "语言替代链接",
+        "robots": "Robots 指令",
+        "social": "社交信息",
+        "openGraphType": "Open Graph 类型",
+        "lastModified": "可信最后修改时间",
+        "markdownAlternate": "Markdown 替代链接",
+        "sourceLocation": "来源定位与修改边界",
+        "editCms": "在新标签编辑 CMS 内容",
+        "locatorMissing": "来源未提供仓库或编辑器定位。",
+        "cmsEditHelp": "请到所属 CMS 修改并发布，再返回此处主动检查公开结果。",
+        "repositoryEditHelp": "修改所示来源文件后需重新构建、部署才能生效。",
+        "openPublic": "打开公开页面",
+        "locateInTree": "在路径树中定位",
+        "publicationReceiptUnavailable": "此直达详情未持有 CMS 提交及发布后处理回执，状态为未记录。",
+        "notCheckable": "HTTP 检查需要已发布且可公开服务的页面；当前规则决定见上方。",
+        "readFailed": "无法读取 SEO 目录。",
+        "readFailedHelp": "来源可能暂时不可用。重试只重新读取目录，不会发布内容或执行 HTTP 检查。",
+        "retry": "重新读取",
+        "Reasons": {
+          "environment": {
+            "noindex": "当前环境禁止索引"
+          },
+          "source": {
+            "disabled": "来源已停用",
+            "conflict": "来源归属冲突"
+          },
+          "locale": {
+            "disabled": "URL 语言未提供服务"
+          },
+          "publication": {
+            "draft": "草稿内容",
+            "scheduled": "定时发布内容",
+            "archived": "已归档内容"
+          },
+          "access": {
+            "restricted": "访问受限"
+          },
+          "route": {
+            "unmapped": "未映射公开路由",
+            "redirect": "路由发生重定向",
+            "not_found": "路由不存在"
+          },
+          "translation": {
+            "fallback": "翻译使用回退内容"
+          },
+          "canonical": {
+            "invalid": "Canonical URL 无效",
+            "other": "Canonical 指向其他 URL"
+          },
+          "collection": {
+            "noindex": "集合禁止索引",
+            "sitemap_exclude": "集合排除 Sitemap"
+          },
+          "policy": {
+            "noindex": "页面策略禁止索引",
+            "sitemap_exclude": "页面策略排除 Sitemap"
+          },
+          "content": {
+            "empty": "内容为空"
+          },
+          "query": {
+            "variant": "独立查询结果变体"
+          },
+          "kind": {
+            "sitemap_exclude": "页面类型排除 Sitemap"
+          },
+          "pagination": {
+            "not_first": "仅分页首页符合条件"
+          },
+          "eligible": "符合索引条件",
+          "sitemap": {
+            "included": "Sitemap 策略包含"
+          }
+        },
+        "completeness": {
+          "complete": "目录完整",
+          "incomplete": "目录不完整，总量可能未知",
+          "conflicted": "目录存在来源冲突"
+        },
+        "sourceState": {
+          "complete": "可用",
+          "disabled": "部署配置已停用",
+          "failed": "读取失败",
+          "configuration-error": "配置错误"
+        },
+        "publicationState": {
+          "published": "已发布",
+          "draft": "草稿",
+          "scheduled": "定时发布",
+          "archived": "已归档"
+        },
+        "Checks": {
+          "title": "页面响应检查",
+          "xmlTitle": "实际 Sitemap XML",
+          "scope": "已选页面：{count, number}。响应检查最多接受 {max, number} 页；XML 观测使用独立的有界范围。",
+          "callerOwned": "结果只保留在当前页。离开前可下载，刷新后无法恢复上次结果。",
+          "explicitOnly": "仅在点击后检查公开站点，不会发布内容或清除缓存。",
+          "selectPages": "请从目录选择 1 至 {max, number} 个公开页面。",
+          "waiting": "等待检查响应",
+          "waitingDescription": "正在准备当前目录依据并检查所选响应；离开本页不表示远端已取消。",
+          "checkPages": "检查所选页面",
+          "checkXml": "观测实际 Sitemap",
+          "recheck": "重新发起检查",
+          "received": "已取得检查证据，请查看下方覆盖范围和问题。",
+          "resultMissing": "未取得本次请求的结果。",
+          "retryDescription": "确认选择后可发起新检查；无法查询或恢复原请求。",
+          "previousResult": "新检查等待期间仍显示上一份报告。",
+          "reportTitle": "当前报告",
+          "download": "下载 JSON 证据",
+          "reportId": "报告 ID",
+          "execution": "执行情况",
+          "executions": {
+            "completed": "所选范围执行完成",
+            "partial": "部分结果",
+            "failed": "执行失败",
+            "cancelled": "执行已取消"
+          },
+          "observedAt": "观测时间（UTC）",
+          "basisAt": "目录依据时间（UTC）",
+          "coverage": "覆盖范围",
+          "coverageValue": "已检查 {checked, number} / 已选 {selected, number}；未验证 {unverified, number}",
+          "requests": "已用请求数",
+          "knownTargets": "目录候选数",
+          "atLeast": "至少 {count, number}，完整总量未知",
+          "completionMeaning": "完成只表示所选检查已执行，错误、证据缺口和未选择页面仍需分别查看。",
+          "officialUnknown": "尚未接入搜索平台官方收录数据。",
+          "levels": {
+            "fatal": "致命",
+            "error": "错误",
+            "warning": "警告",
+            "unverified": "未验证"
+          },
+          "partialCoverage": "覆盖范围受限，省略项不代表验证通过。",
+          "levelFilter": "问题级别",
+          "ruleFilter": "规则标识",
+          "target": "目标",
+          "expected": "预期证据",
+          "actual": "实际证据",
+          "notProvided": "未提供",
+          "noIssues": "所选范围未报告问题，不代表未观测页面或官方收录已验证。",
+          "noMatchingIssues": "当前报告筛选没有匹配问题。",
+          "issuesTruncated": "仅显示有界问题样本，上方计数包含省略的明细。",
+          "httpEvidence": "HTTP 响应证据",
+          "noHttpEvidence": "本报告未观测 HTTP 响应。",
+          "profile": "用户代理类型",
+          "status": "HTTP 状态",
+          "failure": "失败码",
+          "requestedUrl": "请求 URL",
+          "finalUrl": "最终 URL",
+          "contentType": "内容类型",
+          "xmlValid": "XML 有效性",
+          "yes": "是",
+          "no": "否",
+          "unverified": "未验证",
+          "parsedEntries": "已解析 XML 条目数",
+          "comparison": "比较范围",
+          "comparisons": {
+            "comparable": "完整依据可比较",
+            "partial": "仅部分范围可比较",
+            "unverified": "未验证"
+          },
+          "xmlFailure": "XML 观测未完成或失败。",
+          "xmlTruncated": "响应或保留的条目明细不完整，未保留某个 URL 不能证明它不在 XML 中。",
+          "comparisonLimited": "当前证据无法完成全站 XML 集合比较。",
+          "differences": {
+            "missing": "预期有但未观察到",
+            "unexpected": "观察到但没有匹配预期",
+            "duplicates": "重复 URL",
+            "mismatched": "条目字段不一致"
+          },
+          "noReportedDifference": "可比较范围内未报告这类差异。",
+          "noXmlEvidence": "本次观测没有保留 XML 条目。",
+          "xmlUrl": "XML URL",
+          "lastmod": "内容修改时间",
+          "cacheEvidence": "实际缓存响应头",
+          "openTarget": "在新标签打开 {target}，以保留当前页报告",
+          "stale": "这次观测已陈旧，请重新检查以取得近期证据。",
+          "versionUnverified": "结果只代表标注时刻的观测，尚未重新确认当前来源版本。",
+          "expectedXml": "当前规则预期",
+          "expectedCount": "预期列入 XML 的候选数",
+          "expectedUnavailable": "目录不完整或存在冲突，无法取得完整的预期 XML 产物。",
+          "expectedTruncated": "显示已观察到的 {count, number} 个预期候选中的 {shown, number} 个。",
+          "openXml": "打开公开 Sitemap XML",
+          "noExpectedEntries": "当前目录依据没有观察到应包含的候选。",
+          "expectedOnly": "这些条目来自核心规则，不能证明已部署 XML 当前包含它们。",
+          "rulesTitle": "目录规则问题",
+          "rulesDescription": "规则检查使用同一次当前目录依据，不抓取 HTTP。响应检查需要明确选择页面后发起。",
+          "choosePages": "选择要检查的页面"
+        }
+      }
+    }
+  }
+}

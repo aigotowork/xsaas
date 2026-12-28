@@ -1,0 +1,20 @@
+{
+  "Client": {
+    "ApiScopeSummary": {
+      "fullAccess": "Full access",
+      "readOnlyAccess": "Read-only access to {resources}",
+      "partialAccess": "Access to {resources}",
+      "noAccess": "No access",
+      "scopeCount": "{count, plural, one {# scope} other {# scopes}}",
+      "resources": {
+        "profile": "your profile",
+        "teams": "teams",
+        "members": "members",
+        "invites": "invitations",
+        "billing": "billing",
+        "promotion": "promotions",
+        "api-keys": "API keys"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "Client": {
+    "Nav": {
+      "home": "Inicio",
+      "blog": "Blog",
+      "docs": "Documentación",
+      "settings": "Ajustes",
+      "dashboard": "Panel",
+      "adminPanel": "Panel de administración",
+      "signIn": "Iniciar sesión",
+      "openMenu": "Abrir menú",
+      "loadingMenu": "Cargando menú",
+      "pricing": "Precios"
+    }
+  }
+}

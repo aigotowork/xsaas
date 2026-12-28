@@ -1,0 +1,14 @@
+{
+  "product": "Fieldnotes",
+  "version": "0.1.0",
+  "command": "fieldnotes",
+  "envPrefix": "FIELDNOTES",
+  "configDirectory": "fieldnotes",
+  "endpoint": "http://localhost:4420",
+  "oauth": {
+    "authorizationPath": "/oauth/authorize",
+    "tokenPath": "/oauth/token",
+    "scopes": []
+  },
+  "allowOAuth": true
+}

@@ -1,0 +1,289 @@
+{
+  "Client": {
+    "Admin": {
+      "Seo": {
+        "title": "SEO",
+        "navigation": "SEO workspace",
+        "overview": "Overview",
+        "pages": "Page directory",
+        "sitemap": "Sitemap",
+        "checks": "Checks",
+        "knownCount": "{count, number}",
+        "unknownCount": "At least {count, number}; total unknown",
+        "basisHelp": "Counts describe candidates collected in this read. Source failures and collection limits can leave the total unknown.",
+        "collectedAt": "Read at",
+        "configurationRevision": "Configuration revision",
+        "contentRelease": "Content release",
+        "diagnostics": "Directory diagnostics",
+        "invalidQuery": "Invalid directory query",
+        "invalidQueryHelp": "Check filter values and page size. Repeated parameters, unsafe offsets and invalid candidate references are rejected.",
+        "reset": "Reset filters",
+        "previous": "Previous",
+        "next": "Next",
+        "first": "First page",
+        "currentPage": "Page {page, number}",
+        "observedEnd": "End of observed results",
+        "overviewHelp": "Find a candidate, understand its SEO decisions and return to its owning source to make changes. Counts describe candidates, not unique public URLs.",
+        "candidates": "Candidates",
+        "indexable": "Indexing allowed",
+        "inSitemap": "Expected in sitemap",
+        "investigate": "Investigate",
+        "excludedIndexing": "Excluded from indexing",
+        "excludedSitemap": "Excluded from sitemap",
+        "conflicts": "Source conflicts",
+        "unmapped": "No public path",
+        "metadataIssues": "Missing titles",
+        "officialUnavailable": "Official indexing data is not connected.",
+        "observationHelp": "Opening this workspace reads directory facts only. HTTP and XML observations require an explicit check and stay in the current page session.",
+        "search": "Title, path or source record",
+        "contentLocale": "Content language",
+        "urlLocale": "URL language",
+        "source": "Source",
+        "collection": "Collection",
+        "publication": "Publication",
+        "allowed": "Allowed",
+        "included": "Included",
+        "excluded": "Excluded",
+        "reason": "Policy reason",
+        "issue": "Diagnostic code",
+        "pageSize": "Per page",
+        "apply": "Apply filters",
+        "moreFilters": "More filters ({count, number} active)",
+        "directoryBasis": "Directory basis",
+        "page": "Page / candidate",
+        "untitled": "Untitled candidate",
+        "liveBasisHelp": "This is a live read. Configuration or content can change between requests; selection is cleared when the query or directory basis changes.",
+        "unavailableFilter": "The selected source or collection is absent from this read. Review source availability or reset the filter.",
+        "list": "List",
+        "tree": "Path tree",
+        "pathPrefix": "Path scope",
+        "pathGroups": "Child path groups",
+        "matchingCandidates": "Matching candidates",
+        "outOfRange": "This page is outside the current known result range.",
+        "selectionHelp": "Select up to {max, number} loaded public pages. Selection applies to this window only; changing filters, paging or rereading clears it. Unserved or unpublished candidates cannot be checked over HTTP.",
+        "emptyDirectory": "No candidates were collected from the configured sources.",
+        "noResults": "No observed candidates match these filters.",
+        "sortHelp": "Order is supplied by the core directory: path and stable candidate identity.",
+        "selfCandidates": "Candidates at this exact path",
+        "pagesUnderPath": "View candidates under this path",
+        "viewUnmapped": "View unmapped candidates",
+        "noPathGroups": "No observed child path groups.",
+        "directCandidates": "Direct candidates",
+        "descendantCandidates": "Descendant candidates",
+        "treeHelp": "Each group is aggregated before pagination from this directory read. Open a path to browse its immediate children; a virtual directory is not a page.",
+        "back": "Back to directory",
+        "returnLost": "The previous directory context could not be preserved. The back link opens the default directory.",
+        "detail": "Candidate detail",
+        "sourceKind": "Source kind",
+        "recordId": "Source record",
+        "sourceAvailability": "Source availability",
+        "notProvided": "Not provided",
+        "sourceUnavailable": "This source is currently unavailable.",
+        "candidateMissing": "The current source did not find this candidate.",
+        "candidateMissingHelp": "The requested source reference is retained above. No replacement candidate has been selected. Review source configuration or return to the directory.",
+        "openConfiguration": "Open deployment configuration",
+        "expected": "Rule expectation",
+        "actualXml": "Actual XML",
+        "notObserved": "No actual XML observation is attached to this page.",
+        "openSitemap": "Open sitemap checks",
+        "responseCheck": "Response check",
+        "notChecked": "Response evidence appears in the check report below after an explicit check.",
+        "officialIndexing": "Official indexing",
+        "issues": "Current rule diagnostics",
+        "metadata": "Resolved metadata",
+        "documentTitle": "Document title",
+        "description": "Description",
+        "canonical": "Canonical URL",
+        "languages": "Language alternates",
+        "robots": "Robots directive",
+        "social": "Social metadata",
+        "openGraphType": "Open Graph type",
+        "lastModified": "Trusted last modification",
+        "markdownAlternate": "Markdown alternate",
+        "sourceLocation": "Source and editing boundary",
+        "editCms": "Edit CMS entry in a new tab",
+        "locatorMissing": "The source did not supply a repository or editor locator.",
+        "cmsEditHelp": "Edit and publish in the owning CMS. Return here and explicitly check the public result.",
+        "repositoryEditHelp": "Change the referenced source file and rebuild/deploy for it to take effect. This workspace does not edit repository content.",
+        "openPublic": "Open public page",
+        "locateInTree": "Locate in path tree",
+        "publicationReceiptUnavailable": "CMS commit and post-publication effects are not recorded in this direct detail view.",
+        "notCheckable": "HTTP checks require a published, publicly served page. Current rule decisions remain available above.",
+        "readFailed": "The SEO directory could not be read.",
+        "readFailedHelp": "A source may be unavailable. Retry the read; this does not publish content or run HTTP checks.",
+        "retry": "Retry read",
+        "Reasons": {
+          "environment": {
+            "noindex": "Indexing is disabled in this environment"
+          },
+          "source": {
+            "disabled": "Source is disabled",
+            "conflict": "Source ownership conflict"
+          },
+          "locale": {
+            "disabled": "URL language is not served"
+          },
+          "publication": {
+            "draft": "Draft content",
+            "scheduled": "Scheduled content",
+            "archived": "Archived content"
+          },
+          "access": {
+            "restricted": "Access is restricted"
+          },
+          "route": {
+            "unmapped": "No public route is mapped",
+            "redirect": "The route redirects",
+            "not_found": "The route is not found"
+          },
+          "translation": {
+            "fallback": "Translation uses fallback content"
+          },
+          "canonical": {
+            "invalid": "Canonical URL is invalid",
+            "other": "Canonical points to another URL"
+          },
+          "collection": {
+            "noindex": "Collection excludes indexing",
+            "sitemap_exclude": "Collection excludes sitemap discovery"
+          },
+          "policy": {
+            "noindex": "Page policy excludes indexing",
+            "sitemap_exclude": "Page policy excludes sitemap discovery"
+          },
+          "content": {
+            "empty": "Content is empty"
+          },
+          "query": {
+            "variant": "Distinct query result variant"
+          },
+          "kind": {
+            "sitemap_exclude": "Page kind is excluded from sitemap"
+          },
+          "pagination": {
+            "not_first": "Only the first pagination page is eligible"
+          },
+          "eligible": "Eligible for indexing",
+          "sitemap": {
+            "included": "Included by sitemap policy"
+          }
+        },
+        "completeness": {
+          "complete": "Complete directory",
+          "incomplete": "Incomplete directory; totals may be unknown",
+          "conflicted": "Directory contains source conflicts"
+        },
+        "sourceState": {
+          "complete": "Available",
+          "disabled": "Disabled by deployment configuration",
+          "failed": "Read failed",
+          "configuration-error": "Configuration error"
+        },
+        "publicationState": {
+          "published": "Published",
+          "draft": "Draft",
+          "scheduled": "Scheduled",
+          "archived": "Archived"
+        },
+        "Checks": {
+          "title": "Page response checks",
+          "xmlTitle": "Actual sitemap XML",
+          "scope": "Selected pages: {count, number}. A response check accepts at most {max, number} pages. XML observations use their own bounded scope.",
+          "callerOwned": "Results stay on this page. Download them before leaving; refresh cannot restore a previous result.",
+          "explicitOnly": "Checks run only when requested. They observe the public site without publishing content or clearing caches.",
+          "selectPages": "Choose between 1 and {max, number} public pages from the directory.",
+          "waiting": "Waiting for check response",
+          "waitingDescription": "Preparing the current directory basis and checking the selected responses. Leaving this page does not confirm cancellation.",
+          "checkPages": "Check selected pages",
+          "checkXml": "Observe actual sitemap",
+          "recheck": "Run a new check",
+          "received": "Check evidence received. Review coverage and issues below.",
+          "resultMissing": "No result was received for this request.",
+          "retryDescription": "Review the selection and run a new check. The previous request cannot be queried or resumed.",
+          "previousResult": "The previous report remains visible while a new check is pending.",
+          "reportTitle": "Current report",
+          "download": "Download JSON evidence",
+          "reportId": "Report ID",
+          "execution": "Execution",
+          "executions": {
+            "completed": "Selected scope completed",
+            "partial": "Partial result",
+            "failed": "Execution failed",
+            "cancelled": "Execution cancelled"
+          },
+          "observedAt": "Observed at (UTC)",
+          "basisAt": "Directory basis (UTC)",
+          "coverage": "Coverage",
+          "coverageValue": "{checked, number} checked / {selected, number} selected; {unverified, number} unverified",
+          "requests": "Requests used",
+          "knownTargets": "Directory candidates",
+          "atLeast": "At least {count, number}; full total unknown",
+          "completionMeaning": "Completion describes this selected check. Errors, gaps and unselected pages remain separate.",
+          "officialUnknown": "Official search engine indexing data is not connected.",
+          "levels": {
+            "fatal": "Fatal",
+            "error": "Error",
+            "warning": "Warning",
+            "unverified": "Unverified"
+          },
+          "partialCoverage": "Coverage is limited. Omitted items have not passed validation.",
+          "levelFilter": "Issue level",
+          "ruleFilter": "Rule identifier",
+          "target": "Target",
+          "expected": "Expected evidence",
+          "actual": "Actual evidence",
+          "notProvided": "Not provided",
+          "noIssues": "No issues reported in this scope. This does not verify unobserved pages or official indexing.",
+          "noMatchingIssues": "No issues match these report filters.",
+          "issuesTruncated": "Only a bounded issue sample is shown. The counts above include omitted issue details.",
+          "httpEvidence": "HTTP response evidence",
+          "noHttpEvidence": "No HTTP responses were observed in this report.",
+          "profile": "User agent profile",
+          "status": "HTTP status",
+          "failure": "Failure code",
+          "requestedUrl": "Requested URL",
+          "finalUrl": "Final URL",
+          "contentType": "Content type",
+          "xmlValid": "Valid XML",
+          "yes": "Yes",
+          "no": "No",
+          "unverified": "Unverified",
+          "parsedEntries": "Parsed XML entries",
+          "comparison": "Comparison scope",
+          "comparisons": {
+            "comparable": "Complete basis is comparable",
+            "partial": "Only part of the scope is comparable",
+            "unverified": "Not verified"
+          },
+          "xmlFailure": "The XML observation is incomplete or failed.",
+          "xmlTruncated": "The response or retained entry details are incomplete. An omitted URL does not prove absence from XML.",
+          "comparisonLimited": "A complete site-wide XML comparison is unavailable for this evidence.",
+          "differences": {
+            "missing": "Expected but not observed",
+            "unexpected": "Observed without an expected match",
+            "duplicates": "Duplicate URLs",
+            "mismatched": "Different entry fields"
+          },
+          "noReportedDifference": "No difference of this kind was reported within the comparable scope.",
+          "noXmlEvidence": "No XML entries were retained in this observation.",
+          "xmlUrl": "XML URL",
+          "lastmod": "Content modification time",
+          "cacheEvidence": "Observed cache headers",
+          "openTarget": "Open {target} in a new tab; this keeps the report on this page",
+          "stale": "This observation is old. Run a new check for recent evidence.",
+          "versionUnverified": "This is an observation at the stated time. The current source version has not been rechecked.",
+          "expectedXml": "Current rule expectations",
+          "expectedCount": "Candidates expected in XML",
+          "expectedUnavailable": "The directory is incomplete or conflicted. A complete expected XML artifact is unavailable.",
+          "expectedTruncated": "Showing {shown, number} of {count, number} observed expected candidates.",
+          "openXml": "Open public sitemap XML",
+          "noExpectedEntries": "No included candidates were observed in this directory basis.",
+          "expectedOnly": "These rows describe the core rules. They do not prove what the deployed XML currently contains.",
+          "rulesTitle": "Directory rule issues",
+          "rulesDescription": "These checks use one current directory basis and perform no HTTP crawling. Response checks start from an explicit page selection.",
+          "choosePages": "Choose pages to check"
+        }
+      }
+    }
+  }
+}

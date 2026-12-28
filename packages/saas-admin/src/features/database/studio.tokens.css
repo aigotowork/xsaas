@@ -1,0 +1,4 @@
+.database-studio {
+  --database-studio-height: 75dvh;
+  height: var(--database-studio-height);
+}

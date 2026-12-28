@@ -1,0 +1,11 @@
+{
+  "collection": "entitlements",
+  "id": "workspace.seats",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Capacidad de miembros del espacio",
+  "description": "Define la capacidad de puestos. El servicio de admisión controla el crecimiento; esta definición no crea ni elimina miembros.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

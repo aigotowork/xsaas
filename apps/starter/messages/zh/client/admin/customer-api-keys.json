@@ -1,0 +1,84 @@
+{
+  "Client": {
+    "Admin": {
+      "CustomerApiKeys": {
+        "revocationNotice": "撤销阻止后续认证；已获授权的请求可能继续完成。",
+        "title": "客户 API Key",
+        "description": "定位客户凭证、查看变更并撤销访问。",
+        "query": "名称、提示、ID 或所有者",
+        "userId": "所有者 ID",
+        "teamId": "工作区 ID",
+        "status": "状态",
+        "filter": "筛选",
+        "reset": "重置",
+        "refresh": "刷新",
+        "configuration": "功能配置",
+        "internalKeys": "我的内部凭证",
+        "currentKeys": "当前凭证",
+        "history": "已撤销和已到期历史",
+        "name": "名称",
+        "hint": "Key 提示",
+        "owner": "所有者",
+        "team": "访问范围",
+        "account": "账号范围",
+        "scopes": "权限",
+        "createdAt": "创建时间",
+        "lastUsedAt": "最近使用",
+        "expiresAt": "到期时间",
+        "revokedAt": "撤销时间",
+        "actions": "操作",
+        "revoke": "撤销",
+        "cancel": "取消",
+        "neverUsed": "尚未使用",
+        "noExpiry": "长期有效",
+        "notRevoked": "未撤销",
+        "unknown": "未记录",
+        "total": "{count, plural, other {# 条记录}}",
+        "disabled": "API Key 使用已暂停。仍可通过浏览器查看和撤销。重新开启后，仍存活的凭证可恢复使用。",
+        "featureUnavailable": "无法读取功能状态。仍可通过浏览器查看和撤销。",
+        "unavailable": "无法加载客户凭证数据。请刷新重试。",
+        "invalidQuery": "筛选或分页参数无效。请重置查询。",
+        "empty": "暂无客户凭证。",
+        "filteredEmpty": "没有符合筛选条件的凭证。",
+        "historyEmpty": "暂无已撤销或已到期凭证事件。",
+        "auditTitle": "凭证变更",
+        "noAudit": "此凭证暂无变更记录。",
+        "eventTime": "事件时间",
+        "actor": "操作者",
+        "reason": "撤销原因",
+        "beforeScopes": "变更前权限",
+        "afterScopes": "变更后权限",
+        "noScopes": "无",
+        "noReason": "未记录原因",
+        "revokeTitle": "撤销客户凭证",
+        "revokeDescription": "撤销 {name}？使用此凭证的客户端将失去访问权限，且无法恢复。",
+        "revokedSuccess": "凭证已撤销，当前数据已刷新。",
+        "revokeError": "无法确认撤销结果。请保留原因，刷新凭证和历史后再决定是否重试。",
+        "notFound": "此客户凭证已不存在，或不属于所选所有者。",
+        "statuses": {
+          "all": "全部",
+          "active": "有效",
+          "expired": "已到期",
+          "revoked": "已撤销"
+        },
+        "feature": {
+          "enabled": "API Key 已开启",
+          "disabled": "API Key 已暂停",
+          "unavailable": "API Key 状态不可用"
+        },
+        "events": {
+          "created": "创建",
+          "scopes-updated": "权限变更",
+          "revoked": "撤销",
+          "expired": "到期"
+        },
+        "actors": {
+          "user": "用户",
+          "api-key": "API Key",
+          "admin": "平台管理员",
+          "system": "系统"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "Client": {
+    "Admin": {
+      "SystemFeedback": {
+        "searchRebuiltAll": "Rebuilt search indexes for all searchable collections",
+        "searchRebuiltCollection": "Rebuilt search index for {collection}",
+        "searchClearedAll": "Cleared search cache for all collections",
+        "searchClearedCollection": "Cleared search cache for {collection}",
+        "cmsCleared": "Cleared CMS cache",
+        "kvPurged": "Deleted {count, plural, one {# Vinext and Markdown cache key} other {# Vinext and Markdown cache keys}}",
+        "edgePurged": "Deleted {count, plural, one {# stored page} other {# stored pages}} from this data center's edge HTML cache",
+        "edgeZoneOk": "{message}, and purged the stored pages in every other data center",
+        "edgeZoneFailed": "{message}, but the zone purge failed: other data centers keep their old copies until they expire, within {minutes, number} minutes",
+        "edgeZoneUnconfigured": "{message}. The zone purge is not configured, so other data centers keep their copies until they expire, within {minutes, number} minutes",
+        "workersPurged": "Purged Workers CDN cache",
+        "cloudflarePurged": "Purged the whole Cloudflare zone cache",
+        "cloudflarePurgedWithId": "Purged the whole Cloudflare zone cache (purge {purgeId})",
+        "cmsPartial": "{message}. {notes} {retry}",
+        "cmsZoneFailed": "The zone purge failed: other data centers keep their old pages until they expire, within {minutes, number} minutes.",
+        "cmsWorkersFailed": "The Workers Caching purge failed: edge copies of the Markdown pages, the sitemap, and the other machine responses stay until they expire.",
+        "retry": "Run the action again to retry.",
+        "Errors": {
+          "kvUnavailable": "Vinext cache KV binding is unavailable",
+          "workersUnavailable": "The Workers CDN purge is not available: the runtime offers no cache.purge here",
+          "workersFailed": "Failed to purge Workers CDN cache: {details}",
+          "cloudflareUnconfigured": "The Cloudflare CDN purge is not configured. Give the Worker a CLOUDFLARE_API_TOKEN with the Cache Purge permission and a CLOUDFLARE_ACCOUNT_ID, or set CLOUDFLARE_ZONE_ID to name the zone directly.",
+          "cloudflareFailed": "Failed to purge the Cloudflare CDN cache: {details}",
+          "unknownPurge": "Unknown purge error",
+          "noSearchableCollections": "No searchable collections are enabled",
+          "searchDisabled": "Search is not enabled for this collection"
+        }
+      }
+    }
+  }
+}

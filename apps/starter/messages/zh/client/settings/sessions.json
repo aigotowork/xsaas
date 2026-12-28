@@ -1,0 +1,23 @@
+{
+  "Client": {
+    "Settings": {
+      "Sessions": {
+        "metaTitle": "会话",
+        "metaDescription": "管理你的活跃会话",
+        "unknownLocation": "未知位置",
+        "currentSessionBadge": "当前会话",
+        "authenticatedWith": "使用{method}验证身份",
+        "authMethodPassword": "密码",
+        "authMethodPasskey": "通行密钥",
+        "authMethodGoogleOauth": "Google",
+        "deleteSession": "删除会话",
+        "deletingSession": "正在删除…",
+        "deleteSessionConfirmTitle": "删除会话？",
+        "deleteSessionConfirmDescription": "此设备将退出登录，此操作无法撤销。",
+        "toastDeleteSuccess": "会话已删除",
+        "toastDeleteError": "删除会话失败",
+        "errorUnauthorized": "未获授权"
+      }
+    }
+  }
+}

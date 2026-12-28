@@ -1,0 +1,50 @@
+{
+  "Client": {
+    "Admin": {
+      "BlockedEmails": {
+        "metaTitle": "Blocked Emails",
+        "metaDescription": "Email patterns that cannot register an account",
+        "title": "Blocked emails",
+        "description": "Patterns that cannot create an account, newest first. An existing account is stopped by a ban instead.",
+        "loadError": "Failed to fetch the blocklist",
+        "removeError": "Could not remove the entry.",
+        "removed": "Blocklist entry removed.",
+        "loading": "Loading...",
+        "error": "Error: {message}",
+        "empty": "No blocked emails",
+        "itemSingular": "pattern",
+        "itemPlural": "patterns",
+        "pattern": "Pattern",
+        "matches": "Matches",
+        "reason": "Reason",
+        "addedBy": "Added by",
+        "added": "Added",
+        "oneAddress": "One address",
+        "wholeDomain": "Whole domain",
+        "domainAndSubdomains": "Domain and subdomains",
+        "remove": "Remove",
+        "removing": "Removing...",
+        "removeTitle": "Remove this blocklist entry?",
+        "removeDescription": "<pattern>{value}</pattern> will be able to register again. Accounts that already exist are unaffected either way — a blocklist entry never banned them.",
+        "addError": "Could not add the entry.",
+        "addedToast": "Pattern added to the blocklist.",
+        "blockAddress": "Block an address",
+        "addTitle": "Block an email address",
+        "addDescription": "A blocked pattern stops new account creation. It does not ban the accounts that already exist — ban those one at a time from the users list.",
+        "patternHelp": "<email>spam@example.com</email> blocks one address, <domain>*@example.com</domain> a whole domain, and <suffix>*@*.example.com</suffix> that domain and every subdomain.",
+        "noMatches": "No existing account matches this pattern.",
+        "matchPreview": "{count, plural, one {# existing account matches} other {# existing accounts match}} this pattern. They keep their access. <review>Review them</review>.",
+        "optionalReason": "Reason (optional)",
+        "reasonPlaceholder": "Disposable address provider",
+        "reasonHelp": "Staff-only. Nobody outside the panel sees it.",
+        "cancel": "Cancel",
+        "adding": "Adding...",
+        "add": "Add to blocklist",
+        "actions": "Actions",
+        "scopeNotice": "Registration restrictions prevent new accounts. Existing accounts keep their access until individually banned.",
+        "previewLoading": "Checking existing accounts…",
+        "previewError": "Could not preview matching accounts. You can retry by leaving the pattern field again."
+      }
+    }
+  }
+}

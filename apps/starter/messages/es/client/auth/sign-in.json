@@ -1,0 +1,27 @@
+{
+  "Client": {
+    "Auth": {
+      "SignIn": {
+        "meta": {
+          "title": "Iniciar sesión",
+          "description": "Inicia sesión en tu cuenta"
+        },
+        "heading": "Inicia sesión en tu cuenta",
+        "noAccountPrompt": "O",
+        "createAccountLink": "crea una cuenta nueva",
+        "signInWithPasskey": "Iniciar sesión con una Passkey",
+        "authenticatingPasskey": "Autenticando...",
+        "signInWithPassword": "Iniciar sesión con contraseña",
+        "signingIn": "Iniciando sesión...",
+        "forgotPassword": "¿Olvidaste tu contraseña?",
+        "toastPasskeyAuthError": "Error de autenticación",
+        "toastAuthSuccess": "Autenticación correcta",
+        "toastSigningIn": "Iniciando tu sesión...",
+        "toastSignInSuccess": "Sesión iniciada correctamente",
+        "errorInvalidCredentials": "Correo electrónico o contraseña no válidos",
+        "errorAccountSuspended": "Esta cuenta está suspendida. Contacta con el soporte para obtener ayuda.",
+        "errorEmailNotVerified": "Verifica tu correo electrónico antes de iniciar sesión."
+      }
+    }
+  }
+}

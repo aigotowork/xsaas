@@ -1,0 +1,34 @@
+---
+id: example
+title: File content example
+description: A draft guide demonstrating MDX components, code, and publishing.
+status: draft
+---
+## File content example
+
+Use this draft as the starting point for a product guide. The page title comes
+from frontmatter, and level-two headings appear in the table of contents.
+
+## Publish this guide
+
+1. Select `content/docs` as an MDX source in `src/config/content-sources.ts`.
+2. Replace the title, description, and body with your product documentation.
+3. Set `status: published` and run `pnpm dev`.
+
+<Callout>
+
+With a `/docs/guides` source mount, this file is served at
+`/docs/guides/example`. Keeping `status: draft` leaves it unpublished.
+
+</Callout>
+
+## Code examples
+
+```ts
+const contentSource = "mdx";
+```
+
+## Translations
+
+Keep the same `id` in the `en`, `es`, and `zh` files for this guide. Translate the
+title, description, and body in each file. Each translation is published separately.

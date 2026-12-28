@@ -1,0 +1,22 @@
+{
+  "Client": {
+    "Mcp": {
+      "title": "Connect an AI agent",
+      "description": "This account is reachable over the Model Context Protocol, so an agent can call the same operations you can — limited to the scopes you grant it.",
+      "docsCrossLink": "New to this? Read the <link>connecting AI agents guide</link>.",
+      "endpointLabel": "MCP endpoint",
+      "endpointHint": "Streamable HTTP. Most clients only need this URL.",
+      "oauthTab": "Sign in (OAuth)",
+      "apiKeyTab": "API key",
+      "oauthHint": "The client opens a browser window and you approve the requested scopes once. Nothing to copy, and you can revoke it later from the connected apps list under Settings → API & MCP.",
+      "apiKeyHint": "The client sends a key as a bearer token. Best for command-line and scripted clients.",
+      "placeholderNote": "Replace {placeholder} with a key created above.",
+      "freshKeyNote": "These snippets already contain your new key. They are shown only while this dialog is open.",
+      "copySnippet": "Copy",
+      "clientDocs": "Client docs",
+      "pasteUrl": "Paste this URL into the client's connector settings.",
+      "runCommand": "Run this command.",
+      "addToFile": "Add this to <code>{file}</code>."
+    }
+  }
+}

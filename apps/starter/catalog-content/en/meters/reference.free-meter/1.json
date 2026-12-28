@@ -1,0 +1,11 @@
+{
+  "collection": "meters",
+  "id": "reference.free-meter",
+  "revision": 1,
+  "locale": "en",
+  "summary": "A reference feature-gated meter without debits",
+  "description": "Checks its required feature while declaring no quota or credit debit. A real usage integration still needs a registered trusted collector.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

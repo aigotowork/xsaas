@@ -1,0 +1,40 @@
+{
+  "PublicSite": {
+    "Integrations": {
+      "meta": {
+        "title": "集成",
+        "description": "通过 MCP 连接 Agent 客户端，使用公开 REST API，或安装带有版本的工作区技能。"
+      },
+      "eyebrow": "开发与自动化",
+      "title": "连接你正在使用的工具",
+      "description": "为 Agent 接入公开 MCP 服务，为应用使用 REST API，并通过工作区技能复用操作流程。所有接入方式都遵循同一套实时权限。",
+      "mcpTitle": "Agent 客户端",
+      "mcpDescription": "通过 OAuth 连接支持 Streamable HTTP 的客户端；支持授权请求头的客户端也可以使用限定 scope 的 API 密钥。",
+      "mcpEndpoint": "MCP 服务地址",
+      "mcpLink": "MCP 连接指南",
+      "restTitle": "REST API",
+      "restDescription": "在应用中调用已记录的 JSON 操作。请求结构与所需权限以已发布的 OpenAPI 文档为准。",
+      "restEndpoint": "公开 API 基础地址",
+      "restLink": "API 参考",
+      "skillsTitle": "产品技能",
+      "skillsDescription": "安装带有版本的工作区操作指南，指导 Agent 调用真实操作。访问权仍由你配置的凭证决定。",
+      "skillDownload": "工作区技能下载地址",
+      "skillsLink": "浏览 Agent 技能",
+      "copyEndpoint": "复制连接或下载地址",
+      "stepsTitle": "从连接到第一次请求",
+      "grantTitle": "选择访问范围",
+      "grantBody": "使用 OAuth 授权，或前往“设置 → API 与 MCP”创建限定 scope 的密钥。从 teams:read 开始；如果 Agent 只应操作一个工作区，选择限定工作区的密钥。",
+      "connectTitle": "注册连接",
+      "connectBody": "在下方选择客户端。使用 OAuth 时，注册服务并在浏览器中完成授权；使用 API 密钥时，仅在客户端的私有配置中替换占位值。",
+      "inspectTitle": "检查并读取",
+      "inspectBody": "让 Agent 先调用 getCredential，再调用 listTeams。前者返回实际生效的访问权限，后者只列出凭证可访问的工作区。继续操作前先选择响应中的工作区 id。",
+      "permissionNote": "scope 只会收窄用户已有的访问权。实时成员身份和角色检查仍然生效，安装技能不会授予权限。",
+      "authLink": "阅读鉴权指南",
+      "clientsTitle": "配置 Agent 客户端",
+      "clientsBody": "选择 OAuth 或 API 密钥，查看客户端支持的配置方式。示例仅包含占位值，不包含可用凭证。请勿将 API 密钥放入聊天或共享文件。",
+      "contractTitle": "同一份公开契约",
+      "contractBody": "API 参考和 MCP 工具来自相同的 OpenAPI 操作。调用前先发现已连接服务当前提供的工具和参数结构；不同部署可以定制工具名称。",
+      "openApiLink": "打开 OpenAPI JSON"
+    }
+  }
+}

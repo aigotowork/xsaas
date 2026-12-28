@@ -1,0 +1,39 @@
+.tiptap.ProseMirror {
+  h1,
+  h2,
+  h3,
+  h4 {
+    position: relative;
+    color: inherit;
+    font-style: inherit;
+
+    &:first-child,
+    &:first-of-type {
+      margin-top: 0;
+    }
+  }
+
+  h1 {
+    font-size: var(--tt-heading-1-size);
+    font-weight: var(--tt-font-weight-heading);
+    margin-top: var(--tt-heading-1-spacing);
+  }
+
+  h2 {
+    font-size: var(--tt-heading-2-size);
+    font-weight: var(--tt-font-weight-heading);
+    margin-top: var(--tt-heading-2-spacing);
+  }
+
+  h3 {
+    font-size: var(--tt-heading-3-size);
+    font-weight: var(--tt-font-weight-strong);
+    margin-top: var(--tt-heading-compact-spacing);
+  }
+
+  h4 {
+    font-size: var(--tt-heading-4-size);
+    font-weight: var(--tt-font-weight-strong);
+    margin-top: var(--tt-heading-compact-spacing);
+  }
+}

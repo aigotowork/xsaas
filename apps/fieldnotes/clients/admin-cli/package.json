@@ -1,0 +1,24 @@
+{
+  "name": "@fieldnotes/admin-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "files": [
+    "fieldnotes-admin-cli",
+    "README.md",
+    "COMMANDS.md"
+  ],
+  "bin": {
+    "fieldnotes-admin": "./fieldnotes-admin-cli"
+  },
+  "publishConfig": {
+    "directory": "../../.build/clients/fieldnotes-admin-cli"
+  },
+  "scripts": {
+    "build": "node ../../../../packages/tooling/src/application/command.mjs --app fieldnotes build:clients --surface admin"
+  }
+}

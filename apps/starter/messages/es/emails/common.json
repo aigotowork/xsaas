@@ -1,0 +1,9 @@
+{
+  "Emails": {
+    "Common": {
+      "greeting": "Hola {username},",
+      "fallbackText": "Si tienes problemas con el botón de arriba, copia y pega esta URL en tu navegador:",
+      "footerText": "Este es un mensaje automático de {siteDomain}. Por favor, no respondas a este correo electrónico."
+    }
+  }
+}

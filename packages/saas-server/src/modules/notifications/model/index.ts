@@ -1,0 +1,2 @@
+/** @aiPurpose Expose payload-free notification domain value types to services, schemas and repositories. */
+export type { NotificationCommand, NotificationCategory, NotificationRecipients, NotificationContent, Publication, AdminNotification, AdminNotificationPage, NotificationRecipientPreview, NotificationPageInput, MyNotificationPageInput, NotificationIdInput, NotificationRequestInput, UserNotificationCommand, NotificationRecipientPreviewInput, MyNotification, MyNotificationPage, NotificationReadResult, NotificationCleanupResult, NotificationErrorCode } from "./contracts";

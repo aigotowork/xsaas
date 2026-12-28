@@ -1,0 +1,45 @@
+{
+  "id": "reference-operations-entitlements",
+  "revision": 1,
+  "name": "Reference operations package",
+  "kind": "package",
+  "effects": [
+    {
+      "id": "operation-access",
+      "kind": "feature",
+      "entitlement": {
+        "id": "reference.operation-access",
+        "revision": 1
+      },
+      "validity": "grant_window"
+    },
+    {
+      "id": "monthly-operations",
+      "kind": "period_quota",
+      "entitlement": {
+        "id": "reference.monthly-operations",
+        "revision": 1
+      },
+      "mode": "base",
+      "amount": 100,
+      "validity": "grant_window"
+    },
+    {
+      "id": "bonus-credits",
+      "kind": "credit_grant",
+      "wallet": {
+        "id": "credits",
+        "revision": 1
+      },
+      "amount": 100,
+      "schedule": {
+        "kind": "payment_once"
+      },
+      "eligibility": "explicit_grant",
+      "expiry": {
+        "kind": "after_days",
+        "days": 30
+      }
+    }
+  ]
+}

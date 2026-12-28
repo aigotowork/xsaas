@@ -1,0 +1,303 @@
+
+Install with npx skills add <owner/repo@skill>
+
+remotion-dev/skills@remotion-best-practices 744.2K installs
+└ https://skills.sh/remotion-dev/skills/remotion-best-practices
+
+remotion-dev/skills@remotion-render 270K installs
+└ https://skills.sh/remotion-dev/skills/remotion-render
+
+remotion-dev/skills@remotion-create 268.3K installs
+└ https://skills.sh/remotion-dev/skills/remotion-create
+
+remotion-dev/skills@remotion-captions 266.3K installs
+└ https://skills.sh/remotion-dev/skills/remotion-captions
+
+remotion-dev/skills@remotion-markup 261.6K installs
+└ https://skills.sh/remotion-dev/skills/remotion-markup
+
+remotion-dev/skills@remotion-upgrade 244.9K installs
+└ https://skills.sh/remotion-dev/skills/remotion-upgrade
+
+remotion-dev/skills@remotion-studio 231K installs
+└ https://skills.sh/remotion-dev/skills/remotion-studio
+
+heygen-com/hyperframes@remotion-to-hyperframes 564K installs
+└ https://skills.sh/heygen-com/hyperframes/remotion-to-hyperframes
+
+google-labs-code/stitch-skills@remotion 41.9K installs
+└ https://skills.sh/google-labs-code/stitch-skills/remotion
+
+vercel-labs/json-render@remotion 1.8K installs
+└ https://skills.sh/vercel-labs/json-render/remotion
+
+remotion-dev/skills@remotion-license 12.6K installs
+└ https://skills.sh/remotion-dev/skills/remotion-license
+
+vercel-labs/json-render@remotion-best-practices 1.5K installs
+└ https://skills.sh/vercel-labs/json-render/remotion-best-practices
+
+vercel-labs/skill-remotion-geist@create-remotion-geist 493 installs
+└ https://skills.sh/vercel-labs/skill-remotion-geist/create-remotion-geist
+
+remotion-dev/skills@mediabunny 20.8K installs
+└ https://skills.sh/remotion-dev/skills/mediabunny
+
+affaan-m/ecc@remotion-video-creation 10.5K installs
+└ https://skills.sh/affaan-m/ecc/remotion-video-creation
+
+remotion-dev/remotion@web-renderer-test 2.8K installs
+└ https://skills.sh/remotion-dev/remotion/web-renderer-test
+
+remotion-dev/remotion@update-remotion-rust-ffmpeg 471 installs
+└ https://skills.sh/remotion-dev/remotion/update-remotion-rust-ffmpeg
+
+remotion-dev/remotion@writing-docs 2.8K installs
+└ https://skills.sh/remotion-dev/remotion/writing-docs
+
+remotion-dev/remotion@video-report 2.8K installs
+└ https://skills.sh/remotion-dev/remotion/video-report
+
+remotion-dev/remotion@add-sfx 2.7K installs
+└ https://skills.sh/remotion-dev/remotion/add-sfx
+
+remotion-dev/remotion@docs-demo 2.5K installs
+└ https://skills.sh/remotion-dev/remotion/docs-demo
+
+remotion-dev/remotion@add-expert 2.5K installs
+└ https://skills.sh/remotion-dev/remotion/add-expert
+
+nexu-io/open-design@remotion 3K installs
+└ https://skills.sh/nexu-io/open-design/remotion
+
+iart-ai/motion-design-skills@remotion-video 3.3K installs
+└ https://skills.sh/iart-ai/motion-design-skills/remotion-video
+
+davila7/claude-code-templates@remotion 1.5K installs
+└ https://skills.sh/davila7/claude-code-templates/remotion
+
+calesthio/openmontage@remotion 1.3K installs
+└ https://skills.sh/calesthio/openmontage/remotion
+
+remotion-dev/remotion@fix-dependabot 1.1K installs
+└ https://skills.sh/remotion-dev/remotion/fix-dependabot
+
+remotion-dev/remotion@pr-name 1.1K installs
+└ https://skills.sh/remotion-dev/remotion/pr-name
+
+digitalsamba/claude-code-video-toolkit@remotion 1.3K installs
+└ https://skills.sh/digitalsamba/claude-code-video-toolkit/remotion
+
+remotion-dev/remotion@make-pr 998 installs
+└ https://skills.sh/remotion-dev/remotion/make-pr
+
+remotion-dev/remotion@add-effect 886 installs
+└ https://skills.sh/remotion-dev/remotion/add-effect
+
+remotion-dev/remotion@visual-mode 867 installs
+└ https://skills.sh/remotion-dev/remotion/visual-mode
+
+remotion-dev/remotion@version 866 installs
+└ https://skills.sh/remotion-dev/remotion/version
+
+remotion-dev/remotion@add-cli-option 861 installs
+└ https://skills.sh/remotion-dev/remotion/add-cli-option
+
+remotion-dev/remotion@add-new-package 855 installs
+└ https://skills.sh/remotion-dev/remotion/add-new-package
+
+remotion-dev/remotion@pr 854 installs
+└ https://skills.sh/remotion-dev/remotion/pr
+
+remotion-dev/remotion@update-version 823 installs
+└ https://skills.sh/remotion-dev/remotion/update-version
+
+haidrrrry/claude-remotion-skill@remotion-motion-graphics 1.3K installs
+└ https://skills.sh/haidrrrry/claude-remotion-skill/remotion-motion-graphics
+
+remotion-dev/remotion@pr-ready 776 installs
+└ https://skills.sh/remotion-dev/remotion/pr-ready
+
+remotion-dev/remotion@issue 776 installs
+└ https://skills.sh/remotion-dev/remotion/issue
+
+remotion-dev/remotion@issue-management 763 installs
+└ https://skills.sh/remotion-dev/remotion/issue-management
+
+remotion-dev/remotion@flake 723 installs
+└ https://skills.sh/remotion-dev/remotion/flake
+
+remotion-dev/remotion@merge 707 installs
+└ https://skills.sh/remotion-dev/remotion/merge
+
+remotion-dev/remotion@add-webcodecs-bug 706 installs
+└ https://skills.sh/remotion-dev/remotion/add-webcodecs-bug
+
+remotion-dev/remotion@release 701 installs
+└ https://skills.sh/remotion-dev/remotion/release
+
+remotion-dev/remotion@nullable-new-params 700 installs
+└ https://skills.sh/remotion-dev/remotion/nullable-new-params
+
+remotion-dev/remotion@interactivity-best-practices 682 installs
+└ https://skills.sh/remotion-dev/remotion/interactivity-best-practices
+
+remotion-dev/remotion@upload-r2 649 installs
+└ https://skills.sh/remotion-dev/remotion/upload-r2
+
+wshuyi/remotion-video-skill@remotion-video 1.1K installs
+└ https://skills.sh/wshuyi/remotion-video-skill/remotion-video
+
+remotion-dev/remotion@formatting 630 installs
+└ https://skills.sh/remotion-dev/remotion/formatting
+
+remotion-dev/remotion@upgrade-mediabunny 625 installs
+└ https://skills.sh/remotion-dev/remotion/upgrade-mediabunny
+
+remotion-dev/remotion@checkout 625 installs
+└ https://skills.sh/remotion-dev/remotion/checkout
+
+remotion-dev/remotion@add-bug 625 installs
+└ https://skills.sh/remotion-dev/remotion/add-bug
+
+remotion-dev/remotion@update-stars 624 installs
+└ https://skills.sh/remotion-dev/remotion/update-stars
+
+remotion-dev/remotion@upgrade-caniuse 623 installs
+└ https://skills.sh/remotion-dev/remotion/upgrade-caniuse
+
+remotion-dev/remotion@update-chrome-binaries-test-region 623 installs
+└ https://skills.sh/remotion-dev/remotion/update-chrome-binaries-test-region
+
+remotion-dev/remotion@vercel 555 installs
+└ https://skills.sh/remotion-dev/remotion/vercel
+
+remotion-dev/remotion@homepage-video-assets 555 installs
+└ https://skills.sh/remotion-dev/remotion/homepage-video-assets
+
+remotion-dev/remotion@player-example 546 installs
+└ https://skills.sh/remotion-dev/remotion/player-example
+
+remotion-dev/remotion@studio 544 installs
+└ https://skills.sh/remotion-dev/remotion/studio
+
+remotion-dev/remotion@convert 541 installs
+└ https://skills.sh/remotion-dev/remotion/convert
+
+remotion-dev/remotion@studio-css-reset 539 installs
+└ https://skills.sh/remotion-dev/remotion/studio-css-reset
+
+remotion-dev/remotion@docs 536 installs
+└ https://skills.sh/remotion-dev/remotion/docs
+
+remotion-dev/remotion@skill-locations 534 installs
+└ https://skills.sh/remotion-dev/remotion/skill-locations
+
+remotion-dev/remotion@scaffold-element 512 installs
+└ https://skills.sh/remotion-dev/remotion/scaffold-element
+
+remotion-dev/remotion@update-from-upstream-main 512 installs
+└ https://skills.sh/remotion-dev/remotion/update-from-upstream-main
+
+remotion-dev/remotion@studio-config-option-lifecycle 491 installs
+└ https://skills.sh/remotion-dev/remotion/studio-config-option-lifecycle
+
+calesthio/openmontage@remotion-best-practices 1.2K installs
+└ https://skills.sh/calesthio/openmontage/remotion-best-practices
+
+shreefentsar/remotion-video-toolkit@remotion-video-toolkit 787 installs
+└ https://skills.sh/shreefentsar/remotion-video-toolkit/remotion-video-toolkit
+
+remotion-dev/remotion@v5-breaking-changes 458 installs
+└ https://skills.sh/remotion-dev/remotion/v5-breaking-changes
+
+remotion-dev/remotion@find-unplanned-issues 439 installs
+└ https://skills.sh/remotion-dev/remotion/find-unplanned-issues
+
+remotion-dev/remotion@writing-tests 438 installs
+└ https://skills.sh/remotion-dev/remotion/writing-tests
+
+calesthio/openmontage@remotion-to-hyperframes 1.1K installs
+└ https://skills.sh/calesthio/openmontage/remotion-to-hyperframes
+
+remotion-dev/remotion@deprecate-api 422 installs
+└ https://skills.sh/remotion-dev/remotion/deprecate-api
+
+remotion-dev/remotion@canvas-capture-extension 414 installs
+└ https://skills.sh/remotion-dev/remotion/canvas-capture-extension
+
+vibe-motion/skills@remotion-3d-ticker 929 installs
+└ https://skills.sh/vibe-motion/skills/remotion-3d-ticker
+
+maartenlouis/elevenlabs-remotion-skill@elevenlabs-remotion 503 installs
+└ https://skills.sh/maartenlouis/elevenlabs-remotion-skill/elevenlabs-remotion
+
+sickn33/agentic-awesome-skills@remotion-best-practices 623 installs
+└ https://skills.sh/sickn33/agentic-awesome-skills/remotion-best-practices
+
+ttfake92-lab/skills@yyl-remotion-video 522 installs
+└ https://skills.sh/ttfake92-lab/skills/yyl-remotion-video
+
+akillness/jeo-skills@remotion-video-production 514 installs
+└ https://skills.sh/akillness/jeo-skills/remotion-video-production
+
+freestylefly/canghe-skills@remotion-best-practices 501 installs
+└ https://skills.sh/freestylefly/canghe-skills/remotion-best-practices
+
+ncklrs/startup-os-skills@remotion-animation 448 installs
+└ https://skills.sh/ncklrs/startup-os-skills/remotion-animation
+
+inference-sh/skills@remotion-render 14 installs
+└ https://skills.sh/inference-sh/skills/remotion-render
+
+coreyhaines31/marketingskills@video 91.4K installs
+└ https://skills.sh/coreyhaines31/marketingskills/video
+
+affaan-m/ecc@video-editing 15.4K installs
+└ https://skills.sh/affaan-m/ecc/video-editing
+
+digitalsamba/claude-code-video-toolkit@ffmpeg 12.8K installs
+└ https://skills.sh/digitalsamba/claude-code-video-toolkit/ffmpeg
+
+vincentwei1021/video-shotcraft@video-shotcraft 7.1K installs
+└ https://skills.sh/vincentwei1021/video-shotcraft/video-shotcraft
+
+affaan-m/ecc@taste 5.6K installs
+└ https://skills.sh/affaan-m/ecc/taste
+
+iart-ai/motion-design-skills@beat-sync-editing 3.7K installs
+└ https://skills.sh/iart-ai/motion-design-skills/beat-sync-editing
+
+iart-ai/kinetic-typography-skills@kinetic-typography 3K installs
+└ https://skills.sh/iart-ai/kinetic-typography-skills/kinetic-typography
+
+liamrjohnston/remotion-motion-graphics-skill@cinematic-camera 1.4K installs
+└ https://skills.sh/liamrjohnston/remotion-motion-graphics-skill/cinematic-camera
+
+liamrjohnston/remotion-motion-graphics-skill@motion-graphics 1.3K installs
+└ https://skills.sh/liamrjohnston/remotion-motion-graphics-skill/motion-graphics
+
+iart-ai/explainer-video-skills@diagram-animation 1.9K installs
+└ https://skills.sh/iart-ai/explainer-video-skills/diagram-animation
+
+barty-bart/motion-graphics@sound-effects 1.9K installs
+└ https://skills.sh/barty-bart/motion-graphics/sound-effects
+
+liamrjohnston/remotion-motion-graphics-skill@article-highlights 1.2K installs
+└ https://skills.sh/liamrjohnston/remotion-motion-graphics-skill/article-highlights
+
+liamrjohnston/remotion-motion-graphics-skill@terminal-inserts 1.2K installs
+└ https://skills.sh/liamrjohnston/remotion-motion-graphics-skill/terminal-inserts
+
+calesthio/openmontage@svg-character-animation 1.6K installs
+└ https://skills.sh/calesthio/openmontage/svg-character-animation
+
+digitalsamba/claude-code-video-toolkit@playwright-recording 1.5K installs
+└ https://skills.sh/digitalsamba/claude-code-video-toolkit/playwright-recording
+
+leonxlnx/cinetic@cinetic 1.4K installs
+└ https://skills.sh/leonxlnx/cinetic/cinetic
+
+calesthio/openmontage@video-toolkit 1.3K installs
+└ https://skills.sh/calesthio/openmontage/video-toolkit
+

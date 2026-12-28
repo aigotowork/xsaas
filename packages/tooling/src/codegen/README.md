@@ -1,0 +1,29 @@
+# Contract projections
+
+The selected app's pure `server/contracts.ts` graph drives derived transports and consumers. Native operations, admission policy and procedures remain authoritative; callers import generated outputs, without another operation registry or handwritten generated edits. Use the [application commands](../application/README.md) for selected aliases/environment and the [migration guide](../../../../docs/development/contract-driven-migration.md) for runtime contracts.
+
+| Entry | Responsibility |
+| --- | --- |
+| [generate-server-actions.mjs](generate-server-actions.mjs) | Actions, HTTP mounts and providers |
+| [application-context-sources.mjs](application-context-sources.mjs) | Domain factories and lazy registries |
+| [generated-bindings.mjs](generated-bindings.mjs) | Owned-output validation and reconciliation |
+| [browser-bindings.mjs](browser-bindings.mjs) | Cookie contracts, RPC clients and optional wrappers |
+| [generate-openapi.mjs](generate-openapi.mjs) | One-shot public/admin contract compilation without file watchers or a dev socket; `--write` saves app-local JSON |
+| [generate-api-clients.mjs](generate-api-clients.mjs) | Isolated public/admin SDKs and CLIs |
+| [api-client-build-plan.mjs](api-client-build-plan.mjs) | Pure inputs shared by builder and selected-program analysis |
+| [build-api-clients.mjs](build-api-clients.mjs), [pack-api-clients.mjs](pack-api-clients.mjs) | Compile and package generated consumers |
+| [api-clients](api-clients/README.md) | OpenAPI derivation, runtime/docs templates and isolated dependencies |
+
+The client plan takes an explicit snapshot's application context and `public`, `admin` or default `all`. From `clientsRoot` it computes absolute source entries, SDK declaration inputs, manifest paths and copied assets; the builder uses those same inputs. It reads no environment/configuration and never resolves a target implicitly. Analysis must retain the actual producer, surface and snapshot: planning neither discovers invocations nor makes directories live. Manifest `main`, `bin` and `publishConfig.directory` describe built outputs. Manifest/license reads, staging, compilation, bundling and replacement stay in the executable builder; importing/calling the plan performs none. [Plan tests](api-client-build-plan.test.mjs) cover selection/refusal, snapshot isolation and import without build dependencies; [release tests](../../../tests/release.test.mjs) retain real compilation, rollback and detached consumption.
+
+Native `contextProviders` may declare a same-shape `serverActionFactory`; malformed/nested overrides fail validation. Only Actions use its imports, async/member/value/operation arguments; HTTP/RPC retain the original provider. CMS uses this seam for framework path effects, as described in the migration guide.
+
+Generated Actions inject the selected `@xsaas/app/server/action-context.ts#createActionOperationContext(policy): Promise<OperationContext>`. Admission is separate from business `createContext`/providers and completion. The Vinext adapter requires this factory; domain selection cannot implicitly install default identity, CMS or analytics. Apps supply native request capabilities and preserve refusal for unconfigured requirements.
+
+Browser collection preserves surface/domain/operation insertion order and binding identity for import numbering. Eligible HTTP-only reads enter RPC contracts, lazy routes and providers. String `serverAction` groups generate Action-envelope wrappers by default; `browserAction: false` omits only that convenience layer, retaining full RPC client, ingress, providers, framework Actions, admission and completion. The reconciler removes obsolete wrappers. [Browser tests](browser-bindings.test.mjs) cover defaults/opt-out, disabled domains and identifier refusal.
+
+HTTP ingress is one ordered table. Canonical browser `transport` tags select HTTP/RPC graphs independently, without path-prefix matching; public operation IDs, methods, paths and admission metadata stay unchanged. Browser operation/domain identity supports diagnostics before acquisition. Both lazy mounts use native `dispatchContract` to mark module wait and forward the original Request/env/context, without another correlation registry.
+
+Lazy registries load only the selected domain's private `generated/composition/contexts/{public,admin,browser,browser-rpc}/domain-N.ts`. These directories are generator-owned; ordinals follow domain insertion order. Callbacks run after admission and factories run per invocation. Admin machine HTTP receives the generated `AdminContextProviders` graph, using the same canonical provider fields as its cookie/Action projections; its API constructor and application composition keep no domain factory list. Its route-policy mounts and CMS conditions remain explicit. Empty admin selections emit only an empty facade, without business leaves. Async/member/value/operation arguments, field order and Promise-valued synchronous capabilities retain declaration semantics; framework Actions keep the same expression without lazy loading. [Emitted-module tests](application-context-sources.test.mjs) exercise native TypeScript resolution, evaluation poison, empty admin selection and cookie/header scopes.
+
+`generate:actions --check` refuses missing/changed/obsolete outputs without writing. Reconciliation validates the entire reserved inventory first, so an invalid later namespace prevents earlier mutations. Candidates are Actions, wrappers, then public/admin/browser/browser-RPC context leaves, lexical within each directory. Writes precede obsolete-file removal; handwritten siblings survive. [Lifecycle tests](generated-bindings.test.mjs) cover ownership, refusal before mutation, order and freshness. Declaration/renderer changes require central regeneration for both apps and receiving checks before claiming runtime isolation/readiness.

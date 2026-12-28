@@ -1,0 +1,24 @@
+{
+  "Client": {
+    "Feedback": {
+      "title": "提交反馈",
+      "description": "告诉我们你遇到的问题或建议。保存成功后，本次提交即完成。",
+      "message": "反馈内容",
+      "email": "联系邮箱（选填）",
+      "emailHint": "可以留空。此邮箱未经验证，与登录账号相互独立。",
+      "submit": "提交反馈",
+      "submitting": "正在提交…",
+      "successTitle": "反馈已提交",
+      "successDescription": "你的反馈已保存，感谢分享。",
+      "another": "提交另一条反馈",
+      "unknown": "本次结果尚不确定。请保留此页面，使用相同内容重试。",
+      "identityChanged": "你的登录状态已变化，之前的提交结果尚不确定，请勿更换账号重复提交。",
+      "retry": "重试本次提交",
+      "errorConflict": "本次提交与先前尝试冲突。请保留此页面，不要自动开始另一笔提交。",
+      "errorUnavailable": "反馈暂时不可用。请保留此页面并重试。",
+      "errorOrigin": "请从本站提交反馈。",
+      "errorPayload": "反馈请求内容过大。",
+      "errorMedia": "请使用 JSON 请求正文。"
+    }
+  }
+}

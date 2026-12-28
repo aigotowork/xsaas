@@ -1,0 +1,11 @@
+{
+  "collection": "entitlements",
+  "id": "reference.monthly-operations",
+  "revision": 1,
+  "locale": "en",
+  "summary": "A reference periodic usage quota",
+  "description": "Defines the quota unit, time window and combination rule. Trusted services choose the actual active period for reservations.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

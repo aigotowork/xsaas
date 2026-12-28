@@ -1,0 +1,11 @@
+{
+  "collection": "meters",
+  "id": "reference.quota-only-meter",
+  "revision": 1,
+  "locale": "en",
+  "summary": "A reference meter that debits quota",
+  "description": "Charges only its declared periodic-quota debit after the required feature check. Adding the definition alone does not connect a business operation.",
+  "usageNotes": [
+    "The structured rules are authoritative. This explanation does not publish a sale or grant benefits."
+  ]
+}

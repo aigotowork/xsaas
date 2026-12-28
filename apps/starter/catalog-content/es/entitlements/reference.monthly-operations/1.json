@@ -1,0 +1,11 @@
+{
+  "collection": "entitlements",
+  "id": "reference.monthly-operations",
+  "revision": 1,
+  "locale": "es",
+  "summary": "Una cuota periódica de uso de referencia",
+  "description": "Define la unidad, el periodo y la combinación. Los servicios de confianza eligen el periodo activo de las reservas.",
+  "usageNotes": [
+    "Las reglas estructuradas son la referencia. Esta explicación no publica una oferta ni concede beneficios."
+  ]
+}

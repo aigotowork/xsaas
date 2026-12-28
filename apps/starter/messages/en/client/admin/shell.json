@@ -1,0 +1,50 @@
+{
+  "Client": {
+    "Admin": {
+      "Shell": {
+        "entryLoadError": "This administration view is unavailable.",
+        "entryNotFound": "This administration view was not found.",
+        "retry": "Retry",
+        "cancel": "Return",
+        "analytics": "Analytics",
+        "config": "Configuration",
+        "admin": "Admin",
+        "panel": "Admin Panel",
+        "navigation": "Admin navigation",
+        "users": "Users",
+        "teams": "Teams",
+        "blockedEmails": "Blocked emails",
+        "debug": "Debug",
+        "jobs": "Scheduled Jobs",
+        "system": "System",
+        "oauthApps": "OAuth apps",
+        "internalApi": "Internal API",
+        "cms": "CMS",
+        "overview": "Overview",
+        "media": "Media Library",
+        "tags": "Tags",
+        "openMenu": "Open menu",
+        "actions": "Actions",
+        "zonePurgeTitle": "The Cloudflare zone purge is not configured",
+        "zonePurgeSetup": "Set CLOUDFLARE_API_TOKEN with the Zone Cache Purge permission. The Worker also needs the zone: set CLOUDFLARE_ZONE_ID, or set CLOUDFLARE_ACCOUNT_ID and give the token Workers Scripts Read so that the Worker can look up the zone.",
+        "zonePurgeEffect": "Until then, a CMS edit and the Purge Edge HTML Cache action clear the stored HTML pages only in the data center that runs them. Other data centers keep serving the old pages until their copies expire, within {minutes, number} minutes. The other purge actions still work.",
+        "cannotBanSelf": "You cannot ban your own account.",
+        "billing": "Billing",
+        "database": "Database",
+        "mail": "Mail",
+        "feedback": "Feedback",
+        "notifications": "Notifications",
+        "seo": "SEO",
+        "customersAndAccess": "Customers & access",
+        "commercialOperations": "Commercial operations",
+        "contentAndDiscovery": "Content & discovery",
+        "communicationsAndSupport": "Communications & support",
+        "platformAndDevelopment": "Platform & development",
+        "workspaces": "Workspaces",
+        "externalResources": "External resources",
+        "expandMenu": "Expand navigation",
+        "collapseMenu": "Collapse navigation"
+      }
+    }
+  }
+}

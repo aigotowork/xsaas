@@ -1,0 +1,43 @@
+@use "@xsaas/ui/tokens/_breakpoints.tokens.scss" as breakpoints;
+
+/* Public AdminPage variants; geometry is shared, business layout stays local. */
+.admin-page {
+  min-width: 0;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.admin-page-detail {
+  max-width: var(--layout-detail-max);
+}
+
+.admin-page-editor {
+  max-width: var(--layout-editor-max);
+}
+
+.admin-page-workbench .ant-pro-page-container-children-container {
+  min-width: 0;
+}
+
+.admin-page-title {
+  margin: 0;
+  font: inherit;
+}
+
+.admin-page .ant-page-header-heading {
+  flex-wrap: wrap;
+}
+
+.admin-page .ant-page-header-heading-title {
+  white-space: normal;
+}
+
+@media (max-width: breakpoints.$compact-max) {
+  .admin-console .admin-page .ant-pro-page-container-warp-page-header {
+    padding-inline: var(--layout-gutter-compact);
+  }
+
+  .admin-console .admin-page .ant-pro-page-container-children-container {
+    padding-inline: var(--layout-gutter-compact);
+  }
+}

@@ -1,0 +1,651 @@
+on:
+  workflow_dispatch:
+    inputs:
+      application:
+        description: Explicit application to prepare or release
+        type: string
+        default: starter
+      publish:
+        description: Publish the selected application after full acceptance (main only)
+        type: boolean
+        default: false
+      test_release:
+        description: Run a limited candidate check without deploying (full acceptance deferred)
+        type: boolean
+        default: false
+  pull_request:
+  push:
+    branches: ["main"]
+
+concurrency:
+  group: deploy-${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'workflow_dispatch' && format('{0}-{1}', inputs.application || 'starter', github.run_id)) || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+# The check jobs run side by side; an explicit production deployment requires full acceptance.
+jobs:
+  release-target:
+    runs-on: ubuntu-latest
+    permissions: {contents: read}
+    outputs:
+      app: ${{ steps.target.outputs.app }}
+      artifact: ${{ steps.target.outputs.artifact }}
+      concurrency: ${{ steps.target.outputs.concurrency }}
+      prefix: ${{ steps.target.outputs.prefix }}
+      mode: ${{ steps.target.outputs.mode }}
+      environment: ${{ steps.target.outputs.environment }}
+      site: ${{ steps.target.outputs.site }}
+      static-matrix: ${{ steps.matrix.outputs.static-matrix }}
+      integration-matrix: ${{ steps.matrix.outputs.integration-matrix }}
+      e2e-matrix: ${{ steps.matrix.outputs.e2e-matrix }}
+      docs-only: ${{ steps.matrix.outputs.docs-only }}
+    env:
+      XSAAS_APP: ${{ inputs.application || 'starter' }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/setup
+      - name: Select application and report preparation gaps
+        id: target
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/release-command.mjs plan --github
+        env:
+          GITHUB_VARIABLES_JSON: ${{ toJSON(vars) }}
+          RELEASE_SAME_REPOSITORY_PR: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository }}
+          RELEASE_PUBLISH: ${{ inputs.publish }}
+          RELEASE_TEST_RELEASE: ${{ inputs.test_release }}
+      - name: Compute CI application matrices and change scope
+        id: matrix
+        run: node packages/tooling/src/operations/ci-matrix.mjs --github
+        env:
+          GITHUB_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          GITHUB_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+
+  docs-checks:
+    needs: [release-target]
+    if: github.event_name != 'workflow_dispatch' || !inputs.test_release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    name: Documentation and governance checks
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Set up dependencies
+        uses: ./.github/actions/setup
+
+      - name: Check documentation links
+        run: pnpm run docs:check
+
+      - name: Check repository structure
+        run: pnpm run check:structure
+        env:
+          STRUCTURE_BASE_REF: ${{ github.event.pull_request.base.sha || (github.event.before != '0000000000000000000000000000000000000000' && github.event.before) || 'refs/remotes/origin/main' }}
+
+      - name: Check repository governance rules
+        run: pnpm run check:governance
+
+  static-checks:
+    needs: [release-target]
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.release-target.outputs.static-matrix) }}
+    env: {XSAAS_APP: "${{ matrix.app }}"}
+    if: (github.event_name != 'workflow_dispatch' || !inputs.test_release) && needs.release-target.outputs.docs-only != 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    name: Lint, typecheck, and unit tests
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Set up dependencies
+        uses: ./.github/actions/setup
+
+      - name: Validate billing catalog, published versions, and Stripe mappings
+        run: node packages/tooling/src/application/command.mjs --app ${{ matrix.app }} billing:catalog:check
+        env:
+          BILLING_CATALOG_BASELINE_REF: ${{ github.event.pull_request.base.sha || (github.event.before != '0000000000000000000000000000000000000000' && github.event.before) || 'refs/remotes/origin/main' }}
+
+      # The pinned local oxlint must run: the anti-slop plugin imports @oxlint/plugins at that exact version.
+      # TODO: When Oxc ships its own tsrs lint backend (oxc-project/tsrs#378), replace @maschwenk/tsrslint
+      # with it and update OXLINT_TSGOLINT_PATH in the package.json lint scripts.
+      - name: Lint
+        if: matrix.app == 'starter'
+        run: node packages/tooling/src/application/command.mjs --app ${{ matrix.app }} lint
+        env:
+          STRUCTURE_BASE_REF: ${{ github.event.pull_request.base.sha || (github.event.before != '0000000000000000000000000000000000000000' && github.event.before) || 'refs/remotes/origin/main' }}
+
+      - name: Check selected Vinext host
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/run.mjs 120 node packages/tooling/src/application/command.mjs --app ${{ matrix.app }} check:vinext
+
+      - name: Typecheck repository engineering
+        if: matrix.app == 'starter'
+        run: pnpm run typecheck:engineering
+
+      - name: Typecheck
+        run: node packages/tooling/src/application/command.mjs --app ${{ matrix.app }} typecheck
+
+      - name: Unit tests
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/run.mjs --unit 900 vitest run --config ${{ matrix.unit-config }}
+
+      - name: Native Node host regression tests
+        if: matrix.app == 'starter'
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/unit.mjs --native
+
+      - name: Verify generated Actions and browser bindings
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/run.mjs 300 node packages/tooling/src/codegen/generate-server-actions.mjs --check
+
+      - name: Verify generated API consumers
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/run.mjs 300 node packages/tooling/src/codegen/generate-api-clients.mjs --check
+
+      - name: Build SDK and CLI packages
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/run.mjs 300 node packages/tooling/src/codegen/build-api-clients.mjs
+
+      - name: SDK and CLI consumer tests
+        if: matrix.app == 'starter'
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/run.mjs 120 node --test --test-concurrency=1 packages/tests/*.test.mjs
+
+      - name: Pack SDK and CLI releases
+        id: clients
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/run.mjs 120 node packages/tooling/src/codegen/pack-api-clients.mjs
+
+      - name: Example SDK and CLI consumer tests
+        if: matrix.app == 'example'
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/run.mjs 120 node --test --test-concurrency=1 tests/consumers/example-clients.test.mjs
+
+      # Tarballs retain executable modes when downloaded through Actions artifacts.
+      - name: Upload public SDK and CLI
+        uses: actions/upload-artifact@v7
+        with:
+          name: public-api-clients-${{ matrix.app }}
+          path: ${{ steps.clients.outputs.public }}
+          if-no-files-found: error
+
+      - name: Upload internal SDK and CLI
+        uses: actions/upload-artifact@v7
+        with:
+          name: internal-api-clients-${{ matrix.app }}
+          path: ${{ steps.clients.outputs.admin }}
+          if-no-files-found: error
+
+  storybook-tests:
+    needs: [release-target]
+    env: {XSAAS_APP: "starter"}
+    if: (github.event_name != 'workflow_dispatch' || !inputs.test_release) && needs.release-target.outputs.docs-only != 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    name: Design documentation, browser scenarios and static builds
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Set up dependencies
+        uses: ./.github/actions/setup
+
+      - name: Install Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Run Storybook browser scenarios
+        run: node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 600 node scripts/checks/storybook.mjs
+
+      - name: Run native Storybook host and focus regressions
+        run: node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 300 vitest run --config tools/storybook/animation-cleanup.config.ts
+
+      - name: Run shared React runtime and credential browser scenarios
+        run: node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 300 vitest run --config packages/saas-client/src/features/api-access/api-keys/tests/vitest.browser.config.mts
+
+      - name: Run setup wizard accessibility and browser journeys
+        run: node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 300 vitest run --config vitest.setup-ui.config.ts
+
+      - name: Build static Storybook and feature docs
+        run: node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 600 storybook build --config-dir tools/storybook -o apps/starter/.build/storybook
+
+      - name: Build offline design system workbench
+        run: node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 300 node tools/design-system-workbench/tools/build.mjs
+
+      - name: Build and verify offline scenario viewer
+        run: |
+          pnpm run perf:viewer:build
+          pnpm run perf:viewer:test dist/scenario-viewer/scenario-viewer.html
+
+      - name: Verify standalone workbench
+        run: node packages/tooling/src/application/run.mjs --app starter -- node scripts/checks/run.mjs 600 node tools/design-system-workbench/tools/verify-browser.mjs
+
+      - name: Upload design documentation
+        uses: actions/upload-artifact@v7
+        with:
+          name: design-documentation-starter
+          path: |
+            apps/starter/.build/storybook/
+            apps/starter/.build/design-system-workbench/design-system.html
+            dist/scenario-viewer/scenario-viewer.html
+          if-no-files-found: error
+
+  integration-tests:
+    needs: [release-target]
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.release-target.outputs.integration-matrix) }}
+    env: {XSAAS_APP: "${{ matrix.app }}"}
+    if: (github.event_name != 'workflow_dispatch' || !inputs.test_release) && needs.release-target.outputs.docs-only != 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    name: Integration tests
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Set up dependencies
+        uses: ./.github/actions/setup
+
+      - name: Integration tests
+        if: matrix.app == 'starter'
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/run.mjs 600 node packages/tooling/src/operations/run-integration-tests.mjs
+
+      - name: Selected application integration tests
+        if: matrix.app != 'starter'
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/run.mjs 600 vitest run --config vitest.application-integration.config.ts
+
+  e2e-tests:
+    needs: [release-target]
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.release-target.outputs.e2e-matrix) }}
+    env: {XSAAS_APP: "${{ matrix.app }}"}
+    if: (github.event_name != 'workflow_dispatch' || !inputs.test_release) && needs.release-target.outputs.docs-only != 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    name: End-to-end tests (${{ matrix.app }}, shard ${{ matrix.shard }}/${{ matrix.shards }})
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Set up dependencies
+        uses: ./.github/actions/setup
+
+      - name: Expose public GitHub variables
+        env:
+          GITHUB_VARIABLES_JSON: ${{ toJSON(vars) }}
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node packages/tooling/src/operations/expose-public-github-variables.mjs
+
+      # Keyed on the Playwright version, not the lockfile, so other dependency bumps keep the browser.
+      - name: Read Playwright version
+        id: playwright-version
+        run: echo "version=$(pnpm exec playwright --version)" >> "$GITHUB_OUTPUT"
+
+      - name: Cache Playwright browsers
+        id: playwright-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-shell-${{ steps.playwright-version.outputs.version }}
+
+      # `chromium.launch({ headless: true })` runs the headless shell, so the full browser is not needed.
+      - name: Install Playwright Chromium
+        if: ${{ steps.playwright-cache.outputs.cache-hit != 'true' }}
+        run: pnpm exec playwright install --only-shell chromium
+
+      # The runner image already has every library the shell links, and a slow apt mirror once stalled
+      # this job for 12 minutes. So apt runs only when a library is missing, and with a time limit.
+      - name: Check Chromium system libraries
+        timeout-minutes: 5
+        run: |
+          shell="$(find ~/.cache/ms-playwright -type f -name chrome-headless-shell | head -n 1)"
+          if [ -z "$shell" ]; then
+            echo "::error::The Chromium headless shell is not in ~/.cache/ms-playwright."
+            exit 1
+          fi
+          if ldd "$shell" | grep -q "not found"; then
+            ldd "$shell" | grep "not found"
+            pnpm exec playwright install-deps chromium
+          else
+            echo "Every library that $shell links is present."
+          fi
+
+      - name: End-to-end tests
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/run.mjs 1200 vitest run --config vitest.e2e.config.ts --shard=${{ matrix.shard }}/${{ matrix.shards }} --reporter=verbose --reporter=github-actions
+        env:
+          FEATURE_PROMOTION_ADMISSIONS_ENABLED: "false"
+          ANALYZE_BUNDLE: "1"
+
+      - name: Standalone Vite development acceptance
+        if: matrix.shard == 1
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/run.mjs 1200 vitest run --config vitest.standalone.config.ts
+        env:
+          FEATURE_PROMOTION_ADMISSIONS_ENABLED: "false"
+          # Native Vite enables analysis for every nonempty value, including "0".
+          ANALYZE_BUNDLE: ""
+
+      - name: Promotion operator and customer journeys
+        if: matrix.app == 'starter' && matrix.shard == 1
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node scripts/checks/run.mjs 1200 vitest run --config vitest.e2e.config.ts apps/starter/tests/e2e/promotion-workflows.test.ts --fileParallelism=false --maxWorkers=1
+        env:
+          FEATURE_PROMOTION_ADMISSIONS_ENABLED: "true"
+          ANALYZE_BUNDLE: "1"
+
+      - name: Check deployment artifact sizes
+        run: node packages/tooling/src/application/run.mjs --app ${{ matrix.app }} -- node packages/tooling/src/operations/check-deployment-artifact.mjs
+
+      - name: Retain deployment artifact report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: deployment-artifact-e2e-${{ matrix.app }}-${{ matrix.shard }}
+          path: apps/${{ matrix.app }}/.build/deployment-artifact.json
+          if-no-files-found: ignore
+
+      # Preview bytes contain the local E2E origin; the production release has its own candidate.
+      - name: Upload build
+        uses: actions/upload-artifact@v7
+        with:
+          name: vinext-preview-${{ matrix.app }}-${{ matrix.shard }}
+          path: |
+            apps/${{ matrix.app }}/.build/host/client/
+            apps/${{ matrix.app }}/.build/host/server/
+            apps/${{ matrix.app }}/host/.wrangler/deploy/config.json
+            apps/${{ matrix.app }}/.build/bundle-analysis/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 1
+
+  test-release-build:
+    needs: release-target
+    env: {XSAAS_APP: "${{ needs.release-target.outputs.app }}"}
+    if: needs.release-target.outputs.mode == 'test-release'
+    runs-on: ubuntu-latest
+    permissions: {contents: read}
+    name: Validate selected test release with full acceptance deferred
+    steps:
+      - uses: actions/checkout@v6
+      - uses: ./.github/actions/setup
+      - name: Validate selected test release
+        run: |
+          node packages/tooling/src/application/command.mjs --app "$XSAAS_APP" lint
+          node packages/tooling/src/application/command.mjs --app "$XSAAS_APP" typecheck
+          node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node scripts/checks/run.mjs 120 node packages/tooling/src/application/command.mjs --app "$XSAAS_APP" check:vinext
+      - name: Verify Starter performance invariants
+        if: needs.release-target.outputs.app == 'starter'
+        run: |
+          pnpm run test:unit \
+            packages/saas-cloudflare/src/runtime/request-read-scope.test.ts packages/saas-vinext/src/utils/auth-principal-bridge.test.ts \
+            packages/saas-client/src/hooks/use-fetch-session.test.ts packages/saas-client/src/runtime/state/session.test.ts packages/saas-client/src/runtime/state/public-config.test.ts \
+            packages/saas-client/src/runtime/assets 'apps/starter/host/src/app/[locale]/_components/runtime/browser-asset-cache.test.ts' \
+            apps/starter/config/flags.test.ts packages/i18n/src/client-namespaces.test.tsx tools/trace-performance
+          pnpm run test:integration tests/integration/identity-request-reads.test.ts
+      - name: Verify selected application invariants
+        if: needs.release-target.outputs.app != 'starter'
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node scripts/checks/run.mjs --unit 900 vitest run --config vitest.application.config.ts
+
+  release-build:
+    needs: [release-target, static-checks, storybook-tests, integration-tests, e2e-tests, test-release-build]
+    if: >-
+      !cancelled() && needs.release-target.result == 'success' &&
+      (((needs.release-target.outputs.mode == 'candidate' || needs.release-target.outputs.mode == 'publish') &&
+      needs.static-checks.result == 'success' && needs.storybook-tests.result == 'success' &&
+      needs.integration-tests.result == 'success' && needs.e2e-tests.result == 'success') ||
+      (needs.release-target.outputs.mode == 'test-release' && needs.test-release-build.result == 'success'))
+    runs-on: ubuntu-latest
+    permissions: {contents: read}
+    env:
+      XSAAS_APP: ${{ needs.release-target.outputs.app }}
+      GITHUB_VARIABLES_JSON: ${{ toJSON(vars) }}
+    steps:
+      - name: Checkout exact source revision
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - name: Require selected production configuration
+        id: target
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/release-command.mjs plan --ready --github
+      - name: Expose selected public build inputs
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/expose-public-github-variables.mjs
+      - name: Build and seal fresh production candidate
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/release-command.mjs build --ready
+        env:
+          NEXT_PUBLIC_SITE_URL: ${{ steps.target.outputs.site }}
+          ANALYZE_BUNDLE: "1"
+      - name: Inspect candidate upload budgets
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/check-deployment-artifact.mjs
+      - name: Upload fixed candidate
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ needs.release-target.outputs.artifact }}
+          path: |
+            apps/${{ needs.release-target.outputs.app }}/.build/host/client/
+            apps/${{ needs.release-target.outputs.app }}/.build/host/server/
+            apps/${{ needs.release-target.outputs.app }}/host/.wrangler/deploy/config.json
+            apps/${{ needs.release-target.outputs.app }}/.build/release-candidate.json
+            apps/${{ needs.release-target.outputs.app }}/.build/bundle-analysis/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 1
+
+  deployment-environment:
+    needs: [release-target, release-build, candidate-runtime]
+    if: >-
+      !cancelled() && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' &&
+      inputs.publish && !inputs.test_release && needs.release-target.outputs.mode == 'publish' &&
+      needs.release-target.result == 'success' && needs.release-build.result == 'success' &&
+      needs.candidate-runtime.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Require an existing main-only deployment environment
+        uses: actions/github-script@v9
+        env:
+          RELEASE_ENVIRONMENT: ${{ needs.release-target.outputs.environment }}
+        with:
+          script: |
+            const { pathToFileURL } = require("node:url");
+            const { requireMainDeploymentEnvironment } = await import(pathToFileURL(`${process.env.GITHUB_WORKSPACE}/packages/tooling/src/operations/release-output-plan.mjs`).href);
+            const name = process.env.RELEASE_ENVIRONMENT;
+            const target = { ...context.repo, environment_name: name };
+            let environment, policies;
+            try {
+              ({ data: environment } = await github.rest.repos.getEnvironment(target));
+              ({ data: policies } = await github.request("GET /repos/{owner}/{repo}/environments/{environment_name}/deployment-branch-policies", target));
+            } catch (error) {
+              throw new Error(`Cannot verify existing GitHub environment ${name} and its branch rules (HTTP ${error.status ?? "unknown"}).`);
+            }
+            requireMainDeploymentEnvironment({ name, environment, policies });
+
+  publish:
+    needs: [release-target, release-build, candidate-runtime, deployment-environment]
+    if: >-
+      !cancelled() && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' &&
+      inputs.publish && !inputs.test_release && needs.release-target.outputs.mode == 'publish' &&
+      needs.release-target.result == 'success' && needs.release-build.result == 'success' &&
+      needs.candidate-runtime.result == 'success' && needs.deployment-environment.result == 'success'
+    environment:
+      name: ${{ needs.release-target.outputs.environment }}
+      url: ${{ needs.release-target.outputs.site }}
+    concurrency:
+      group: ${{ needs.release-target.outputs.concurrency }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      deployments: write
+    env:
+      XSAAS_APP: ${{ needs.release-target.outputs.app }}
+      GITHUB_VARIABLES_JSON: ${{ toJSON(vars) }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ vars[format('{0}CLOUDFLARE_ACCOUNT_ID', needs.release-target.outputs.prefix)] }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets[format('{0}CLOUDFLARE_API_TOKEN', needs.release-target.outputs.prefix)] }}
+    name: Deploy selected fixed candidate to Cloudflare Workers
+    steps:
+      - name: Checkout exact source revision
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: ./.github/actions/setup
+      - name: Require selected production configuration
+        id: target
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN" || { echo '::error::Selected Cloudflare token is missing'; exit 1; }
+          node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/release-command.mjs plan --ready --github
+      - name: Set candidate origin for verification and diagnostics
+        run: echo "NEXT_PUBLIC_SITE_URL=$RELEASE_SITE" >> "$GITHUB_ENV"
+        env: {RELEASE_SITE: "${{ steps.target.outputs.site }}"}
+      - name: Expose selected public build inputs
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/expose-public-github-variables.mjs
+      - name: Download fixed candidate
+        uses: actions/download-artifact@v8
+        with:
+          name: ${{ needs.release-target.outputs.artifact }}
+          path: apps/${{ needs.release-target.outputs.app }}
+      - name: Verify candidate identity and content
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/release-command.mjs verify --ready
+      - name: Recheck candidate upload budgets
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/check-deployment-artifact.mjs
+      - name: Read remote migration state
+        run: pnpm exec wrangler d1 execute D1_DB --remote --config "$RELEASE_WRANGLER" --command "$MIGRATION_QUERY" --json > migration-state.json
+        env:
+          RELEASE_WRANGLER: ${{ steps.target.outputs.wrangler }}
+          MIGRATION_QUERY: ${{ steps.target.outputs.migration-query }}
+      - name: Admit only reviewed compatible pending migrations
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/release-command.mjs migrations --ready --state migration-state.json
+      - name: Apply compatible expansions before deployment
+        run: pnpm exec wrangler d1 migrations apply D1_DB --remote --config "$RELEASE_WRANGLER"
+        env: {RELEASE_WRANGLER: "${{ steps.target.outputs.wrangler }}"}
+      - name: Verify fixed candidate again after migration
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/release-command.mjs verify --ready
+      - name: Deploy fixed Vinext Worker without rebuilding
+        run: |
+          set -o pipefail
+          pnpm exec wrangler deploy --config "$BUILT_WRANGLER" 2>&1 | tee deploy-output.log
+        env: {BUILT_WRANGLER: "${{ steps.target.outputs.built-wrangler }}"}
+      - name: Purge selected CDN target
+        uses: actions/github-script@v9
+        env:
+          RELEASE_SITE: ${{ steps.target.outputs.site }}
+          RELEASE_ZONE: ${{ steps.target.outputs.zone }}
+        with:
+          script: |
+            const { pathToFileURL } = require("node:url");
+            const { purgeReleaseCache } = await import(pathToFileURL(`${process.env.GITHUB_WORKSPACE}/packages/tooling/src/operations/release-purge.mjs`).href);
+            await purgeReleaseCache({
+              accountId: process.env.CLOUDFLARE_ACCOUNT_ID,
+              apiToken: process.env.CLOUDFLARE_API_TOKEN,
+              siteUrl: process.env.RELEASE_SITE,
+              zoneId: process.env.RELEASE_ZONE,
+            });
+      - name: Profile selected Worker startup
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          pnpm exec wrangler check startup --config "$BUILT_WRANGLER" 2>&1 | tee startup-profile-output.log
+        env: {BUILT_WRANGLER: "${{ steps.target.outputs.built-wrangler }}"}
+      - name: Measure selected TTFB
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/commands/measure-ttfb.mjs 2>&1 | tee ttfb-output.log
+      - name: Capture selected deploy metrics
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/record-metrics.mjs deploy-output.log startup-profile-output.log ttfb-output.log "apps/$XSAAS_APP/.build/deployment-artifact.json"
+      - name: Retain deployment artifact report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: deployment-artifact-publish-${{ needs.release-target.outputs.app }}
+          path: apps/${{ needs.release-target.outputs.app }}/.build/deployment-artifact.json
+          if-no-files-found: ignore
+      # App deployment locks are independent; Git commits still share one repository branch.
+      - name: Commit selected metrics with bounded rebase
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "apps/$XSAAS_APP/metrics"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: record $XSAAS_APP deploy metrics [skip ci]"
+          for attempt in 1 2 3; do
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase "origin/$GITHUB_REF_NAME" || { git rebase --abort; exit 1; }
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+          done
+          exit 1
+
+  candidate-runtime:
+    needs: [release-target, release-build]
+    if: >-
+      !cancelled() && needs.release-target.result == 'success' && needs.release-build.result == 'success'
+    runs-on: ubuntu-latest
+    permissions: {contents: read}
+    env:
+      XSAAS_APP: ${{ needs.release-target.outputs.app }}
+      GITHUB_VARIABLES_JSON: ${{ toJSON(vars) }}
+    name: Run fixed selected candidate against disposable local bindings
+    steps:
+      - name: Checkout exact source revision
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - name: Require selected production configuration
+        id: target
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/release-command.mjs plan --ready --github
+      - name: Set candidate origin for local runtime only
+        run: echo "NEXT_PUBLIC_SITE_URL=$RELEASE_SITE" >> "$GITHUB_ENV"
+        env: {RELEASE_SITE: "${{ steps.target.outputs.site }}"}
+      - name: Expose selected public build inputs
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/expose-public-github-variables.mjs
+      - name: Download fixed candidate
+        uses: actions/download-artifact@v8
+        with:
+          name: ${{ needs.release-target.outputs.artifact }}
+          path: apps/${{ needs.release-target.outputs.app }}
+      - name: Verify and run fixed candidate locally
+        run: node packages/tooling/src/application/run.mjs --app "$XSAAS_APP" -- node packages/tooling/src/operations/release-command.mjs runtime --ready
+
+  ci-required:
+    needs: [release-target, docs-checks, static-checks, storybook-tests, integration-tests, e2e-tests]
+    if: always() && (github.event_name != 'workflow_dispatch' || !inputs.test_release)
+    runs-on: ubuntu-latest
+    permissions: {contents: read}
+    name: Required CI gate
+    steps:
+      - name: Enforce required checks across full and docs-only runs
+        shell: bash
+        env:
+          DOCS_ONLY: ${{ needs.release-target.outputs.docs-only }}
+          RESULT_TARGET: ${{ needs.release-target.result }}
+          RESULT_DOCS: ${{ needs.docs-checks.result }}
+          RESULT_STATIC: ${{ needs.static-checks.result }}
+          RESULT_STORYBOOK: ${{ needs.storybook-tests.result }}
+          RESULT_INTEGRATION: ${{ needs.integration-tests.result }}
+          RESULT_E2E: ${{ needs.e2e-tests.result }}
+        run: |
+          if [ "$RESULT_TARGET" != "success" ] || [ "$RESULT_DOCS" != "success" ]; then
+            echo "::error::release-target ($RESULT_TARGET) or docs-checks ($RESULT_DOCS) failed."
+            exit 1
+          fi
+          if [ "$DOCS_ONLY" = "true" ]; then
+            echo "Docs-only PR passed required documentation, structure, and governance checks."
+            exit 0
+          fi
+          for name in STATIC STORYBOOK INTEGRATION E2E; do
+            var="RESULT_$name"
+            if [ "${!var}" != "success" ]; then
+              echo "::error::Required check $name ended with status ${!var}."
+              exit 1
+            fi
+          done

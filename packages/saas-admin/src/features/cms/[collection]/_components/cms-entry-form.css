@@ -1,0 +1,26 @@
+.cms-entry-form-action.ant-btn {
+  max-inline-size: 100%;
+  block-size: auto;
+  white-space: normal;
+  text-align: start;
+}
+
+.cms-entry-form-action-label {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.cms-entry-form-action-icon {
+  flex: none;
+}
+
+.cms-entry-form-title.ant-form-item {
+  margin-block-end: 0;
+}
+
+.cms-entry-form-help-link,
+.cms-entry-form-help-link:hover,
+.cms-entry-form-help-link:focus,
+.cms-entry-form-help-link:active {
+  text-decoration: underline;
+}

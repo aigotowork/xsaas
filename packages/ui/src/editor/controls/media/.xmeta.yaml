@@ -1,0 +1,2 @@
+schema: package
+description: "Insert an upload placeholder; the application owns upload configuration and persistence."

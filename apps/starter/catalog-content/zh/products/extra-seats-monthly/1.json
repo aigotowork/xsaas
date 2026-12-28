@@ -1,0 +1,11 @@
+{
+  "collection": "products",
+  "id": "extra-seats-monthly",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "按月增加席位容量",
+  "description": "通过所含权益包叠加席位容量。购买数量在商品数量上限内乘算包中的效果。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

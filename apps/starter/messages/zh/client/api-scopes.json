@@ -1,0 +1,19 @@
+{
+  "Client": {
+    "ApiScopes": {
+      "profile:read": "读取你的账号资料、会话和偏好设置。",
+      "profile:write": "更新你的账号资料并撤销你的会话。",
+      "teams:read": "列出你加入的团队并读取团队详情。",
+      "teams:write": "创建团队并修改团队详情。",
+      "members:read": "列出你所在团队的成员。",
+      "members:write": "修改和移除你所在团队的成员。",
+      "invites:write": "发送和撤销加入你所在团队的邀请。",
+      "billing:read": "查看工作空间订阅、权益、余额和消费记录。",
+      "billing:write": "为工作空间发起购买。",
+      "promotion:read": "查看你个人的邀请来源、活动参与记录与奖励。",
+      "promotion:write": "领取你个人的打卡奖励并兑换权益码。",
+      "api-keys:read": "列出你账号中的 API 密钥及其上次使用时间。",
+      "api-keys:write": "创建和撤销你账号中的 API 密钥。"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Administrator access",
+  "status": {"ready": "Administrator found", "create": "New administrator can be created", "promote": "Existing account can become the first administrator", "blocked": "Administrator action required", "unknown": "Administrator state is unknown"},
+  "diagnostics": {
+    "ready": "A verified, unbanned administrator has a login method. This check cannot verify that you still control it or that the deployed login channel is enabled.",
+    "create": "No administrator or matching account was found. A password is required only when creating this new account.",
+    "promote": "The selected verified, unbanned account can be promoted. Its credentials will be preserved.",
+    "invalid-email": "Enter a valid operator email and inspect again.",
+    "email-required": "Choose the intended operator email, separately from the notification reply-to address.",
+    "ambiguous-email": "Multiple accounts match this email ignoring case. Resolve the identity through existing account administration.",
+    "bootstrap-closed": "An administrator already exists. Sign in with that account to manage other staff.",
+    "account-ineligible": "The selected account needs verified email, no ban and a supported login method. Use existing account procedures.",
+    "recovery-required": "An administrator exists, but usable access could not be established. Recover its original login method; setup cannot replace it.",
+    "bootstrap-unconfirmed": "Administrator creation or promotion was not confirmed. Inspect again before retrying.",
+    "password-required": "Supply an explicit password within the stated limits only for the new administrator.",
+    "database-unavailable": "Verify the selected Cloudflare account, D1 database and binding. Review resource preparation before retrying.",
+    "database-permission": "Authorize the intended Cloudflare account and D1 access using your Wrangler login or API token, then inspect again.",
+    "schema-missing": "The authentication schema lacks a required table or column. Review existing D1 migrations for the selected database; applying them requires a separate authorized action.",
+    "query-transport": "D1 rejected the query or batch format. Check the setup query adapter and its bound parameters before retrying.",
+    "result-shape": "D1 returned an unexpected result. Check the adapter and response format; this does not establish that no administrator exists.",
+    "network": "Check connectivity, DNS, TLS, proxy configuration and Cloudflare availability, then inspect again.",
+    "inspection-failed": "Inspection did not establish the account state. Check D1 access, migrations and transport configuration, then retry."
+  },
+  "recovery": "Forgotten password? Open the application's reset-email form. The stored password hash cannot reveal the original password. You submit the request there; setup does not send email. A completed reset revokes existing sessions.",
+  "mailbox": "Use the existing account's verified email and confirm you can receive mail there. A reply-to address, sending domain or inbound-email route alone does not provide access to that mailbox. For Google, GitHub, OIDC or passkey access, try the original enabled login method.",
+  "delivery": "The application must be deployed at this exact site URL, with authentication, outbound Email Sending and any enabled CAPTCHA configured. A reset-form success message does not prove delivery. If the mailbox is inaccessible or the account is banned, use your established account and mailbox recovery procedures.",
+  "missingSite": "Set the application's exact NEXT_PUBLIC_SITE_URL before opening recovery. Setup does not guess a deployment URL.",
+  "signIn": "Open sign-in",
+  "forgotPassword": "Open password recovery",
+  "recoveryDetails": "Password recovery and mailbox requirements",
+  "guide": "Diagnosis and recovery guide"
+}

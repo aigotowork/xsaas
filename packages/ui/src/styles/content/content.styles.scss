@@ -1,0 +1,24 @@
+/**
+  Anytime we want to render the cms content in the frontend, we need to import this file.
+*/
+
+@use "../../adapters/tiptap/_content.tokens.scss" as *;
+@use "../../editor/nodes/blockquote-node/blockquote-node.scss" as *;
+@use "../../editor/nodes/code-block-node/code-block-node.scss" as *;
+@use "../../editor/nodes/horizontal-rule-node/horizontal-rule-node.scss" as *;
+@use "../../editor/nodes/list-node/list-node.scss" as *;
+@use "../../editor/nodes/image-node/image-node.scss" as *;
+@use "../../editor/nodes/heading-node/heading-node.scss" as *;
+@use "../../editor/nodes/paragraph-node/paragraph-node.scss" as *;
+@use "../../editor/nodes/table-node/table-node.scss" as *;
+@use "./code-highlighting.styles.scss" as *;
+
+/* Rendered CMS body follows the theme's own text colour. Tailwind Typography ships neutral-700
+   (light) and neutral-300 (dark) body greys, which read as washed out next to `--foreground`.
+   Both the base and the `prose-invert` twin are set, so either cascade order lands on the token. */
+.tiptap.ProseMirror {
+  --tw-prose-body: var(--foreground);
+  --tw-prose-headings: var(--foreground);
+  --tw-prose-invert-body: var(--foreground);
+  --tw-prose-invert-headings: var(--foreground);
+}

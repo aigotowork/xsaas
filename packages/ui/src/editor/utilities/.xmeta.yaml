@@ -1,0 +1,4 @@
+schema: package
+description: "Pure editor selection, content and URI helpers, editor access and command failure subscriptions. No CMS requests."
+content: |
+  Editor command errors use the existing subscription lifecycle. Subscribe/unsubscribe in the consumer; no transport or UI implementation belongs in these helpers. CMS upload action is owned by src/app/[locale]/(app)/(admin)/admin/cms/_components/editor/image-upload.ts.

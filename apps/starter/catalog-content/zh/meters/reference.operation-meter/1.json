@@ -1,0 +1,11 @@
+{
+  "collection": "meters",
+  "id": "reference.operation-meter",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "同时扣减额度与积分的参考计费规则",
+  "description": "每个已声明的扣减项都作用于同一实测用量，并非额度用完再扣积分；实际使用需要可信用量采集器。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "react", "nextjs", "jsx-a11y", "import", "vitest", "promise"],
+  "jsPlugins": [
+    "./tools/lint/oxlint/index.js",
+    { "name": "anti-slop", "specifier": "./tools/lint/anti-slop/index.ts" }
+  ],
+  "categories": {
+    "correctness": "off"
+  },
+  "env": {
+    "browser": true,
+    "builtin": true,
+    "node": true
+  },
+  "ignorePatterns": [
+    // Agent guidance includes external source archives and standalone research experiments.
+    ".agent-guides/**",
+    ".agents/**",
+    ".codex/**",
+    ".controller/**",
+    ".hcom/**",
+    ".claude/**",
+    ".cursor/**",
+    ".next/**",
+    ".vinext/**",
+    ".wrangler/**",
+    "dist/**",
+    "packages/*/dist/**", "apps/*/**/dist/**", "apps/*/generated/**", "apps/*/host/.wrangler/**", "apps/*/host/.vinext/**",
+    "apps/*/clients/sdk/src/generated/**",
+    "apps/*/clients/admin-sdk/src/generated/**",
+    "tools/lint/anti-slop/**",
+    "tools/design-system-workbench/tasks/**",
+    "tools/design-system-workbench/verification/**",
+    "worker-dist/**",
+    "apps/*/host/worker-configuration.d.ts"
+  ],
+  "rules": {
+    "no-unused-vars": [
+      "error",
+      {
+        "args": "after-used",
+        "argsIgnorePattern": "^__",
+        "vars": "all",
+        "varsIgnorePattern": "^__"
+      }
+    ],
+    "no-unused-expressions": "warn",
+    "project/no-unused-module-exports": ["error", { "programContexts": ".fallowrc.jsonc", "entryFiles": ["packages/tooling/src/codegen/generate-server-actions.mjs", "apps/example/tests/fixtures/prepare.mjs", "apps/fieldnotes/tests/fixtures/prepare.mjs"] }],
+    "project/no-object-params-in-react-cache": "error",
+    "project/no-next-link-in-translatable-pages": "error",
+    "project/client-translations-under-client-namespace": "error",
+    "project/require-form-method-post": "error",
+    "project/no-d1-transactions": "error",
+    "project/no-app-imports-in-core": "error",
+    "project/workspace-boundaries": "error",
+    "project/no-runtime-imports-in-contracts": "error",
+    "project/no-server-capabilities-in-client": "error",
+    "project/no-domain-imports-in-design-system": "error",
+    "project/no-inline-styles": "error",
+    "project/require-semantic-assets": "warn",
+    "oxc/no-accumulating-spread": "error",
+    "anti-slop/no-reduce-accumulator-copy": "error",
+    "anti-slop/no-chained-type-assertions": "error",
+    "anti-slop/no-object-parameters": "error",
+    "anti-slop/no-reflect-apply": "error",
+    "anti-slop/no-reflect-get": "error",
+    "anti-slop/no-unknown-type-aliases": "error",
+    "anti-slop/no-widen-then-assert": "error",
+    "typescript/await-thenable": "error",
+    "typescript/no-floating-promises": "error",
+    "typescript/no-unnecessary-type-assertion": "error",
+    "typescript/switch-exhaustiveness-check": ["error", { "considerDefaultExhaustiveForUnions": true }],
+    "react/no-object-type-as-default-prop": "error",
+    "react/jsx-no-constructed-context-values": "error",
+    "preserve-caught-error": "error",
+    "no-unsafe-optional-chaining": "error",
+    "array-callback-return": "error",
+    "complexity": ["error", { "max": 30 }],
+    "max-lines": "off",
+    "curly": ["error", "all"],
+    "eqeqeq": "error",
+    "no-fallthrough": "error",
+    "no-implied-eval": "error",
+    "no-promise-executor-return": "error",
+    "no-prototype-builtins": "error",
+    "no-self-compare": "error",
+    "no-throw-literal": "error",
+    "no-var": "error",
+    "prefer-const": "error",
+    "prefer-rest-params": "error",
+    "prefer-spread": "error",
+    "import/no-anonymous-default-export": "warn",
+    "jsx-a11y/alt-text": [
+      "warn",
+      {
+        "elements": ["img"],
+        "img": ["Image"]
+      }
+    ],
+    "jsx-a11y/aria-props": "warn",
+    "jsx-a11y/aria-proptypes": "warn",
+    "jsx-a11y/aria-unsupported-elements": "warn",
+    "jsx-a11y/role-has-required-aria-props": "warn",
+    "jsx-a11y/role-supports-aria-props": "warn",
+    "nextjs/google-font-display": "warn",
+    "nextjs/google-font-preconnect": "warn",
+    "nextjs/inline-script-id": "error",
+    "nextjs/next-script-for-ga": "warn",
+    "nextjs/no-assign-module-variable": "error",
+    "nextjs/no-async-client-component": "warn",
+    "nextjs/no-before-interactive-script-outside-document": "warn",
+    "nextjs/no-css-tags": "warn",
+    "nextjs/no-document-import-in-page": "error",
+    "nextjs/no-duplicate-head": "error",
+    "nextjs/no-head-element": "warn",
+    "nextjs/no-head-import-in-document": "error",
+    "nextjs/no-img-element": "warn",
+    "nextjs/no-page-custom-font": "warn",
+    "nextjs/no-script-component-in-head": "error",
+    "nextjs/no-styled-jsx-in-document": "warn",
+    "nextjs/no-sync-scripts": "error",
+    "nextjs/no-title-in-document-head": "warn",
+    "nextjs/no-typos": "warn",
+    "nextjs/no-unwanted-polyfillio": "warn",
+    "react/display-name": "error",
+    "react/button-has-type": "error",
+    "react/exhaustive-deps": "off",
+    "react/iframe-missing-sandbox": "error",
+    "react/jsx-key": "error",
+    "react/jsx-no-comment-textnodes": "error",
+    "react/jsx-no-duplicate-props": "error",
+    "react/jsx-no-script-url": "error",
+    "react/jsx-no-target-blank": "error",
+    "react/jsx-no-undef": "error",
+    "react/no-children-prop": "error",
+    "react/no-danger-with-children": "error",
+    "react/no-direct-mutation-state": "error",
+    "react/no-find-dom-node": "error",
+    "react/no-is-mounted": "error",
+    "react/no-render-return-value": "error",
+    "react/no-unknown-property": "error",
+    "react/react-in-jsx-scope": "off",
+    "react/no-string-refs": "error",
+    "react/no-unescaped-entities": "error",
+    "react/rules-of-hooks": "error",
+    "promise/no-multiple-resolved": "error",
+    "typescript/ban-ts-comment": "error",
+    "typescript/no-confusing-non-null-assertion": "error",
+    "typescript/no-duplicate-enum-values": "error",
+    "typescript/no-empty-object-type": "error",
+    "typescript/no-explicit-any": "error",
+    "typescript/no-extra-non-null-assertion": "error",
+    "typescript/no-misused-new": "error",
+    "typescript/no-non-null-asserted-nullish-coalescing": "error",
+    "typescript/no-namespace": "error",
+    "typescript/no-non-null-asserted-optional-chain": "error",
+    "typescript/no-require-imports": "error",
+    "typescript/no-this-alias": "error",
+    "typescript/no-unnecessary-type-constraint": "error",
+    "typescript/no-unsafe-declaration-merging": "error",
+    "typescript/no-unsafe-function-type": "error",
+    "typescript/no-wrapper-object-types": "error",
+    "typescript/prefer-as-const": "error",
+    "typescript/prefer-ts-expect-error": "error",
+    "typescript/prefer-namespace-keyword": "error",
+    "typescript/triple-slash-reference": "error",
+    "unicorn/require-post-message-target-origin": "error",
+    "vitest/no-disabled-tests": "error",
+    "vitest/no-focused-tests": "error",
+    "vitest/no-standalone-expect": "error",
+    "vitest/valid-expect": "error",
+    "vitest/valid-expect-in-promise": "error",
+    "vitest/valid-title": "error"
+  },
+  "overrides": [
+    {
+      // Product UI and emails live in src; standalone developer experiments have separate copy.
+      "files": ["apps/*/**/src/**/*.{ts,tsx,js,jsx,mts,mjs,cts,cjs}", "packages/*/src/**/*.{ts,tsx,js,jsx,mts,mjs,cts,cjs}"],
+      "rules": { "project/no-hardcoded-ui-copy": "error" }
+    },
+    {
+      // Services, repository contracts and application assembly have separate responsibilities.
+      "files": ["apps/*/**/src/**/*.{ts,tsx,js,jsx,mts,mjs,cts,cjs}", "packages/*/src/**/*.{ts,tsx,js,jsx,mts,mjs,cts,cjs}"],
+      "rules": {
+        "project/repository-boundaries": "error",
+        "project/module-public-entry-imports": ["error", { "modules": ["packages/saas-server/src/modules/notifications", "packages/saas-server/src/modules/notifications/model", "packages/saas-server/src/modules/notifications/policy", "packages/saas-server/src/modules/notifications/repository", "packages/saas-server/src/modules/identity/repository", "packages/saas-server/src/modules/identity/repository/observability", "packages/saas-server/src/modules/identity/repository/recipients", "packages/saas-server/src/modules/identity/repository/registration", "packages/saas-server/src/modules/teams/repository", "packages/saas-server/src/modules/teams/repository/writes", "packages/saas-server/src/modules/analytics/model", "packages/saas-server/src/modules/analytics/policy", "packages/saas-server/src/modules/feedback/model", "packages/saas-server/src/modules/teams/model", "packages/saas-server/src/modules/teams/trials/model", "packages/saas-server/src/modules/workspaces/model", "packages/saas-server/src/modules/account/model", "packages/saas-server/src/modules/api-keys/model", "packages/saas-server/src/modules/oauth/model", "packages/saas-server/src/modules/cms/model", "packages/saas-server/src/modules/billing/model", "packages/saas-server/src/modules/feedback/repository", "packages/saas-server/src/modules/analytics/repository", "packages/saas-server/src/modules/scheduler/repository", "packages/saas-server/src/modules/maintenance/repository", "packages/saas-server/src/modules/workspaces/repository", "packages/saas-server/src/modules/cms/repository", "packages/saas-server/src/modules/billing/repository", "packages/saas-server/src/modules/promotion/repository", "packages/saas-server/src/modules/promotion/repository/observation", "packages/saas-server/src/modules/email/repository", "packages/saas-server/src/modules/account/repository", "packages/saas-server/src/modules/account/repository/profile", "packages/saas-server/src/modules/account/repository/users", "packages/saas-server/src/modules/api-keys/repository", "packages/saas-server/src/modules/oauth/repository", "packages/saas-server/src/modules/diagnostics/repository", "packages/saas-server/src/runtime/storage"] }]
+      }
+    },
+    {
+      "files": ["packages/saas-server/src/modules/notifications/index.ts", "packages/saas-server/src/modules/notifications/{model,policy}/index.ts", "packages/saas-server/src/modules/**/repository/**/index.ts", "packages/saas-server/src/runtime/storage/**/index.ts"],
+      "rules": { "project/module-index-exports-only": "error" }
+    },
+    {
+      "files": ["packages/saas-server/src/modules/notifications/contracts.ts", "packages/saas-server/src/modules/notifications/model/contracts.ts", "packages/saas-server/src/modules/**/repository/**/contracts.ts", "packages/saas-server/src/runtime/storage/**/contracts.ts"],
+      "rules": { "project/module-contracts-declarations-only": "error" }
+    },
+    {
+      "files": ["packages/saas-client/src/components/**/*.tsx", "packages/saas-client/src/features/**/*.tsx", "packages/saas-admin/src/features/**/*.tsx", "apps/*/host/src/app/**/_components/**/*.tsx", "packages/ui/src/components/**/*.tsx"],
+      "rules": { "project/require-component-stories": "warn" }
+    },
+    {
+      // Storybook discovers CSF exports; they are not imported by another source module.
+      "files": ["**/*.stories.ts", "**/*.stories.tsx"],
+      "rules": { "project/no-unused-module-exports": "off" }
+    },
+    {
+      // Satori consumes inline layout objects and cannot resolve browser CSS variables.
+      "files": ["packages/saas-server/src/modules/seo/og/og-image.tsx"],
+      "rules": { "project/no-inline-styles": "off" }
+    },
+    {
+      // SDK entry points and runtime exports are consumed outside this workspace.
+      "files": ["apps/*/clients/sdk/src/index.ts", "apps/*/clients/sdk/src/runtime.ts", "apps/*/clients/admin-sdk/src/index.ts", "apps/*/clients/admin-sdk/src/runtime.ts"],
+      "rules": {
+        "project/no-unused-module-exports": "off"
+      }
+    },
+    {
+      // Test doubles stand in for partial SDK clients and bindings.
+      "files": ["**/*.test.ts", "**/*.test.tsx", "tests/**"],
+      "rules": {
+        "anti-slop/no-chained-type-assertions": "off"
+      }
+    }
+  ]
+}

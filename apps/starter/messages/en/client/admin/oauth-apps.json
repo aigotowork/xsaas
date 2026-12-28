@@ -1,0 +1,50 @@
+{
+  "Client": {
+    "Admin": {
+      "OAuthApps": {
+        "metaTitle": "OAuth apps | Admin",
+        "breadcrumbAdmin": "Admin",
+        "breadcrumbOAuthApps": "OAuth apps",
+        "metaDescription": "Review, verify, and delete registered OAuth clients",
+        "title": "OAuth apps",
+        "description": "Review each client ID independently; matching names or redirects are never merged or trusted automatically. Metadata-document and operator-issued identities are preferred for stable integrations. Verified dynamic registrations are renewed while they remain approved.",
+        "columnName": "Name",
+        "columnClientId": "Client ID",
+        "columnSource": "Source",
+        "columnVerified": "Status",
+        "columnCreated": "Created",
+        "columnLastRenewed": "Last renewed",
+        "sourceCimd": "Metadata document (preferred)",
+        "sourceDcr": "Dynamic registration (fallback)",
+        "sourcePortal": "Operator-issued (preferred)",
+        "sourceUnknown": "Legacy / unknown",
+        "verified": "Verified",
+        "unverified": "Unverified",
+        "unnamed": "Unnamed app",
+        "never": "Never",
+        "notApplicable": "Not applicable",
+        "actions": "Actions",
+        "openMenu": "Open menu",
+        "copyClientId": "Copy client ID",
+        "verifyAction": "Mark as verified",
+        "unverifyAction": "Remove verification",
+        "deleteAction": "Delete app and revoke grants",
+        "loading": "Loading...",
+        "loadError": "Failed to load OAuth apps",
+        "empty": "No OAuth apps found",
+        "itemSingular": "app",
+        "itemPlural": "apps",
+        "toastVerifySuccess": "Verification updated",
+        "toastVerifyError": "Failed to update verification",
+        "toastDeleteSuccess": "App deleted and grants revoked",
+        "toastDeleteError": "Failed to delete the app",
+        "cancel": "Cancel",
+        "retry": "Retry",
+        "verificationMeaning": "Verification controls the scope tier shown during consent. Verified dynamic registrations can renew; names and redirect addresses do not establish trust.",
+        "verifyConsequence": "This client will be offered the verified scope tier at consent. A verified dynamic registration can renew while approval remains active. Existing tokens are not expanded.",
+        "unverifyConsequence": "Future consent uses the unverified scope tier. Dynamic registration renewal is no longer approved. Existing tokens are not revoked by this change.",
+        "deleteConsequence": "Deletes this client and revokes every grant and token belonging to it, across all users. This cannot be undone."
+      }
+    }
+  }
+}

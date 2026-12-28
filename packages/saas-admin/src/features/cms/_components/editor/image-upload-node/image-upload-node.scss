@@ -1,0 +1,26 @@
+@use "../cms-editor.tokens.scss";
+
+.simple-editor-wrapper .tiptap-image-upload {
+  margin: var(--ds-space-4) 0;
+  padding: var(--layout-gutter-compact);
+
+  .tiptap-upload-file {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(var(--cms-upload-progress-min), 1fr) auto;
+    align-items: center;
+    gap: var(--control-gap);
+  }
+}
+
+.tiptap-media-library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--cms-media-card-min), 1fr));
+  gap: var(--layout-gutter-compact);
+  min-height: var(--cms-media-grid-min-height);
+}
+
+.tiptap-media-library-preview {
+  width: 100%;
+  height: var(--cms-media-preview-height);
+  object-fit: cover;
+}

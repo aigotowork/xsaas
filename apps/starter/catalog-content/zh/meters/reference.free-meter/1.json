@@ -1,0 +1,11 @@
+{
+  "collection": "meters",
+  "id": "reference.free-meter",
+  "revision": 1,
+  "locale": "zh",
+  "summary": "具有功能门槛但不扣额度的参考规则",
+  "description": "检查所需功能，但不声明额度或积分扣减。真实用量集成仍需注册可信采集器。",
+  "usageNotes": [
+    "以结构化规则为准。本说明不会将商品上架，也不会授予权益。"
+  ]
+}
